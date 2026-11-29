@@ -1,8 +1,8 @@
 {
  "schema_version": 2,
- "generated_at": "2026-11-28T08:44:55+00:00",
+ "generated_at": "2026-11-29T08:26:30+00:00",
  "window_days": 180,
- "count": 1396,
+ "count": 1408,
  "journals": [
   {
    "abbr": "N Engl J Med",
@@ -12,7 +12,7 @@
   {
    "abbr": "Lancet",
    "name": "The Lancet",
-   "count": 198
+   "count": 199
   },
   {
    "abbr": "JAMA",
@@ -22,12 +22,12 @@
   {
    "abbr": "BMJ",
    "name": "BMJ",
-   "count": 250
+   "count": 259
   },
   {
    "abbr": "Nat Med",
    "name": "Nature Medicine",
-   "count": 152
+   "count": 154
   },
   {
    "abbr": "Cell",
@@ -42,8 +42,8 @@
  ],
  "failures": [],
  "stats": {
-  "translate_used": 16,
-  "cache_size": 1343,
+  "translate_used": 17,
+  "cache_size": 1359,
   "translate_fails": 5
  },
  "articles": [
@@ -660,6 +660,283 @@
    "mesh": [],
    "departments": [
     "综合"
+   ]
+  },
+  {
+   "pmid": "43104080",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "New drugs for tuberculosis are put to the test.",
+   "title_zh": "新型结核病药物正在接受测试。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Nat Med 刊载。原文未附结构化摘要。",
+   "citation": "Nat Med. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43104080/",
+   "date": "2026-11-27",
+   "authors": "O'Leary K",
+   "author_count": 1,
+   "doi": "10.1038/d41591-026-00060-0",
+   "study_type": "",
+   "pubtypes": [
+    "News"
+   ],
+   "mesh": [],
+   "departments": [
+    "感染"
+   ]
+  },
+  {
+   "pmid": "43104079",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Wastewater sequencing enables scalable measles surveillance.",
+   "title_zh": "废水测序实现了可扩展的麻疹监测。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Nat Med 刊载。原文未附结构化摘要。",
+   "citation": "Nat Med. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43104079/",
+   "date": "2026-11-27",
+   "authors": "",
+   "author_count": 0,
+   "doi": "10.1038/s41591-026-04761-4",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43103766",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "WHO's updated health workforce code: welcome, with caution.",
+   "title_zh": "世卫组织更新的卫生工作者守则：谨慎欢迎。",
+   "summary_en": "",
+   "summary_zh": "【述评】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101591",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43103766/",
+   "date": "2026-11-27",
+   "authors": "Pieterse P, Humphries N, Lohmann J",
+   "author_count": 3,
+   "doi": "10.1136/bmj-2026-101591",
+   "study_type": "述评",
+   "pubtypes": [
+    "Editorial"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43103765",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "The return of measles is about more than political rhetoric.",
+   "title_zh": "麻疹的卷土重来不仅仅是政治口水战。",
+   "summary_en": "",
+   "summary_zh": "【述评】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101621",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43103765/",
+   "date": "2026-11-27",
+   "authors": "Hiam L",
+   "author_count": 1,
+   "doi": "10.1136/bmj-2026-101621",
+   "study_type": "述评",
+   "pubtypes": [
+    "Editorial"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43103764",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Child born with male and female genitalia can legally have surgery to live as a boy, judge rules.",
+   "title_zh": "法官裁定，天生具有男性和女性生殖器的儿童可以合法接受手术，以男孩的身份生活。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101617",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43103764/",
+   "date": "2026-11-27",
+   "authors": "Dyer C",
+   "author_count": 1,
+   "doi": "10.1136/bmj-2026-101617",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "儿科",
+    "外科"
+   ]
+  },
+  {
+   "pmid": "43103763",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "The GPs arrested for exposing racial discrimination in the NHS.",
+   "title_zh": "因揭露英国国民保健服务体系（NHS）中存在的种族歧视而被逮捕的普通科医生。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101439",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43103763/",
+   "date": "2026-11-27",
+   "authors": "Willis S",
+   "author_count": 1,
+   "doi": "10.1136/bmj-2026-101439",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43103757",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Physician assistants: GMC is \"deliberately\" ignoring Leng review over doctor-PA distinction, BMA warns.",
+   "title_zh": "英国医学会警告称，英国医学总会（GMC）“故意”无视Leng对医生与医师助理之间区别的审查。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101625",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43103757/",
+   "date": "2026-11-27",
+   "authors": "Furneaux R",
+   "author_count": 1,
+   "doi": "10.1136/bmj-2026-101625",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43103754",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Jim Mackey: Corridor care has been \"normalised,\" says NHS chief.",
+   "title_zh": "Jim Mackey：英国国民保健服务局（NHS）局长表示，走廊护理已“常态化”。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101618",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43103754/",
+   "date": "2026-11-27",
+   "authors": "Iacobucci G",
+   "author_count": 1,
+   "doi": "10.1136/bmj-2026-101618",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43103751",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Scotland's chief medical officer resigns amid surgical deaths row.",
+   "title_zh": "苏格兰首席医疗官因手术死亡事件辞职。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101623",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43103751/",
+   "date": "2026-11-27",
+   "authors": "Christie B",
+   "author_count": 1,
+   "doi": "10.1136/bmj-2026-101623",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "外科"
+   ]
+  },
+  {
+   "pmid": "43103750",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "GMC data leak: Doctor highlights hypocrisy as regulator says no staff are under investigation.",
+   "title_zh": "GMC数据泄露：监管机构称无任何工作人员受到调查，医生指出其虚伪之处。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101613",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43103750/",
+   "date": "2026-11-27",
+   "authors": "Iacobucci G, Mahase E",
+   "author_count": 2,
+   "doi": "10.1136/bmj-2026-101613",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43103749",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Flu: Hospital and intensive care admissions up 80% as trusts declare critical incidents.",
+   "title_zh": "流感：随着医疗集团宣布进入紧急状态，住院和重症监护入院人数增加了80%。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101620",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43103749/",
+   "date": "2026-11-27",
+   "authors": "Mahase E",
+   "author_count": 1,
+   "doi": "10.1136/bmj-2026-101620",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "麻醉/重症"
+   ]
+  },
+  {
+   "pmid": "43103412",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "The CAMS-Lancet Commission on reducing the burden of stroke in China: preventing stroke and reducing disability.",
+   "title_zh": "中国医学科学院-柳叶刀委员会关于减轻中国卒中负担的报告：预防卒中和减轻残疾。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43103412/",
+   "date": "2026-11-27",
+   "authors": "Xu W, Wang G, Wang HH, Shao R, Wu C, Jha P",
+   "author_count": 11,
+   "doi": "10.1016/S0140-6736(26)02258-0",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "神经"
    ]
   },
   {
@@ -10656,7 +10933,7 @@
    "title_en": "Critical condition: what are we doing about nuclear war?",
    "title_zh": "危急情况：我们对核战争该怎么办？",
    "summary_en": "Health professionals must ensure discussions on nuclear risk maintain a health focus",
-   "summary_zh": "【述评】BMJ 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【述评】BMJ 刊载。原文未附结构化摘要。",
    "citation": "BMJ. 2026; 395: e101273",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43035247/",
    "date": "2026-11-15",
@@ -17203,7 +17480,7 @@
    "title_en": "Cangrelor versus crushed ticagrelor in acute myocardial infarction complicated by cardiogenic shock (DAPT-SHOCK-AMI): a randomised, double-blind trial.",
    "title_zh": "急性心肌梗死并发心源性休克（ DAPT-SHOCK-AMI ）的Cangrelor与破碎的替格瑞洛：一项随机、双盲试验",
    "summary_en": "BACKGROUND: Acute myocardial infarction complicated by cardiogenic shock (AMI-CS) can compromise the administration and absorption of oral P2Y12 inhibitors and carries high ischaemic and mortality risks. This trial assessed whether intravenous cangrelor was non-inferior to crushed oral ticagrelor for short-term clinical outcomes and whether it provided faster and more consistent platelet inhibition in patients with AMI-CS. METHODS: DAPT-SHOCK-AMI was a double-blind trial conducted at 29 hospitals across five European countries (Czech Republic, France, Germany, Poland, and Slovakia). Patients older than 18 years with AMI-CS were randomly assigned (1:1 ratio, stratified by centre, age, sex, presence or absence of ST-segment elevation, and mechanical ventilation) to cangrelor (30 μg/kg bolus ",
-   "summary_zh": "【研究论文】Lancet 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Lancet 刊载。原文未附结构化摘要。",
    "citation": "Lancet. 2026",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42998670/",
    "date": "2026-11-07",
@@ -25153,7 +25430,7 @@
    "title_en": "Insights into early-onset colorectal cancer from a single-nucleus RNA-seq atlas of colorectal cancer across the age continuum.",
    "title_zh": "从跨年龄连续谱结直肠癌单核RNA-seq图谱洞察早发性结直肠癌",
    "summary_en": "The incidence of early-onset colorectal cancer (EO-CRC; diagnosed before age 50 years) is increasing worldwide. Although current data indicate that EO-CRC may be biologically distinct from average-onset CRC (AO-CRC; diagnosed at age ≥50 years), molecular differences remain poorly defined. To address this knowledge gap, we generated a single-nucleus RNA sequencing (snRNA-seq) atlas from 189 primary CRC tumors (54 EO-CRC, 135 AO-CRC) spanning eight decades of life, with at least 20 tumors in most age decades. Our analyses stratified tumors by microsatellite status and accounted for tumor sidedness, stage, patient sex and neoadjuvant treatment history, modeling age continuously or categorically (EO-CRC versus AO-CRC). Among microsatellite-stable (MSS) tumors, those from younger patients were ",
-   "summary_zh": "【研究论文】Nat Med 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Nat Med 刊载。原文未附结构化摘要。",
    "citation": "Nat Med. 2026",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42957776/",
    "date": "2026-10-29",

@@ -1,7 +1,7 @@
 {
  "schema_version": 2,
  "month": "2026-11",
- "count": 958,
+ "count": 970,
  "articles": [
   {
    "pmid": "43039012",
@@ -284,6 +284,7 @@
    "journal": "The Lancet",
    "journal_abbr": "Lancet",
    "title_en": "Horology and the heart.",
+   "title_zh": "钟表学与心脏",
    "citation": "Lancet. 2026; 408(10570): 2290-2291",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43098145/",
    "date": "2026-11-28",
@@ -299,6 +300,7 @@
    "journal": "The Lancet",
    "journal_abbr": "Lancet",
    "title_en": "A fearless vulnerability.",
+   "title_zh": "无畏的脆弱",
    "citation": "Lancet. 2026; 408(10570): 2289",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43098144/",
    "date": "2026-11-28",
@@ -387,6 +389,197 @@
    "study_type": "随机对照试验",
    "departments": [
     "肿瘤"
+   ]
+  },
+  {
+   "pmid": "43104080",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "New drugs for tuberculosis are put to the test.",
+   "title_zh": "新型结核病药物正在接受测试。",
+   "citation": "Nat Med. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43104080/",
+   "date": "2026-11-27",
+   "authors": "O'Leary K",
+   "doi": "10.1038/d41591-026-00060-0",
+   "departments": [
+    "感染"
+   ]
+  },
+  {
+   "pmid": "43104079",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Wastewater sequencing enables scalable measles surveillance.",
+   "title_zh": "废水测序实现了可扩展的麻疹监测。",
+   "citation": "Nat Med. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43104079/",
+   "date": "2026-11-27",
+   "doi": "10.1038/s41591-026-04761-4",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43103766",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "WHO's updated health workforce code: welcome, with caution.",
+   "title_zh": "世卫组织更新的卫生工作者守则：谨慎欢迎。",
+   "citation": "BMJ. 2026; 395: e101591",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43103766/",
+   "date": "2026-11-27",
+   "authors": "Pieterse P, Humphries N, Lohmann J",
+   "doi": "10.1136/bmj-2026-101591",
+   "study_type": "述评",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43103765",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "The return of measles is about more than political rhetoric.",
+   "title_zh": "麻疹的卷土重来不仅仅是政治口水战。",
+   "citation": "BMJ. 2026; 395: e101621",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43103765/",
+   "date": "2026-11-27",
+   "authors": "Hiam L",
+   "doi": "10.1136/bmj-2026-101621",
+   "study_type": "述评",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43103764",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Child born with male and female genitalia can legally have surgery to live as a boy, judge rules.",
+   "title_zh": "法官裁定，天生具有男性和女性生殖器的儿童可以合法接受手术，以男孩的身份生活。",
+   "citation": "BMJ. 2026; 395: e101617",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43103764/",
+   "date": "2026-11-27",
+   "authors": "Dyer C",
+   "doi": "10.1136/bmj-2026-101617",
+   "study_type": "研究论文",
+   "departments": [
+    "儿科",
+    "外科"
+   ]
+  },
+  {
+   "pmid": "43103763",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "The GPs arrested for exposing racial discrimination in the NHS.",
+   "title_zh": "因揭露英国国民保健服务体系（NHS）中存在的种族歧视而被逮捕的普通科医生。",
+   "citation": "BMJ. 2026; 395: e101439",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43103763/",
+   "date": "2026-11-27",
+   "authors": "Willis S",
+   "doi": "10.1136/bmj-2026-101439",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43103757",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Physician assistants: GMC is \"deliberately\" ignoring Leng review over doctor-PA distinction, BMA warns.",
+   "title_zh": "英国医学会警告称，英国医学总会（GMC）“故意”无视Leng对医生与医师助理之间区别的审查。",
+   "citation": "BMJ. 2026; 395: e101625",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43103757/",
+   "date": "2026-11-27",
+   "authors": "Furneaux R",
+   "doi": "10.1136/bmj-2026-101625",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43103754",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Jim Mackey: Corridor care has been \"normalised,\" says NHS chief.",
+   "title_zh": "Jim Mackey：英国国民保健服务局（NHS）局长表示，走廊护理已“常态化”。",
+   "citation": "BMJ. 2026; 395: e101618",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43103754/",
+   "date": "2026-11-27",
+   "authors": "Iacobucci G",
+   "doi": "10.1136/bmj-2026-101618",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43103751",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Scotland's chief medical officer resigns amid surgical deaths row.",
+   "title_zh": "苏格兰首席医疗官因手术死亡事件辞职。",
+   "citation": "BMJ. 2026; 395: e101623",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43103751/",
+   "date": "2026-11-27",
+   "authors": "Christie B",
+   "doi": "10.1136/bmj-2026-101623",
+   "study_type": "研究论文",
+   "departments": [
+    "外科"
+   ]
+  },
+  {
+   "pmid": "43103750",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "GMC data leak: Doctor highlights hypocrisy as regulator says no staff are under investigation.",
+   "title_zh": "GMC数据泄露：监管机构称无任何工作人员受到调查，医生指出其虚伪之处。",
+   "citation": "BMJ. 2026; 395: e101613",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43103750/",
+   "date": "2026-11-27",
+   "authors": "Iacobucci G, Mahase E",
+   "doi": "10.1136/bmj-2026-101613",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43103749",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Flu: Hospital and intensive care admissions up 80% as trusts declare critical incidents.",
+   "title_zh": "流感：随着医疗集团宣布进入紧急状态，住院和重症监护入院人数增加了80%。",
+   "citation": "BMJ. 2026; 395: e101620",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43103749/",
+   "date": "2026-11-27",
+   "authors": "Mahase E",
+   "doi": "10.1136/bmj-2026-101620",
+   "study_type": "研究论文",
+   "departments": [
+    "麻醉/重症"
+   ]
+  },
+  {
+   "pmid": "43103412",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "The CAMS-Lancet Commission on reducing the burden of stroke in China: preventing stroke and reducing disability.",
+   "title_zh": "中国医学科学院-柳叶刀委员会关于减轻中国卒中负担的报告：预防卒中和减轻残疾。",
+   "citation": "Lancet. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43103412/",
+   "date": "2026-11-27",
+   "authors": "Xu W, Wang G, Wang HH, Shao R, Wu C, Jha P",
+   "doi": "10.1016/S0140-6736(26)02258-0",
+   "study_type": "研究论文",
+   "departments": [
+    "神经"
    ]
   },
   {
@@ -1023,6 +1216,7 @@
    "journal": "Nature Medicine",
    "journal_abbr": "Nat Med",
    "title_en": "Performance of intracortical microelectrode arrays in people with implanted brain-computer interfaces over a 20-year period.",
+   "title_zh": "植入脑机接口者皮层内微电极阵列20年间的性能表现",
    "citation": "Nat Med. 2026",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43099185/",
    "date": "2026-11-26",
@@ -1038,6 +1232,7 @@
    "journal": "Nature Medicine",
    "journal_abbr": "Nat Med",
    "title_en": "Integrated wastewater and clinical genomic surveillance for high-resolution tracking of measles virus evolution and transmission.",
+   "title_zh": "整合废水与临床基因组监测实现麻疹病毒演化和传播的高分辨率追踪",
    "citation": "Nat Med. 2026",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43099184/",
    "date": "2026-11-26",

@@ -1,0 +1,239 @@
+{
+ "schema_version": 1,
+ "date": "2026-11-29",
+ "generated_at": "2026-11-29T08:26:45+00:00",
+ "provider": "deepseek-chat",
+ "degraded": false,
+ "window_days": 3,
+ "count": 10,
+ "items": [
+  {
+   "pmid": "43008768",
+   "journal": "Lancet",
+   "date": "2026-11-28",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43008768/",
+   "title_en": "A blended digital parenting intervention for the prevention of sexual violence, exploitative sex, and maltreatment of children at scale in Tanzania: a cluster-randomised, controlled trial.",
+   "study_type": "随机对照试验",
+   "departments": [
+    "儿科"
+   ],
+   "title_zh": "坦桑尼亚大规模集群随机试验：混合数字育儿干预预防儿童性暴力、性剥削与虐待",
+   "one_liner": "低成本手机育儿App可减少女孩遭性暴力及儿童受虐待。",
+   "key_finding": "女孩过去一月性暴力受害IRR 0·43（95% CI 0·21-0·86），男孩无效应（1·21）；虐待 adolescent报告IRR 0·92、caregiver报告0·87。",
+   "why_it_matters": "每家庭规模化成本仅6美元，为资源有限地区提供可推广的儿童保护手段。",
+   "clinical_note": "对象为10-17岁青少年及其主要照护者；开放标签，参与者与研究者未设盲。",
+   "evidence": "集群随机对照试验，2396对亲子，坦桑尼亚80个小区",
+   "tags": [
+    "儿童保护",
+    "数字健康",
+    "公共卫生"
+   ],
+   "confidence": "high"
+  },
+  {
+   "pmid": "43003105",
+   "journal": "Lancet",
+   "date": "2026-11-28",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43003105/",
+   "title_en": "Efficacy and safety of efinopegdutide in adults with metabolic dysfunction-associated steatohepatitis and stage 2-3 fibrosis: a phase 2b, randomised, placebo-controlled study.",
+   "study_type": "随机对照试验",
+   "departments": [
+    "消化器"
+   ],
+   "title_zh": "efinopegdutide治疗MASH伴2-3期纤维化成人：2b期随机安慰剂对照研究",
+   "one_liner": "每周一次efinopegdutide显著提高MASH缓解率，7mg获益风险最佳。",
+   "key_finding": "52周MASH缓解无纤维化恶化：4mg 56%、7mg 63%、10mg 61% vs 安慰剂13%；7mg纤维化改善52% vs 21%。",
+   "why_it_matters": "为无肝硬化MASH患者提供新的每周一次GLP-1-glucagon双激动剂选择。",
+   "clinical_note": "活检确诊MASH、F2/F3纤维化；10mg组停药与胃肠不良事件更多。",
+   "evidence": "2b期双盲随机对照，381例，26国176中心",
+   "tags": [
+    "肝病",
+    "代谢",
+    "内分泌"
+   ],
+   "confidence": "high"
+  },
+  {
+   "pmid": "42933459",
+   "journal": "Lancet",
+   "date": "2026-11-28",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42933459/",
+   "title_en": "Izalontamab brengitecan for HR+/HER2- breast cancer in China (PANKU-Breast01): a randomised, phase 3 trial.",
+   "study_type": "随机对照试验",
+   "departments": [
+    "肿瘤"
+   ],
+   "title_zh": "iza-bren治疗中国HR+/HER2-乳腺癌（PANKU-Breast01）：3期随机试验",
+   "one_liner": "iza-bren较化疗显著延长经治HR+/HER2-乳腺癌无进展生存。",
+   "key_finding": "中位PFS 8·2个月 vs 4·0个月（HR 0·41，95% CI 0·33-0·53）；≥3级治疗相关不良事件85% vs 66%。",
+   "why_it_matters": "为内分泌、CDK4/6抑制剂及化疗后进展患者提供新选择；总生存获益尚未确立。",
+   "clinical_note": "全为中国女性；开放标签；iza-bren组2例治疗相关死亡。",
+   "evidence": "3期开放标签随机，383例，中国72家医院",
+   "tags": [
+    "肿瘤",
+    "乳腺癌",
+    "抗体偶联药物"
+   ],
+   "confidence": "high"
+  },
+  {
+   "pmid": "43084787",
+   "journal": "N Engl J Med",
+   "date": "2026-11-26",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43084787/",
+   "title_en": "Blood-Pressure-Lowering Treatment across the Cardiovascular Risk Spectrum.",
+   "study_type": "Meta 分析",
+   "departments": [
+    "循环器",
+    "神经"
+   ],
+   "title_zh": "降压治疗在不同心血管风险谱中的效果：个体数据Meta分析",
+   "one_liner": "降压在各风险层均降低主要心血管事件，低危人群绝对获益较小。",
+   "key_finding": "收缩压每降5mmHg，主要心血管事件HR 0·90（95% CI 0·88-0·92），各十分位无差异；5年绝对降幅最高2.6 vs 最低0.4个百分点。",
+   "why_it_matters": "支持将降压获益延伸至预测5年风险低于4%的人群，但需权衡安全性事件。",
+   "clinical_note": "51项试验、357440人；安全性事件相对风险增加各风险层相似。",
+   "evidence": "个体参与者数据Meta分析，51项试验，357440人",
+   "tags": [
+    "心血管",
+    "高血压",
+    "预防"
+   ],
+   "confidence": "high"
+  },
+  {
+   "pmid": "42929694",
+   "journal": "N Engl J Med",
+   "date": "2026-11-26",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42929694/",
+   "title_en": "Sacituzumab Tirumotecan plus Pembrolizumab in PD-L1-Negative Advanced NSCLC.",
+   "study_type": "随机对照试验",
+   "departments": [
+    "肿瘤",
+    "呼吸器"
+   ],
+   "title_zh": "Sacituzumab Tirumotecan联合Pembrolizumab治疗PD-L1阴性晚期NSCLC",
+   "one_liner": "PD-L1阴性晚期非鳞NSCLC一线治疗，新联合方案无进展生存期更长",
+   "key_finding": "中位PFS 15.0个月 vs 5.7个月，HR 0.49（95% CI 0.36-0.65，P<0.001）；总生存数据尚不成熟，HR 0.58（95% CI 0.38-0.88）",
+   "why_it_matters": "为PD-L1阴性、无靶向基因改变的非鳞NSCLC患者提供了一种可能优于化疗联合免疫治疗的一线选择",
+   "clinical_note": "3级及以上不良事件47.6% vs 60.6%；口腔炎常见但多为1-2级；为预设中期分析",
+   "evidence": "3期开放标签随机对照试验，455例，国际多中心",
+   "tags": [
+    "肿瘤科",
+    "肺癌",
+    "免疫治疗"
+   ],
+   "confidence": "high"
+  },
+  {
+   "pmid": "42678032",
+   "journal": "N Engl J Med",
+   "date": "2026-11-26",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42678032/",
+   "title_en": "Catheter-Directed Thrombolysis in Intermediate-High-Risk Pulmonary Embolism.",
+   "study_type": "随机对照试验",
+   "departments": [
+    "药学"
+   ],
+   "title_zh": "导管导向溶栓治疗中高危肺栓塞",
+   "one_liner": "中高危肺栓塞加用导管导向溶栓，7天内不良事件明显减少",
+   "key_finding": "7天内主要终点事件0.7% vs 6.8%（RR 0.10，95% CI 0.02-0.44，P<0.001）；临床相关出血4.6% vs 5.0%（P=0.85）",
+   "why_it_matters": "提示在抗凝基础上加用导管导向溶栓可降低早期心肺失代偿风险，且未显著增加出血",
+   "clinical_note": "入组需右心功能不全伴心肌损伤标志物升高；开放标签设计；颅内出血2例 vs 0例",
+   "evidence": "多中心开放标签随机对照试验，558例",
+   "tags": [
+    "心内科",
+    "呼吸科",
+    "肺栓塞"
+   ],
+   "confidence": "high"
+  },
+  {
+   "pmid": "42663301",
+   "journal": "N Engl J Med",
+   "date": "2026-11-26",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42663301/",
+   "title_en": "Eplontersen for Transthyretin Amyloid Cardiomyopathy.",
+   "study_type": "随机对照试验",
+   "departments": [
+    "循环器"
+   ],
+   "title_zh": "Eplontersen治疗转甲状腺素蛋白淀粉样心肌病",
+   "one_liner": "Eplontersen未能降低ATTR-CM患者心血管死亡与复发事件风险",
+   "key_finding": "主要终点事件率比0.89（95% CI 0.73-1.09，P=0.28）；全因死亡与心血管事件复合率比0.86（95% CI 0.71-1.04）",
+   "why_it_matters": "尽管该药可降低TTR生成，但在140周内未转化为临床获益，提示需重新评估其在该人群中的价值",
+   "clinical_note": "每4周皮下45 mg，疗程140周；平均年龄76.4岁，90.6%为男性；严重不良事件57.8% vs 59.4%",
+   "evidence": "3期国际双盲随机对照试验，1432例",
+   "tags": [
+    "心内科",
+    "罕见病",
+    "淀粉样变"
+   ],
+   "confidence": "high"
+  },
+  {
+   "pmid": "43098145",
+   "journal": "Lancet",
+   "date": "2026-11-28",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43098145/",
+   "title_en": "Horology and the heart.",
+   "study_type": "研究论文",
+   "departments": [
+    "循环器"
+   ],
+   "title_zh": "钟表学与心脏",
+   "one_liner": "摘要未给出结果",
+   "key_finding": "摘要未给出结果",
+   "why_it_matters": "摘要未给出结果",
+   "clinical_note": "",
+   "evidence": "摘要未提供研究设计及样本量",
+   "tags": [
+    "心内科"
+   ],
+   "confidence": "low"
+  },
+  {
+   "pmid": "43098144",
+   "journal": "Lancet",
+   "date": "2026-11-28",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43098144/",
+   "title_en": "A fearless vulnerability.",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ],
+   "title_zh": "一种无畏的脆弱",
+   "one_liner": "摘要未给出结果",
+   "key_finding": "摘要未给出结果",
+   "why_it_matters": "摘要未给出结果",
+   "clinical_note": "",
+   "evidence": "摘要未提供研究设计、样本量与地点",
+   "tags": [
+    "医学人文",
+    "期刊评论"
+   ],
+   "confidence": "low"
+  },
+  {
+   "pmid": "43098143",
+   "journal": "Lancet",
+   "date": "2026-11-28",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43098143/",
+   "title_en": "Cecilia Linde: leading the future of cardiovascular health.",
+   "study_type": "研究论文",
+   "departments": [
+    "循环器"
+   ],
+   "title_zh": "Cecilia Linde：引领心血管健康的未来",
+   "one_liner": "摘要未给出结果",
+   "key_finding": "摘要未给出结果",
+   "why_it_matters": "摘要未给出结果",
+   "clinical_note": "",
+   "evidence": "摘要未提供研究设计、样本量与地点",
+   "tags": [
+    "心血管",
+    "医学人物"
+   ],
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "schema_version": 2,
+ "month": "2026-12",
+ "count": 3,
+ "articles": [
+  {
+   "pmid": "43117133",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Antiretroviral Drugs for Treatment of HIV Infection in Adults: 2026 Recommendations of the International Antiviral Society-USA Panel.",
+   "title_zh": "用于治疗成人 HIV 感染的抗逆转录病毒药物：美国国际抗病毒学会专家组 2026 年建议。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43117133/",
+   "date": "2026-12-01",
+   "authors": "Gandhi RT, Hoy JF, Thompson MA, Smith DM, Bedimo RJ, Eaton EF",
+   "doi": "10.1001/jama.2026.19722",
+   "study_type": "研究论文",
+   "departments": [
+    "感染"
+   ]
+  },
+  {
+   "pmid": "43117132",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Biomedical Prevention of HIV and Sexually Transmitted Infections: 2026 Recommendations of the International Antiviral Society-USA Panel.",
+   "title_zh": "艾滋病毒和性传播感染的生物医学预防：国际抗病毒学会-美国专家组2026年建议。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43117132/",
+   "date": "2026-12-01",
+   "authors": "Buchbinder SP, Zucker J, Celum CL, Kelley CF, Anderson PL, Ard KL",
+   "doi": "10.1001/jama.2026.19750",
+   "study_type": "研究论文",
+   "departments": [
+    "感染"
+   ]
+  },
+  {
+   "pmid": "43117131",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Oral and Injectable HIV PrEP Use Among Commercially Insured Adolescents and Young Adults.",
+   "title_zh": "有商业保险的青少年和青年人中口服和注射式HIV PrEP的使用情况。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43117131/",
+   "date": "2026-12-01",
+   "authors": "Ricklefs C, Brindis CD, Liu A",
+   "doi": "10.1001/jama.2026.26143",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  }
+ ]
+}

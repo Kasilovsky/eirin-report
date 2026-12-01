@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "date": "2026-11-30",
- "generated_at": "2026-11-30T09:36:20+00:00",
+ "date": "2026-12-01",
+ "generated_at": "2026-12-01T17:09:14+00:00",
  "provider": "deepseek-chat",
  "degraded": false,
  "window_days": 3,
@@ -17,16 +17,16 @@
    "departments": [
     "儿科"
    ],
-   "title_zh": "ParentApp 数字化育儿干预在坦桑尼亚大规模预防儿童性暴力、性剥削与虐待：整群随机对照试验",
+   "title_zh": "ParentApp 混合式数字育儿干预在坦桑尼亚大规模预防儿童性暴力、性剥削与虐待：整群随机对照试验",
    "one_liner": "低成本手机育儿App减少了女孩遭性暴力和儿童受虐待。",
-   "key_finding": "女孩过去一个月性暴力受害发生率比 IRR 0·43（95% CI 0·21-0·86）；男孩无效果（1·21[0·59-2·43]）；虐待报告 IRR 0·92 与 0·87。",
-   "why_it_matters": "每家庭规模化成本仅 US$6，提示数字化育儿项目可在资源有限地区同时预防多种儿童暴力。",
-   "clinical_note": "对象为10-17岁青少年及其照护者；开放标签设计，结果依赖自我报告。",
+   "key_finding": "女孩过去一个月性暴力受害发生率比 IRR 0·43（95% CI 0·21-0·86），男孩无效果（1·21 [0·59-2·43]）；虐待报告 IRR 0·92 与 0·87，均 p<0·0001。",
+   "why_it_matters": "每家庭规模化成本仅 US$6，为资源有限地区提供了可推广的儿童保护手段。",
+   "clinical_note": "对象为10-17岁青少年及其主要照护者；开放标签设计，结局依赖自报。",
    "evidence": "整群随机对照试验，2396对亲子，坦桑尼亚80个小区",
    "tags": [
-    "儿科",
+    "儿童保护",
     "公共卫生",
-    "数字健康"
+    "数字干预"
    ],
    "confidence": "high"
   },
@@ -40,16 +40,16 @@
    "departments": [
     "消化器"
    ],
-   "title_zh": "efinopegdutide 治疗 MASH 伴 2-3 期纤维化成人的疗效与安全性：2b 期随机安慰剂对照研究",
-   "one_liner": "每周一次 efinopegdutide 使多数 MASH 患者肝脏炎症消退。",
-   "key_finding": "52周MASH消退且纤维化不恶化：4mg 56%、7mg 63%、10mg 61%，安慰剂13%；7mg纤维化改善52% vs 21%。",
-   "why_it_matters": "7mg 剂量获益风险比最佳，约半数患者纤维化改善至少一个分期，支持其作为每周一次治疗选择。",
-   "clinical_note": "纳入活检确诊 MASH、F2-F3 纤维化成人；10mg 因胃肠道不良事件停药率较高（11%）。",
-   "evidence": "2b期双盲随机对照，381例，26国176中心",
+   "title_zh": "efinopegdutide 治疗代谢功能障碍相关脂肪性肝炎合并2-3期纤维化成人：2b期随机安慰剂对照研究",
+   "one_liner": "每周一次 efinopegdutide 让多数 MASH 患者肝脏炎症消退。",
+   "key_finding": "52周 MASH 消退且纤维化不恶化：4mg 56%、7mg 63%、10mg 61%，安慰剂13%；7mg 纤维化改善52% vs 21%。",
+   "why_it_matters": "GLP-1/胰高血糖素受体双激动剂可能成为 MASH 的新治疗选择，7mg 获益风险比最佳。",
+   "clinical_note": "非肝硬化 MASH、F2-F3 纤维化成人；10mg 组因不良事件停药更多（11%）。",
+   "evidence": "2b期双盲随机对照试验，381人，26国176中心",
    "tags": [
     "肝病",
-    "内分泌",
-    "药物试验"
+    "代谢",
+    "内分泌"
    ],
    "confidence": "high"
   },
@@ -63,172 +63,175 @@
    "departments": [
     "肿瘤"
    ],
-   "title_zh": "iza-bren 治疗中国 HR+/HER2- 乳腺癌（PANKU-Breast01）：3 期随机试验",
-   "one_liner": "新型双抗偶联药 iza-bren 显著延长晚期乳腺癌无进展生存。",
-   "key_finding": "中位 PFS 8·2 个月 vs 化疗 4·0 个月，HR 0·41（95% CI 0·33-0·53）；≥3级治疗相关不良事件 85% vs 66%。",
-   "why_it_matters": "为内分泌治疗、CDK4/6 抑制剂及化疗后进展的 HR+/HER2- 患者提供潜在新选择，但总生存获益尚未确立。",
-   "clinical_note": "全部为中国女性；开放标签；iza-bren 组 2 例治疗相关死亡，血液学毒性常见。",
-   "evidence": "3期开放标签随机，383例，中国72家医院",
+   "title_zh": "iza-bren 治疗中国 HR+/HER2- 乳腺癌（PANKU-Breast01）：随机3期试验",
+   "one_liner": "新型双抗偶联药物让经治 HR+/HER2- 乳腺癌无进展生存翻倍。",
+   "key_finding": "中位 PFS 8·2 个月 vs 化疗 4·0 个月，HR 0·41（95% CI 0·33-0·53），p<0·0001；≥3级治疗相关不良事件85% vs 66%。",
+   "why_it_matters": "为内分泌治疗、CDK4/6抑制剂及化疗后进展的患者提供了新选择，但总生存获益尚未确立。",
+   "clinical_note": "全部为中国女性；开放标签；iza-bren 组2例治疗相关死亡。",
+   "evidence": "3期开放标签随机试验，383人，中国72家医院",
    "tags": [
-    "肿瘤科",
+    "肿瘤",
     "乳腺癌",
-    "药物试验"
+    "抗体偶联药物"
    ],
    "confidence": "high"
   },
   {
-   "pmid": "43098145",
-   "journal": "Lancet",
-   "date": "2026-11-28",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43098145/",
-   "title_en": "Horology and the heart.",
+   "pmid": "43117133",
+   "journal": "JAMA",
+   "date": "2026-12-01",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43117133/",
+   "title_en": "Antiretroviral Drugs for Treatment of HIV Infection in Adults: 2026 Recommendations of the International Antiviral Society-USA Panel.",
    "study_type": "研究论文",
    "departments": [
-    "循环器"
+    "感染"
    ],
-   "title_zh": "钟表学与心脏",
-   "one_liner": "摘要未给出结果。",
+   "title_zh": "成人HIV感染抗逆转录病毒治疗：国际抗病毒学会-USA专家组2026年建议",
+   "one_liner": "新版HIV治疗指南推荐整合酶抑制剂加两种核苷类药物的初始方案。",
    "key_finding": "摘要未给出结果",
-   "why_it_matters": "摘要为空，无法评估该研究对临床或公众的意义。",
-   "clinical_note": "",
-   "evidence": "摘要未提供研究设计、样本量或地点",
+   "why_it_matters": "新增长效药物与复方组合，可按患者偏好个体化选择，并强调扩大全球治疗可及性。",
+   "clinical_note": "基于2024年10月至2026年9月文献的专家共识，非系统评价。",
+   "evidence": "国际专家小组共识建议，证据综述",
    "tags": [
-    "心血管",
-    "其他"
+    "感染科",
+    "HIV",
+    "指南"
    ],
    "confidence": "low"
   },
   {
-   "pmid": "43098144",
-   "journal": "Lancet",
-   "date": "2026-11-28",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43098144/",
-   "title_en": "A fearless vulnerability.",
+   "pmid": "43117132",
+   "journal": "JAMA",
+   "date": "2026-12-01",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43117132/",
+   "title_en": "Biomedical Prevention of HIV and Sexually Transmitted Infections: 2026 Recommendations of the International Antiviral Society-USA Panel.",
    "study_type": "研究论文",
    "departments": [
-    "综合"
+    "感染"
    ],
-   "title_zh": "无所畏惧的脆弱",
-   "one_liner": "摘要未给出结果",
-   "key_finding": "摘要未给出结果",
-   "why_it_matters": "摘要未给出结果",
-   "clinical_note": "",
-   "evidence": "摘要未提供研究设计及样本量",
+   "title_zh": "HIV与性传播感染的生物医学预防：国际抗病毒学会-美国专家组2026年建议",
+   "one_liner": "专家组更新HIV和性传播感染的药物与疫苗预防建议",
+   "key_finding": "摘要未给出具体结果数据；建议涵盖5种HIV暴露前预防方案、暴露后预防及多西环素postexposure prophylaxis。",
+   "why_it_matters": "基层与急诊等非专科医生是接触高危人群的第一线，应主动提供预防手段。",
+   "clinical_note": "13人专家组基于2024年1月至2026年7月证据，推荐强度A–C、证据质量Ia–III。",
+   "evidence": "专家共识指南，13人专家组，证据综述",
    "tags": [
-    "综合医学",
-    "人文"
-   ],
-   "confidence": "low"
-  },
-  {
-   "pmid": "43098143",
-   "journal": "Lancet",
-   "date": "2026-11-28",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43098143/",
-   "title_en": "Cecilia Linde: leading the future of cardiovascular health.",
-   "study_type": "研究论文",
-   "departments": [
-    "循环器"
-   ],
-   "title_zh": "Cecilia Linde：引领心血管健康的未来",
-   "one_liner": "摘要未给出结果",
-   "key_finding": "摘要未给出结果",
-   "why_it_matters": "摘要未给出结果",
-   "clinical_note": "",
-   "evidence": "摘要未提供研究设计及样本量",
-   "tags": [
-    "心血管",
-    "人物"
-   ],
-   "confidence": "low"
-  },
-  {
-   "pmid": "43098141",
-   "journal": "Lancet",
-   "date": "2026-11-28",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43098141/",
-   "title_en": "Izalontamab brengitecan in metastatic breast cancer: is innovation all innovative?",
-   "study_type": "研究论文",
-   "departments": [
-    "肿瘤"
-   ],
-   "title_zh": "Izalontamab brengitecan 治疗转移性乳腺癌：创新是否等于全创新？",
-   "one_liner": "摘要未给出结果",
-   "key_finding": "摘要未给出结果",
-   "why_it_matters": "摘要未给出结果",
-   "clinical_note": "",
-   "evidence": "摘要未提供研究设计及样本量",
-   "tags": [
-    "肿瘤",
-    "乳腺癌"
-   ],
-   "confidence": "low"
-  },
-  {
-   "pmid": "43039012",
-   "journal": "Lancet",
-   "date": "2026-11-28",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43039012/",
-   "title_en": "Helen Branswell.",
-   "study_type": "研究论文",
-   "departments": [
-    "综合"
-   ],
-   "title_zh": "Helen Branswell",
-   "one_liner": "摘要未给出结果",
-   "key_finding": "摘要未给出结果",
-   "why_it_matters": "摘要未给出结果",
-   "clinical_note": "",
-   "evidence": "摘要未提供研究设计及样本量",
-   "tags": [
-    "综合医学",
-    "人物"
-   ],
-   "confidence": "low"
-  },
-  {
-   "pmid": "43008767",
-   "journal": "Lancet",
-   "date": "2026-11-28",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43008767/",
-   "title_en": "Reframing disease elimination: an update from the Lancet Commission on chronic obstructive pulmonary disease.",
-   "study_type": "综述",
-   "departments": [
-    "呼吸器"
-   ],
-   "title_zh": "重新定义疾病消除：Lancet COPD 委员会更新综述",
-   "one_liner": "COPD 应被视为可预防、可改变的终身肺部健康问题，而非只能管理的慢性病。",
-   "key_finding": "综述未给出新的原始数据；提出整合肺发育与衰老生物学、精准医学、以患者为中心结局和监管改革的统一框架。",
-   "why_it_matters": "呼吁从晚期对症管理转向早期识别、生物学分层和全生命周期预防，关注功能、生活质量与福祉而非仅肺功能和生存。",
-   "clinical_note": "适用于政策制定者与临床医生；为委员会更新综述，非系统评价，未提供量化效应。",
-   "evidence": "综述，Lancet COPD 委员会更新，全球视角",
-   "tags": [
-    "呼吸科",
-    "慢阻肺",
-    "公共卫生"
+    "感染科",
+    "HIV预防",
+    "性传播感染"
    ],
    "confidence": "medium"
   },
   {
-   "pmid": "43008766",
-   "journal": "Lancet",
-   "date": "2026-11-28",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43008766/",
-   "title_en": "A digital intervention to strengthening parenting in Tanzania.",
+   "pmid": "43117131",
+   "journal": "JAMA",
+   "date": "2026-12-01",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43117131/",
+   "title_en": "Oral and Injectable HIV PrEP Use Among Commercially Insured Adolescents and Young Adults.",
    "study_type": "研究论文",
    "departments": [
     "综合"
    ],
-   "title_zh": "坦桑尼亚强化育儿能力的数字干预研究",
-   "one_liner": "摘要未给出结果。",
+   "title_zh": "商业保险青少年与年轻成人中口服及注射HIV PrEP的使用情况",
+   "one_liner": "摘要未给出结果",
    "key_finding": "摘要未给出结果",
-   "why_it_matters": "摘要为空，无法判断该数字育儿干预的效果或适用性。",
+   "why_it_matters": "摘要未给出结果",
    "clinical_note": "",
-   "evidence": "摘要缺失，设计与样本量未知",
+   "evidence": "摘要未提供",
    "tags": [
-    "儿科",
-    "数字健康",
-    "育儿"
+    "HIV预防",
+    "青少年医学"
+   ],
+   "confidence": "low"
+  },
+  {
+   "pmid": "43113749",
+   "journal": "Nat Med",
+   "date": "2026-11-30",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43113749/",
+   "title_en": "Preparing health systems for the next El Niño.",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ],
+   "title_zh": "为下一次El Niño事件做好卫生系统准备",
+   "one_liner": "摘要未给出结果",
+   "key_finding": "摘要未给出结果",
+   "why_it_matters": "摘要未给出结果",
+   "clinical_note": "",
+   "evidence": "摘要未提供",
+   "tags": [
+    "公共卫生",
+    "气候与健康"
+   ],
+   "confidence": "low"
+  },
+  {
+   "pmid": "43113748",
+   "journal": "Nat Med",
+   "date": "2026-11-30",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43113748/",
+   "title_en": "New technologies for One Health surveillance.",
+   "study_type": "综述",
+   "departments": [
+    "综合"
+   ],
+   "title_zh": "One Health监测的新技术",
+   "one_liner": "提出整合传感器、AI与预测模型的下一代One Health监测框架",
+   "key_finding": "摘要未给出结果数据；主张监测从追踪病原体转向预判生态与地球系统变化。",
+   "why_it_matters": "环境、动物、人类数据割裂阻碍早期预警，整合监测有望提前发现虫媒与人兽共患病风险。",
+   "clinical_note": "属观点性综述，未提供实证数据；实施面临互操作性、可扩展性、伦理与隐私挑战。",
+   "evidence": "综述/框架提案，无样本量",
+   "tags": [
+    "公共卫生",
+    "One Health",
+    "监测"
+   ],
+   "confidence": "low"
+  },
+  {
+   "pmid": "43113201",
+   "journal": "BMJ",
+   "date": "2026-11-30",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43113201/",
+   "title_en": "Resident doctors could strike again, new BMA committee chair warns.",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ],
+   "title_zh": "BMA新委员会主席警告：住院医生可能再次罢工",
+   "one_liner": "英国医学会新委员会主席警告住院医生可能再次罢工。",
+   "key_finding": "摘要未给出结果",
+   "why_it_matters": "提示英国住院医生与政府的劳资争议可能再度升级，影响医院排班与患者服务。",
+   "clinical_note": "",
+   "evidence": "新闻稿，无研究设计及样本量",
+   "tags": [
+    "医疗政策",
+    "住院医生",
+    "英国"
+   ],
+   "confidence": "low"
+  },
+  {
+   "pmid": "43113195",
+   "journal": "BMJ",
+   "date": "2026-11-30",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43113195/",
+   "title_en": "Gaza: Two MSF workers killed by Israeli drone strike, charity says.",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ],
+   "title_zh": "加沙：无国界医生称两名工作人员遭以色列无人机袭击身亡",
+   "one_liner": "无国界医生称两名工作人员在加沙遭无人机袭击身亡。",
+   "key_finding": "摘要未给出结果",
+   "why_it_matters": "凸显冲突地区医疗人道工作人员的安全风险，以及当地医疗救援能力的受损。",
+   "clinical_note": "",
+   "evidence": "新闻稿，无研究设计及样本量",
+   "tags": [
+    "全球健康",
+    "人道救援",
+    "冲突医学"
    ],
    "confidence": "low"
   }

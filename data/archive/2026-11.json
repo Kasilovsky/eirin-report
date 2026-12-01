@@ -1,8 +1,420 @@
 {
  "schema_version": 2,
  "month": "2026-11",
- "count": 970,
+ "count": 1002,
  "articles": [
+  {
+   "pmid": "43113749",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Preparing health systems for the next El Niño.",
+   "title_zh": "为应对下一次厄尔尼诺现象做好卫生系统准备。",
+   "citation": "Nat Med. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43113749/",
+   "date": "2026-11-30",
+   "authors": "Rojas-Rueda D",
+   "doi": "10.1038/s41591-026-04805-9",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43113748",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "New technologies for One Health surveillance.",
+   "title_zh": "用于“同一个健康”监测的新技术。",
+   "citation": "Nat Med. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43113748/",
+   "date": "2026-11-30",
+   "authors": "Rocklöv J, Treskova M, Sikkema RS, Richter-Boix A, Koopmans M, Bartumeus F",
+   "doi": "10.1038/s41591-026-04773-0",
+   "study_type": "综述",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43113203",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Health politics and policy in the United States after the 2026 midterm election.",
+   "title_zh": "2026年中期选举后的美国卫生政治与政策。",
+   "citation": "BMJ. 2026; 395: e101582",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43113203/",
+   "date": "2026-11-30",
+   "authors": "Greer SL",
+   "doi": "10.1136/bmj-2026-101582",
+   "study_type": "述评",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43113201",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Resident doctors could strike again, new BMA committee chair warns.",
+   "title_zh": "英国医学会（BMA）新任委员会主席警告称，住院医师可能会再次罢工。",
+   "citation": "BMJ. 2026; 395: e101629",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43113201/",
+   "date": "2026-11-30",
+   "authors": "Iacobucci G",
+   "doi": "10.1136/bmj-2026-101629",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43113195",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Gaza: Two MSF workers killed by Israeli drone strike, charity says.",
+   "title_zh": "加沙：慈善组织称，两名无国界医生组织的工作人员在以色列的无人机袭击中丧生。",
+   "citation": "BMJ. 2026; 395: e101635",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43113195/",
+   "date": "2026-11-30",
+   "authors": "Furneaux R",
+   "doi": "10.1136/bmj-2026-101635",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43113188",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "The NHS benefits from good bureaucracy.",
+   "title_zh": "NHS 得益于良好的官僚体制。",
+   "citation": "BMJ. 2026; 395: e101594",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43113188/",
+   "date": "2026-11-30",
+   "authors": "Orr K, McCartney M",
+   "doi": "10.1136/bmj-2026-101594",
+   "study_type": "述评",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43113187",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "NHS England rolls out blood test to identify \"mystery\" cancers.",
+   "title_zh": "英国国民保健制度（NHS）推出血液检测，以识别“神秘”癌症。",
+   "citation": "BMJ. 2026; 395: e101633",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43113187/",
+   "date": "2026-11-30",
+   "authors": "Furneaux R",
+   "doi": "10.1136/bmj-2026-101633",
+   "study_type": "研究论文",
+   "departments": [
+    "肿瘤"
+   ]
+  },
+  {
+   "pmid": "43112883",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Risvutatug rezetecan versus topotecan in patients with relapsed small-cell lung cancer in China (ARTEMIS-008): an open-label, multicentre, phase 3 randomised controlled trial.",
+   "title_zh": "利司戊塔ug瑞泽替康对比拓扑替康用于中国复发小细胞肺癌患者（ARTEMIS-008）：一项开放标签、多中心、III期随机对照试验。",
+   "citation": "Lancet. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43112883/",
+   "date": "2026-11-30",
+   "authors": "Wang L, Duan J, Liu H, Wang Q, Wang H, Sun L",
+   "doi": "10.1016/S0140-6736(26)02194-X",
+   "study_type": "研究论文",
+   "departments": [
+    "肿瘤",
+    "呼吸器"
+   ]
+  },
+  {
+   "pmid": "43112882",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Treatment targets in moderately-to-severely active ulcerative colitis (VERDICT): a phase 4, randomised controlled trial.",
+   "title_zh": "中度至重度活动性溃疡性结肠炎的治疗目标（VERDICT）：一项 4 期随机对照试验。",
+   "citation": "Lancet. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43112882/",
+   "date": "2026-11-30",
+   "authors": "Jairath V, Colombel JF, D'Haens GR, Zou G, Sebastian S, Silverberg MS",
+   "doi": "10.1016/S0140-6736(26)02036-2",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43112881",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Efficacy and safety of amlitelimab, a non-depleting anti-OX40 ligand antibody, as monotherapy in moderate-to-severe atopic dermatitis: results from the COAST-1 and COAST-2 randomised phase 3 trials.",
+   "title_zh": "非消耗性抗OX40配体抗体amlitelimab作为单药治疗中重度特应性皮炎的疗效和安全性：COAST-1和COAST-2随机3期试验的结果。",
+   "citation": "Lancet. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43112881/",
+   "date": "2026-11-30",
+   "authors": "Gold LS, Hong HC, Simpson E, Mendes-Bastos P, Magnolo N, Reguiai Z",
+   "doi": "10.1016/S0140-6736(26)01499-6",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43112880",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Treatment targets in ulcerative colitis: how far to go?",
+   "title_zh": "溃疡性结肠炎的治疗目标：要达到什么程度？",
+   "citation": "Lancet. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43112880/",
+   "date": "2026-11-30",
+   "authors": "Long MD, Herfarth H",
+   "doi": "10.1016/S0140-6736(26)02293-2",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43112879",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "OX40-OX40 ligand axis in atopic dermatitis: a compelling pathway still seeking its place.",
+   "title_zh": "特应性皮炎中的 OX40-OX40 配体轴：一条仍在寻找其位置的有说服力的通路。",
+   "citation": "Lancet. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43112879/",
+   "date": "2026-11-30",
+   "authors": "Napolitano M, Patruno C",
+   "doi": "10.1016/S0140-6736(26)01711-3",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43112878",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "AI-based supplemental MRI for risk-based breast cancer screening.",
+   "title_zh": "基于人工智能的补充性MRI，用于基于风险的乳腺癌筛查。",
+   "citation": "Lancet. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43112878/",
+   "date": "2026-11-30",
+   "authors": "Pinker K",
+   "doi": "10.1016/S0140-6736(26)02037-4",
+   "study_type": "研究论文",
+   "departments": [
+    "肿瘤",
+    "精神"
+   ]
+  },
+  {
+   "pmid": "43112877",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Supplemental MRI screening for breast cancer in women identified as high risk using artificial intelligence in Sweden (ScreenTrustMRI): a randomised controlled trial.",
+   "title_zh": "在瑞典使用人工智能对被鉴定为高风险的女性进行乳腺癌的补充性MRI筛查（ScreenTrustMRI）：一项随机对照试验。",
+   "citation": "Lancet. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43112877/",
+   "date": "2026-11-30",
+   "authors": "Salim M, Crippa A, Azizpour H, Eklund M, Smith K, Strand F",
+   "doi": "10.1016/S0140-6736(26)01728-9",
+   "study_type": "研究论文",
+   "departments": [
+    "肿瘤",
+    "精神"
+   ]
+  },
+  {
+   "pmid": "43112839",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "An engineered probiotic synthesizes stercobilinogen for MASH therapy.",
+   "title_zh": "一种工程化益生菌合成粪胆素原用于MASH治疗。",
+   "citation": "Cell. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43112839/",
+   "date": "2026-11-30",
+   "authors": "Zhuo Y, Zhang Z, Liu C, Yan S, Ma T, Ding Y",
+   "doi": "10.1016/j.cell.2026.11.007",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43112838",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Systematic discovery of TIR-based immune signaling systems in bacteria.",
+   "title_zh": "系统性发现细菌中基于TIR的免疫信号传导系统。",
+   "citation": "Cell. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43112838/",
+   "date": "2026-11-30",
+   "authors": "Yirmiya E, Leavitt A, Hurieva B, Falkovich AH, Béchon N, Lila N",
+   "doi": "10.1016/j.cell.2026.11.001",
+   "study_type": "研究论文",
+   "departments": [
+    "免疫/风湿"
+   ]
+  },
+  {
+   "pmid": "43112837",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Gut microbial enzyme activity reveals MASH-protective metabolites.",
+   "title_zh": "肠道微生物酶活性揭示了具有MASH保护作用的代谢物。",
+   "citation": "Cell. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43112837/",
+   "date": "2026-11-30",
+   "authors": "Zhang Z, Zhuo Y, Yan S, Wang K, Gao Y, Ding Y",
+   "doi": "10.1016/j.cell.2026.11.008",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43111804",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Nicotine E-Cigarettes for Cessation of Cigarette Smoking-Reply.",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43111804/",
+   "date": "2026-11-30",
+   "authors": "Smith TT, Leavens ELS, Rigotti NA",
+   "doi": "10.1001/jama.2026.22330",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43111803",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Cefepime-Zidebactam vs Meropenem for Complicated Urinary Tract Infection or Acute Pyelonephritis.",
+   "title_zh": "头孢吡肟-Zidebactam与美罗培南用于治疗复杂性尿路感染或急性肾盂肾炎。",
+   "citation": "JAMA. 2026: e2622754",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43111803/",
+   "date": "2026-11-30",
+   "doi": "10.1001/jama.2026.22754",
+   "study_type": "研究论文",
+   "departments": [
+    "感染"
+   ]
+  },
+  {
+   "pmid": "43111800",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Nicotine E-Cigarettes for Cessation of Cigarette Smoking.",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43111800/",
+   "date": "2026-11-30",
+   "authors": "Yach D",
+   "doi": "10.1001/jama.2026.22335",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43111799",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Cefepime-Zidebactam vs Meropenem for Complicated Urinary Tract Infection or Acute Pyelonephritis: A Randomized Clinical Trial.",
+   "title_zh": "头孢吡肟-齐地巴坦与美罗培南用于治疗复杂性尿路感染或急性肾盂肾炎：一项随机临床试验。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43111799/",
+   "date": "2026-11-30",
+   "authors": "Genov PP, Mladenov B, Shishkov D, Huang H, Uksov D, Mahajan PM",
+   "doi": "10.1001/jama.2026.22301",
+   "study_type": "研究论文",
+   "departments": [
+    "感染"
+   ]
+  },
+  {
+   "pmid": "43111798",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Nicotine E-Cigarettes for Cessation of Cigarette Smoking.",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43111798/",
+   "date": "2026-11-30",
+   "authors": "Steinberg MB, Kotsen C, Payne TJ",
+   "doi": "10.1001/jama.2026.22347",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43111795",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Nicotine E-Cigarettes for Cessation of Cigarette Smoking.",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43111795/",
+   "date": "2026-11-30",
+   "authors": "Hill DG, Wimmer HP",
+   "doi": "10.1001/jama.2026.22344",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43111791",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Durability of Clinical Response in Complicated UTI Trials: The Missing Patient-Centered Outcome.",
+   "title_zh": "复杂性尿路感染试验中临床缓解的持久性：缺失的以患者为中心的结局。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43111791/",
+   "date": "2026-11-30",
+   "authors": "Trautner BW, Gupta K, Cortes-Penfield NW",
+   "doi": "10.1001/jama.2026.22623",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43111790",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Nicotine E-Cigarettes for Cessation of Cigarette Smoking.",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43111790/",
+   "date": "2026-11-30",
+   "authors": "Farber HJ, Jiménez-Ruíz CA, Zabert GE",
+   "doi": "10.1001/jama.2026.22338",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43111789",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Nicotine E-Cigarettes for Cessation of Cigarette Smoking.",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43111789/",
+   "date": "2026-11-30",
+   "authors": "Melzer AC, Jordt S, Leone FT",
+   "doi": "10.1001/jama.2026.22341",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
   {
    "pmid": "43039012",
    "journal": "The Lancet",
@@ -126,7 +538,7 @@
    "date": "2026-11-28",
    "authors": "Wee SB, Kang DY, Ahn JM, Kim JH, Kim MJ, Rha SW",
    "doi": "10.1016/S0140-6736(26)02104-5",
-   "study_type": "研究论文",
+   "study_type": "观察性研究",
    "departments": [
     "循环器"
    ]
@@ -389,6 +801,70 @@
    "study_type": "随机对照试验",
    "departments": [
     "肿瘤"
+   ]
+  },
+  {
+   "pmid": "43111547",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Inflammation of a Canal of Nuck Cyst Owing to Incarcerated Appendicitis.",
+   "title_zh": "因嵌顿性阑尾炎导致的努克管囊肿炎症。",
+   "citation": "N Engl J Med. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43111547/",
+   "date": "2026-11-28",
+   "authors": "El-Mahrouk M, Simon A",
+   "doi": "10.1056/NEJMicm2611165",
+   "study_type": "病例报告",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43111541",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "The \"Food Is Medicine\" Movement - Historical Roots and Current Approaches.",
+   "title_zh": "“食物即良药”运动——历史渊源与当前做法。",
+   "citation": "N Engl J Med. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43111541/",
+   "date": "2026-11-28",
+   "authors": "Posner H, Volpp KG",
+   "doi": "10.1056/NEJMp2612982",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43111530",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Metabolic Liver Disease and Alcohol-Related Semaglutide Coverage Restrictions.",
+   "title_zh": "代谢性肝病和酒精相关性司美格鲁肽的承保限制。",
+   "citation": "N Engl J Med. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43111530/",
+   "date": "2026-11-28",
+   "authors": "Shuey B, Durkin C, Donahoe JT, Bernstein EY",
+   "doi": "10.1056/NEJMp2612255",
+   "study_type": "研究论文",
+   "departments": [
+    "消化器",
+    "内分泌/代谢"
+   ]
+  },
+  {
+   "pmid": "43111519",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Unmatched.",
+   "citation": "N Engl J Med. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43111519/",
+   "date": "2026-11-28",
+   "authors": "Bloch E",
+   "doi": "10.1056/NEJMp2606463",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
    ]
   },
   {
@@ -1772,7 +2248,6 @@
    "link": "https://pubmed.ncbi.nlm.nih.gov/43084388/",
    "date": "2026-11-25",
    "doi": "10.1001/jama.2025.16145",
-   "study_type": "研究论文",
    "departments": [
     "综合"
    ]
@@ -2260,6 +2735,38 @@
    "doi": "10.1038/d41591-026-00059-7",
    "departments": [
     "儿科"
+   ]
+  },
+  {
+   "pmid": "43111416",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Selective Estrogen Receptor Degraders for Early-Stage ER-Positive Breast Cancer - Dawn of a New Era?",
+   "title_zh": "用于早期ER阳性乳腺癌的选择性雌激素受体降解剂——新时代的曙光？",
+   "citation": "N Engl J Med. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43111416/",
+   "date": "2026-11-25",
+   "authors": "Goetz MP",
+   "doi": "10.1056/NEJMe2613377",
+   "study_type": "述评",
+   "departments": [
+    "肿瘤"
+   ]
+  },
+  {
+   "pmid": "43111415",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Giredestrant in the Treatment of ER-Positive, HER2-Negative Early Breast Cancer.",
+   "title_zh": "Giredestrant在ER阳性、HER2阴性早期乳腺癌治疗中的应用。",
+   "citation": "N Engl J Med. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43111415/",
+   "date": "2026-11-25",
+   "authors": "Geyer CE, Bardia A, Hurvitz SA, Martín M, Jung KH, Rimawi MF",
+   "doi": "10.1056/NEJMoa2608669",
+   "study_type": "研究论文",
+   "departments": [
+    "肿瘤"
    ]
   },
   {
@@ -2959,7 +3466,7 @@
    "date": "2026-11-24",
    "authors": "Cartin-Ceba R, Wechsler ME",
    "doi": "10.1001/jama.2026.17893",
-   "study_type": "评论",
+   "study_type": "述评",
    "departments": [
     "综合"
    ]
@@ -3072,7 +3579,7 @@
    "date": "2026-11-24",
    "authors": "Kathuria H, Fiore MC, McCarthy DE",
    "doi": "10.1001/jama.2026.17144",
-   "study_type": "评论",
+   "study_type": "述评",
    "departments": [
     "综合"
    ]
@@ -9118,6 +9625,22 @@
    ]
   },
   {
+   "pmid": "43020052",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Sub-second dopamine reinforcement shapes juvenile social play.",
+   "title_zh": "亚秒级多巴胺强化塑造青少年社交游戏。",
+   "citation": "Cell. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43020052/",
+   "date": "2026-11-12",
+   "authors": "Chen X, Tao X, Zhong Z, Zhu F, Zhang Y, Wang Y",
+   "doi": "10.1016/j.cell.2026.10.040",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
    "pmid": "43014824",
    "journal": "BMJ",
    "journal_abbr": "BMJ",
@@ -9563,22 +10086,6 @@
    "date": "2026-11-11",
    "authors": "Chang A, Iddins CJ, Lewis RJ",
    "doi": "10.1001/jama.2026.21948",
-   "study_type": "研究论文",
-   "departments": [
-    "综合"
-   ]
-  },
-  {
-   "pmid": "43020052",
-   "journal": "Cell",
-   "journal_abbr": "Cell",
-   "title_en": "Sub-second dopamine reinforcement shapes juvenile social play.",
-   "title_zh": "亚秒级多巴胺强化塑造青少年社交游戏。",
-   "citation": "Cell. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43020052/",
-   "date": "2026-11-11",
-   "authors": "Chen X, Tao X, Zhong Z, Zhu F, Zhang Y, Wang Y",
-   "doi": "10.1016/j.cell.2026.10.040",
    "study_type": "研究论文",
    "departments": [
     "综合"

@@ -1,0 +1,205 @@
+{
+ "schema_version": 1,
+ "date": "2026-12-02",
+ "generated_at": "2026-12-02T22:32:27+00:00",
+ "provider": "none",
+ "degraded": true,
+ "window_days": 3,
+ "count": 10,
+ "items": [
+  {
+   "pmid": "42842242",
+   "journal": "JAMA",
+   "date": "2026-12-01",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42842242/",
+   "title_en": "Advance Care Planning for Black and White Older Adults With Serious Illness: The EQUAL ACP Randomized Trial.",
+   "study_type": "随机对照试验",
+   "departments": [
+    "综合"
+   ],
+   "title_zh": "患有严重疾病的黑人和白人老年人的预立医疗照护计划：EQUAL ACP随机对照试验。",
+   "one_liner": "",
+   "key_finding": "",
+   "why_it_matters": "",
+   "clinical_note": "",
+   "evidence": "",
+   "tags": [],
+   "confidence": "low"
+  },
+  {
+   "pmid": "42669043",
+   "journal": "JAMA",
+   "date": "2026-12-01",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42669043/",
+   "title_en": "Anticoagulation Monotherapy vs Antiplatelet Monotherapy After Transcatheter Aortic Valve Implant: The ACASA-TAVI Randomized Clinical Trial.",
+   "study_type": "随机对照试验",
+   "departments": [
+    "血液"
+   ],
+   "title_zh": "经导管主动脉瓣植入术后抗凝单药治疗与抗血小板单药治疗：ACASA-TAVI随机临床试验。",
+   "one_liner": "",
+   "key_finding": "",
+   "why_it_matters": "",
+   "clinical_note": "",
+   "evidence": "",
+   "tags": [],
+   "confidence": "low"
+  },
+  {
+   "pmid": "42666092",
+   "journal": "JAMA",
+   "date": "2026-12-01",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42666092/",
+   "title_en": "LDL Cholesterol Lowering With Evolocumab Before Percutaneous Coronary Intervention for Acute Myocardial Infarction: The AMUNDSEN Randomized Clinical Trial.",
+   "study_type": "随机对照试验",
+   "departments": [
+    "循环器",
+    "内分泌/代谢"
+   ],
+   "title_zh": "在急性心肌梗死行经皮冠状动脉介入治疗前使用依洛尤单抗降低低密度脂蛋白胆固醇：AMUNDSEN随机临床试验。",
+   "one_liner": "",
+   "key_finding": "",
+   "why_it_matters": "",
+   "clinical_note": "",
+   "evidence": "",
+   "tags": [],
+   "confidence": "low"
+  },
+  {
+   "pmid": "42684258",
+   "journal": "JAMA",
+   "date": "2026-12-01",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42684258/",
+   "title_en": "COVID-19 Vaccine Effectiveness and Safety for the 2026-2027 Respiratory Season.",
+   "study_type": "系统综述",
+   "departments": [
+    "儿科",
+    "妇产"
+   ],
+   "title_zh": "2026-2027呼吸道疾病高发季新冠疫苗的有效性和安全性。",
+   "one_liner": "",
+   "key_finding": "",
+   "why_it_matters": "",
+   "clinical_note": "",
+   "evidence": "",
+   "tags": [],
+   "confidence": "low"
+  },
+  {
+   "pmid": "42684248",
+   "journal": "JAMA",
+   "date": "2026-12-01",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42684248/",
+   "title_en": "Influenza Vaccine Effectiveness and Safety for the 2026-2027 Respiratory Season.",
+   "study_type": "系统综述",
+   "departments": [
+    "感染",
+    "儿科",
+    "妇产"
+   ],
+   "title_zh": "2026-2027呼吸道疾病流行季流感疫苗的有效性和安全性。",
+   "one_liner": "",
+   "key_finding": "",
+   "why_it_matters": "",
+   "clinical_note": "",
+   "evidence": "",
+   "tags": [],
+   "confidence": "low"
+  },
+  {
+   "pmid": "43120098",
+   "journal": "Nat Med",
+   "date": "2026-12-01",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43120098/",
+   "title_en": "Strengthening cancer surveillance with health-insurance claim data in low- and middle-income countries: lessons from China.",
+   "study_type": "研究论文",
+   "departments": [
+    "肿瘤"
+   ],
+   "title_zh": "利用医疗保险理赔数据加强中低收入国家的癌症监测：中国的经验教训。",
+   "one_liner": "",
+   "key_finding": "",
+   "why_it_matters": "",
+   "clinical_note": "",
+   "evidence": "",
+   "tags": [],
+   "confidence": "low"
+  },
+  {
+   "pmid": "43119434",
+   "journal": "BMJ",
+   "date": "2026-12-01",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43119434/",
+   "title_en": "Weight loss jabs: Is it safe to drink alcohol when taking a GLP-1?",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ],
+   "title_zh": "减肥针剂：服用GLP-1时饮酒是否安全？",
+   "one_liner": "",
+   "key_finding": "",
+   "why_it_matters": "",
+   "clinical_note": "",
+   "evidence": "",
+   "tags": [],
+   "confidence": "low"
+  },
+  {
+   "pmid": "43119432",
+   "journal": "BMJ",
+   "date": "2026-12-01",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43119432/",
+   "title_en": "Texas hospital is sued over refusal to recover organs from registered donor after family objects.",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ],
+   "title_zh": "得克萨斯州一家医院因在家人反对后拒绝从已登记的捐赠者身上摘取器官而被起诉。",
+   "one_liner": "",
+   "key_finding": "",
+   "why_it_matters": "",
+   "clinical_note": "",
+   "evidence": "",
+   "tags": [],
+   "confidence": "low"
+  },
+  {
+   "pmid": "43119431",
+   "journal": "BMJ",
+   "date": "2026-12-01",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43119431/",
+   "title_en": "BMA demands pause of \"ill judged\" plan to cut Scotland's health boards from 14 to two.",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ],
+   "title_zh": "英国医学会（BMA）要求暂停将苏格兰卫生委员会从14个削减至2个的“判断失误”计划。",
+   "one_liner": "",
+   "key_finding": "",
+   "why_it_matters": "",
+   "clinical_note": "",
+   "evidence": "",
+   "tags": [],
+   "confidence": "low"
+  },
+  {
+   "pmid": "43119430",
+   "journal": "BMJ",
+   "date": "2026-12-01",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43119430/",
+   "title_en": "Half of NHS areas in England use pain level to restrict hip and knee surgery.",
+   "study_type": "研究论文",
+   "departments": [
+    "外科"
+   ],
+   "title_zh": "英格兰一半的国民保健服务（NHS）区域使用疼痛等级来限制髋关节和膝关节手术。",
+   "one_liner": "",
+   "key_finding": "",
+   "why_it_matters": "",
+   "clinical_note": "",
+   "evidence": "",
+   "tags": [],
+   "confidence": "low"
+  }
+ ]
+}

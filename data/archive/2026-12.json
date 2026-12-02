@@ -1,7 +1,7 @@
 {
  "schema_version": 2,
  "month": "2026-12",
- "count": 3,
+ "count": 56,
  "articles": [
   {
    "pmid": "43117133",
@@ -46,6 +46,867 @@
    "date": "2026-12-01",
    "authors": "Ricklefs C, Brindis CD, Liu A",
    "doi": "10.1001/jama.2026.26143",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43120098",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Strengthening cancer surveillance with health-insurance claim data in low- and middle-income countries: lessons from China.",
+   "title_zh": "利用医疗保险理赔数据加强中低收入国家的癌症监测：中国的经验教训。",
+   "citation": "Nat Med. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43120098/",
+   "date": "2026-12-01",
+   "authors": "Tian H, Yuan D, He Z, Ke Y, Tang S",
+   "doi": "10.1038/s41591-026-04794-9",
+   "study_type": "研究论文",
+   "departments": [
+    "肿瘤"
+   ]
+  },
+  {
+   "pmid": "43119447",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Accelerated continuous theta burst stimulation targeting left primary motor cortex for children with autism spectrum disorder: multicentre randomised sham controlled trial.",
+   "citation": "BMJ. 2026; 395: e101424",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43119447/",
+   "date": "2026-12-01",
+   "doi": "10.1136/bmj-2026-101424",
+   "study_type": "研究论文",
+   "departments": [
+    "儿科"
+   ]
+  },
+  {
+   "pmid": "43119436",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Flu vaccination is a professional responsibility for healthcare staff.",
+   "citation": "BMJ. 2026; 395: e101639",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43119436/",
+   "date": "2026-12-01",
+   "authors": "Waite T, Cronin R",
+   "doi": "10.1136/bmj-2026-101639",
+   "study_type": "述评",
+   "departments": [
+    "疫苗"
+   ]
+  },
+  {
+   "pmid": "43119435",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Polygenic embryo screening for complex traits is scientifically and ethically dubious.",
+   "title_zh": "对复杂性状进行多基因胚胎筛查在科学上和伦理上都存在疑问。",
+   "citation": "BMJ. 2026; 395: e101630",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43119435/",
+   "date": "2026-12-01",
+   "authors": "Badini I, Cheesman R, Davies NM",
+   "doi": "10.1136/bmj-2026-101630",
+   "study_type": "述评",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43119434",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Weight loss jabs: Is it safe to drink alcohol when taking a GLP-1?",
+   "title_zh": "减肥针剂：服用GLP-1时饮酒是否安全？",
+   "citation": "BMJ. 2026; 395: e101550",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43119434/",
+   "date": "2026-12-01",
+   "authors": "Lang K",
+   "doi": "10.1136/bmj-2026-101550",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43119433",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Helen Salisbury: When to stop investigating.",
+   "title_zh": "Helen Salisbury：何时停止检查。",
+   "citation": "BMJ. 2026; 395: e101628",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43119433/",
+   "date": "2026-12-01",
+   "authors": "Salisbury H",
+   "doi": "10.1136/bmj-2026-101628",
+   "study_type": "述评",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43119432",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Texas hospital is sued over refusal to recover organs from registered donor after family objects.",
+   "title_zh": "得克萨斯州一家医院因在家人反对后拒绝从已登记的捐赠者身上摘取器官而被起诉。",
+   "citation": "BMJ. 2026; 395: e101641",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43119432/",
+   "date": "2026-12-01",
+   "authors": "Liang L",
+   "doi": "10.1136/bmj-2026-101641",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43119431",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "BMA demands pause of \"ill judged\" plan to cut Scotland's health boards from 14 to two.",
+   "title_zh": "英国医学会（BMA）要求暂停将苏格兰卫生委员会从14个削减至2个的“判断失误”计划。",
+   "citation": "BMJ. 2026; 395: e101644",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43119431/",
+   "date": "2026-12-01",
+   "authors": "Christie B",
+   "doi": "10.1136/bmj-2026-101644",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43119430",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Half of NHS areas in England use pain level to restrict hip and knee surgery.",
+   "title_zh": "英格兰一半的国民保健服务（NHS）区域使用疼痛等级来限制髋关节和膝关节手术。",
+   "citation": "BMJ. 2026; 395: e101638",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43119430/",
+   "date": "2026-12-01",
+   "authors": "Wise J",
+   "doi": "10.1136/bmj-2026-101638",
+   "study_type": "研究论文",
+   "departments": [
+    "外科"
+   ]
+  },
+  {
+   "pmid": "43119429",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "US Army's Iowa lead explosion raises concerns over long term exposure.",
+   "title_zh": "美国陆军在爱荷华州发生的铅爆炸事件引发了人们对长期接触的担忧。",
+   "citation": "BMJ. 2026; 395: e101632",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43119429/",
+   "date": "2026-12-01",
+   "authors": "Reddick R",
+   "doi": "10.1136/bmj-2026-101632",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43119427",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Domestic abuse: Avoid \"personal biases\" that can hinder identifying victims, says NICE.",
+   "title_zh": "家庭暴力：NICE表示，应避免可能妨碍识别受害者的“个人偏见”。",
+   "citation": "BMJ. 2026; 395: e101647",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43119427/",
+   "date": "2026-12-01",
+   "authors": "Wise J",
+   "doi": "10.1136/bmj-2026-101647",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43119425",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "John Launer: Seeing the medical world from the outside.",
+   "title_zh": "John Launer：从外部观察医学界。",
+   "citation": "BMJ. 2026; 395: e101601",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43119425/",
+   "date": "2026-12-01",
+   "authors": "Launer J",
+   "doi": "10.1136/bmj-2026-101601",
+   "study_type": "述评",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43118979",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Lula's victory is a defeat for neofascism and a guarantee for democracy and the universal right to health.",
+   "title_zh": "卢拉的胜利是对新法西斯主义的胜利，也是对民主和普遍健康权的保障。",
+   "citation": "Lancet. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43118979/",
+   "date": "2026-12-01",
+   "authors": "Buss PM, de Freitas Lima Ventura D, Barreto ML",
+   "doi": "10.1016/S0140-6736(26)02350-0",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43118932",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Ultra-rare coding variants implicate 41 genes in educational attainment and broaden insight into psychiatric risk and genic constraint.",
+   "title_zh": "超罕见编码变异涉及41个与受教育程度相关的基因，并拓宽了对精神疾病风险和基因约束的认识。",
+   "citation": "Cell. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43118932/",
+   "date": "2026-12-01",
+   "authors": "Gunn S, Lazcano P, Jakubiak K, Merolli G, Shiau F, Wang D",
+   "doi": "10.1016/j.cell.2026.11.022",
+   "study_type": "研究论文",
+   "departments": [
+    "精神"
+   ]
+  },
+  {
+   "pmid": "43118931",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "A BRINP3-derived peptide suppresses food ingestion without taste aversion.",
+   "title_zh": "一种源自BRINP3的肽在不引起味觉厌恶的情况下抑制食物摄入。",
+   "citation": "Cell. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43118931/",
+   "date": "2026-12-01",
+   "authors": "Lone J, Lubna MA, To M, Wiggenhorn A, de Andrade Carvalho VM, Hwang FJ",
+   "doi": "10.1016/j.cell.2026.11.004",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "42993610",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "JAMA Editors' Summary Podcast: November 6, 2026.",
+   "title_zh": "JAMA编辑摘要播客：2026年11月6日。",
+   "citation": "JAMA. 2026; 336(21): e2516121",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42993610/",
+   "date": "2026-12-01",
+   "doi": "10.1001/jama.2025.16121",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "42993554",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Ultraprocessed Foods Linked With Vascular Brain Injury in Midlife.",
+   "title_zh": "超加工食品与中年期血管性脑损伤相关。",
+   "citation": "JAMA. 2026; 336(21): 1895",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42993554/",
+   "date": "2026-12-01",
+   "authors": "Richmond S",
+   "doi": "10.1001/jama.2026.20042",
+   "study_type": "研究论文",
+   "departments": [
+    "循环器",
+    "神经"
+   ]
+  },
+  {
+   "pmid": "42993543",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Worldwide Acne Burden Projected to Rise Through 2050.",
+   "title_zh": "预计到2050年全球痤疮负担将持续上升。",
+   "citation": "JAMA. 2026; 336(21): 1895-1896",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42993543/",
+   "date": "2026-12-01",
+   "authors": "Richmond S",
+   "doi": "10.1001/jama.2026.20044",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "42993542",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Bariatric Surgery Tied to Lower Obesity-Related Cancer Risk.",
+   "title_zh": "减重手术与较低的肥胖相关癌症风险相关。",
+   "citation": "JAMA. 2026; 336(21): 1895",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42993542/",
+   "date": "2026-12-01",
+   "authors": "Richmond S",
+   "doi": "10.1001/jama.2026.20040",
+   "study_type": "研究论文",
+   "departments": [
+    "肿瘤",
+    "内分泌/代谢",
+    "外科"
+   ]
+  },
+  {
+   "pmid": "42993533",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "FDA Approves New Over-the-Counter Eye Drops for Minor Irritation.",
+   "title_zh": "FDA批准新型非处方滴眼液用于轻度眼部刺激。",
+   "citation": "JAMA. 2026; 336(21): 1895",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42993533/",
+   "date": "2026-12-01",
+   "authors": "Anderer S",
+   "doi": "10.1001/jama.2026.20041",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "42993532",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Exercise Prescriptions Recommended for Cardiovascular Health.",
+   "title_zh": "推荐运动处方以促进心血管健康。",
+   "citation": "JAMA. 2026; 336(21): 1896",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42993532/",
+   "date": "2026-12-01",
+   "authors": "Richmond S",
+   "doi": "10.1001/jama.2026.20045",
+   "study_type": "研究论文",
+   "departments": [
+    "循环器"
+   ]
+  },
+  {
+   "pmid": "42993530",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "HHS Announces New Women's Health Division Within NIH.",
+   "title_zh": "HHS宣布在NIH内设立新的女性健康部门。",
+   "citation": "JAMA. 2026; 336(21): 1895",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42993530/",
+   "date": "2026-12-01",
+   "authors": "Anderer S",
+   "doi": "10.1001/jama.2026.20043",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "42993529",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "SGLT2 Inhibitors, Potassium Binders, Pregnancy After Kidney Donation, and More From Kidney Week.",
+   "title_zh": "SGLT2抑制剂、钾结合剂、肾捐献后妊娠及肾脏周更多内容。",
+   "citation": "JAMA. 2026; 336(21): 1892-1894",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42993529/",
+   "date": "2026-12-01",
+   "authors": "Abbasi J",
+   "doi": "10.1001/jama.2026.19959",
+   "study_type": "研究论文",
+   "departments": [
+    "肾脏/泌尿",
+    "妇产"
+   ]
+  },
+  {
+   "pmid": "42993528",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Waist Circumference Adds to BMI, but Will Clinicians Adopt It?",
+   "title_zh": "腰围可补充BMI信息，但临床医生会采用吗？",
+   "citation": "JAMA. 2026; 336(21): 1889-1891",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42993528/",
+   "date": "2026-12-01",
+   "authors": "Schweitzer K",
+   "doi": "10.1001/jama.2026.18249",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "42986637",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Mechanical Thrombectomy in Ischemic Stroke With a Medium or Distal Arterial Occlusion.",
+   "title_zh": "中等或远端动脉闭塞缺血性卒中的机械取栓",
+   "citation": "JAMA. 2026; 336(21): 2010",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42986637/",
+   "date": "2026-12-01",
+   "authors": "Sheng H, Lin J, Shen F",
+   "doi": "10.1001/jama.2026.19117",
+   "study_type": "研究论文",
+   "departments": [
+    "神经",
+    "血液"
+   ]
+  },
+  {
+   "pmid": "42986632",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Sociological Aspects of Aging.",
+   "title_zh": "衰老的社会学层面",
+   "citation": "JAMA. 2026; 336(21): 2014",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42986632/",
+   "date": "2026-12-01",
+   "doi": "10.1001/jama.2025.16122",
+   "study_type": "研究论文",
+   "departments": [
+    "老年医学"
+   ]
+  },
+  {
+   "pmid": "42986622",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Mechanical Thrombectomy in Ischemic Stroke With a Medium or Distal Arterial Occlusion-Reply.",
+   "title_zh": "中等或远端动脉闭塞缺血性卒中的机械取栓——回复",
+   "citation": "JAMA. 2026; 336(21): 2010-2011",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42986622/",
+   "date": "2026-12-01",
+   "authors": "Clarençon F, Dechartres A, Alamowitch S",
+   "doi": "10.1001/jama.2026.19120",
+   "study_type": "研究论文",
+   "departments": [
+    "神经",
+    "血液"
+   ]
+  },
+  {
+   "pmid": "42981078",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Guidelines on HPV Screening-Reply.",
+   "title_zh": "HPV筛查指南——回复。",
+   "citation": "JAMA. 2026; 336(21): 2012",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42981078/",
+   "date": "2026-12-01",
+   "authors": "Lambert B, Alexander JT",
+   "doi": "10.1001/jama.2026.19193",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "42981077",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Lung Transplant for Lung-Limited Stage IV Non-Small Cell Lung Cancer.",
+   "title_zh": "局限期IV期非小细胞肺癌的肺移植。",
+   "citation": "JAMA. 2026; 336(21): 2008-2009",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42981077/",
+   "date": "2026-12-01",
+   "authors": "Raman V, Scully BB, Wang H",
+   "doi": "10.1001/jama.2026.18898",
+   "study_type": "研究论文",
+   "departments": [
+    "肿瘤",
+    "呼吸器",
+    "移植"
+   ]
+  },
+  {
+   "pmid": "42981073",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Guidelines on HPV Screening.",
+   "title_zh": "HPV筛查指南。",
+   "citation": "JAMA. 2026; 336(21): 2011-2012",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42981073/",
+   "date": "2026-12-01",
+   "authors": "Zeng W, Zhou J, Qu F",
+   "doi": "10.1001/jama.2026.19190",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "42981072",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Lung Transplant for Lung-Limited Stage IV Non-Small Cell Lung Cancer.",
+   "title_zh": "局限期IV期非小细胞肺癌的肺移植。",
+   "citation": "JAMA. 2026; 336(21): 2008",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42981072/",
+   "date": "2026-12-01",
+   "authors": "Zeng W, Fu Y",
+   "doi": "10.1001/jama.2026.18895",
+   "study_type": "研究论文",
+   "departments": [
+    "肿瘤",
+    "呼吸器",
+    "移植"
+   ]
+  },
+  {
+   "pmid": "42981057",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Lung Transplant for Lung-Limited Stage IV Non-Small Cell Lung Cancer-Reply.",
+   "title_zh": "局限期IV期非小细胞肺癌的肺移植——回复。",
+   "citation": "JAMA. 2026; 336(21): 2009-2010",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42981057/",
+   "date": "2026-12-01",
+   "authors": "Bharat A, Budinger GRS",
+   "doi": "10.1001/jama.2026.18901",
+   "study_type": "研究论文",
+   "departments": [
+    "肿瘤",
+    "呼吸器",
+    "移植"
+   ]
+  },
+  {
+   "pmid": "42970298",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Review of Alcohol-Related Liver Disease-Reply.",
+   "title_zh": "酒精相关性肝病综述——回复",
+   "citation": "JAMA. 2026; 336(21): 2007-2008",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42970298/",
+   "date": "2026-12-01",
+   "authors": "Krag A, Lee BP, Israelsen M",
+   "doi": "10.1001/jama.2026.18872",
+   "study_type": "研究论文",
+   "departments": [
+    "消化器"
+   ]
+  },
+  {
+   "pmid": "42970266",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Review of Alcohol-Related Liver Disease.",
+   "title_zh": "酒精相关性肝病综述",
+   "citation": "JAMA. 2026; 336(21): 2006-2007",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42970266/",
+   "date": "2026-12-01",
+   "authors": "Socias ME, Wood E",
+   "doi": "10.1001/jama.2026.18869",
+   "study_type": "研究论文",
+   "departments": [
+    "消化器"
+   ]
+  },
+  {
+   "pmid": "42954983",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Horses With Stripes: Reframing Rare Disease Care.",
+   "title_zh": "带条纹的马：重新构建罕见病照护。",
+   "citation": "JAMA. 2026; 336(21): 1904-1905",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42954983/",
+   "date": "2026-12-01",
+   "authors": "Baselga-Garriga C",
+   "doi": "10.1001/jama.2026.21582",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "42905728",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Nonfatal Drug Overdoses and Naloxone Use.",
+   "title_zh": "非致命性药物过量和纳洛酮使用。",
+   "citation": "JAMA. 2026; 336(21): 2000-2003",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42905728/",
+   "date": "2026-12-01",
+   "authors": "Zhu DT, Donahoe JT, Barnett ML",
+   "doi": "10.1001/jama.2026.20406",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "42905687",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Reassessing Lumbar Punctures for Very Young Febrile Infants-How Much Evidence Is Enough?",
+   "title_zh": "重新评估对极小年龄发热婴儿的腰椎穿刺——需要多少证据才足够？",
+   "citation": "JAMA. 2026; 336(21): 1897-1898",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42905687/",
+   "date": "2026-12-01",
+   "authors": "Burstein B, Aronson PL, Mahajan P, Kuppermann N",
+   "doi": "10.1001/jama.2026.18795",
+   "study_type": "研究论文",
+   "departments": [
+    "儿科"
+   ]
+  },
+  {
+   "pmid": "42905686",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "National and County-Level Trends in Opioid Dispensing.",
+   "title_zh": "阿片类药物配发的国家和县级趋势。",
+   "citation": "JAMA. 2026; 336(21): 2004-2006",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42905686/",
+   "date": "2026-12-01",
+   "authors": "Schieber LZ, Adjei CM, Guy GP",
+   "doi": "10.1001/jama.2026.19469",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "42905675",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "The US Opioid Overdose Epidemic at a Crossroad.",
+   "title_zh": "美国阿片类药物过量滥用流行病正处于十字路口。",
+   "citation": "JAMA. 2026; 336(21): 1911-1912",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42905675/",
+   "date": "2026-12-01",
+   "authors": "Nguemeni Tiako MJ, Ross JS",
+   "doi": "10.1001/jama.2026.20670",
+   "study_type": "评论",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "42879164",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Over-the-Counter Hearing Aids 4 Years Later: Regulatory Reform Alone Is Insufficient to Ensure Consumer Benefits.",
+   "citation": "JAMA. 2026; 336(21): 1899-1900",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42879164/",
+   "date": "2026-12-01",
+   "authors": "Phillips KA, Cassel CK",
+   "doi": "10.1001/jama.2026.19796",
+   "study_type": "研究论文",
+   "departments": [
+    "耳鼻咽喉"
+   ]
+  },
+  {
+   "pmid": "42842269",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Facilitating Real-World Advance Care Planning.",
+   "title_zh": "促进现实世界的预先照护计划。",
+   "citation": "JAMA. 2026; 336(21): 1909-1910",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42842269/",
+   "date": "2026-12-01",
+   "authors": "Walling AM, Wenger NS, Sudore RL",
+   "doi": "10.1001/jama.2026.18377",
+   "study_type": "评论",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "42842242",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Advance Care Planning for Black and White Older Adults With Serious Illness: The EQUAL ACP Randomized Trial.",
+   "title_zh": "患有严重疾病的黑人和白人老年人的预立医疗照护计划：EQUAL ACP随机对照试验。",
+   "citation": "JAMA. 2026; 336(21): 1932-1942",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42842242/",
+   "date": "2026-12-01",
+   "authors": "Johnson KS, Ejem D, Platt A, Olsen M, Quest T, Barrett N",
+   "doi": "10.1001/jama.2026.17619",
+   "study_type": "随机对照试验",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "42814434",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Palmar Lesions and Moth-Eaten Alopecia in a 23-Year-Old Man.",
+   "title_zh": "一名23岁男性的掌部病灶和虫蛀样脱发。",
+   "citation": "JAMA. 2026; 336(21): 1998-1999",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42814434/",
+   "date": "2026-12-01",
+   "authors": "Zheng C, Ye Y, Yu Q",
+   "doi": "10.1001/jama.2026.13761",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "42684258",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "COVID-19 Vaccine Effectiveness and Safety for the 2026-2027 Respiratory Season.",
+   "title_zh": "2026-2027呼吸道疾病高发季新冠疫苗的有效性和安全性。",
+   "citation": "JAMA. 2026; 336(21): 1973-1997",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42684258/",
+   "date": "2026-12-01",
+   "authors": "Lipson RA, Senerth E, Watson MA, Saini H, Falk J, Tangri N",
+   "doi": "10.1001/jama.2026.18191",
+   "study_type": "系统综述",
+   "departments": [
+    "儿科",
+    "妇产"
+   ]
+  },
+  {
+   "pmid": "42684254",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Respiratory Season Virus Vaccines: Restoring Confidence and Trust.",
+   "title_zh": "呼吸道季节性病毒疫苗：重塑信心和信任。",
+   "citation": "JAMA. 2026; 336(21): 1901-1903",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42684254/",
+   "date": "2026-12-01",
+   "authors": "Fryhofer SA, Garcia AM, Osterholm MT, Walensky RP",
+   "doi": "10.1001/jama.2026.18338",
+   "study_type": "研究论文",
+   "departments": [
+    "感染",
+    "呼吸器",
+    "疫苗"
+   ]
+  },
+  {
+   "pmid": "42684248",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Influenza Vaccine Effectiveness and Safety for the 2026-2027 Respiratory Season.",
+   "title_zh": "2026-2027呼吸道疾病流行季流感疫苗的有效性和安全性。",
+   "citation": "JAMA. 2026; 336(21): 1957-1972",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42684248/",
+   "date": "2026-12-01",
+   "authors": "Senerth E, Sheikholeslamian SM, Sivakumaran K, Watson MA, Lipson RA, Saini H",
+   "doi": "10.1001/jama.2026.18126",
+   "study_type": "系统综述",
+   "departments": [
+    "感染",
+    "儿科",
+    "妇产"
+   ]
+  },
+  {
+   "pmid": "42684247",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "RSV Immunization Effectiveness and Safety for the 2026-2027 Respiratory Season.",
+   "title_zh": "2026-2027呼吸道疾病季节的RSV免疫有效性和安全性。",
+   "citation": "JAMA. 2026; 336(21): 1943-1956",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42684247/",
+   "date": "2026-12-01",
+   "authors": "Senerth E, Sheikholeslamian SM, Babatunde I, Falk J, Watson MA, Saini H",
+   "doi": "10.1001/jama.2026.17871",
+   "study_type": "综述",
+   "departments": [
+    "感染",
+    "呼吸器",
+    "儿科"
+   ]
+  },
+  {
+   "pmid": "42669043",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Anticoagulation Monotherapy vs Antiplatelet Monotherapy After Transcatheter Aortic Valve Implant: The ACASA-TAVI Randomized Clinical Trial.",
+   "title_zh": "经导管主动脉瓣植入术后抗凝单药治疗与抗血小板单药治疗：ACASA-TAVI随机临床试验。",
+   "citation": "JAMA. 2026; 336(21): 1922-1931",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42669043/",
+   "date": "2026-12-01",
+   "authors": "Dodgson CS, Herstad J, Kløve SF, Flygel M, Akhavi M, Høie S",
+   "doi": "10.1001/jama.2026.17036",
+   "study_type": "随机对照试验",
+   "departments": [
+    "血液"
+   ]
+  },
+  {
+   "pmid": "42669042",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Anticoagulation Monotherapy vs Antiplatelet Monotherapy After Transcatheter Aortic Valve Implant: Research Summary.",
+   "title_zh": "经导管主动脉瓣植入术后的抗凝单药治疗与抗血小板单药治疗：研究综述。",
+   "citation": "JAMA. 2026; 336(21): e2617327",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42669042/",
+   "date": "2026-12-01",
+   "doi": "10.1001/jama.2026.17327",
+   "study_type": "研究论文",
+   "departments": [
+    "血液"
+   ]
+  },
+  {
+   "pmid": "42666096",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "LDL Cholesterol Lowering With Evolocumab Before Percutaneous Coronary Intervention for Acute Myocardial Infarction: Research Summary.",
+   "title_zh": "在急性心肌梗死行经皮冠状动脉介入治疗前使用依洛尤单抗降低低密度脂蛋白胆固醇：研究综述。",
+   "citation": "JAMA. 2026; 336(21): e2617421",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42666096/",
+   "date": "2026-12-01",
+   "doi": "10.1001/jama.2026.17421",
+   "study_type": "研究论文",
+   "departments": [
+    "循环器",
+    "内分泌/代谢"
+   ]
+  },
+  {
+   "pmid": "42666092",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "LDL Cholesterol Lowering With Evolocumab Before Percutaneous Coronary Intervention for Acute Myocardial Infarction: The AMUNDSEN Randomized Clinical Trial.",
+   "title_zh": "在急性心肌梗死行经皮冠状动脉介入治疗前使用依洛尤单抗降低低密度脂蛋白胆固醇：AMUNDSEN随机临床试验。",
+   "citation": "JAMA. 2026; 336(21): 1913-1921",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42666092/",
+   "date": "2026-12-01",
+   "authors": "Montalescot G, Ferrari E, Souteyrand G, Bouleti C, Range G, Batias-Moreau L",
+   "doi": "10.1001/jama.2026.17302",
+   "study_type": "随机对照试验",
+   "departments": [
+    "循环器",
+    "内分泌/代谢"
+   ]
+  },
+  {
+   "pmid": "42666085",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "A Marathon, Not a Sprint-AMUNDSEN and LDL-C Lowering After Myocardial Infarction.",
+   "title_zh": "一场马拉松，而非短跑——AMUNDSEN 和心肌梗死后 LDL-C 降低。",
+   "citation": "JAMA. 2026; 336(21): 1906-1908",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42666085/",
+   "date": "2026-12-01",
+   "authors": "Ray KK, Stevens CAT",
+   "doi": "10.1001/jama.2026.16837",
+   "study_type": "评论",
+   "departments": [
+    "循环器"
+   ]
+  },
+  {
+   "pmid": "42560697",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Therapeutic Use of Cannabis and Cannabinoids.",
+   "title_zh": "大麻和大麻素的治疗用途。",
+   "citation": "JAMA. 2026; 336(21): 2018",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42560697/",
+   "date": "2026-12-01",
+   "authors": "Walter KL",
+   "doi": "10.1001/jama.2026.12754",
    "study_type": "研究论文",
    "departments": [
     "综合"

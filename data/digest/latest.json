@@ -1,238 +1,204 @@
 {
  "schema_version": 1,
- "date": "2026-12-01",
- "generated_at": "2026-12-01T17:09:14+00:00",
- "provider": "deepseek-chat",
- "degraded": false,
+ "date": "2026-12-02",
+ "generated_at": "2026-12-02T22:32:27+00:00",
+ "provider": "none",
+ "degraded": true,
  "window_days": 3,
  "count": 10,
  "items": [
   {
-   "pmid": "43008768",
-   "journal": "Lancet",
-   "date": "2026-11-28",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43008768/",
-   "title_en": "A blended digital parenting intervention for the prevention of sexual violence, exploitative sex, and maltreatment of children at scale in Tanzania: a cluster-randomised, controlled trial.",
+   "pmid": "42842242",
+   "journal": "JAMA",
+   "date": "2026-12-01",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42842242/",
+   "title_en": "Advance Care Planning for Black and White Older Adults With Serious Illness: The EQUAL ACP Randomized Trial.",
    "study_type": "随机对照试验",
    "departments": [
-    "儿科"
+    "综合"
    ],
-   "title_zh": "ParentApp 混合式数字育儿干预在坦桑尼亚大规模预防儿童性暴力、性剥削与虐待：整群随机对照试验",
-   "one_liner": "低成本手机育儿App减少了女孩遭性暴力和儿童受虐待。",
-   "key_finding": "女孩过去一个月性暴力受害发生率比 IRR 0·43（95% CI 0·21-0·86），男孩无效果（1·21 [0·59-2·43]）；虐待报告 IRR 0·92 与 0·87，均 p<0·0001。",
-   "why_it_matters": "每家庭规模化成本仅 US$6，为资源有限地区提供了可推广的儿童保护手段。",
-   "clinical_note": "对象为10-17岁青少年及其主要照护者；开放标签设计，结局依赖自报。",
-   "evidence": "整群随机对照试验，2396对亲子，坦桑尼亚80个小区",
-   "tags": [
-    "儿童保护",
-    "公共卫生",
-    "数字干预"
-   ],
-   "confidence": "high"
+   "title_zh": "患有严重疾病的黑人和白人老年人的预立医疗照护计划：EQUAL ACP随机对照试验。",
+   "one_liner": "",
+   "key_finding": "",
+   "why_it_matters": "",
+   "clinical_note": "",
+   "evidence": "",
+   "tags": [],
+   "confidence": "low"
   },
   {
-   "pmid": "43003105",
-   "journal": "Lancet",
-   "date": "2026-11-28",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43003105/",
-   "title_en": "Efficacy and safety of efinopegdutide in adults with metabolic dysfunction-associated steatohepatitis and stage 2-3 fibrosis: a phase 2b, randomised, placebo-controlled study.",
+   "pmid": "42669043",
+   "journal": "JAMA",
+   "date": "2026-12-01",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42669043/",
+   "title_en": "Anticoagulation Monotherapy vs Antiplatelet Monotherapy After Transcatheter Aortic Valve Implant: The ACASA-TAVI Randomized Clinical Trial.",
    "study_type": "随机对照试验",
    "departments": [
-    "消化器"
+    "血液"
    ],
-   "title_zh": "efinopegdutide 治疗代谢功能障碍相关脂肪性肝炎合并2-3期纤维化成人：2b期随机安慰剂对照研究",
-   "one_liner": "每周一次 efinopegdutide 让多数 MASH 患者肝脏炎症消退。",
-   "key_finding": "52周 MASH 消退且纤维化不恶化：4mg 56%、7mg 63%、10mg 61%，安慰剂13%；7mg 纤维化改善52% vs 21%。",
-   "why_it_matters": "GLP-1/胰高血糖素受体双激动剂可能成为 MASH 的新治疗选择，7mg 获益风险比最佳。",
-   "clinical_note": "非肝硬化 MASH、F2-F3 纤维化成人；10mg 组因不良事件停药更多（11%）。",
-   "evidence": "2b期双盲随机对照试验，381人，26国176中心",
-   "tags": [
-    "肝病",
-    "代谢",
-    "内分泌"
-   ],
-   "confidence": "high"
+   "title_zh": "经导管主动脉瓣植入术后抗凝单药治疗与抗血小板单药治疗：ACASA-TAVI随机临床试验。",
+   "one_liner": "",
+   "key_finding": "",
+   "why_it_matters": "",
+   "clinical_note": "",
+   "evidence": "",
+   "tags": [],
+   "confidence": "low"
   },
   {
-   "pmid": "42933459",
-   "journal": "Lancet",
-   "date": "2026-11-28",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42933459/",
-   "title_en": "Izalontamab brengitecan for HR+/HER2- breast cancer in China (PANKU-Breast01): a randomised, phase 3 trial.",
+   "pmid": "42666092",
+   "journal": "JAMA",
+   "date": "2026-12-01",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42666092/",
+   "title_en": "LDL Cholesterol Lowering With Evolocumab Before Percutaneous Coronary Intervention for Acute Myocardial Infarction: The AMUNDSEN Randomized Clinical Trial.",
    "study_type": "随机对照试验",
+   "departments": [
+    "循环器",
+    "内分泌/代谢"
+   ],
+   "title_zh": "在急性心肌梗死行经皮冠状动脉介入治疗前使用依洛尤单抗降低低密度脂蛋白胆固醇：AMUNDSEN随机临床试验。",
+   "one_liner": "",
+   "key_finding": "",
+   "why_it_matters": "",
+   "clinical_note": "",
+   "evidence": "",
+   "tags": [],
+   "confidence": "low"
+  },
+  {
+   "pmid": "42684258",
+   "journal": "JAMA",
+   "date": "2026-12-01",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42684258/",
+   "title_en": "COVID-19 Vaccine Effectiveness and Safety for the 2026-2027 Respiratory Season.",
+   "study_type": "系统综述",
+   "departments": [
+    "儿科",
+    "妇产"
+   ],
+   "title_zh": "2026-2027呼吸道疾病高发季新冠疫苗的有效性和安全性。",
+   "one_liner": "",
+   "key_finding": "",
+   "why_it_matters": "",
+   "clinical_note": "",
+   "evidence": "",
+   "tags": [],
+   "confidence": "low"
+  },
+  {
+   "pmid": "42684248",
+   "journal": "JAMA",
+   "date": "2026-12-01",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42684248/",
+   "title_en": "Influenza Vaccine Effectiveness and Safety for the 2026-2027 Respiratory Season.",
+   "study_type": "系统综述",
+   "departments": [
+    "感染",
+    "儿科",
+    "妇产"
+   ],
+   "title_zh": "2026-2027呼吸道疾病流行季流感疫苗的有效性和安全性。",
+   "one_liner": "",
+   "key_finding": "",
+   "why_it_matters": "",
+   "clinical_note": "",
+   "evidence": "",
+   "tags": [],
+   "confidence": "low"
+  },
+  {
+   "pmid": "43120098",
+   "journal": "Nat Med",
+   "date": "2026-12-01",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43120098/",
+   "title_en": "Strengthening cancer surveillance with health-insurance claim data in low- and middle-income countries: lessons from China.",
+   "study_type": "研究论文",
    "departments": [
     "肿瘤"
    ],
-   "title_zh": "iza-bren 治疗中国 HR+/HER2- 乳腺癌（PANKU-Breast01）：随机3期试验",
-   "one_liner": "新型双抗偶联药物让经治 HR+/HER2- 乳腺癌无进展生存翻倍。",
-   "key_finding": "中位 PFS 8·2 个月 vs 化疗 4·0 个月，HR 0·41（95% CI 0·33-0·53），p<0·0001；≥3级治疗相关不良事件85% vs 66%。",
-   "why_it_matters": "为内分泌治疗、CDK4/6抑制剂及化疗后进展的患者提供了新选择，但总生存获益尚未确立。",
-   "clinical_note": "全部为中国女性；开放标签；iza-bren 组2例治疗相关死亡。",
-   "evidence": "3期开放标签随机试验，383人，中国72家医院",
-   "tags": [
-    "肿瘤",
-    "乳腺癌",
-    "抗体偶联药物"
-   ],
-   "confidence": "high"
-  },
-  {
-   "pmid": "43117133",
-   "journal": "JAMA",
-   "date": "2026-12-01",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43117133/",
-   "title_en": "Antiretroviral Drugs for Treatment of HIV Infection in Adults: 2026 Recommendations of the International Antiviral Society-USA Panel.",
-   "study_type": "研究论文",
-   "departments": [
-    "感染"
-   ],
-   "title_zh": "成人HIV感染抗逆转录病毒治疗：国际抗病毒学会-USA专家组2026年建议",
-   "one_liner": "新版HIV治疗指南推荐整合酶抑制剂加两种核苷类药物的初始方案。",
-   "key_finding": "摘要未给出结果",
-   "why_it_matters": "新增长效药物与复方组合，可按患者偏好个体化选择，并强调扩大全球治疗可及性。",
-   "clinical_note": "基于2024年10月至2026年9月文献的专家共识，非系统评价。",
-   "evidence": "国际专家小组共识建议，证据综述",
-   "tags": [
-    "感染科",
-    "HIV",
-    "指南"
-   ],
-   "confidence": "low"
-  },
-  {
-   "pmid": "43117132",
-   "journal": "JAMA",
-   "date": "2026-12-01",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43117132/",
-   "title_en": "Biomedical Prevention of HIV and Sexually Transmitted Infections: 2026 Recommendations of the International Antiviral Society-USA Panel.",
-   "study_type": "研究论文",
-   "departments": [
-    "感染"
-   ],
-   "title_zh": "HIV与性传播感染的生物医学预防：国际抗病毒学会-美国专家组2026年建议",
-   "one_liner": "专家组更新HIV和性传播感染的药物与疫苗预防建议",
-   "key_finding": "摘要未给出具体结果数据；建议涵盖5种HIV暴露前预防方案、暴露后预防及多西环素postexposure prophylaxis。",
-   "why_it_matters": "基层与急诊等非专科医生是接触高危人群的第一线，应主动提供预防手段。",
-   "clinical_note": "13人专家组基于2024年1月至2026年7月证据，推荐强度A–C、证据质量Ia–III。",
-   "evidence": "专家共识指南，13人专家组，证据综述",
-   "tags": [
-    "感染科",
-    "HIV预防",
-    "性传播感染"
-   ],
-   "confidence": "medium"
-  },
-  {
-   "pmid": "43117131",
-   "journal": "JAMA",
-   "date": "2026-12-01",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43117131/",
-   "title_en": "Oral and Injectable HIV PrEP Use Among Commercially Insured Adolescents and Young Adults.",
-   "study_type": "研究论文",
-   "departments": [
-    "综合"
-   ],
-   "title_zh": "商业保险青少年与年轻成人中口服及注射HIV PrEP的使用情况",
-   "one_liner": "摘要未给出结果",
-   "key_finding": "摘要未给出结果",
-   "why_it_matters": "摘要未给出结果",
+   "title_zh": "利用医疗保险理赔数据加强中低收入国家的癌症监测：中国的经验教训。",
+   "one_liner": "",
+   "key_finding": "",
+   "why_it_matters": "",
    "clinical_note": "",
-   "evidence": "摘要未提供",
-   "tags": [
-    "HIV预防",
-    "青少年医学"
-   ],
+   "evidence": "",
+   "tags": [],
    "confidence": "low"
   },
   {
-   "pmid": "43113749",
-   "journal": "Nat Med",
-   "date": "2026-11-30",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43113749/",
-   "title_en": "Preparing health systems for the next El Niño.",
-   "study_type": "研究论文",
-   "departments": [
-    "综合"
-   ],
-   "title_zh": "为下一次El Niño事件做好卫生系统准备",
-   "one_liner": "摘要未给出结果",
-   "key_finding": "摘要未给出结果",
-   "why_it_matters": "摘要未给出结果",
-   "clinical_note": "",
-   "evidence": "摘要未提供",
-   "tags": [
-    "公共卫生",
-    "气候与健康"
-   ],
-   "confidence": "low"
-  },
-  {
-   "pmid": "43113748",
-   "journal": "Nat Med",
-   "date": "2026-11-30",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43113748/",
-   "title_en": "New technologies for One Health surveillance.",
-   "study_type": "综述",
-   "departments": [
-    "综合"
-   ],
-   "title_zh": "One Health监测的新技术",
-   "one_liner": "提出整合传感器、AI与预测模型的下一代One Health监测框架",
-   "key_finding": "摘要未给出结果数据；主张监测从追踪病原体转向预判生态与地球系统变化。",
-   "why_it_matters": "环境、动物、人类数据割裂阻碍早期预警，整合监测有望提前发现虫媒与人兽共患病风险。",
-   "clinical_note": "属观点性综述，未提供实证数据；实施面临互操作性、可扩展性、伦理与隐私挑战。",
-   "evidence": "综述/框架提案，无样本量",
-   "tags": [
-    "公共卫生",
-    "One Health",
-    "监测"
-   ],
-   "confidence": "low"
-  },
-  {
-   "pmid": "43113201",
+   "pmid": "43119434",
    "journal": "BMJ",
-   "date": "2026-11-30",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43113201/",
-   "title_en": "Resident doctors could strike again, new BMA committee chair warns.",
+   "date": "2026-12-01",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43119434/",
+   "title_en": "Weight loss jabs: Is it safe to drink alcohol when taking a GLP-1?",
    "study_type": "研究论文",
    "departments": [
     "综合"
    ],
-   "title_zh": "BMA新委员会主席警告：住院医生可能再次罢工",
-   "one_liner": "英国医学会新委员会主席警告住院医生可能再次罢工。",
-   "key_finding": "摘要未给出结果",
-   "why_it_matters": "提示英国住院医生与政府的劳资争议可能再度升级，影响医院排班与患者服务。",
+   "title_zh": "减肥针剂：服用GLP-1时饮酒是否安全？",
+   "one_liner": "",
+   "key_finding": "",
+   "why_it_matters": "",
    "clinical_note": "",
-   "evidence": "新闻稿，无研究设计及样本量",
-   "tags": [
-    "医疗政策",
-    "住院医生",
-    "英国"
-   ],
+   "evidence": "",
+   "tags": [],
    "confidence": "low"
   },
   {
-   "pmid": "43113195",
+   "pmid": "43119432",
    "journal": "BMJ",
-   "date": "2026-11-30",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43113195/",
-   "title_en": "Gaza: Two MSF workers killed by Israeli drone strike, charity says.",
+   "date": "2026-12-01",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43119432/",
+   "title_en": "Texas hospital is sued over refusal to recover organs from registered donor after family objects.",
    "study_type": "研究论文",
    "departments": [
     "综合"
    ],
-   "title_zh": "加沙：无国界医生称两名工作人员遭以色列无人机袭击身亡",
-   "one_liner": "无国界医生称两名工作人员在加沙遭无人机袭击身亡。",
-   "key_finding": "摘要未给出结果",
-   "why_it_matters": "凸显冲突地区医疗人道工作人员的安全风险，以及当地医疗救援能力的受损。",
+   "title_zh": "得克萨斯州一家医院因在家人反对后拒绝从已登记的捐赠者身上摘取器官而被起诉。",
+   "one_liner": "",
+   "key_finding": "",
+   "why_it_matters": "",
    "clinical_note": "",
-   "evidence": "新闻稿，无研究设计及样本量",
-   "tags": [
-    "全球健康",
-    "人道救援",
-    "冲突医学"
+   "evidence": "",
+   "tags": [],
+   "confidence": "low"
+  },
+  {
+   "pmid": "43119431",
+   "journal": "BMJ",
+   "date": "2026-12-01",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43119431/",
+   "title_en": "BMA demands pause of \"ill judged\" plan to cut Scotland's health boards from 14 to two.",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
    ],
+   "title_zh": "英国医学会（BMA）要求暂停将苏格兰卫生委员会从14个削减至2个的“判断失误”计划。",
+   "one_liner": "",
+   "key_finding": "",
+   "why_it_matters": "",
+   "clinical_note": "",
+   "evidence": "",
+   "tags": [],
+   "confidence": "low"
+  },
+  {
+   "pmid": "43119430",
+   "journal": "BMJ",
+   "date": "2026-12-01",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43119430/",
+   "title_en": "Half of NHS areas in England use pain level to restrict hip and knee surgery.",
+   "study_type": "研究论文",
+   "departments": [
+    "外科"
+   ],
+   "title_zh": "英格兰一半的国民保健服务（NHS）区域使用疼痛等级来限制髋关节和膝关节手术。",
+   "one_liner": "",
+   "key_finding": "",
+   "why_it_matters": "",
+   "clinical_note": "",
+   "evidence": "",
+   "tags": [],
    "confidence": "low"
   }
  ]

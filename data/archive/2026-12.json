@@ -1,8 +1,1277 @@
 {
  "schema_version": 2,
  "month": "2026-12",
- "count": 56,
+ "count": 135,
  "articles": [
+  {
+   "pmid": "43131036",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "What Happens When Medical AI Meets the Patient?: A Conversation With Cameron Chen and Mike Schaekermann.",
+   "title_zh": "当医疗人工智能与患者相遇时会发生什么？：与Cameron Chen和Mike Schaekermann的对话。",
+   "citation": "JAMA. 2026: e2615716",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43131036/",
+   "date": "2026-12-03",
+   "authors": "Hswen Y",
+   "doi": "10.1001/jama.2026.15716",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43131024",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Half a Chance.",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43131024/",
+   "date": "2026-12-03",
+   "authors": "De Bruyne K",
+   "doi": "10.1001/jama.2026.23807",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43131022",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Anticoagulation Monotherapy After TAVI-Reply.",
+   "title_zh": "TAVI术后单用抗凝药物治疗——回复。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43131022/",
+   "date": "2026-12-03",
+   "authors": "Lie ØH, Dodgson CS",
+   "doi": "10.1001/jama.2026.23093",
+   "study_type": "研究论文",
+   "departments": [
+    "血液"
+   ]
+  },
+  {
+   "pmid": "43131011",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Balloon Angioplasty vs Aggressive Medical Management for Symptomatic Intracranial Atherosclerotic Stenosis: A Secondary Analysis of the BASIS Randomized Clinical Trial.",
+   "title_zh": "球囊血管成形术与积极药物治疗对有症状颅内动脉粥样硬化性狭窄的疗效比较：BASIS随机临床试验的二次分析。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43131011/",
+   "date": "2026-12-03",
+   "authors": "Yang M, Li X, Sun D, Deng Y, Tong X, Zhang Y",
+   "doi": "10.1001/jama.2026.23893",
+   "study_type": "研究论文",
+   "departments": [
+    "循环器"
+   ]
+  },
+  {
+   "pmid": "43131002",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Anticoagulation Monotherapy After TAVI.",
+   "title_zh": "TAVI术后抗凝单药治疗。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43131002/",
+   "date": "2026-12-03",
+   "authors": "Shah R",
+   "doi": "10.1001/jama.2026.23090",
+   "study_type": "研究论文",
+   "departments": [
+    "血液"
+   ]
+  },
+  {
+   "pmid": "43130997",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Physician Health Programs Need Legislative Reforms.",
+   "title_zh": "医师健康计划需要立法改革。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43130997/",
+   "date": "2026-12-03",
+   "authors": "Rothstein MA, Rothstein L",
+   "doi": "10.1001/jama.2026.24396",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43130995",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "What Is Acute Ischemic Stroke?",
+   "title_zh": "什么是急性缺血性卒中？",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43130995/",
+   "date": "2026-12-03",
+   "authors": "Walter KL",
+   "doi": "10.1001/jama.2026.24159",
+   "study_type": "研究论文",
+   "departments": [
+    "神经"
+   ]
+  },
+  {
+   "pmid": "43125630",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Treatment Decisions in Multiple Myeloma. Reply.",
+   "title_zh": "多发性骨髓瘤的治疗决策。答复。",
+   "citation": "N Engl J Med. 2026; 395(22): 2283",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43125630/",
+   "date": "2026-12-03",
+   "authors": "Mouhieddine TH, Anderson KC",
+   "doi": "10.1056/NEJMc2613249",
+   "study_type": "评论",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43125629",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Treatment Decisions in Multiple Myeloma.",
+   "title_zh": "多发性骨髓瘤的治疗决策。",
+   "citation": "N Engl J Med. 2026; 395(22): 2282-2283",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43125629/",
+   "date": "2026-12-03",
+   "authors": "Sampath VS",
+   "doi": "10.1056/NEJMc2613249",
+   "study_type": "评论",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43125628",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Talquetamab-Daratumumab in Relapsed or Refractory Myeloma. Reply.",
+   "title_zh": "Talquetamab-Daratumumab 用于复发性或难治性骨髓瘤。回复。",
+   "citation": "N Engl J Med. 2026; 395(22): 2282",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43125628/",
+   "date": "2026-12-03",
+   "authors": "Mina R, Tolbert J, Voorhees PM",
+   "doi": "10.1056/NEJMc2612091",
+   "study_type": "评论",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43125627",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Talquetamab-Daratumumab in Relapsed or Refractory Myeloma.",
+   "title_zh": "复发性或难治性骨髓瘤患者接受 Talquetamab-Daratumumab 治疗。",
+   "citation": "N Engl J Med. 2026; 395(22): 2281-2282",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43125627/",
+   "date": "2026-12-03",
+   "authors": "Lucijanic M, Krecak I",
+   "doi": "10.1056/NEJMc2612091",
+   "study_type": "评论",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43125626",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Talquetamab-Daratumumab in Relapsed or Refractory Myeloma.",
+   "title_zh": "复发性或难治性骨髓瘤患者接受 Talquetamab-Daratumumab 治疗。",
+   "citation": "N Engl J Med. 2026; 395(22): 2281",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43125626/",
+   "date": "2026-12-03",
+   "authors": "Kaneda Y",
+   "doi": "10.1056/NEJMc2612091",
+   "study_type": "评论",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43125625",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Daraxonrasib for RAS-Mutant Non-Small-Cell Lung Cancer. Reply.",
+   "title_zh": "用于RAS突变型非小细胞肺癌的Daraxonrasib。答复。",
+   "citation": "N Engl J Med. 2026; 395(22): 2280",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43125625/",
+   "date": "2026-12-03",
+   "authors": "Hong DS, Arbour KC",
+   "doi": "10.1056/NEJMc2612934",
+   "study_type": "评论",
+   "departments": [
+    "肿瘤",
+    "呼吸器"
+   ]
+  },
+  {
+   "pmid": "43125624",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Daraxonrasib for RAS-Mutant Non-Small-Cell Lung Cancer.",
+   "title_zh": "用于治疗RAS突变型非小细胞肺癌的Daraxonrasib。",
+   "citation": "N Engl J Med. 2026; 395(22): 2279-2280",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43125624/",
+   "date": "2026-12-03",
+   "authors": "Sünger E, Muğlu H, Bilici A",
+   "doi": "10.1056/NEJMc2612934",
+   "study_type": "评论",
+   "departments": [
+    "肿瘤",
+    "呼吸器"
+   ]
+  },
+  {
+   "pmid": "43125623",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Daraxonrasib for RAS-Mutant Non-Small-Cell Lung Cancer.",
+   "title_zh": "用于治疗RAS突变型非小细胞肺癌的Daraxonrasib。",
+   "citation": "N Engl J Med. 2026; 395(22): 2279",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43125623/",
+   "date": "2026-12-03",
+   "authors": "Xie F, Tan F, He J",
+   "doi": "10.1056/NEJMc2612934",
+   "study_type": "评论",
+   "departments": [
+    "肿瘤",
+    "呼吸器"
+   ]
+  },
+  {
+   "pmid": "43125622",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "IVUS or Angiography to Guide Complex High-Risk PCI. Reply.",
+   "title_zh": "IVUS或血管造影引导复杂高危PCI。回复。",
+   "citation": "N Engl J Med. 2026; 395(22): 2278-2279",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43125622/",
+   "date": "2026-12-03",
+   "authors": "Diletti R, Spitzer E",
+   "doi": "10.1056/NEJMc2609390",
+   "study_type": "评论",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43125621",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "IVUS or Angiography to Guide Complex High-Risk PCI.",
+   "title_zh": "使用IVUS或血管造影引导复杂的高风险PCI。",
+   "citation": "N Engl J Med. 2026; 395(22): 2277-2278",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43125621/",
+   "date": "2026-12-03",
+   "authors": "Lotfi A",
+   "doi": "10.1056/NEJMc2609390",
+   "study_type": "评论",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43125620",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "IVUS or Angiography to Guide Complex High-Risk PCI.",
+   "title_zh": "使用IVUS或血管造影引导复杂的高风险PCI。",
+   "citation": "N Engl J Med. 2026; 395(22): 2277",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43125620/",
+   "date": "2026-12-03",
+   "authors": "Yasumura K, Sharma SK, Kini AS",
+   "doi": "10.1056/NEJMc2609390",
+   "study_type": "评论",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43125619",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "IVUS or Angiography to Guide Complex High-Risk PCI.",
+   "title_zh": "使用IVUS或血管造影引导复杂的高风险PCI。",
+   "citation": "N Engl J Med. 2026; 395(22): 2276-2277",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43125619/",
+   "date": "2026-12-03",
+   "authors": "Wong B, Touma G, Khialani B",
+   "doi": "10.1056/NEJMc2609390",
+   "study_type": "评论",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43125618",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Fatal Anaphylaxis from Occult Alpha-Gal Allergy.",
+   "title_zh": "隐性α-半乳糖过敏导致的致命性过敏性休克。",
+   "citation": "N Engl J Med. 2026; 395(22): 2275-2276",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43125618/",
+   "date": "2026-12-03",
+   "authors": "Casterline BW, Zafonte R, Tse R, Franzese C, Glenn C",
+   "doi": "10.1056/NEJMc2611002",
+   "study_type": "通信",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43125617",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Restrict Calories or Time? Choosing an Initial Dietary Strategy for Weight Loss.",
+   "title_zh": "限制卡路里还是时间？选择初始的减肥饮食策略。",
+   "citation": "N Engl J Med. 2026; 395(22): 2268-2271",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43125617/",
+   "date": "2026-12-03",
+   "authors": "Campos A, Gardner C, Laferrère B",
+   "doi": "10.1056/NEJMclde2600661",
+   "study_type": "病例报告",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43125616",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "The Case for Shorter Antibiotic Therapy in Orthopedic Infections.",
+   "title_zh": "骨科感染缩短抗生素治疗疗程的理由。",
+   "citation": "N Engl J Med. 2026; 395(22): 2266-2267",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43125616/",
+   "date": "2026-12-03",
+   "authors": "Zimmerli W",
+   "doi": "10.1056/NEJMe2614319",
+   "study_type": "述评",
+   "departments": [
+    "感染",
+    "骨科"
+   ]
+  },
+  {
+   "pmid": "43125615",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Collateral Damage.",
+   "title_zh": "附带损害,附带损失",
+   "citation": "N Engl J Med. 2026; 395(22): 2256-2262",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43125615/",
+   "date": "2026-12-03",
+   "authors": "Heslin M, Dhaliwal G, Bainbridge ED, Shekarchian S",
+   "doi": "10.1056/NEJMcps2516646",
+   "study_type": "病例报告",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43125614",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "At the Heart of the Matter.",
+   "citation": "N Engl J Med. 2026; 395(22): e36",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43125614/",
+   "date": "2026-12-03",
+   "authors": "Dockery H, Amankwah K, Vaidya A, Sadigh S, Divakaran S, Levy BD",
+   "doi": "10.1056/NEJMimc2603116",
+   "study_type": "病例报告",
+   "departments": [
+    "循环器"
+   ]
+  },
+  {
+   "pmid": "43125613",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Acute Retinal Necrosis Due to Varicella-Zoster Virus.",
+   "title_zh": "由水痘-带状疱疹病毒引起的急性视网膜坏死。",
+   "citation": "N Engl J Med. 2026; 395(22): e35",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43125613/",
+   "date": "2026-12-03",
+   "authors": "Liu Z, Lin Y",
+   "doi": "10.1056/NEJMicm2610150",
+   "study_type": "病例报告",
+   "departments": [
+    "感染",
+    "眼科"
+   ]
+  },
+  {
+   "pmid": "43125612",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Comprehensive Cancer Pain Management.",
+   "citation": "N Engl J Med. 2026; 395(22): 2240-2254",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43125612/",
+   "date": "2026-12-03",
+   "authors": "Blinderman CD, Gulati A",
+   "doi": "10.1056/NEJMra2514107",
+   "study_type": "综述",
+   "departments": [
+    "肿瘤"
+   ]
+  },
+  {
+   "pmid": "43111547",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Inflammation of a Canal of Nuck Cyst Owing to Incarcerated Appendicitis.",
+   "title_zh": "因嵌顿性阑尾炎导致的努克管囊肿炎症。",
+   "citation": "N Engl J Med. 2026; 395(22): 2255",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43111547/",
+   "date": "2026-12-03",
+   "authors": "El-Mahrouk M, Simon A",
+   "doi": "10.1056/NEJMicm2611165",
+   "study_type": "病例报告",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43111541",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "The \"Food Is Medicine\" Movement - Historical Roots and Current Approaches.",
+   "title_zh": "“食物即良药”运动——历史渊源与当前做法。",
+   "citation": "N Engl J Med. 2026; 395(22): 2181-2183",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43111541/",
+   "date": "2026-12-03",
+   "authors": "Posner H, Volpp KG",
+   "doi": "10.1056/NEJMp2612982",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43111530",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Metabolic Liver Disease and Alcohol-Related Semaglutide Coverage Restrictions.",
+   "title_zh": "代谢性肝病和酒精相关性司美格鲁肽的承保限制。",
+   "citation": "N Engl J Med. 2026; 395(22): 2183-2186",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43111530/",
+   "date": "2026-12-03",
+   "authors": "Shuey B, Durkin C, Donahoe JT, Bernstein EY",
+   "doi": "10.1056/NEJMp2612255",
+   "study_type": "研究论文",
+   "departments": [
+    "消化器",
+    "内分泌/代谢"
+   ]
+  },
+  {
+   "pmid": "43111519",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Unmatched.",
+   "title_zh": "无法匹配",
+   "citation": "N Engl J Med. 2026; 395(22): 2186-2187",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43111519/",
+   "date": "2026-12-03",
+   "authors": "Bloch E",
+   "doi": "10.1056/NEJMp2606463",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43001761",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "A Liver-Targeted CIDEB siRNA in Adults with MASLD.",
+   "title_zh": "MASLD成人中的一种肝靶向CIDEB siRNA。",
+   "citation": "N Engl J Med. 2026; 395(22): 2272-2274",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43001761/",
+   "date": "2026-12-03",
+   "authors": "Norton TD, Taubel J, Imperato GH, Aziz-Zaman S, Witkin J, Miller J",
+   "doi": "10.1056/NEJMc2612905",
+   "study_type": "通信",
+   "departments": [
+    "消化器"
+   ]
+  },
+  {
+   "pmid": "43001747",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Bringing Rapid Reperfusion to More Patients with Out-of-Hospital Cardiac Arrest.",
+   "title_zh": "让更多院外心脏骤停患者获得快速再灌注",
+   "citation": "N Engl J Med. 2026; 395(22): 2264-2266",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43001747/",
+   "date": "2026-12-03",
+   "authors": "Yannopoulos D",
+   "doi": "10.1056/NEJMe2612650",
+   "study_type": "述评",
+   "departments": [
+    "循环器"
+   ]
+  },
+  {
+   "pmid": "43001740",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Prehospital Extracorporeal Life Support in Refractory Out-of-Hospital Cardiac Arrest.",
+   "title_zh": "难治性院外心脏骤停的院前体外生命支持",
+   "citation": "N Engl J Med. 2026; 395(22): 2189-2200",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43001740/",
+   "date": "2026-12-03",
+   "authors": "Reis Miranda D, Moors X, Ali S, Maissan IM, van Schuppen HL, Mommers L",
+   "doi": "10.1056/NEJMoa2602919",
+   "study_type": "研究论文",
+   "departments": [
+    "呼吸器"
+   ]
+  },
+  {
+   "pmid": "42820639",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Survodutide Once Weekly in Adults with Obesity and Type 2 Diabetes.",
+   "title_zh": "每周一次苏沃杜肽用于肥胖和2型糖尿病成人患者。",
+   "citation": "N Engl J Med. 2026; 395(22): 2225-2239",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42820639/",
+   "date": "2026-12-03",
+   "authors": "Wharton S, le Roux CW, Startseva E, Kloer IM, Alhussein A, Hussain SA",
+   "doi": "10.1056/NEJMoa2607219",
+   "study_type": "随机对照试验",
+   "departments": [
+    "内分泌/代谢"
+   ]
+  },
+  {
+   "pmid": "42748421",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Short or Long Antibiotic Regimens in Orthopedics.",
+   "title_zh": "骨科的短程或长程抗生素方案。",
+   "citation": "N Engl J Med. 2026; 395(22): 2201-2212",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42748421/",
+   "date": "2026-12-03",
+   "authors": "McNally M, Dudareva M, Kümin M, Vach W, Scarborough CL, Cichero MJ",
+   "doi": "10.1056/NEJMoa2506756",
+   "study_type": "随机对照试验",
+   "departments": [
+    "感染",
+    "骨科"
+   ]
+  },
+  {
+   "pmid": "42670964",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Clopidogrel or Dual Antiplatelet Therapy in High-Ischemic-Risk Patients.",
+   "title_zh": "高缺血风险患者的氯吡格雷或双重抗血小板治疗。",
+   "citation": "N Engl J Med. 2026; 395(22): 2213-2224",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42670964/",
+   "date": "2026-12-03",
+   "authors": "Lee SJ, Lee YJ, Lee K, Cho DK, Cho YH, Ahn SG",
+   "doi": "10.1056/NEJMoa2608533",
+   "study_type": "随机对照试验",
+   "departments": [
+    "药学"
+   ]
+  },
+  {
+   "pmid": "43126927",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Author Correction: 5-year outcomes of chemotherapy de-escalation in HER2-positive early breast cancer and exploratory circulating tumor DNA analyses from the randomized phase 2 PHERGain trial.",
+   "title_zh": "作者更正：HER2 阳性早期乳腺癌化疗降级的 5 年结局以及来自随机 2 期 PHERGain 试验的循环肿瘤 DNA 探索性分析。",
+   "citation": "Nat Med. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43126927/",
+   "date": "2026-12-02",
+   "authors": "Pérez-García JM, Cortés J, Ruiz-Borrego M, Stradella A, Bermejo B, Escrivá-de-Romaní S",
+   "doi": "10.1038/s41591-026-04797-6",
+   "departments": [
+    "肿瘤"
+   ]
+  },
+  {
+   "pmid": "43126926",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Cord-blood-derived natural killer cells plus cetuximab for ctDNA-positive molecular residual disease in colorectal cancer: a phase 1 trial.",
+   "title_zh": "脐带血来源的天然杀伤细胞联合西妥昔单抗用于结直肠癌ctDNA阳性分子残留病变：一项1期临床试验。",
+   "citation": "Nat Med. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43126926/",
+   "date": "2026-12-02",
+   "authors": "Morelli MP, Basar R, Nunez Cortes AK, Shrestha R, Sun R, Xiao L",
+   "doi": "10.1038/s41591-026-04727-6",
+   "study_type": "研究论文",
+   "departments": [
+    "肿瘤",
+    "消化器"
+   ]
+  },
+  {
+   "pmid": "43126925",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Guiding principles for health information integrity.",
+   "title_zh": "健康信息完整性的指导原则。",
+   "citation": "Nat Med. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43126925/",
+   "date": "2026-12-02",
+   "authors": "Ratzan SC, Ivic RK, Gostin LO, Kuzmanovic A, Batista C, Tunçalp Ö",
+   "doi": "10.1038/s41591-026-04770-3",
+   "study_type": "通信",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43126924",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Eleven clinical trials that will shape medicine in 2027.",
+   "title_zh": "11 项将在 2027 年塑造医学的临床试验。",
+   "citation": "Nat Med. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43126924/",
+   "date": "2026-12-02",
+   "authors": "May M",
+   "doi": "10.1038/s41591-026-04791-y",
+   "study_type": "述评",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43126569",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Extreme care: New lessons for paramedics.",
+   "title_zh": "极致关怀：面向辅助医护人员的新课程。",
+   "citation": "BMJ. 2026; 395: e101631",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43126569/",
+   "date": "2026-12-02",
+   "authors": "Shepherd A",
+   "doi": "10.1136/bmj-2026-101631",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43126568",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Emergency department visits due to cannabis and risk of subsequent visits for falls: population based cohort study.",
+   "title_zh": "因大麻而就诊急诊科以及随后因跌倒而就诊的风险：基于人群的队列研究。",
+   "citation": "BMJ. 2026; 395: e101251",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43126568/",
+   "date": "2026-12-02",
+   "authors": "Myran DT, Pugliese M, MacDonald-Spracklin R, Waqar A, Stall NM, Grewal K",
+   "doi": "10.1136/bmj-2026-101251",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43126565",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Exercise and atrial fibrillation.",
+   "citation": "BMJ. 2026; 395: e101596",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43126565/",
+   "date": "2026-12-02",
+   "authors": "Dziano JK, Lewis M, Elliott AD",
+   "doi": "10.1136/bmj-2026-101596",
+   "study_type": "述评",
+   "departments": [
+    "循环器"
+   ]
+  },
+  {
+   "pmid": "43126564",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Over 43 000 women give birth without clean water or hygiene facilities every day.",
+   "title_zh": "每天有超过43000名妇女在没有清洁水源或卫生设施的情况下分娩。",
+   "citation": "BMJ. 2026; 395: e101522",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43126564/",
+   "date": "2026-12-02",
+   "authors": "Mahase E",
+   "doi": "10.1136/bmj-2026-101522",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43126562",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Private GPs: As poll suggests increased appetite, what will be the impact on NHS patients?",
+   "title_zh": "私立全科医生：民意调查显示需求增加，这对国民保健服务体系（NHS）的患者有何影响？",
+   "citation": "BMJ. 2026; 395: e101656",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43126562/",
+   "date": "2026-12-02",
+   "authors": "Limb M, Iacobucci G",
+   "doi": "10.1136/bmj-2026-101656",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43126531",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Canada's approach to cannabis legalisation is a cautionary tale for other countries.",
+   "title_zh": "加拿大对大麻合法化的做法对其他国家来说是一个警示性案例。",
+   "citation": "BMJ. 2026; 395: e101593",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43126531/",
+   "date": "2026-12-02",
+   "authors": "Myran DT",
+   "doi": "10.1136/bmj-2026-101593",
+   "study_type": "述评",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43126530",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Making clinical ethics a priority in healthcare systems.",
+   "title_zh": "将临床伦理置于医疗保健系统的优先地位。",
+   "citation": "BMJ. 2026; 395: e101626",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43126530/",
+   "date": "2026-12-02",
+   "authors": "Suleman M, Wilkinson D",
+   "doi": "10.1136/bmj-2026-101626",
+   "study_type": "述评",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43126529",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Scarlett McNally: In praise of appraisals.",
+   "title_zh": "斯嘉丽·麦克纳利：为评估点赞。",
+   "citation": "BMJ. 2026; 395: e101600",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43126529/",
+   "date": "2026-12-02",
+   "authors": "McNally S",
+   "doi": "10.1136/bmj-2026-101600",
+   "study_type": "述评",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43126528",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Effect of long term exercise on arrhythmia burden in patients with non-permanent atrial fibrillation (NEXAF): randomised controlled trial.",
+   "title_zh": "长期运动对非持续性心房颤动患者心律失常负荷的影响（NEXAF）：一项随机对照试验。",
+   "citation": "BMJ. 2026; 395: e091648",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43126528/",
+   "date": "2026-12-02",
+   "authors": "Nes BM, Sellevold AB, Letnes JM, Johnson KE, Byrkjeland R, Brown FP",
+   "doi": "10.1136/bmj-2026-091648",
+   "study_type": "随机对照试验",
+   "departments": [
+    "循环器"
+   ]
+  },
+  {
+   "pmid": "43126527",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "The cost of being born without clean water.",
+   "title_zh": "在没有清洁水源的环境中出生的代价。",
+   "citation": "BMJ. 2026; 395: e101610",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43126527/",
+   "date": "2026-12-02",
+   "authors": "Bawah AA",
+   "doi": "10.1136/bmj-2026-101610",
+   "study_type": "述评",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43126526",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "David Oliver: Health system leaders can't shift the blame for the urgent care crisis they created.",
+   "title_zh": "David Oliver：卫生系统领导者不能将他们造成的急诊护理危机的责任推卸给他人。",
+   "citation": "BMJ. 2026; 395: e101577",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43126526/",
+   "date": "2026-12-02",
+   "authors": "Oliver D",
+   "doi": "10.1136/bmj-2026-101577",
+   "study_type": "述评",
+   "departments": [
+    "消化器"
+   ]
+  },
+  {
+   "pmid": "43126525",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "AI tool that can predict heart attacks is approved for NHS use in England.",
+   "title_zh": "一种能够预测心脏病发作的人工智能工具已获准在英格兰的国民保健服务体系（NHS）中使用。",
+   "citation": "BMJ. 2026; 395: e101664",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43126525/",
+   "date": "2026-12-02",
+   "authors": "Wise J",
+   "doi": "10.1136/bmj-2026-101664",
+   "study_type": "研究论文",
+   "departments": [
+    "循环器"
+   ]
+  },
+  {
+   "pmid": "43126524",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Tell me what to expect post-sepsis.",
+   "title_zh": "请告诉我脓毒症后会有什么情况。",
+   "citation": "BMJ. 2026; 395: e101159",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43126524/",
+   "date": "2026-12-02",
+   "authors": "Mirman D",
+   "doi": "10.1136/bmj-2026-101159",
+   "study_type": "研究论文",
+   "departments": [
+    "感染"
+   ]
+  },
+  {
+   "pmid": "43126523",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Meningitis B: Cluster of cases is confirmed in southeast London.",
+   "title_zh": "B型脑膜炎：伦敦东南部确诊多起聚集性病例。",
+   "citation": "BMJ. 2026; 395: e101650",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43126523/",
+   "date": "2026-12-02",
+   "authors": "Wise J",
+   "doi": "10.1136/bmj-2026-101650",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43126522",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Medical training prioritisation: Bapio launches legal challenge against changes.",
+   "title_zh": "医学培训优先事项：Bapio对变更提出法律质疑。",
+   "citation": "BMJ. 2026; 395: e101653",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43126522/",
+   "date": "2026-12-02",
+   "authors": "Wise J",
+   "doi": "10.1136/bmj-2026-101653",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43126521",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Formula milk: Government repeatedly met with manufacturers before rejecting watchdog's recommendations to curb marketing and protect families.",
+   "title_zh": "配方奶粉：政府在拒绝监管机构关于限制营销和保护家庭的建议之前，曾多次与制造商会晤。",
+   "citation": "BMJ. 2026; 395: e101606",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43126521/",
+   "date": "2026-12-02",
+   "authors": "Taylor R",
+   "doi": "10.1136/bmj-2026-101606",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43126167",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Announcing the Lancet Series on foreign policy and global health in an era of geopolitical crisis.",
+   "title_zh": "发布《柳叶刀》系列文章，探讨地缘政治危机时代的对外政策与全球健康。",
+   "citation": "Lancet. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43126167/",
+   "date": "2026-12-02",
+   "authors": "Gibson RM, Rodriguez F, Rasella D, Powell R, Dannenbaum T, de Waal A",
+   "doi": "10.1016/S0140-6736(26)02420-7",
+   "study_type": "研究论文",
+   "departments": [
+    "公共卫生"
+   ]
+  },
+  {
+   "pmid": "43126129",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Structural basis for broad recognition specificity of an Arabidopsis immune receptor.",
+   "citation": "Cell. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43126129/",
+   "date": "2026-12-02",
+   "authors": "Zhao H, Szymansky CM, Lyu X, Huang J, Derbyshire P, Menke FLH",
+   "doi": "10.1016/j.cell.2026.11.005",
+   "study_type": "研究论文",
+   "departments": [
+    "免疫/风湿"
+   ]
+  },
+  {
+   "pmid": "43126128",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "A vagal brain-gut axis orchestrates postnatal intestinal maturation through neuro-fibroblast crosstalk.",
+   "title_zh": "迷走神经脑-肠轴通过神经-成纤维细胞串扰来协调产后肠道发育成熟。",
+   "citation": "Cell. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43126128/",
+   "date": "2026-12-02",
+   "authors": "Zhao X, Liu S, Yang R, Xi H, Lu W, Wang J",
+   "doi": "10.1016/j.cell.2026.11.009",
+   "study_type": "研究论文",
+   "departments": [
+    "神经",
+    "消化器"
+   ]
+  },
+  {
+   "pmid": "43125604",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Fatal Cerebral Edema after Blood-Brain Barrier-Targeted Gene Therapy.",
+   "title_zh": "靶向血脑屏障的基因治疗后发生致死性脑水肿。",
+   "citation": "N Engl J Med. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43125604/",
+   "date": "2026-12-02",
+   "authors": "Child DD, Tecedor L, Chen YH, McKee JL, Watson CT, Viaene A",
+   "doi": "10.1056/NEJMc2613054",
+   "study_type": "通信",
+   "departments": [
+    "神经",
+    "遗传/基因"
+   ]
+  },
+  {
+   "pmid": "43124247",
+   "journal": "Science Translational Medicine",
+   "journal_abbr": "Sci Transl Med",
+   "title_en": "Precision imaging drug trials to assess target engagement of CNS therapeutics.",
+   "title_zh": "用于评估中枢神经系统治疗药物靶点结合的精准影像学药物试验。",
+   "citation": "Sci Transl Med. 2026; 18(878): eaee9231",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43124247/",
+   "date": "2026-12-02",
+   "authors": "Siegel JS, Kay BP, Shinohara RT, Subramanian S, Hopkins SC, Williams L",
+   "doi": "10.1126/scitranslmed.aee9231",
+   "study_type": "综述",
+   "departments": [
+    "神经",
+    "老年医学"
+   ]
+  },
+  {
+   "pmid": "43124246",
+   "journal": "Science Translational Medicine",
+   "journal_abbr": "Sci Transl Med",
+   "title_en": "Sodium channel blockers are associated with reduced dementia risk in late-onset unexplained epilepsy.",
+   "title_zh": "钠通道阻滞剂与晚发性原因不明癫痫的痴呆风险降低相关。",
+   "citation": "Sci Transl Med. 2026; 18(878): eaeh1371",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43124246/",
+   "date": "2026-12-02",
+   "authors": "Ferreira-Atuesta C, Schubert KM, Tai XY, Noain D, Skwarzynska D, Wyss MT",
+   "doi": "10.1126/scitranslmed.aeh1371",
+   "study_type": "研究论文",
+   "departments": [
+    "神经",
+    "精神"
+   ]
+  },
+  {
+   "pmid": "43124245",
+   "journal": "Science Translational Medicine",
+   "journal_abbr": "Sci Transl Med",
+   "title_en": "Profiling the antibody response to variant surface glycoproteins in Trypanosoma brucei infections reveals potential diagnostic targets.",
+   "title_zh": "对布氏锥虫感染中变异表面糖蛋白的抗体反应进行谱分析，揭示了潜在的诊断靶点。",
+   "citation": "Sci Transl Med. 2026; 18(878): eaec7907",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43124245/",
+   "date": "2026-12-02",
+   "authors": "So J, Zhang B, Singer L, Beaver AK, Zeelen JP, Büscher P",
+   "doi": "10.1126/scitranslmed.aec7907",
+   "study_type": "研究论文",
+   "departments": [
+    "感染"
+   ]
+  },
+  {
+   "pmid": "43124244",
+   "journal": "Science Translational Medicine",
+   "journal_abbr": "Sci Transl Med",
+   "title_en": "Integrin intermediate affinity state links platelet priming to thrombosis in myeloproliferative neoplasms.",
+   "title_zh": "整合素中等亲和力状态将血小板活化与骨髓增生性肿瘤中的血栓形成联系起来。",
+   "citation": "Sci Transl Med. 2026; 18(878): eaeh5147",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43124244/",
+   "date": "2026-12-02",
+   "authors": "Martyanov AA, Paul DS, Kazemipour Ashkezari AH, Seung A, Miklosz J, Jones SR",
+   "doi": "10.1126/scitranslmed.aeh5147",
+   "study_type": "研究论文",
+   "departments": [
+    "血液"
+   ]
+  },
+  {
+   "pmid": "43124243",
+   "journal": "Science Translational Medicine",
+   "journal_abbr": "Sci Transl Med",
+   "title_en": "Stabilization of Lactobacillus crispatus by an extremophilic formulation for cold chain-independent intravaginal biotherapeutics.",
+   "citation": "Sci Transl Med. 2026; 18(878): eaea0984",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43124243/",
+   "date": "2026-12-02",
+   "authors": "Biggs KA, Bozorgzadeh S, Murphy M, Snapper O, Aronson NC, Chinbat M",
+   "doi": "10.1126/scitranslmed.aea0984",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43124242",
+   "journal": "Science Translational Medicine",
+   "journal_abbr": "Sci Transl Med",
+   "title_en": "ALK1-BMPRII agonism by clustering bispecific antibodies treats hereditary hemorrhagic telangiectasia.",
+   "title_zh": "通过聚集双特异性抗体实现的ALK1-BMPRII激动作用可治疗遗传性出血性毛细血管扩张症。",
+   "citation": "Sci Transl Med. 2026; 18(878): eaeb8295",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43124242/",
+   "date": "2026-12-02",
+   "authors": "Qutaina S, Zhao H, Wang Z, Sullivan A, Geddie ML, Kaur R",
+   "doi": "10.1126/scitranslmed.aeb8295",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43124241",
+   "journal": "Science Translational Medicine",
+   "journal_abbr": "Sci Transl Med",
+   "title_en": "Selective activation of vascular endothelial growth factor receptor 2 ameliorates preeclampsia in rat models.",
+   "title_zh": "血管内皮生长因子受体2的选择性激活可改善大鼠模型中的子痫前期。",
+   "citation": "Sci Transl Med. 2026; 18(878): eaeg0420",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43124241/",
+   "date": "2026-12-02",
+   "authors": "Yoshida Y, Iriyama T, Shibuya M, Ariyoshi Y, Ida Y, Yano E",
+   "doi": "10.1126/scitranslmed.aeg0420",
+   "study_type": "研究论文",
+   "departments": [
+    "循环器",
+    "妇产"
+   ]
+  },
+  {
+   "pmid": "43123668",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "HPV Vaccine Initiation at 9 to 10 vs 11 to 12 Years of Age: Research Summary.",
+   "title_zh": "9-10 岁与 11-12 岁开始接种 HPV 疫苗：研究综述。",
+   "citation": "JAMA. 2026: e2625908",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43123668/",
+   "date": "2026-12-02",
+   "doi": "10.1001/jama.2026.25908",
+   "study_type": "研究论文",
+   "departments": [
+    "疫苗"
+   ]
+  },
+  {
+   "pmid": "43123667",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "HPV Vaccine Initiation at 9 to 10 vs 11 to 12 Years of Age: A Cluster Randomized Clinical Trial.",
+   "title_zh": "9-10岁与11-12岁开始接种人乳头瘤病毒疫苗：一项群集随机临床试验。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43123667/",
+   "date": "2026-12-02",
+   "authors": "Kempe A, Vangala S, Albertin C, O'Leary ST, Beaty B, Saville AW",
+   "doi": "10.1001/jama.2026.25893",
+   "study_type": "研究论文",
+   "departments": [
+    "疫苗"
+   ]
+  },
+  {
+   "pmid": "43123665",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Moving the Introduction of HPV Vaccine to Ages 9 to 10 Years.",
+   "title_zh": "将接种人乳头瘤病毒（HPV）疫苗的年龄提前至9至10岁。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43123665/",
+   "date": "2026-12-02",
+   "authors": "Stephens AB, Stockwell MS",
+   "doi": "10.1001/jama.2026.26527",
+   "study_type": "研究论文",
+   "departments": [
+    "疫苗"
+   ]
+  },
+  {
+   "pmid": "43123601",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Osimertinib Plus Chemotherapy for Advanced NSCLC With EGFR and TP53 Variants-Reply.",
+   "title_zh": "奥希替尼联合化疗用于伴 EGFR 和 TP53 变异的晚期 NSCLC——答复。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43123601/",
+   "date": "2026-12-02",
+   "authors": "Zhou T, Yang Y, Zhang L",
+   "doi": "10.1001/jama.2026.23044",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43123599",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Treatment of Pulmonary Tuberculosis.",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43123599/",
+   "date": "2026-12-02",
+   "authors": "Hinkle CF, Davis AM, Stern R",
+   "doi": "10.1001/jama.2026.21776",
+   "study_type": "研究论文",
+   "departments": [
+    "感染",
+    "呼吸器"
+   ]
+  },
+  {
+   "pmid": "43123581",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Osimertinib Plus Chemotherapy for Advanced NSCLC With EGFR and TP53 Variants.",
+   "title_zh": "奥希替尼联合化疗用于伴 EGFR 和 TP53 变异的晚期 NSCLC。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43123581/",
+   "date": "2026-12-02",
+   "authors": "Suto H",
+   "doi": "10.1001/jama.2026.23047",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43123577",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "State-Level Psychotropic Medication Use and Polypharmacy Among Youths With Public Insurance.",
+   "title_zh": "有公共保险的青少年中州级精神药物使用和多重用药情况。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43123577/",
+   "date": "2026-12-02",
+   "authors": "Perez-Vilar S, Akhtar S, Kalaria S, Wernecke M, Gelperin K, Bird ST",
+   "doi": "10.1001/jama.2026.23295",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43123575",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Clinical Trials Among People Experiencing Incarceration and Housing Instability-Evidence, Equity, and Establishing What Works: Clinical Trials in Context.",
+   "title_zh": "在经历监禁和住房不稳定的人群中开展临床试验——证据、公平和确定有效方法：临床试验的背景。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43123575/",
+   "date": "2026-12-02",
+   "authors": "Wang EA, Huang AJ",
+   "doi": "10.1001/jama.2026.23006",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43123574",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Beyond Prescribing-Measuring What Matters.",
+   "title_zh": "超越处方——衡量真正重要的事情。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43123574/",
+   "date": "2026-12-02",
+   "authors": "Mandell DS",
+   "doi": "10.1001/jama.2026.24579",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43123572",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Comprehensive Sequencing vs Variant Set-Based Screening for Cystic Fibrosis Carrier Detection.",
+   "title_zh": "囊性纤维化携带者筛查的全面测序与基于变异集的筛查对比。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43123572/",
+   "date": "2026-12-02",
+   "authors": "Makhamreh MM, Soster E, Teicher J, Adams AD, Firman B, Patel V",
+   "doi": "10.1001/jama.2026.22376",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43123567",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Overhyped or Understudied? Unpacking Mind-Body Connections: A Healthy Dialogue With Kevin Tracey.",
+   "title_zh": "夸大其词还是研究不足？剖析身心联系：与凯文·特雷西的健康对话。",
+   "citation": "JAMA. 2026: e2624758",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43123567/",
+   "date": "2026-12-02",
+   "authors": "Angus DC, O'Connor MB, Young LJ",
+   "doi": "10.1001/jama.2026.24758",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43123565",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Osimertinib Plus Chemotherapy for Advanced NSCLC With EGFR and TP53 Variants.",
+   "title_zh": "奥希替尼联合化疗用于伴 EGFR 和 TP53 变异的晚期 NSCLC。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43123565/",
+   "date": "2026-12-02",
+   "authors": "Zhang R, Qi D, Li S",
+   "doi": "10.1001/jama.2026.23050",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
   {
    "pmid": "43117133",
    "journal": "JAMA",
@@ -677,7 +1946,7 @@
    "date": "2026-12-01",
    "authors": "Nguemeni Tiako MJ, Ross JS",
    "doi": "10.1001/jama.2026.20670",
-   "study_type": "评论",
+   "study_type": "述评",
    "departments": [
     "综合"
    ]
@@ -708,7 +1977,7 @@
    "date": "2026-12-01",
    "authors": "Walling AM, Wenger NS, Sudore RL",
    "doi": "10.1001/jama.2026.18377",
-   "study_type": "评论",
+   "study_type": "述评",
    "departments": [
     "综合"
    ]
@@ -793,7 +2062,6 @@
    "doi": "10.1001/jama.2026.18126",
    "study_type": "系统综述",
    "departments": [
-    "感染",
     "儿科",
     "妇产"
    ]
@@ -809,11 +2077,10 @@
    "date": "2026-12-01",
    "authors": "Senerth E, Sheikholeslamian SM, Babatunde I, Falk J, Watson MA, Saini H",
    "doi": "10.1001/jama.2026.17871",
-   "study_type": "综述",
+   "study_type": "系统综述",
    "departments": [
-    "感染",
-    "呼吸器",
-    "儿科"
+    "儿科",
+    "妇产"
    ]
   },
   {
@@ -891,7 +2158,7 @@
    "date": "2026-12-01",
    "authors": "Ray KK, Stevens CAT",
    "doi": "10.1001/jama.2026.16837",
-   "study_type": "评论",
+   "study_type": "述评",
    "departments": [
     "循环器"
    ]

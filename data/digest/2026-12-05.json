@@ -1,0 +1,240 @@
+{
+ "schema_version": 1,
+ "date": "2026-12-05",
+ "generated_at": "2026-12-05T08:54:38+00:00",
+ "provider": "deepseek-chat",
+ "degraded": false,
+ "window_days": 3,
+ "count": 10,
+ "items": [
+  {
+   "pmid": "42820639",
+   "journal": "N Engl J Med",
+   "date": "2026-12-03",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42820639/",
+   "title_en": "Survodutide Once Weekly in Adults with Obesity and Type 2 Diabetes.",
+   "study_type": "随机对照试验",
+   "departments": [
+    "内分泌/代谢"
+   ],
+   "title_zh": "Survodutide 每周一次用于肥胖合并 2 型糖尿病成人",
+   "one_liner": "Survodutide 每周一次减重明显优于安慰剂，但胃肠道不良反应更多。",
+   "key_finding": "76 周体重变化：3.6 mg 组 -8.2%、6.0 mg 组 -9.8%、安慰剂组 -3.9%；减重≥5% 比例分别为 57.6%、64.5%、35.1%（P<0.001）。",
+   "why_it_matters": "为肥胖合并 2 型糖尿病者提供新的双重受体激动剂选择，减重同时糖化血红蛋白下降约 0.8–0.9 个百分点。",
+   "clinical_note": "BMI≥27 的成人；胃肠道不良事件发生率 72.8%–77.7%，多为轻中度、短暂。",
+   "evidence": "多国双盲 3 期 RCT，752 例，76 周",
+   "tags": [
+    "内分泌科",
+    "肥胖",
+    "2型糖尿病"
+   ],
+   "confidence": "high"
+  },
+  {
+   "pmid": "42748421",
+   "journal": "N Engl J Med",
+   "date": "2026-12-03",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42748421/",
+   "title_en": "Short or Long Antibiotic Regimens in Orthopedics.",
+   "study_type": "随机对照试验",
+   "departments": [
+    "感染",
+    "骨科"
+   ],
+   "title_zh": "骨科感染：短疗程与长疗程抗生素方案比较",
+   "one_liner": "术中植入局部抗生素后，短期全身抗生素不劣于长期方案。",
+   "key_finding": "12 个月确定治疗失败：长疗程组 14.1%（34/241），短疗程组 11.1%（26/234），风险差 -3.0 个百分点（95% CI -9.0 至 3.0），符合非劣效界值。",
+   "why_it_matters": "短疗程可减少抗生素暴露；术后 6 周治疗相关症状 17.2% vs 45.2%。",
+   "clinical_note": "仅适用于术中已植入局部抗生素载体的骨科感染手术患者；开放标签设计。",
+   "evidence": "多中心开放标签非劣效 RCT，500 例随机、475 例分析",
+   "tags": [
+    "骨科",
+    "感染科",
+    "抗生素管理"
+   ],
+   "confidence": "high"
+  },
+  {
+   "pmid": "42670964",
+   "journal": "N Engl J Med",
+   "date": "2026-12-03",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42670964/",
+   "title_en": "Clopidogrel or Dual Antiplatelet Therapy in High-Ischemic-Risk Patients.",
+   "study_type": "随机对照试验",
+   "departments": [
+    "药学"
+   ],
+   "title_zh": "高缺血风险患者：氯吡格雷单药与双联抗血小板治疗比较",
+   "one_liner": "支架术后 12 个月，氯吡格雷单药净不良事件不劣于延长 DAPT，但缺血事件更多、出血更少。",
+   "key_finding": "24 个月净不良事件 5.0% vs 5.1%（风险差 -0.1 个百分点，90% CI -1.3 至 1.2，非劣效 P=0.001）；缺血终点 3.7% vs 1.6%（HR 2.33）；BARC 2/3/5 出血 1.8% vs 4.1%（HR 0.43）。",
+   "why_it_matters": "单药减少出血但增加缺血，需按患者缺血与出血风险权衡，不能一概而论。",
+   "clinical_note": "韩国高缺血风险、药物洗脱支架植入满 12 个月者；开放标签。",
+   "evidence": "韩国开放标签非劣效 RCT，3203 例，随访 24 个月",
+   "tags": [
+    "心内科",
+    "抗血小板治疗",
+    "PCI"
+   ],
+   "confidence": "high"
+  },
+  {
+   "pmid": "43126528",
+   "journal": "BMJ",
+   "date": "2026-12-02",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43126528/",
+   "title_en": "Effect of long term exercise on arrhythmia burden in patients with non-permanent atrial fibrillation (NEXAF): randomised controlled trial.",
+   "study_type": "随机对照试验",
+   "departments": [
+    "循环器"
+   ],
+   "title_zh": "长期运动对非永久性房颤患者心律失常负荷的影响（NEXAF）",
+   "one_liner": "长期运动干预可降低房颤负荷，但未额外改善生活质量。",
+   "key_finding": "12 个月房颤负荷：运动组平均 3.9%（中位 0.22%）vs 常规组 7.1%（中位 0.52%），校正均差 3.4 个百分点（95% CI 0.6 至 6.2，P=0.016）；AFEQT 评分组间无差异（1.2 分，95% CI -1.8 至 4.2，P=0.43）。",
+   "why_it_matters": "运动可作为房颤综合管理的一部分降低发作时间，但患者主观生活质量未必随之改善。",
+   "clinical_note": "18–80 岁阵发性或持续性房颤、平时运动不足者；挪威多中心。",
+   "evidence": "多中心 RCT，295 例，12 个月，挪威",
+   "tags": [
+    "心内科",
+    "房颤",
+    "运动康复"
+   ],
+   "confidence": "high"
+  },
+  {
+   "pmid": "43132049",
+   "journal": "Lancet",
+   "date": "2026-12-05",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43132049/",
+   "title_en": "Felton James Earls.",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ],
+   "title_zh": "Felton James Earls",
+   "one_liner": "摘要未给出结果",
+   "key_finding": "摘要未给出结果",
+   "why_it_matters": "摘要未给出结果",
+   "clinical_note": "",
+   "evidence": "摘要未提供研究设计、样本量或地点",
+   "tags": [
+    "综合医学",
+    "人物报道"
+   ],
+   "confidence": "low"
+  },
+  {
+   "pmid": "43132048",
+   "journal": "Lancet",
+   "date": "2026-12-05",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43132048/",
+   "title_en": "Unwarranted influence.",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ],
+   "title_zh": "不当影响",
+   "one_liner": "摘要未给出结果",
+   "key_finding": "摘要未给出结果",
+   "why_it_matters": "摘要未给出结果",
+   "clinical_note": "",
+   "evidence": "摘要未提供研究设计、样本量或地点",
+   "tags": [
+    "综合医学",
+    "政策与伦理"
+   ],
+   "confidence": "low"
+  },
+  {
+   "pmid": "43132047",
+   "journal": "Lancet",
+   "date": "2026-12-05",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43132047/",
+   "title_en": "Ramani Atkuri: a forever optimist in rural India.",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ],
+   "title_zh": "Ramani Atkuri：印度农村永远的乐观主义者",
+   "one_liner": "摘要未给出结果",
+   "key_finding": "摘要未给出结果",
+   "why_it_matters": "摘要未给出结果",
+   "clinical_note": "",
+   "evidence": "摘要未提供研究设计、样本量或地点",
+   "tags": [
+    "综合医学",
+    "人物报道",
+    "农村卫生"
+   ],
+   "confidence": "low"
+  },
+  {
+   "pmid": "43098153",
+   "journal": "Lancet",
+   "date": "2026-12-05",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43098153/",
+   "title_en": "World AIDS Day 2026: ending preventable deaths from advanced HIV disease.",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ],
+   "title_zh": "2026年世界艾滋病日：终结晚期HIV疾病的可预防死亡",
+   "one_liner": "摘要未给出结果",
+   "key_finding": "摘要未给出结果",
+   "why_it_matters": "摘要未给出结果",
+   "clinical_note": "",
+   "evidence": "摘要未提供研究设计、样本量或地点",
+   "tags": [
+    "感染科",
+    "HIV/AIDS",
+    "公共卫生"
+   ],
+   "confidence": "low"
+  },
+  {
+   "pmid": "43078113",
+   "journal": "Lancet",
+   "date": "2026-12-05",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43078113/",
+   "title_en": "Sexual wellbeing in Britain: findings from the fourth National Survey of Sexual Attitudes and Lifestyles (Natsal-4).",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ],
+   "title_zh": "英国性福祉状况：第四次全国性态度与生活方式调查（Natsal-4）结果",
+   "one_liner": "英国约七分之一成年人当前性福祉偏低，女性和男性比例相近。",
+   "key_finding": "加权患病率女性14.3%（95% CI 12.6-16.3）、男性13.7%（11.7-15.9）；高性福祉女性20.7%低于男性24.4%（p=0.024）。",
+   "why_it_matters": "性福祉低在年轻人、性少数和低收入人群中更常见，且与抑郁焦虑相关，提示应纳入公共卫生政策。",
+   "clinical_note": "横断面研究，仅关联非因果；16-59岁英国居民，自报数据。",
+   "evidence": "全国代表性横断面调查，4160人有性经历，英国",
+   "tags": [
+    "性健康",
+    "心理健康",
+    "公共卫生"
+   ],
+   "confidence": "high"
+  },
+  {
+   "pmid": "43078112",
+   "journal": "Lancet",
+   "date": "2026-12-05",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43078112/",
+   "title_en": "Prevalence and trends in sexual behaviour in Britain from 1990 to 2024: findings from the repeated cross-sectional National Surveys of Sexual Attitudes and Lifestyles (Natsal).",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ],
+   "title_zh": "1990至2024年英国性行为患病率与趋势：重复横断面全国性态度与生活方式调查（Natsal）结果",
+   "one_liner": "英国年轻人无性经历比例上升，同性性行为报告增加，性频率下降。",
+   "key_finding": "16-24岁女性从未有性行为比例从18.9%升至37.7%，男性从18.2%升至28.4%；16-44岁平均性频率从每月4次降至2次。",
+   "why_it_matters": "性行为模式显著变化，性与生殖健康政策和服务需适应新需求与线上性活动等新风险。",
+   "clinical_note": "重复横断面概率抽样，数据加权；趋势为群体层面，非个体因果。",
+   "evidence": "重复横断面调查，Natsal-4共6719人，英国",
+   "tags": [
+    "性健康",
+    "公共卫生",
+    "流行病学"
+   ],
+   "confidence": "high"
+  }
+ ]
+}

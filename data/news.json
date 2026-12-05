@@ -1,8 +1,8 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-04T01:53:14+00:00",
+ "generated_at": "2026-12-05T08:54:23+00:00",
  "window_days": 180,
- "count": 1548,
+ "count": 1612,
  "journals": [
   {
    "abbr": "N Engl J Med",
@@ -12,27 +12,27 @@
   {
    "abbr": "Lancet",
    "name": "The Lancet",
-   "count": 208
+   "count": 231
   },
   {
    "abbr": "JAMA",
    "name": "JAMA",
-   "count": 382
+   "count": 392
   },
   {
    "abbr": "BMJ",
    "name": "BMJ",
-   "count": 291
+   "count": 314
   },
   {
    "abbr": "Nat Med",
    "name": "Nature Medicine",
-   "count": 161
+   "count": 166
   },
   {
    "abbr": "Cell",
    "name": "Cell",
-   "count": 162
+   "count": 165
   },
   {
    "abbr": "Sci Transl Med",
@@ -42,11 +42,1705 @@
  ],
  "failures": [],
  "stats": {
-  "translate_used": 72,
-  "cache_size": 1480,
+  "translate_used": 68,
+  "cache_size": 1548,
   "translate_fails": 5
  },
  "articles": [
+  {
+   "pmid": "43132058",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Department of Error.",
+   "title_zh": "勘误。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2026; 408(10571): 2406",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43132058/",
+   "date": "2026-12-05",
+   "authors": "",
+   "author_count": 0,
+   "doi": "10.1016/S0140-6736(26)02451-7",
+   "study_type": "",
+   "pubtypes": [
+    "Published Erratum"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43132057",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "LatAm-FINGERS: from evidence to equitable implementation - Authors' reply.",
+   "title_zh": "LatAm-FINGERS：从证据到公平实施——作者回复。",
+   "summary_en": "",
+   "summary_zh": "【通信】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2026; 408(10571): 2405-2406",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43132057/",
+   "date": "2026-12-05",
+   "authors": "Crivelli L, Suemoto CK, Caramelli P, Sosa AL, Aguillón D, Nitrini R",
+   "author_count": 8,
+   "doi": "10.1016/S0140-6736(26)02288-9",
+   "study_type": "通信",
+   "pubtypes": [
+    "Letter"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43132056",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "LatAm-FINGERS: from evidence to equitable implementation.",
+   "title_zh": "LatAm-FINGERS：从循证到公平实施。",
+   "summary_en": "",
+   "summary_zh": "【通信】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2026; 408(10571): 2405",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43132056/",
+   "date": "2026-12-05",
+   "authors": "Barbosa MG, Martins-Teixeira L, Ferri CP",
+   "author_count": 3,
+   "doi": "10.1016/S0140-6736(26)01992-6",
+   "study_type": "通信",
+   "pubtypes": [
+    "Letter"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43132055",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Understanding reproductive autonomy in Britain.",
+   "title_zh": "理解英国的生殖自主权",
+   "summary_en": "",
+   "summary_zh": "【通信】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2026; 408(10571): 2404",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43132055/",
+   "date": "2026-12-05",
+   "authors": "Olmedo G, Quinn GP",
+   "author_count": 2,
+   "doi": "10.1016/S0140-6736(26)02117-3",
+   "study_type": "通信",
+   "pubtypes": [
+    "Letter"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43132054",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Sexual health in Britain after a turbulent decade.",
+   "title_zh": "动荡十年后的英国性健康状况。",
+   "summary_en": "",
+   "summary_zh": "【通信】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2026; 408(10571): 2404-2405",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43132054/",
+   "date": "2026-12-05",
+   "authors": "Rayment M",
+   "author_count": 1,
+   "doi": "10.1016/S0140-6736(26)02118-5",
+   "study_type": "通信",
+   "pubtypes": [
+    "Letter"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43132053",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Consolidating institutions without consolidating the room.",
+   "title_zh": "整合机构而不整合空间",
+   "summary_en": "",
+   "summary_zh": "【通信】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2026; 408(10571): 2403-2404",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43132053/",
+   "date": "2026-12-05",
+   "authors": "Wong BLH, Silva S, Wachira M, Kerubo F",
+   "author_count": 4,
+   "doi": "10.1016/S0140-6736(26)02287-7",
+   "study_type": "通信",
+   "pubtypes": [
+    "Letter"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43132052",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Contemporary colonialism and health: manifestations and mechanisms.",
+   "title_zh": "当代殖民主义与健康：表现形式与机制。",
+   "summary_en": "",
+   "summary_zh": "【通信】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2026; 408(10571): 2402-2403",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43132052/",
+   "date": "2026-12-05",
+   "authors": "Tawfiles D, Ntizimira C, Spence D, Allsop MJ, Salins N, Alatise OI",
+   "author_count": 7,
+   "doi": "10.1016/S0140-6736(26)02145-8",
+   "study_type": "通信",
+   "pubtypes": [
+    "Letter"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43132051",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "One year since the ceasefire: Gaza's patients are still waiting.",
+   "title_zh": "停火一年后：加沙的患者仍在等待。",
+   "summary_en": "",
+   "summary_zh": "【通信】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2026; 408(10571): 2401",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43132051/",
+   "date": "2026-12-05",
+   "authors": "Tanous O, Medleg M, Shavit K",
+   "author_count": 3,
+   "doi": "10.1016/S0140-6736(26)02285-3",
+   "study_type": "通信",
+   "pubtypes": [
+    "Letter"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43132050",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "The future of medical research: human-inspired, AI-conducted.",
+   "title_zh": "医学研究的未来：以人为本，由人工智能主导。",
+   "summary_en": "",
+   "summary_zh": "【通信】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2026; 408(10571): 2401-2402",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43132050/",
+   "date": "2026-12-05",
+   "authors": "Bauchner H, Ayers JW",
+   "author_count": 2,
+   "doi": "10.1016/S0140-6736(26)02144-6",
+   "study_type": "通信",
+   "pubtypes": [
+    "Letter"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43132049",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Felton James Earls.",
+   "title_zh": "费尔顿·詹姆斯·厄尔斯。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2026; 408(10571): 2400",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43132049/",
+   "date": "2026-12-05",
+   "authors": "Saul H",
+   "author_count": 1,
+   "doi": "10.1016/S0140-6736(26)02419-0",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43132048",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Unwarranted influence.",
+   "title_zh": "不当影响",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2026; 408(10571): 2398-2399",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43132048/",
+   "date": "2026-12-05",
+   "authors": "Shaw L",
+   "author_count": 1,
+   "doi": "10.1016/S0140-6736(26)02418-9",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43132047",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Ramani Atkuri: a forever optimist in rural India.",
+   "title_zh": "Ramani Atkuri：印度乡村的永远乐观主义者。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2026; 408(10571): 2395",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43132047/",
+   "date": "2026-12-05",
+   "authors": "Prasad A",
+   "author_count": 1,
+   "doi": "10.1016/S0140-6736(26)02416-5",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43132046",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Offline: Why the Ottawa Charter still matters.",
+   "title_zh": "线下：为什么《渥太华宪章》仍然具有重要意义。",
+   "summary_en": "",
+   "summary_zh": "【述评】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2026; 408(10571): 2390",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43132046/",
+   "date": "2026-12-05",
+   "authors": "Horton R",
+   "author_count": 1,
+   "doi": "10.1016/S0140-6736(26)02443-8",
+   "study_type": "述评",
+   "pubtypes": [
+    "Editorial"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43098153",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "World AIDS Day 2026: ending preventable deaths from advanced HIV disease.",
+   "title_zh": "2026年世界艾滋病日：终结晚期艾滋病毒疾病导致的本可预防的死亡。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2026; 408(10571): 2386-2389",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43098153/",
+   "date": "2026-12-05",
+   "authors": "Zumla A, Aklillu E, Traore T, Marais BJ, Ippolito G, Allen S",
+   "author_count": 8,
+   "doi": "10.1016/S0140-6736(26)02310-X",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43078113",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Sexual wellbeing in Britain: findings from the fourth National Survey of Sexual Attitudes and Lifestyles (Natsal-4).",
+   "title_zh": "英国的性健康：第四次全国性态度和生活方式调查（Natsal-4）的结果。",
+   "summary_en": "BACKGROUND: Sexual wellbeing is an individual state of feeling respected, safe, and comfortable with sex and sexuality, and having self-esteem, agency, and support in one's sexual life. It is related to, but distinct from, sexual function and sexual health. The epidemiology of sexual wellbeing in a general population is not well understood. We aimed to examine inequalities in low sexual wellbeing, and discover associations with sexual behaviour, sexual and reproductive health experiences, and general and mental health. We sought to understand which individual items within our validated 13-item measure of sexual wellbeing (the Natsal-SW) are most strongly associated with key sexual health behaviours and indicators. METHODS: We conducted the fourth National Survey of Sexual Attitudes and Lif",
+   "summary_zh": "【研究论文】Lancet 刊载。结论要点见下方原文摘要。",
+   "citation": "Lancet. 2026; 408(10571): 2461-2474",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43078113/",
+   "date": "2026-12-05",
+   "authors": "Mitchell KR, Wybrant M, Gascoyne C, Palmer M, Macdowall W, Bonell C",
+   "author_count": 20,
+   "doi": "10.1016/S0140-6736(26)01713-7",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43078112",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Prevalence and trends in sexual behaviour in Britain from 1990 to 2024: findings from the repeated cross-sectional National Surveys of Sexual Attitudes and Lifestyles (Natsal).",
+   "title_zh": "1990年至2024年英国性行为的流行情况和趋势：来自重复性横断面全国性态度和生活方式调查（Natsal）的结果。",
+   "summary_en": "BACKGROUND: Contemporary data on sexual behaviour are needed to inform and evaluate sexual and reproductive health strategies and services and understand societal shifts. In this assessment of the National Surveys of Sexual Attitudes and Lifestyles (Natsal), we aimed to provide up-to-date prevalence estimates and examine changes in key sexual behaviours in Britain reported between 1990 and 2024. METHODS: The Natsal study is repeat cross-sectional probability-sample surveys of the British population, undertaken approximately decennially since 1990. Natsal-4 (2022-24) used interviewer-administered and self-completion questionnaires, among two probability samples: an address-based sample and a probability panel. Data were weighted to broadly align with Britain's sociodemographic structure. In",
+   "summary_zh": "【研究论文】Lancet 刊载。结论要点见下方原文摘要。",
+   "citation": "Lancet. 2026; 408(10571): 2407-2421",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43078112/",
+   "date": "2026-12-05",
+   "authors": "Clifton S, Muschialli L, Paul E, Knuppel A, Mitchell KR, Lewis R",
+   "author_count": 23,
+   "doi": "10.1016/S0140-6736(26)01766-6",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43078111",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Sexually transmitted infections, behavioural risks, and uptake of sexual health services in Britain from 2010 to 2024: findings from the repeated cross-sectional National Surveys of Sexual Attitudes and Lifestyles (Natsal).",
+   "title_zh": "2010年至2024年英国的性传播感染、行为风险和性健康服务利用情况：来自重复性横断面全国性态度和生活方式调查（Natsal）的结果。",
+   "summary_en": "BACKGROUND: Sexually transmitted infection (STI) diagnoses have increased in Britain since 2010, alongside major changes to sexual health policy, services, and disruptions owing to the COVID-19 pandemic. Meanwhile, sexual activity has decreased at population level, and more people report same-sex behaviours. To understand implications for HIV and STI control, we examined the general population prevalence of three STIs, sexual behaviours associated with STIs, and uptake of sexual health services, including HIV and chlamydia testing. METHODS: We conducted the fourth National Surveys of Sexual Attitudes and Lifestyles (Natsal-4) between Sept 20, 2022, and April 5, 2024. In this analysis, we used cross-sectional data from 5949 sexually experienced (who reported ever having sex) participants ag",
+   "summary_zh": "【研究论文】Lancet 刊载。结论要点见下方原文摘要。",
+   "citation": "Lancet. 2026; 408(10571): 2422-2436",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43078111/",
+   "date": "2026-12-05",
+   "authors": "Knuppel A, Ogaz D, Trickett E, Gibbs J, Koumi X, Copas A",
+   "author_count": 22,
+   "doi": "10.1016/S0140-6736(26)01605-3",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "感染"
+   ]
+  },
+  {
+   "pmid": "43078110",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Human papillomavirus (HPV) infection, vaccination, and cervical screening in Britain from 1999 to 2024: findings from the repeated cross-sectional National Surveys of Sexual Attitudes and Lifestyles (Natsal).",
+   "title_zh": "1999年至2024年英国的人乳头瘤病毒（HPV）感染、疫苗接种和宫颈筛查：来自重复性横断面全国性态度和生活方式调查（Natsal）的结果。",
+   "summary_en": "BACKGROUND: Human papillomavirus (HPV) vaccination and cervical screening have substantially reduced overall cervical cancer risk, but differences in uptake must be quantified to inform equitable access. This study aimed to provide population-level evidence of the impact of HPV vaccination on HPV types 16 and 18 (hereafter HPV-16/18) prevalence in England, Scotland, and Wales (hereafter Britain), and uptake of cervical cancer prevention interventions (ie, vaccination and screening), 15 years after the introduction of the vaccination programme in 2008. METHODS: We conducted the National Surveys of Sexual Attitudes and Lifestyles (Natsal), which are nationally representative, cross-sectional population surveys with individual-level data and HPV testing of biosamples. Data from Natsal-2 (1999",
+   "summary_zh": "【研究论文】Lancet 刊载。结论要点见下方原文摘要。",
+   "citation": "Lancet. 2026; 408(10571): 2449-2460",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43078110/",
+   "date": "2026-12-05",
+   "authors": "Trickett E, Soldan K, Beddows S, Gascoyne C, Panwar K, Copas A",
+   "author_count": 21,
+   "doi": "10.1016/S0140-6736(26)01554-0",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "感染",
+    "疫苗"
+   ]
+  },
+  {
+   "pmid": "43078109",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Population surveys reveal generational changes in sexual and reproductive health.",
+   "title_zh": "人口调查揭示了性健康和生殖健康方面的代际变化。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2026; 408(10571): 2382-2384",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43078109/",
+   "date": "2026-12-05",
+   "authors": "Carter A, Guy R, Ogilvie E, Low N",
+   "author_count": 4,
+   "doi": "10.1016/S0140-6736(26)02340-8",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43078108",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Sexual and reproductive health: beyond the headlines.",
+   "title_zh": "性健康和生殖健康：超越头条新闻。",
+   "summary_en": "",
+   "summary_zh": "【述评】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2026; 408(10571): 2381",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43078108/",
+   "date": "2026-12-05",
+   "authors": "The Lancet",
+   "author_count": 1,
+   "doi": "10.1016/S0140-6736(26)02353-6",
+   "study_type": "述评",
+   "pubtypes": [
+    "Editorial"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43057276",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Reproductive health in women in Britain from 2010 to 2024: findings from repeated, cross-sectional National Surveys of Sexual Attitudes and Lifestyles (Natsal).",
+   "title_zh": "2010年至2024年英国女性的生殖健康：来自重复性横断面全国性态度和生活方式调查（Natsal）的结果。",
+   "summary_en": "BACKGROUND: Major policy and funding shifts threaten access to essential reproductive services and reproductive autonomy in Britain (England, Scotland, and Wales) amid growing attention towards hormone hesitancy and declining birth rates. We report on prevalence, changes, and sociodemographic differences in reproductive health indicators among women of reproductive age in Britain from 2010 to 2024. METHODS: Britain's National Surveys of Sexual Attitudes and Lifestyles (Natsal) are cross-sectional, nationally representative surveys (Natsal-3 Sept 6, 2010, to Aug 31, 2012; Natsal-4 Sept 20, 2022, to April 5, 2024). Using 3198 Natsal-4 probability sample participants (assigned female at birth, aged 16-54 years, and reported vaginal sex ever), we estimated weighted prevalences of key health in",
+   "summary_zh": "【研究论文】Lancet 刊载。结论要点见下方原文摘要。",
+   "citation": "Lancet. 2026; 408(10571): 2437-2448",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43057276/",
+   "date": "2026-12-05",
+   "authors": "Pathak N, Gascoyne C, Hough A, Paul E, Bonell C, Field N",
+   "author_count": 21,
+   "doi": "10.1016/S0140-6736(26)01551-5",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "42982075",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Inclusion of pregnant and lactating women in the Tumaini vaccine efficacy trial: a landmark advance.",
+   "title_zh": "将孕妇和哺乳期妇女纳入Tumaini疫苗效力试验：一项里程碑式进展。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2026; 408(10571): 2384-2386",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42982075/",
+   "date": "2026-12-05",
+   "authors": "Karron RA, Krubiner CB, Faden RR",
+   "author_count": 3,
+   "doi": "10.1016/S0140-6736(26)02155-0",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "妇产",
+    "疫苗"
+   ]
+  },
+  {
+   "pmid": "42860133",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Strengthening health systems to prioritise, provide care, and prevent osteoarthritis: a roadmap for global health policy.",
+   "title_zh": "加强卫生系统以优先考虑、提供护理和预防骨关节炎：全球卫生政策路线图。",
+   "summary_en": "By 2050, almost 1 billion people are expected to live with osteoarthritis-a disabling musculoskeletal condition with currently no cure. Despite its burden and costs, osteoarthritis remains largely invisible in national and global health agendas, is poorly integrated within service models for other chronic health conditions, and is frequently perceived as inevitable with ageing and associated with limited therapeutic options. This context drives an osteoarthritis identity problem that fuels frustration among those living with the disease and health-care professionals, perpetuates stigma and inequities, undermines access to effective interventions, and crucially, deprioritises osteoarthritis in health policy. How can health systems be strengthened to mitigate the burden of disease and priori",
+   "summary_zh": "【综述】Lancet 刊载。结论要点见下方原文摘要。",
+   "citation": "Lancet. 2026; 408(10571): 2475-2492",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42860133/",
+   "date": "2026-12-05",
+   "authors": "Briggs AM, Bowden JL, Risberg MA, Cross M, Callahan LF, Copenhaver CL",
+   "author_count": 23,
+   "doi": "10.1016/S0140-6736(26)01700-9",
+   "study_type": "综述",
+   "pubtypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "mesh": [],
+   "departments": [
+    "免疫/风湿",
+    "公共卫生"
+   ]
+  },
+  {
+   "pmid": "42810373",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "A trembling detour to the diagnosis of encephalitis: a neuroborreliosis case report.",
+   "title_zh": "诊断脑炎的曲折之路：一例神经性莱姆病的病例报告。",
+   "summary_en": "In this Clinical Rounds, we present a case of neuroborreliosis in a man aged 59 years who initially complained of headache, tremor, and hiccups. Diagnosis was delayed, partly due to an atypical presentation but mainly because subtle MRI findings were overlooked. There is emerging recognition that radial and patchy hyperintensities in cerebral peduncles, mesencephalon, and pons is a distinct MRI feature of neuroborreliosis. Dissemination of this knowledge could contribute to more timely and efficient diagnoses in future patients.",
+   "summary_zh": "【病例报告】Lancet 刊载。结论要点见下方原文摘要。",
+   "citation": "Lancet. 2026; 408(10571): 2493-2496",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42810373/",
+   "date": "2026-12-05",
+   "authors": "Lindland ES, Frascheri-Verzelli L, Ljøstad U",
+   "author_count": 3,
+   "doi": "10.1016/S0140-6736(26)01501-1",
+   "study_type": "病例报告",
+   "pubtypes": [
+    "Case Reports",
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43139513",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Ikigai and social care need not be consolation prizes for biological cure.",
+   "title_zh": "“人生意义”和社工服务不必成为生物医学治疗的安慰奖。",
+   "summary_en": "",
+   "summary_zh": "【通信】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101648",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43139513/",
+   "date": "2026-12-04",
+   "authors": "Saio T",
+   "author_count": 1,
+   "doi": "10.1136/bmj-2026-101648",
+   "study_type": "通信",
+   "pubtypes": [
+    "Letter"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43139501",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Vaginal lasers are no better than \"sham\" devices for postmenopausal symptoms, review finds.",
+   "title_zh": "综述发现，对于绝经后症状，阴道激光疗法并不比“安慰”疗法更好。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101684",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43139501/",
+   "date": "2026-12-04",
+   "authors": "Furneaux R",
+   "author_count": 1,
+   "doi": "10.1136/bmj-2026-101684",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43139499",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Ebola Bundibugyo: Global health governance needs re-evaluation.",
+   "title_zh": "埃博拉病毒本迪布吉奥株：需要重新评估全球卫生治理。",
+   "summary_en": "",
+   "summary_zh": "【述评】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101627",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43139499/",
+   "date": "2026-12-04",
+   "authors": "Lee K, Thumath M, Mindele DM",
+   "author_count": 3,
+   "doi": "10.1136/bmj-2026-101627",
+   "study_type": "述评",
+   "pubtypes": [
+    "Editorial"
+   ],
+   "mesh": [],
+   "departments": [
+    "感染",
+    "公共卫生"
+   ]
+  },
+  {
+   "pmid": "43139498",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "GMC: Government reconsults on regulator's right to appeal decisions after backlash from doctors.",
+   "title_zh": "英国皇家医学院（GMC）：在医生强烈反对后，政府就监管机构的上诉权重新征求意见。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101680",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43139498/",
+   "date": "2026-12-04",
+   "authors": "Mahase E",
+   "author_count": 1,
+   "doi": "10.1136/bmj-2026-101680",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43139494",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "GPs in England escalate collective action as talks with government stall.",
+   "title_zh": "随着与政府的谈判陷入僵局，英格兰的全科医生加大了集体行动的力度。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101681",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43139494/",
+   "date": "2026-12-04",
+   "authors": "Iacobucci G",
+   "author_count": 1,
+   "doi": "10.1136/bmj-2026-101681",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43139481",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Hepatitis B: England saw record number of diagnoses last year.",
+   "title_zh": "乙型肝炎：英国去年的确诊病例数创下历史新高。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101686",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43139481/",
+   "date": "2026-12-04",
+   "authors": "Furneaux R",
+   "author_count": 1,
+   "doi": "10.1136/bmj-2026-101686",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "感染",
+    "消化器"
+   ]
+  },
+  {
+   "pmid": "43139480",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Flu and covid rise in hospitals as NHS grapples with early influx of patients.",
+   "title_zh": "随着英国国民保健服务体系（NHS）应对患者的提前涌入，医院的流感和新冠肺炎病例有所增加。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101677",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43139480/",
+   "date": "2026-12-04",
+   "authors": "Iacobucci G",
+   "author_count": 1,
+   "doi": "10.1136/bmj-2026-101677",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "感染"
+   ]
+  },
+  {
+   "pmid": "43139049",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Post-osimertinib standard of care for EGFR-mutated non-small-cell lung cancer.",
+   "title_zh": "EGFR 突变非小细胞肺癌的奥希替尼后标准治疗。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43139049/",
+   "date": "2026-12-04",
+   "authors": "Bylicki O, Mogenet A",
+   "author_count": 2,
+   "doi": "10.1016/S0140-6736(26)02397-4",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "肿瘤",
+    "呼吸器"
+   ]
+  },
+  {
+   "pmid": "43139048",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "SYS6010 versus chemotherapy in EGFR tyrosine kinase inhibitor-resistant, EGFR-mutated advanced non-small-cell lung cancer (SYNSTAR01): interim analysis of a multicentre, open-label, randomised, phase 3 trial in China.",
+   "title_zh": "SYS6010与化疗在EGFR酪氨酸激酶抑制剂耐药、EGFR突变的晚期非小细胞肺癌中的对比（SYNSTAR01）：一项在中国开展的多中心、开放标签、随机、III期试验的期中分析。",
+   "summary_en": "BACKGROUND: SYS6010, an EGFR-targeting antibody-drug conjugate, has shown promising antitumour activity for non-small-cell lung cancer (NSCLC) in early-phase studies. SYNSTAR01 aimed to evaluate SYS6010 versus chemotherapy in patients with EGFR-mutated advanced NSCLC who progressed on EGFR tyrosine kinase inhibitor (TKI) therapy. Here we report the prespecified interim analysis. METHODS: In this open-label, randomised, phase 3 trial conducted at 65 hospitals across China, patients aged 18-75 years with pathologically confirmed locally advanced or metastatic NSCLC who harboured EGFR mutations and had developed disease progression after EGFR-TKI therapy were enrolled. Eligible patients were randomly assigned in a 1:1 ratio to receive SYS6010 4·8 mg/kg or pemetrexed 500 mg/m2 plus platinum-ba",
+   "summary_zh": "【研究论文】Lancet 刊载。结论要点见下方原文摘要。",
+   "citation": "Lancet. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43139048/",
+   "date": "2026-12-04",
+   "authors": "Li Z, Huang Z, Liu Y, Xie S, Wang H, Wu J",
+   "author_count": 53,
+   "doi": "10.1016/S0140-6736(26)02337-8",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "肿瘤",
+    "呼吸器"
+   ]
+  },
+  {
+   "pmid": "43139035",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "PSTK governs redox-sensitive forms of cell death.",
+   "title_zh": "PSTK调控氧化还原敏感型细胞死亡。",
+   "summary_en": "Selenium sustains redox homeostasis through selenoprotein synthesis, including glutathione (GSH) peroxidase 4 (GPX4), a guardian against ferroptosis. Although GPX4 inactivation triggers ferroptosis in vitro, tumors often evade it in vivo, suggesting that upstream selenocysteine (Sec) metabolism more broadly governs redox-dependent cell fate. Here, we identify the Sec-biosynthesis enzyme phosphoseryl-tRNA[Ser]Sec kinase (PSTK) as a gatekeeper of two oxidative cell-death pathways. While PSTK deletion induces ferroptosis via GPX4 loss, GSH limitation in PSTK-deficient cells uncovers an alternative oxidative death driven by thioredoxin reductase 1 (TXNRD1) inactivation and characterized by widespread protein S-cysteinylation and terminal features shared with disulfidptosis. Disrupting Sec inco",
+   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "citation": "Cell. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43139035/",
+   "date": "2026-12-04",
+   "authors": "Mishima E, Chen D, Zheng J, Wu Z, Zhang W, Poschmann G",
+   "author_count": 37,
+   "doi": "10.1016/j.cell.2026.11.013",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43139033",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "A compendium of influenza virus host-dependency factors revealed by parallel CRISPR screening.",
+   "title_zh": "通过平行CRISPR筛选揭示的流感病毒宿主依赖性因子综述。",
+   "summary_en": "Influenza viruses must co-opt host pathways to replicate, yet consensus on which host factors are essential remains elusive due to limited overlap among genome-wide screens. To address this, we conducted nine parallel, whole-genome CRISPR-Cas9 screens with genetically diverse influenza virus strains. This approach identified and validated dozens of previously unreported host factors and, by removing technical variation across screens, enabled us to define each factor's relative requirement across influenza virus strains and/or subtypes. To demonstrate the utility of the validated screening hits, mechanistic studies characterized RPRD1B as an innate immune modulator. Finally, to extend the impact of our findings, we integrated our results with prior influenza CRISPR screening datasets, gene",
+   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "citation": "Cell. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43139033/",
+   "date": "2026-12-04",
+   "authors": "Rao VN, Trimarco JD, Leonard RA, Spurrier MA, Skavicus S, Beruvides SL",
+   "author_count": 12,
+   "doi": "10.1016/j.cell.2026.11.016",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "感染",
+    "遗传/基因"
+   ]
+  },
+  {
+   "pmid": "43138040",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Incorrect Information in Table.",
+   "title_zh": "表格中的信息不正确。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43138040/",
+   "date": "2026-12-04",
+   "authors": "",
+   "author_count": 0,
+   "doi": "10.1001/jama.2026.27662",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article",
+    "Published Erratum"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43138039",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "JAMA Editors' Summary Podcast: December 4, 2026.",
+   "title_zh": "《JAMA》编辑摘要播客：2026年12月4日。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026: e2620870",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43138039/",
+   "date": "2026-12-04",
+   "authors": "",
+   "author_count": 0,
+   "doi": "10.1001/jama.2026.20870",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43137961",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "FDA Approves First Generic Injectable Lenacapavir for HIV Prevention.",
+   "title_zh": "FDA批准首款用于预防艾滋病的注射用来那卡韦仿制药。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43137961/",
+   "date": "2026-12-04",
+   "authors": "Richmond S",
+   "author_count": 1,
+   "doi": "10.1001/jama.2026.24057",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43137958",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Combination Weight Loss Drugs, Food Noise, Pediatric GLP-1 Medications, and More From ObesityWeek.",
+   "title_zh": "减肥药物组合、食物杂念、儿童GLP-1药物以及更多来自ObesityWeek的信息。",
+   "summary_en": "",
+   "summary_zh": "【评论】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43137958/",
+   "date": "2026-12-04",
+   "authors": "Schweitzer K",
+   "author_count": 1,
+   "doi": "10.1001/jama.2026.25990",
+   "study_type": "评论",
+   "pubtypes": [
+    "Journal Article",
+    "Comment"
+   ],
+   "mesh": [],
+   "departments": [
+    "内分泌/代谢",
+    "儿科"
+   ]
+  },
+  {
+   "pmid": "43137957",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "The US Lost Measles Elimination Status-What Now?",
+   "title_zh": "美国失去了麻疹消除国的地位——接下来该怎么办？",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43137957/",
+   "date": "2026-12-04",
+   "authors": "Anderer S",
+   "author_count": 1,
+   "doi": "10.1001/jama.2026.26655",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43137956",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "COVID-19 May Be Tied to Fewer Long-Term Effects Than Previously Reported.",
+   "title_zh": "新冠肺炎的长期影响可能比此前报道的要少。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43137956/",
+   "date": "2026-12-04",
+   "authors": "Richmond S",
+   "author_count": 1,
+   "doi": "10.1001/jama.2026.24058",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "感染"
+   ]
+  },
+  {
+   "pmid": "43137942",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Three Bird Flu Cases and 1 Death Reported in Washington State.",
+   "title_zh": "华盛顿州报告了三例禽流感病例和一例死亡病例。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43137942/",
+   "date": "2026-12-04",
+   "authors": "Richmond S",
+   "author_count": 1,
+   "doi": "10.1001/jama.2026.24056",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "感染"
+   ]
+  },
+  {
+   "pmid": "43137940",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Dengue Cases Climb in Florida After First Reported Death.",
+   "title_zh": "佛罗里达州首例死亡病例报告后，登革热病例数攀升。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43137940/",
+   "date": "2026-12-04",
+   "authors": "Richmond S",
+   "author_count": 1,
+   "doi": "10.1001/jama.2026.24060",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43137939",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Canadian, European Regulators Approve Combination Flu and COVID-19 Shot.",
+   "title_zh": "加拿大和欧洲监管机构批准流感和新冠肺炎联合疫苗。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43137939/",
+   "date": "2026-12-04",
+   "authors": "Richmond S",
+   "author_count": 1,
+   "doi": "10.1001/jama.2026.24061",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "感染"
+   ]
+  },
+  {
+   "pmid": "43137938",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "HHS Announces Second Year of Rural Health Transformation Awards.",
+   "title_zh": "美国卫生与公众服务部（HHS）宣布第二届农村卫生转型奖。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43137938/",
+   "date": "2026-12-04",
+   "authors": "Richmond S",
+   "author_count": 1,
+   "doi": "10.1001/jama.2026.24059",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43139034",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Pedigree T2T genomes reveal stability and epigenetic plasticity of human centromeres.",
+   "title_zh": "谱系T2T基因组揭示了人类着丝粒的稳定性和表观遗传可塑性。",
+   "summary_en": "Centromeres are essential for faithful chromosome segregation yet remain among the least characterized regions of the human genome because of their repetitive sequence architecture. Here, we integrate fully phased telomere-to-telomere diploid assemblies from a three-generation pedigree with long-read epigenomic profiling of matched peripheral blood mononuclear cells, induced pluripotent stem cells (iPSCs), and differentiated cell types to generate allele-resolved maps of centromere organization across inheritance, reprogramming, and differentiation. We show that centromeric dip regions (CDRs) maintain stable positions but undergo extensive epigenetic remodeling. Reprogramming markedly attenuates CDR hypomethylation, whereas differentiation restores CDR methylation architecture together wit",
+   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "citation": "Cell. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43139034/",
+   "date": "2026-12-03",
+   "authors": "Dong S, Xing X, Cechova M, Loucks H, Vijayalingam S, Neilson A",
+   "author_count": 30,
+   "doi": "10.1016/j.cell.2026.11.010",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "遗传/基因"
+   ]
+  },
+  {
+   "pmid": "43132963",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Author Correction: Anti-LAG-3 with or without anti-PD-1 in recurrent glioblastoma: a phase 1 trial.",
+   "title_zh": "作者更正：抗LAG-3联合或不联合抗PD-1用于复发性胶质母细胞瘤：一项1期试验。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Nat Med 刊载。原文未附结构化摘要。",
+   "citation": "Nat Med. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43132963/",
+   "date": "2026-12-03",
+   "authors": "Lim M, Ye X, Piotrowski AF, Desai A, Ahluwalia MS, Walbert T",
+   "author_count": 29,
+   "doi": "10.1038/s41591-026-04815-7",
+   "study_type": "",
+   "pubtypes": [
+    "Published Erratum"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43132962",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Long-term dengue control in a hyperendemic setting following a city-wide Wolbachia deployment.",
+   "title_zh": "在全市范围内释放沃尔巴克氏菌后，在高度流行地区进行登革热的长期控制。",
+   "summary_en": "Effective, sustainable, scalable interventions are needed to address escalating global dengue outbreaks. Introduction of the insect bacterium Wolbachia (wMel strain) into field populations of Aedes aegypti mosquitoes through short-term releases of Wolbachia-infected Ae. aegypti has been shown to reduce dengue incidence, but evidence on long-term impact following city-wide deployment is limited. We conducted a prospective enhanced surveillance study in Yogyakarta, Indonesia (the first dengue-endemic city to achieve sustained city-wide Wolbachia establishment), beginning 2 years after release was completed in January 2021. Here we show a large and sustained reduction in dengue transmission and case incidence up to 7 years post-release, using routine dengue notifications data, clinic-based vi",
+   "summary_zh": "【研究论文】Nat Med 刊载。结论要点见下方原文摘要。",
+   "citation": "Nat Med. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43132962/",
+   "date": "2026-12-03",
+   "authors": "Indriani C, Supriyati E, Arguni E, Tanamas SK, Ansari MR, Dufault SM",
+   "author_count": 16,
+   "doi": "10.1038/s41591-026-04764-1",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43132961",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Wolbachia adds to the growing evidence for dengue control.",
+   "title_zh": "沃尔巴克氏菌为登革热防控提供了更多证据。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Nat Med 刊载。原文未附结构化摘要。",
+   "citation": "Nat Med. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43132961/",
+   "date": "2026-12-03",
+   "authors": "Brady OJ, Reiner RC",
+   "author_count": 2,
+   "doi": "10.1038/s41591-026-04767-y",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43132960",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Is medicine ready for agentic AI?",
+   "title_zh": "医学界是否已为自主型人工智能做好准备？",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Nat Med 刊载。原文未附结构化摘要。",
+   "citation": "Nat Med. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43132960/",
+   "date": "2026-12-03",
+   "authors": "Adam D",
+   "author_count": 1,
+   "doi": "10.1038/s41591-026-04795-8",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43132959",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Notable advances 2026.",
+   "title_zh": "2026 年将取得显著进展。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Nat Med 刊载。原文未附结构化摘要。",
+   "citation": "Nat Med. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43132959/",
+   "date": "2026-12-03",
+   "authors": "O'Leary K",
+   "author_count": 1,
+   "doi": "10.1038/s41591-026-04790-z",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43132508",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Fewer overseas doctors are coming to work in UK, GMC report finds.",
+   "title_zh": "GMC报告显示，来英国工作的海外医生人数减少。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101670",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43132508/",
+   "date": "2026-12-03",
+   "authors": "Rimmer A",
+   "author_count": 1,
+   "doi": "10.1136/bmj-2026-101670",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43132507",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Wegovy is recommended for NHS patients with serious fatty liver disease.",
+   "title_zh": "Wegovy 建议用于患有严重脂肪肝疾病的 NHS 患者。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101667",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43132507/",
+   "date": "2026-12-03",
+   "authors": "Mahase E",
+   "author_count": 1,
+   "doi": "10.1136/bmj-2026-101667",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "消化器"
+   ]
+  },
+  {
+   "pmid": "43132506",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Co-designing digital technology to optimise access to care and minimise burden for people with multimorbidity.",
+   "title_zh": "共同设计数字技术，以优化医疗服务可及性，并最大限度地减轻多病患者的负担。",
+   "summary_en": "Simon Fraser and colleagues argue that digital technologies could enable equitable access to appropriate care that improves continuity but also risk increasing the burden on patients with multimorbidity if not carefully designed",
+   "summary_zh": "【研究论文】BMJ 刊载。结论要点见下方原文摘要。",
+   "citation": "BMJ. 2026; 395: e101378",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43132506/",
+   "date": "2026-12-03",
+   "authors": "Fraser SDS, Holland E, Alwan NA, Longley R, Atherton H",
+   "author_count": 5,
+   "doi": "10.1136/bmj-2026-101378",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43132505",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Realising the potential of electronic health records to improve care of patients with multimorbidity in hospital.",
+   "title_zh": "发挥电子健康档案的潜力以改善医院多重疾病患者的照护",
+   "summary_en": "Care cannot be improved unless multimorbidity is recorded and visible, but substantial barriers need to be overcome, argue Miles Witham and colleagues",
+   "summary_zh": "【研究论文】BMJ 刊载。结论要点见下方原文摘要。",
+   "citation": "BMJ. 2026; 395: e101344",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43132505/",
+   "date": "2026-12-03",
+   "authors": "Witham MD, Cooper R, Holding R, Plummer C, Sapey E, Sayer AA",
+   "author_count": 6,
+   "doi": "10.1136/bmj-2026-101344",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43132504",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Integrated, seamless digital care to support patients is still a long way off.",
+   "title_zh": "要实现支持患者的集成、无缝的数字化护理，还有很长的路要走。",
+   "summary_en": "Digital technology for patients with multimorbidity could help provide consistent information to inform care—but only if data are detailed, complete, and correct, write Ceinwen Giles and Clare Dawson",
+   "summary_zh": "【述评】BMJ 刊载。结论要点见下方原文摘要。",
+   "citation": "BMJ. 2026; 395: e101318",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43132504/",
+   "date": "2026-12-03",
+   "authors": "Giles C, Dawson C",
+   "author_count": 2,
+   "doi": "10.1136/bmj-2026-101318",
+   "study_type": "述评",
+   "pubtypes": [
+    "Editorial"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43132503",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "GLP1-RAs for obesity in children . . . and other research.",
+   "title_zh": "用于治疗儿童肥胖的 GLP1-RA……以及其他研究。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101548",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43132503/",
+   "date": "2026-12-03",
+   "authors": "Nolan T",
+   "author_count": 1,
+   "doi": "10.1136/bmj-2026-101548",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "内分泌/代谢",
+    "儿科"
+   ]
+  },
+  {
+   "pmid": "43132502",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Dengue cases surge 12-fold globally since 1990, driven by climate change and urbanisation.",
+   "title_zh": "自1990年以来，受气候变化和城市化影响，全球登革热病例激增12倍。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101671",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43132502/",
+   "date": "2026-12-03",
+   "authors": "Wise J",
+   "author_count": 1,
+   "doi": "10.1136/bmj-2026-101671",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43132500",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Prioritise evidence, equity, and burden in digital health for multimorbidity.",
+   "title_zh": "在多重疾病的数字健康领域，优先考虑证据、公平性和负担。",
+   "summary_en": "Human professionals and non-digital care will still be needed",
+   "summary_zh": "【述评】BMJ 刊载。结论要点见下方原文摘要。",
+   "citation": "BMJ. 2026; 395: e101461",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43132500/",
+   "date": "2026-12-03",
+   "authors": "Ogungbe O, Moore J, Commodore-Mensah Y, Cooper LA",
+   "author_count": 4,
+   "doi": "10.1136/bmj-2026-101461",
+   "study_type": "述评",
+   "pubtypes": [
+    "Editorial"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43132499",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "UK-US drug agreement: Peers urge government to publish impact assessment.",
+   "title_zh": "英美药品协议：议员敦促政府公布影响评估。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101666",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43132499/",
+   "date": "2026-12-03",
+   "authors": "Wise J",
+   "author_count": 1,
+   "doi": "10.1136/bmj-2026-101666",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43132498",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Practical Prescribing: GLP-1 receptor agonists for type 2 diabetes and weight management.",
+   "title_zh": "实用处方：用于2型糖尿病和体重管理的GLP-1受体激动剂。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101094",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43132498/",
+   "date": "2026-12-03",
+   "authors": "Hosin AA, Munday S, Jani YH, Fullerton JN",
+   "author_count": 4,
+   "doi": "10.1136/bmj-2026-101094",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "内分泌/代谢"
+   ]
+  },
+  {
+   "pmid": "43132497",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Consider equity throughout research on digital support for multimorbidity.",
+   "title_zh": "在对多重疾病的数字支持进行研究时，始终考虑公平性。",
+   "summary_en": "Digital technology holds promise for tackling the increasing challenge of multimorbidity, but only if equity and coproduction are central to research efforts, say Frances S Mair, Hilary Garrett, and Avan A Sayer",
+   "summary_zh": "【研究论文】BMJ 刊载。结论要点见下方原文摘要。",
+   "citation": "BMJ. 2026; 395: e100968",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43132497/",
+   "date": "2026-12-03",
+   "authors": "Mair FS, Garrett H, Sayer AA",
+   "author_count": 3,
+   "doi": "10.1136/bmj-2026-100968",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43132495",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "GMC data leak: Regulator should hold itself to same standards it expects from doctors, say lawyers.",
+   "title_zh": "GMC数据泄露：律师表示，监管机构应以其要求医生达到的相同标准来要求自己。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101675",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43132495/",
+   "date": "2026-12-03",
+   "authors": "Dyer C",
+   "author_count": 1,
+   "doi": "10.1136/bmj-2026-101675",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43132491",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Rethinking trial design to evaluate digital interventions for multimorbidity.",
+   "title_zh": "重新思考试验设计，以评估针对多重病症的数字干预措施。",
+   "summary_en": "Traditional randomised controlled trials to assess effectiveness are poorly suited to dynamic, adaptive, and rapidly evolving digital interventions and the heterogeneity of people with multimorbidity, write Laura J Gray and colleagues, proposing alternative study designs",
+   "summary_zh": "【研究论文】BMJ 刊载。结论要点见下方原文摘要。",
+   "citation": "BMJ. 2026; 395: e101405",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43132491/",
+   "date": "2026-12-03",
+   "authors": "Gray LJ, Taylor RS, Begum S, Singh SJ",
+   "author_count": 4,
+   "doi": "10.1136/bmj-2026-101405",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43132487",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Digital interventions for multimorbidity need more evidence, and some patients will still need human support.",
+   "title_zh": "针对多重疾病的数字干预措施需要更多证据，部分患者仍将需要人工支持。",
+   "summary_en": "",
+   "summary_zh": "【述评】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101345",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43132487/",
+   "date": "2026-12-03",
+   "authors": "Valabhji J",
+   "author_count": 1,
+   "doi": "10.1136/bmj-2026-101345",
+   "study_type": "述评",
+   "pubtypes": [
+    "Editorial"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43132486",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Incorporating standardised data on multimorbidity into clinical trial reporting for digital and other healthcare interventions.",
+   "title_zh": "将多重疾病的标准化数据纳入数字和其他医疗干预措施的临床试验报告。",
+   "summary_en": "Randomised controlled trials need to evolve from a single disease focus to remain applicable, interpretable, and trustworthy for the growing number of people with multiple long term conditions, write Peter Hanlon and colleagues",
+   "summary_zh": "【研究论文】BMJ 刊载。结论要点见下方原文摘要。",
+   "citation": "BMJ. 2026; 395: e101350",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43132486/",
+   "date": "2026-12-03",
+   "authors": "Hanlon P, Underwood S, McAllister DA, Mair FS",
+   "author_count": 4,
+   "doi": "10.1136/bmj-2026-101350",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43132485",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Building an evidence base for equitable use of digital rehabilitation in multimorbidity.",
+   "title_zh": "为在多病症情况下公平使用数字康复建立证据基础。",
+   "summary_en": "Digital rehabilitation has the potential to support people with multiple chronic conditions, but most evidence concerns single chronic conditions, and populations at highest risk of digital exclusion are often underrepresented, say Søren T Skou and colleagues",
+   "summary_zh": "【研究论文】BMJ 刊载。结论要点见下方原文摘要。",
+   "citation": "BMJ. 2026; 395: e101466",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43132485/",
+   "date": "2026-12-03",
+   "authors": "Bricca A, Singh SJ, Navarro V, Zangger G, Skou ST",
+   "author_count": 5,
+   "doi": "10.1136/bmj-2026-101466",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43132085",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Nature and health at the midpoint of the Global Biodiversity Framework.",
+   "title_zh": "大自然与健康是《全球生物多样性框架》的核心。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43132085/",
+   "date": "2026-12-03",
+   "authors": "Willetts L, Helfand R, Payyappallimana U, Roth G, Agoncillo O, Seamans GS",
+   "author_count": 8,
+   "doi": "10.1016/S0140-6736(26)02408-6",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43132084",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Autism.",
+   "title_zh": "",
+   "summary_en": "In this Seminar, we highlight developments in the field of autism over the past decade. Autism was initially considered a rare childhood disorder, but based on clinical experience, increased awareness, and improved screening, has become a much more common and varied condition identified across the lifespan. Autism is a lifelong condition, though outcomes are highly variable. The condition is predominantly genetic, caused by the additive effect of both common and rare variants, probably with a small contribution of prenatal and perinatal environmental factors. No reliable biomarkers exist at an individual level and there are no medical treatments for core autism symptoms. Factors such as intellectual disability, seizures, spoken language level, and broader mental and physical health contrib",
+   "summary_zh": "【综述】Lancet 刊载。结论要点见下方原文摘要。",
+   "citation": "Lancet. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43132084/",
+   "date": "2026-12-03",
+   "authors": "Lord C, Kim SH, Page NF, Sanders SJ, Williams ZJ, Wilson RB",
+   "author_count": 6,
+   "doi": "10.1016/S0140-6736(26)01545-X",
+   "study_type": "综述",
+   "pubtypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43132083",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "High-dose or low-dose oxytocin for induction of labour in nulliparous women in the UK (iHOLDs): a double-blind, randomised controlled trial.",
+   "title_zh": "英国未产妇催产使用大剂量或小剂量催产素（iHOLDs）：一项双盲、随机对照试验。",
+   "summary_en": "BACKGROUND: Women who undergo induction of labour are often prescribed oxytocin. Optimal oxytocin dosing during induction of labour remains uncertain despite widespread use. We aimed to determine whether a high-dose oxytocin regimen reduced caesarean section rates without increasing maternal or neonatal morbidity compared with a standard-dose regimen in nulliparous women. METHODS: We performed a multicentre, parallel-group, double-blind, randomised controlled trial across 16 maternity units in England, Scotland, and Wales. Nulliparous women undergoing induction of labour, who required oxytocin after rupture of membranes, were included in the study. Participants were centrally randomly assigned (1:1) to receive either high-dose oxytocin (starting 4 mU/min, titrated to a maximum dose of 64 m",
+   "summary_zh": "【研究论文】Lancet 刊载。结论要点见下方原文摘要。",
+   "citation": "Lancet. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43132083/",
+   "date": "2026-12-03",
+   "authors": "Parry-Smith W, Elsmore A, Summers H, Cheed V, Duncan D, Ewer A",
+   "author_count": 18,
+   "doi": "10.1016/S0140-6736(26)02024-6",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43132082",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Perioperative ketamine for prevention of chronic post-surgical pain: a multicentre randomised controlled clinical trial.",
+   "title_zh": "围手术期使用氯胺酮预防慢性术后疼痛：一项多中心随机对照临床试验。",
+   "summary_en": "BACKGROUND: Chronic post-surgical pain is a common and debilitating surgical complication. Ketamine, a WHO-listed essential medicine, is an N-methyl-D-aspartate receptor antagonist with unique anaesthetic and analgesic properties, now widely used in multimodal perioperative analgesia for major surgery but with dose-limiting psychomimetic side-effects. Meta-analysis of small trials suggests it might prevent progression of acute postoperative pain to chronic post-surgical pain. We aimed to determine the effectiveness and safety of perioperative ketamine to prevent chronic post-surgical pain after major surgery. METHODS: The ROCKet (Reduction of Chronic Post-Surgical Pain with Ketamine) trial was a multicentre, placebo-controlled, superiority randomised trial conducted in 36 acute care hospit",
+   "summary_zh": "【研究论文】Lancet 刊载。结论要点见下方原文摘要。",
+   "citation": "Lancet. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43132082/",
+   "date": "2026-12-03",
+   "authors": "Peyton PJ, Leslie K, Story DA, Myles PS, Chan MTV, Schug SA",
+   "author_count": 13,
+   "doi": "10.1016/S0140-6736(26)01764-2",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "外科"
+   ]
+  },
+  {
+   "pmid": "43132081",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Ketamine for prevention of chronic post-surgical pain: what we learned from the ROCKet trial.",
+   "title_zh": "氯胺酮用于预防慢性术后疼痛：我们从ROCKet试验中学到的经验。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43132081/",
+   "date": "2026-12-03",
+   "authors": "Ong MC, AlZahrani A",
+   "author_count": 2,
+   "doi": "10.1016/S0140-6736(26)01920-3",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "外科"
+   ]
+  },
+  {
+   "pmid": "43132080",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Oxytocin for induction of labour: when more is not better.",
+   "title_zh": "使用催产素诱导分娩：并非越多越好。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43132080/",
+   "date": "2026-12-03",
+   "authors": "Patabendige M, Li W",
+   "author_count": 2,
+   "doi": "10.1016/S0140-6736(26)02366-4",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
   {
    "pmid": "43131036",
    "journal": "JAMA",
@@ -5225,29 +6919,6 @@
    ]
   },
   {
-   "pmid": "43098153",
-   "journal": "The Lancet",
-   "journal_abbr": "Lancet",
-   "title_en": "World AIDS Day 2026: ending preventable deaths from advanced HIV disease.",
-   "title_zh": "2026年世界艾滋病日：终结晚期艾滋病毒疾病导致的本可预防的死亡。",
-   "summary_en": "",
-   "summary_zh": "【研究论文】Lancet 刊载。原文未附结构化摘要。",
-   "citation": "Lancet. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43098153/",
-   "date": "2026-11-26",
-   "authors": "Zumla A, Aklillu E, Traore T, Marais BJ, Ippolito G, Allen S",
-   "author_count": 8,
-   "doi": "10.1016/S0140-6736(26)02310-X",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
-   ]
-  },
-  {
    "pmid": "43098152",
    "journal": "The Lancet",
    "journal_abbr": "Lancet",
@@ -7967,145 +9638,6 @@
    "study_type": "研究论文",
    "pubtypes": [
     "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
-   ]
-  },
-  {
-   "pmid": "43078113",
-   "journal": "The Lancet",
-   "journal_abbr": "Lancet",
-   "title_en": "Sexual wellbeing in Britain: findings from the fourth National Survey of Sexual Attitudes and Lifestyles (Natsal-4).",
-   "title_zh": "英国的性健康：第四次全国性态度和生活方式调查（Natsal-4）的结果。",
-   "summary_en": "BACKGROUND: Sexual wellbeing is an individual state of feeling respected, safe, and comfortable with sex and sexuality, and having self-esteem, agency, and support in one's sexual life. It is related to, but distinct from, sexual function and sexual health. The epidemiology of sexual wellbeing in a general population is not well understood. We aimed to examine inequalities in low sexual wellbeing, and discover associations with sexual behaviour, sexual and reproductive health experiences, and general and mental health. We sought to understand which individual items within our validated 13-item measure of sexual wellbeing (the Natsal-SW) are most strongly associated with key sexual health behaviours and indicators. METHODS: We conducted the fourth National Survey of Sexual Attitudes and Lif",
-   "summary_zh": "【研究论文】Lancet 刊载。结论要点见下方原文摘要。",
-   "citation": "Lancet. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43078113/",
-   "date": "2026-11-24",
-   "authors": "Mitchell KR, Wybrant M, Gascoyne C, Palmer M, Macdowall W, Bonell C",
-   "author_count": 20,
-   "doi": "10.1016/S0140-6736(26)01713-7",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
-   ]
-  },
-  {
-   "pmid": "43078112",
-   "journal": "The Lancet",
-   "journal_abbr": "Lancet",
-   "title_en": "Prevalence and trends in sexual behaviour in Britain from 1990 to 2024: findings from the repeated cross-sectional National Surveys of Sexual Attitudes and Lifestyles (Natsal).",
-   "title_zh": "1990年至2024年英国性行为的流行情况和趋势：来自重复性横断面全国性态度和生活方式调查（Natsal）的结果。",
-   "summary_en": "BACKGROUND: Contemporary data on sexual behaviour are needed to inform and evaluate sexual and reproductive health strategies and services and understand societal shifts. In this assessment of the National Surveys of Sexual Attitudes and Lifestyles (Natsal), we aimed to provide up-to-date prevalence estimates and examine changes in key sexual behaviours in Britain reported between 1990 and 2024. METHODS: The Natsal study is repeat cross-sectional probability-sample surveys of the British population, undertaken approximately decennially since 1990. Natsal-4 (2022-24) used interviewer-administered and self-completion questionnaires, among two probability samples: an address-based sample and a probability panel. Data were weighted to broadly align with Britain's sociodemographic structure. In",
-   "summary_zh": "【研究论文】Lancet 刊载。结论要点见下方原文摘要。",
-   "citation": "Lancet. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43078112/",
-   "date": "2026-11-24",
-   "authors": "Clifton S, Muschialli L, Paul E, Knuppel A, Mitchell KR, Lewis R",
-   "author_count": 23,
-   "doi": "10.1016/S0140-6736(26)01766-6",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
-   ]
-  },
-  {
-   "pmid": "43078111",
-   "journal": "The Lancet",
-   "journal_abbr": "Lancet",
-   "title_en": "Sexually transmitted infections, behavioural risks, and uptake of sexual health services in Britain from 2010 to 2024: findings from the repeated cross-sectional National Surveys of Sexual Attitudes and Lifestyles (Natsal).",
-   "title_zh": "2010年至2024年英国的性传播感染、行为风险和性健康服务利用情况：来自重复性横断面全国性态度和生活方式调查（Natsal）的结果。",
-   "summary_en": "BACKGROUND: Sexually transmitted infection (STI) diagnoses have increased in Britain since 2010, alongside major changes to sexual health policy, services, and disruptions owing to the COVID-19 pandemic. Meanwhile, sexual activity has decreased at population level, and more people report same-sex behaviours. To understand implications for HIV and STI control, we examined the general population prevalence of three STIs, sexual behaviours associated with STIs, and uptake of sexual health services, including HIV and chlamydia testing. METHODS: We conducted the fourth National Surveys of Sexual Attitudes and Lifestyles (Natsal-4) between Sept 20, 2022, and April 5, 2024. In this analysis, we used cross-sectional data from 5949 sexually experienced (who reported ever having sex) participants ag",
-   "summary_zh": "【研究论文】Lancet 刊载。结论要点见下方原文摘要。",
-   "citation": "Lancet. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43078111/",
-   "date": "2026-11-24",
-   "authors": "Knuppel A, Ogaz D, Trickett E, Gibbs J, Koumi X, Copas A",
-   "author_count": 22,
-   "doi": "10.1016/S0140-6736(26)01605-3",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "感染"
-   ]
-  },
-  {
-   "pmid": "43078110",
-   "journal": "The Lancet",
-   "journal_abbr": "Lancet",
-   "title_en": "Human papillomavirus (HPV) infection, vaccination, and cervical screening in Britain from 1999 to 2024: findings from the repeated cross-sectional National Surveys of Sexual Attitudes and Lifestyles (Natsal).",
-   "title_zh": "1999年至2024年英国的人乳头瘤病毒（HPV）感染、疫苗接种和宫颈筛查：来自重复性横断面全国性态度和生活方式调查（Natsal）的结果。",
-   "summary_en": "BACKGROUND: Human papillomavirus (HPV) vaccination and cervical screening have substantially reduced overall cervical cancer risk, but differences in uptake must be quantified to inform equitable access. This study aimed to provide population-level evidence of the impact of HPV vaccination on HPV types 16 and 18 (hereafter HPV-16/18) prevalence in England, Scotland, and Wales (hereafter Britain), and uptake of cervical cancer prevention interventions (ie, vaccination and screening), 15 years after the introduction of the vaccination programme in 2008. METHODS: We conducted the National Surveys of Sexual Attitudes and Lifestyles (Natsal), which are nationally representative, cross-sectional population surveys with individual-level data and HPV testing of biosamples. Data from Natsal-2 (1999",
-   "summary_zh": "【研究论文】Lancet 刊载。结论要点见下方原文摘要。",
-   "citation": "Lancet. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43078110/",
-   "date": "2026-11-24",
-   "authors": "Trickett E, Soldan K, Beddows S, Gascoyne C, Panwar K, Copas A",
-   "author_count": 21,
-   "doi": "10.1016/S0140-6736(26)01554-0",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "感染",
-    "疫苗"
-   ]
-  },
-  {
-   "pmid": "43078109",
-   "journal": "The Lancet",
-   "journal_abbr": "Lancet",
-   "title_en": "Population surveys reveal generational changes in sexual and reproductive health.",
-   "title_zh": "人口调查揭示了性健康和生殖健康方面的代际变化。",
-   "summary_en": "",
-   "summary_zh": "【研究论文】Lancet 刊载。原文未附结构化摘要。",
-   "citation": "Lancet. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43078109/",
-   "date": "2026-11-24",
-   "authors": "Carter A, Guy R, Ogilvie E, Low N",
-   "author_count": 4,
-   "doi": "10.1016/S0140-6736(26)02340-8",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
-   ]
-  },
-  {
-   "pmid": "43078108",
-   "journal": "The Lancet",
-   "journal_abbr": "Lancet",
-   "title_en": "Sexual and reproductive health: beyond the headlines.",
-   "title_zh": "性健康和生殖健康：超越头条新闻。",
-   "summary_en": "",
-   "summary_zh": "【述评】Lancet 刊载。原文未附结构化摘要。",
-   "citation": "Lancet. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43078108/",
-   "date": "2026-11-24",
-   "authors": "The Lancet",
-   "author_count": 1,
-   "doi": "10.1016/S0140-6736(26)02353-6",
-   "study_type": "述评",
-   "pubtypes": [
-    "Editorial"
    ],
    "mesh": [],
    "departments": [
@@ -11373,7 +12905,7 @@
    "title_en": "Spontaneous coronary artery dissection: implications for women's health, clinical care, and future research.",
    "title_zh": "自发性冠状动脉夹层：对女性健康、临床护理和未来研究的影响。",
    "summary_en": "Spontaneous coronary artery dissection (SCAD) is an increasingly recognised cause of acute coronary syndromes, characterised by spontaneous separation of the layers of the coronary arterial wall. It predominantly affects younger women, and recent registry and imaging studies indicate that SCAD is more common than previously appreciated, challenging its historical classification as a rare condition. Clinically, SCAD is associated with a substantial early risk of adverse events, particularly in the first weeks after the index dissection. Given the high frequency of spontaneous healing, conservative management is preferred for most patients, whereas revascularisation is generally reserved for ongoing ischaemia or haemodynamic compromise. However, evidence to guide both pharmacological and int",
-   "summary_zh": "【综述】Lancet 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【综述】Lancet 刊载。原文未附结构化摘要。",
    "citation": "Lancet. 2026",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43057279/",
    "date": "2026-11-19",
@@ -11420,7 +12952,7 @@
    "title_en": "Seasonal mass vaccination with R21/Matrix-M against malaria in The Gambia and Burkina Faso: an open-label, cluster-randomised, controlled trial.",
    "title_zh": "在冈比亚和布基纳法索开展的R21/Matrix-M季节性大规模疟疾疫苗接种：一项开放标签、群组随机、对照试验。",
    "summary_en": "BACKGROUND: The R21/Matrix-M (R21) malaria vaccine candidate, recommended by WHO for use in young children, could be extended to the whole population. Seasonal mass vaccination (SMV) before peak malaria transmission could be a promising tool to accelerate progress towards malaria elimination. We aimed to evaluate the safety and effectiveness of SMV with R21 in two malaria-endemic settings in west Africa. METHODS: This open-label, cluster-randomised, controlled trial was conducted in The Gambia, a setting with low-to-moderate seasonal transmission, and Burkina Faso, a setting with intense seasonal transmission. 54 medium-sized villages (30 in The Gambia and 24 in Burkina Faso) were randomly assigned (1:1) by use of computer-restricted randomisation to receive either SMV with R21 (interventi",
-   "summary_zh": "【研究论文】Lancet 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Lancet 刊载。原文未附结构化摘要。",
    "citation": "Lancet. 2026",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43057277/",
    "date": "2026-11-19",
@@ -11434,29 +12966,6 @@
    "mesh": [],
    "departments": [
     "疫苗"
-   ]
-  },
-  {
-   "pmid": "43057276",
-   "journal": "The Lancet",
-   "journal_abbr": "Lancet",
-   "title_en": "Reproductive health in women in Britain from 2010 to 2024: findings from repeated, cross-sectional National Surveys of Sexual Attitudes and Lifestyles (Natsal).",
-   "title_zh": "2010年至2024年英国女性的生殖健康：来自重复性横断面全国性态度和生活方式调查（Natsal）的结果。",
-   "summary_en": "BACKGROUND: Major policy and funding shifts threaten access to essential reproductive services and reproductive autonomy in Britain (England, Scotland, and Wales) amid growing attention towards hormone hesitancy and declining birth rates. We report on prevalence, changes, and sociodemographic differences in reproductive health indicators among women of reproductive age in Britain from 2010 to 2024. METHODS: Britain's National Surveys of Sexual Attitudes and Lifestyles (Natsal) are cross-sectional, nationally representative surveys (Natsal-3 Sept 6, 2010, to Aug 31, 2012; Natsal-4 Sept 20, 2022, to April 5, 2024). Using 3198 Natsal-4 probability sample participants (assigned female at birth, aged 16-54 years, and reported vaginal sex ever), we estimated weighted prevalences of key health in",
-   "summary_zh": "【研究论文】Lancet 刊载。结论要点见下方原文摘要。",
-   "citation": "Lancet. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43057276/",
-   "date": "2026-11-19",
-   "authors": "Pathak N, Gascoyne C, Hough A, Paul E, Bonell C, Field N",
-   "author_count": 21,
-   "doi": "10.1016/S0140-6736(26)01551-5",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
    ]
   },
   {
@@ -13539,7 +15048,7 @@
    "title_en": "Natural ligand-based CAR T-cell therapy targeting BCMA and TACI for relapsed or refractory multiple myeloma (TriPRIL): a non-randomised, phase 1, first-in-human trial.",
    "title_zh": "靶向 BCMA 和 TACI 的基于天然配体的 CAR T 细胞疗法用于治疗复发性或难治性多发性骨髓瘤（TriPRIL）：一项非随机、1 期、首次人体试验。",
    "summary_en": "BACKGROUND: Functional loss of B-cell maturation antigen (BCMA) is a recognised mechanism of relapse after BCMA-directed chimeric antigen receptor (CAR) T-cell therapy in patients with relapsed or refractory multiple myeloma. Targeting multiple tumour antigens simultaneously with a single CAR has the potential to mitigate antigen escape and prolong disease responses. Transmembrane activator and CAML interactor (TACI) and BCMA are both highly expressed on most myeloma cells and bind to the same natural ligand-a proliferation-inducing ligand (APRIL). We designed TriPRIL, a CAR that uses an engineered trimeric form of APRIL, to target both BCMA and TACI. We aimed to establish the safety, tolerability, preliminary efficacy, and recommended phase 2 dose of autologous TriPRIL CAR T cells. METHOD",
-   "summary_zh": "【研究论文】Lancet 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Lancet 刊载。原文未附结构化摘要。",
    "citation": "Lancet. 2026",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43044617/",
    "date": "2026-11-17",
@@ -15149,7 +16658,7 @@
    "title_en": "Empirical tuberculosis treatment in infants living with HIV hospitalised with severe pneumonia in Africa (EMPIRICAL): a multicentre, randomised, open-label, 2 × 2 factorial, controlled superiority trial.",
    "title_zh": "在非洲因重症肺炎住院的HIV感染婴幼儿中开展的经验性结核病治疗（EMPIRICAL）：一项多中心、随机、开放标签、2 × 2析因设计、对照优效性试验。",
    "summary_en": "BACKGROUND: Mortality among infants with severe HIV-associated pneumonia remains high globally. The EMPIRICAL trial evaluated whether empirical tuberculosis treatment (eTB-T) improves survival compared with the currently recommended microbiologically and clinically guided strategy. METHODS: This multicentre, open-label, group-sequential designed, 2×2 factorial, randomised, controlled, superiority trial was conducted in 19 hospitals across Côte d'Ivoire, Malawi, Mozambique, Uganda, Zambia, and Zimbabwe. Infants aged 28-365 days admitted with severe HIV-associated pneumonia, without a current tuberculosis diagnosis or contact, were centrally and individually randomly assigned (1:1:1:1) using a secure web-based system stratified by site and severity. A computer-generated block randomisation s",
-   "summary_zh": "【随机对照试验】Lancet 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【随机对照试验】Lancet 刊载。原文未附结构化摘要。",
    "citation": "Lancet. 2026; 408(10568): 2109-2124",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43020097/",
    "date": "2026-11-14",
@@ -24069,30 +25578,6 @@
    ]
   },
   {
-   "pmid": "42982075",
-   "journal": "The Lancet",
-   "journal_abbr": "Lancet",
-   "title_en": "Inclusion of pregnant and lactating women in the Tumaini vaccine efficacy trial: a landmark advance.",
-   "title_zh": "将孕妇和哺乳期妇女纳入Tumaini疫苗效力试验：一项里程碑式进展。",
-   "summary_en": "",
-   "summary_zh": "【研究论文】Lancet 刊载。原文未附结构化摘要。",
-   "citation": "Lancet. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42982075/",
-   "date": "2026-11-04",
-   "authors": "Karron RA, Krubiner CB, Faden RR",
-   "author_count": 3,
-   "doi": "10.1016/S0140-6736(26)02155-0",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "妇产",
-    "疫苗"
-   ]
-  },
-  {
    "pmid": "42982038",
    "journal": "Cell",
    "journal_abbr": "Cell",
@@ -27757,7 +29242,7 @@
    "title_en": "Sex-specific biological aging clocks across organs and omics.",
    "title_zh": "跨器官和组学的性别特异性生物衰老时钟。",
    "summary_en": "Sex differentially shapes aging, neurodevelopment and neurodegenerative diseases such as Alzheimer's disease (AD). However, most biological aging clocks (artificial intelligence-predicted age minus chronological age) were trained on sex-pooled samples and implicitly assume sex invariance.Here we developed 38 sex-specific biological aging clocks across 15 organ systems. We first demonstrate the importance of sex-stratified training for constructing sex-specific healthy normative references and then reveal marked divergence between female and male clocks. Key genetic parameters and Mendelian randomization results indicate that organ-specific aging liability and its relationships to cardiometabolic, endocrine and mental traits are configured differently in females and males. Proteomic analyse",
-   "summary_zh": "【研究论文】Nat Med 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Nat Med 刊载。原文未附结构化摘要。",
    "citation": "Nat Med. 2026; 32(11): 4268-4279",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42749890/",
    "date": "2026-11-01",
@@ -27792,7 +29277,7 @@
    "title_en": "EBV reactivation priming of the peripheral immune system in multiple sclerosis relapse.",
    "title_zh": "多发性硬化症复发时外周免疫系统的EBV再激活诱导。",
    "summary_en": "Despite decades of research, the cellular and molecular events preceding multiple sclerosis (MS) relapse remain incompletely understood. Here, in this observational study of longitudinal blood samples from patients with relapsing-remitting MS, we used single-cell RNA sequencing, bulk transcriptomics, multiparameter flow cytometry and targeted viral reverse transcription quantitative polymerase chain reaction (RT-qPCR) to construct a time-resolved atlas of immune perturbations surrounding relapse. A reproducible pre-relapse signature in monocytes and B cells, emerging up to 3 months before clinical onset, was enriched for host genes responsive to Epstein-Barr virus (EBV) lytic reactivation factors. RT-qPCR confirmed elevated EBV LMP-1 transcripts in pre-relapse B cells, and flow cytometry d",
-   "summary_zh": "【观察性研究】Nat Med 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【观察性研究】Nat Med 刊载。原文未附结构化摘要。",
    "citation": "Nat Med. 2026; 32(11): 4056-4067",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42749888/",
    "date": "2026-11-01",
@@ -27828,7 +29313,7 @@
    "title_en": "Broadly neutralizing antibodies in adult males living with HIV undergoing analytical treatment interruption: secondary and exploratory outcomes of the phase II randomized controlled RIO trial.",
    "title_zh": "接受分析性停药的成年男性艾滋病患者体内的广谱中和抗体：II期随机对照RIO试验的次要和探索性结果。",
    "summary_en": "RIO is an ongoing phase 2 double-blind randomized placebo-controlled human trial. Sixty-eight adult men living with human immunodeficiency virus (HIV), who were predominantly white and initiated antiretroviral therapy (ART) during primary or early-stage infection, underwent treatment interruption and were randomly assigned to a group receiving one or two doses of two long-acting broadly neutralizing antibodies (bNAbs) 3BNC117-LS and 10-1074-LS (arm A, n = 34) or saline (arm B, n = 34). The primary clinical study met its primary endpoint and was published elsewhere, demonstrating significantly delayed viral rebound and prolonged ART-free control in participants receiving bNAbs compared with placebo. The infusions were generally safe and well tolerated, with no study-related serious adverse ",
-   "summary_zh": "【随机对照试验】Nat Med 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【随机对照试验】Nat Med 刊载。原文未附结构化摘要。",
    "citation": "Nat Med. 2026; 32(11): 3990-4001",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42744897/",
    "date": "2026-11-01",
@@ -27864,7 +29349,7 @@
    "title_en": "Eplontersen with and without background transthyretin stabilizers in transthyretin amyloid cardiomyopathy: secondary analysis of a phase 3, randomized controlled trial.",
    "title_zh": "在伴有和不伴有基础甲状腺素运载蛋白稳定剂的甲状腺素运载蛋白淀粉样心肌病中应用依普磺腾：一项III期随机对照试验的次要分析。",
    "summary_en": "Transthyretin (TTR) amyloid cardiomyopathy (ATTR-CM) therapies include both TTR gene silencers and TTR stabilizers. The role of TTR gene silencers added to background TTR stabilizer therapy is unknown, and the effects of silencer treatment in the absence of stabilizer use are unclear. In the CARDIO-TTRansform study, 1,432 patients (n = 135 (9.4%) women and n = 1,297 (90.6%) men) with ATTR-CM were randomized (1:1) and treated with the antisense oligonucleotide eplontersen (45 mg every 4 weeks) that targets TTR or with placebo for up to 140 weeks. At baseline, 57% of the patients were taking TTR stabilizers. In the overall study, treatment with eplontersen did not reduce the primary composite endpoint. Here, in a prespecified analysis, we show that the primary endpoint (a composite of cardio",
-   "summary_zh": "【随机对照试验】Nat Med 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【随机对照试验】Nat Med 刊载。原文未附结构化摘要。",
    "citation": "Nat Med. 2026; 32(11): 4047-4055",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42742182/",
    "date": "2026-11-01",
@@ -27900,7 +29385,7 @@
    "title_en": "Joint impact of pathological burden and cognitive resilience on Alzheimer's disease risk.",
    "title_zh": "病理负担和认知韧性对阿尔茨海默病风险的共同影响。",
    "summary_en": "Alzheimer's disease (AD) is conventionally framed as a consequence of progressive amyloid-β and tau pathology, yet substantial heterogeneity in cognitive outcome at any given level of pathological burden indicates that cognitive resilience constitutes a parallel determinant of disease risk. Here we test whether pathology and resilience function as independent and synergistic dimensions of incident AD dementia. In 3,119 older adults from the China Cognition and Aging Study, followed for a median of 13.7 years, we derived two longitudinal indices from repeated measurements: a pathology score indexed by tau phosphorylated at threonine 181/amyloid-β42, and a cognitive resilience score defined as the residual of the cognitive slope after adjustment for pathology, age and sex. Both indices indep",
-   "summary_zh": "【观察性研究】Nat Med 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【观察性研究】Nat Med 刊载。原文未附结构化摘要。",
    "citation": "Nat Med. 2026; 32(11): 4289-4297",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42728380/",
    "date": "2026-11-01",
@@ -30629,7 +32114,7 @@
    "title_en": "RNA structures regulate norovirus life cycle and enable rational attenuation in vivo.",
    "title_zh": "RNA结构调控诺如病毒生命周期并实现体内理性减毒",
    "summary_en": "Viral genomes encode regulatory RNA structures that orchestrate key steps of viral replication and gene expression. Although these structures are increasingly recognized as critical regulators of viral function, their systematic characterization in an infection context and roles in regulating viral fitness and immune recognition in vivo remain limited. Here, we systematically map and functionally interrogate structured RNA elements across the murine norovirus genome using orthogonal in-cell chemical probing, revealing conserved motifs that regulate viral function. Targeted disruption of specific structural elements reduces viral replication in cell culture, modulates translation in cis, and decreases viral RNA levels in animal infection models. These findings enabled the rational design of",
-   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Cell 刊载。原文未附结构化摘要。",
    "citation": "Cell. 2026; 189(22): 7090-7104.e8",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42617594/",
    "date": "2026-10-29",
@@ -30662,7 +32147,7 @@
    "title_en": "Multimodal brain cell atlas across the adult macaque lifespan.",
    "title_zh": "成年猕猴全生命周期多模态脑细胞图谱",
    "summary_en": "High-throughput single-cell omics of non-human primate brain tissue provides a powerful platform to investigate the molecular basis of brain aging. Here, we present a comprehensive transcriptomic and chromatin accessibility atlas of 2,955,873 nuclei from eight brain regions of 23 female cynomolgus macaques spanning the adult lifespan, including exceptionally old individuals. Our analyses reveal dynamic, cell-subtype- and region-specific age-related changes in core brain functions, including synaptic communication and axon myelination. We identify multicellular networks in the pons and medulla as a previously unrecognized hotspot of primate brain aging, highlighting white matter vulnerability as a central feature of aging. Integration with human brain aging and neurodegeneration datasets re",
-   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Cell 刊载。原文未附结构化摘要。",
    "citation": "Cell. 2026; 189(22): 7034-7057.e8",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42612631/",
    "date": "2026-10-29",
@@ -30696,7 +32181,7 @@
    "title_en": "Brain perivascular macrophages regulate endothelial cell function via a cMAF-dependent transcriptional program in mouse and human.",
    "title_zh": "小鼠和人类脑血管周围巨噬细胞通过cMAF依赖性转录程序调控内皮细胞功能",
    "summary_en": "Brain perivascular macrophages maintain brain physiology, yet their transcriptional regulators and functions in health and disease remain unclear. Using single-cell multi-omics and functional experiments, we identify cellular musculoaponeurotic fibrosarcoma oncogene (cMAF) as a key transcription factor for brain perivascular macrophages, and conditional deletion of cMAF disrupts their phenotype in vivo. Functionally, cMAF drives insulin-like growth factor-1 (IGF1) expression in perivascular macrophages, enabling communication with endothelial cells. Consistently, cMAF deletion in perivascular macrophages causes transcriptional alterations in cerebral arteries, affecting vascular functions. Notably, cMAF emerges as the main transcription factor for human perivascular macrophages, suggesting",
-   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Cell 刊载。原文未附结构化摘要。",
    "citation": "Cell. 2026; 189(22): 7013-7033.e12",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42600613/",
    "date": "2026-10-29",

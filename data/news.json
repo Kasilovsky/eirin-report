@@ -1,8 +1,8 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-05T08:54:23+00:00",
+ "generated_at": "2026-12-06T08:38:51+00:00",
  "window_days": 180,
- "count": 1612,
+ "count": 1614,
  "journals": [
   {
    "abbr": "N Engl J Med",
@@ -27,7 +27,7 @@
   {
    "abbr": "Nat Med",
    "name": "Nature Medicine",
-   "count": 166
+   "count": 168
   },
   {
    "abbr": "Cell",
@@ -42,8 +42,8 @@
  ],
  "failures": [],
  "stats": {
-  "translate_used": 68,
-  "cache_size": 1548,
+  "translate_used": 7,
+  "cache_size": 1554,
   "translate_fails": 5
  },
  "articles": [
@@ -602,6 +602,52 @@
    "mesh": [],
    "departments": [
     "综合"
+   ]
+  },
+  {
+   "pmid": "43139894",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Post-CAR T enterocolitis and the risks of living drugs.",
+   "title_zh": "CAR T细胞治疗后肠炎和活体药物的风险。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Nat Med 刊载。原文未附结构化摘要。",
+   "citation": "Nat Med. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43139894/",
+   "date": "2026-12-04",
+   "authors": "Rasche L, Raab MS, Einsele H",
+   "author_count": 3,
+   "doi": "10.1038/s41591-026-04769-w",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43139893",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Don't leave public health leaders isolated and exposed.",
+   "title_zh": "不要让公共卫生领导者孤立无援、饱受攻击。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Nat Med 刊载。原文未附结构化摘要。",
+   "citation": "Nat Med. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43139893/",
+   "date": "2026-12-04",
+   "authors": "Ige O",
+   "author_count": 1,
+   "doi": "10.1038/s41591-026-04778-9",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "公共卫生"
    ]
   },
   {
@@ -29182,7 +29228,7 @@
    "title_en": "Trastuzumab plus nivolumab with gemcitabine and cisplatin as first-line therapy for HER2-positive unresectable biliary tract cancer: a phase 1b/2 trial.",
    "title_zh": "曲妥珠单抗联合纳武利尤单抗加吉西他滨和顺铂作为HER2阳性不可切除胆道癌的一线治疗：一项1b/2期试验。",
    "summary_en": "Biliary tract cancers (BTCs) are associated with poor outcomes despite recent incorporation of immune checkpoint inhibitors into first-line chemotherapy. Human epidermal growth factor receptor 2 (HER2) overexpression or amplification defines a therapeutically targetable subset of BTC but its integration into first-line chemoimmunotherapy has not been prospectively evaluated. This multi-institutional, open-label, phase 1b/2 HERBOT study (KCSG-HB23-05) aimed to evaluate first-line HER2-targeted quadruplet regimen consisting of trastuzumab, nivolumab, gemcitabine and cisplatin in participants with HER2-positive advanced BTC. Here the primary endpoint was met with an objective response rate of 55% (95% confidence interval (CI) 38.5-70.7; one complete response and 21 partial responses among 40 ",
-   "summary_zh": "【II 期临床试验】Nat Med 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【II 期临床试验】Nat Med 刊载。原文未附结构化摘要。",
    "citation": "Nat Med. 2026; 32(11): 4127-4135",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42773210/",
    "date": "2026-11-01",

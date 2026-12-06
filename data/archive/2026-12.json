@@ -1,7 +1,7 @@
 {
  "schema_version": 2,
  "month": "2026-12",
- "count": 208,
+ "count": 210,
  "articles": [
   {
    "pmid": "43132058",
@@ -54,6 +54,7 @@
    "journal": "The Lancet",
    "journal_abbr": "Lancet",
    "title_en": "Understanding reproductive autonomy in Britain.",
+   "title_zh": "理解英国的生殖自主权",
    "citation": "Lancet. 2026; 408(10571): 2404",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43132055/",
    "date": "2026-12-05",
@@ -85,6 +86,7 @@
    "journal": "The Lancet",
    "journal_abbr": "Lancet",
    "title_en": "Consolidating institutions without consolidating the room.",
+   "title_zh": "整合机构而不整合空间",
    "citation": "Lancet. 2026; 408(10571): 2403-2404",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43132053/",
    "date": "2026-12-05",
@@ -164,6 +166,7 @@
    "journal": "The Lancet",
    "journal_abbr": "Lancet",
    "title_en": "Unwarranted influence.",
+   "title_zh": "不当影响",
    "citation": "Lancet. 2026; 408(10571): 2398-2399",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43132048/",
    "date": "2026-12-05",
@@ -723,6 +726,38 @@
    "study_type": "研究论文",
    "departments": [
     "综合"
+   ]
+  },
+  {
+   "pmid": "43139894",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Post-CAR T enterocolitis and the risks of living drugs.",
+   "title_zh": "CAR T细胞治疗后肠炎和活体药物的风险。",
+   "citation": "Nat Med. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43139894/",
+   "date": "2026-12-04",
+   "authors": "Rasche L, Raab MS, Einsele H",
+   "doi": "10.1038/s41591-026-04769-w",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43139893",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Don't leave public health leaders isolated and exposed.",
+   "title_zh": "不要让公共卫生领导者孤立无援、饱受攻击。",
+   "citation": "Nat Med. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43139893/",
+   "date": "2026-12-04",
+   "authors": "Ige O",
+   "doi": "10.1038/s41591-026-04778-9",
+   "study_type": "研究论文",
+   "departments": [
+    "公共卫生"
    ]
   },
   {
@@ -1456,6 +1491,7 @@
    "journal": "BMJ",
    "journal_abbr": "BMJ",
    "title_en": "Realising the potential of electronic health records to improve care of patients with multimorbidity in hospital.",
+   "title_zh": "发挥电子健康档案的潜力以改善医院多重疾病患者的照护",
    "citation": "BMJ. 2026; 395: e101344",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43132505/",
    "date": "2026-12-03",

@@ -1,0 +1,240 @@
+{
+ "schema_version": 1,
+ "date": "2026-12-07",
+ "generated_at": "2026-12-07T09:36:08+00:00",
+ "provider": "deepseek-chat",
+ "degraded": false,
+ "window_days": 3,
+ "count": 10,
+ "items": [
+  {
+   "pmid": "43132049",
+   "journal": "Lancet",
+   "date": "2026-12-05",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43132049/",
+   "title_en": "Felton James Earls.",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ],
+   "title_zh": "Felton James Earls",
+   "one_liner": "摘要未给出结果",
+   "key_finding": "摘要未给出结果",
+   "why_it_matters": "摘要未给出结果，无法判断对临床或公众的意义",
+   "clinical_note": "",
+   "evidence": "摘要未提供研究设计与样本量",
+   "tags": [
+    "综合医学",
+    "人物报道"
+   ],
+   "confidence": "low"
+  },
+  {
+   "pmid": "43132048",
+   "journal": "Lancet",
+   "date": "2026-12-05",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43132048/",
+   "title_en": "Unwarranted influence.",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ],
+   "title_zh": "不当影响",
+   "one_liner": "摘要未给出结果",
+   "key_finding": "摘要未给出结果",
+   "why_it_matters": "摘要未给出结果，无法判断对临床或公众的意义",
+   "clinical_note": "",
+   "evidence": "摘要未提供研究设计与样本量",
+   "tags": [
+    "综合医学",
+    "政策与伦理"
+   ],
+   "confidence": "low"
+  },
+  {
+   "pmid": "43132047",
+   "journal": "Lancet",
+   "date": "2026-12-05",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43132047/",
+   "title_en": "Ramani Atkuri: a forever optimist in rural India.",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ],
+   "title_zh": "Ramani Atkuri：印度乡村中永远的乐观主义者",
+   "one_liner": "摘要未给出结果",
+   "key_finding": "摘要未给出结果",
+   "why_it_matters": "摘要未给出结果，无法判断对临床或公众的意义",
+   "clinical_note": "",
+   "evidence": "摘要未提供研究设计与样本量",
+   "tags": [
+    "综合医学",
+    "人物报道",
+    "全球健康"
+   ],
+   "confidence": "low"
+  },
+  {
+   "pmid": "43098153",
+   "journal": "Lancet",
+   "date": "2026-12-05",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43098153/",
+   "title_en": "World AIDS Day 2026: ending preventable deaths from advanced HIV disease.",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ],
+   "title_zh": "2026年世界艾滋病日：终结晚期HIV疾病的可预防死亡",
+   "one_liner": "摘要未给出结果",
+   "key_finding": "摘要未给出结果",
+   "why_it_matters": "摘要未给出结果，无法判断对临床或公众的意义",
+   "clinical_note": "",
+   "evidence": "摘要未提供研究设计与样本量",
+   "tags": [
+    "感染科",
+    "HIV",
+    "全球健康"
+   ],
+   "confidence": "low"
+  },
+  {
+   "pmid": "43078113",
+   "journal": "Lancet",
+   "date": "2026-12-05",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43078113/",
+   "title_en": "Sexual wellbeing in Britain: findings from the fourth National Survey of Sexual Attitudes and Lifestyles (Natsal-4).",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ],
+   "title_zh": "英国性福祉现状：第四次全国性态度与生活方式调查（Natsal-4）结果",
+   "one_liner": "约14%英国成年人性福祉偏低，年轻人、性少数与低收入者风险更高。",
+   "key_finding": "女性低性福祉14.3%（95% CI 12.6-16.3），男性13.7%（11.7-15.9）；高性福祉女性20.7%低于男性24.4%（p=0.024）。",
+   "why_it_matters": "性福祉与性健康分布不同，提示人口健康政策与干预应把性福祉单独纳入考量。",
+   "clinical_note": "横断面关联研究，不能推断因果；16-59岁英国居民，自报量表。",
+   "evidence": "重复横断面调查，4160名有性经历者，英国全国",
+   "tags": [
+    "性健康",
+    "公共卫生",
+    "精神心理"
+   ],
+   "confidence": "high"
+  },
+  {
+   "pmid": "43078112",
+   "journal": "Lancet",
+   "date": "2026-12-05",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43078112/",
+   "title_en": "Prevalence and trends in sexual behaviour in Britain from 1990 to 2024: findings from the repeated cross-sectional National Surveys of Sexual Attitudes and Lifestyles (Natsal).",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ],
+   "title_zh": "1990至2024年英国性行为流行率与趋势：Natsal系列重复横断面调查结果",
+   "one_liner": "英国年轻人无性经历比例上升，同性性行为报告增加，性频率下降。",
+   "key_finding": "16-24岁女性从未有性行为比例由18.9%升至37.7%，男性由18.2%升至28.4%；性频率由每月4次降至2次。",
+   "why_it_matters": "性行为模式明显变化，性与生殖健康政策和服务需适应新需求与新风险。",
+   "clinical_note": "重复横断面概率抽样，趋势为群体层面描述，非个体因果。",
+   "evidence": "重复横断面调查，Natsal-4共6719人，英国",
+   "tags": [
+    "性健康",
+    "公共卫生",
+    "流行病学"
+   ],
+   "confidence": "high"
+  },
+  {
+   "pmid": "43078111",
+   "journal": "Lancet",
+   "date": "2026-12-05",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43078111/",
+   "title_en": "Sexually transmitted infections, behavioural risks, and uptake of sexual health services in Britain from 2010 to 2024: findings from the repeated cross-sectional National Surveys of Sexual Attitudes and Lifestyles (Natsal).",
+   "study_type": "研究论文",
+   "departments": [
+    "感染"
+   ],
+   "title_zh": "2010至2024年英国性传播感染、行为风险与性健康服务利用：Natsal结果",
+   "one_liner": "多数有性传播感染风险行为者未使用性健康服务，衣原体检测大幅下降。",
+   "key_finding": "三种STI总体患病率均低于1.0%；16-24岁女性衣原体检测由54.2%降至17.8%。",
+   "why_it_matters": "检测下降叠加年轻女性高患病率，可能造成生殖健康损害，普遍可及的性健康服务仍必要。",
+   "clinical_note": "横断面自报与生物样本结合；服务利用为自报，可能低估。",
+   "evidence": "重复横断面调查，5949名有性经历者，英国",
+   "tags": [
+    "性传播感染",
+    "公共卫生",
+    "筛查"
+   ],
+   "confidence": "high"
+  },
+  {
+   "pmid": "43078110",
+   "journal": "Lancet",
+   "date": "2026-12-05",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43078110/",
+   "title_en": "Human papillomavirus (HPV) infection, vaccination, and cervical screening in Britain from 1999 to 2024: findings from the repeated cross-sectional National Surveys of Sexual Attitudes and Lifestyles (Natsal).",
+   "study_type": "研究论文",
+   "departments": [
+    "肿瘤",
+    "感染",
+    "疫苗"
+   ],
+   "title_zh": "1999至2024年英国人乳头瘤病毒（HPV）感染、疫苗接种与宫颈筛查：Natsal结果",
+   "one_liner": "HPV疫苗接种使年轻女性HPV-16/18感染下降86%，但少数族群接种与筛查不足。",
+   "key_finding": "18-29岁女性HPV-16/18患病率1.6%，较接种前8.7%下降86%（aPR 0.14，95% CI 0.02-0.84）；感染者均未接种。",
+   "why_it_matters": "疫苗项目成效显著，但少数族群、宗教群体与境外出生者接种和筛查率低，需促进公平可及。",
+   "clinical_note": "横断面调查含生物样本；部分分析合并概率与非概率样本。",
+   "evidence": "重复横断面调查，Natsal-4女性10418人，英国",
+   "tags": [
+    "HPV",
+    "疫苗",
+    "宫颈癌筛查"
+   ],
+   "confidence": "high"
+  },
+  {
+   "pmid": "43078109",
+   "journal": "Lancet",
+   "date": "2026-12-05",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43078109/",
+   "title_en": "Population surveys reveal generational changes in sexual and reproductive health.",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ],
+   "title_zh": "人口调查揭示性与生殖健康的代际变化",
+   "one_liner": "摘要未给出结果，无法总结结论。",
+   "key_finding": "摘要未给出结果。",
+   "why_it_matters": "摘要未给出结果，无法判断其临床或公共卫生意义。",
+   "clinical_note": "",
+   "evidence": "摘要未提供研究设计与样本量",
+   "tags": [
+    "生殖健康",
+    "公共卫生"
+   ],
+   "confidence": "low"
+  },
+  {
+   "pmid": "43057276",
+   "journal": "Lancet",
+   "date": "2026-12-05",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43057276/",
+   "title_en": "Reproductive health in women in Britain from 2010 to 2024: findings from repeated, cross-sectional National Surveys of Sexual Attitudes and Lifestyles (Natsal).",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ],
+   "title_zh": "2010至2024年英国女性生殖健康：Natsal重复横断面调查结果",
+   "one_liner": "英国女性意外怀孕风险高，不要孩子意愿翻倍。",
+   "key_finding": "18·5%有意外怀孕风险者未用有效避孕；过去一年怀孕41·9%为意外或矛盾；曾堕胎由16·0%升至20·7%（OR 1·35，95% CI 1·18-1·55）。",
+   "why_it_matters": "不要孩子比例上升有重大人口影响，避孕需求未满足，需可及的高质量避孕服务与公平政策。",
+   "clinical_note": "16-54岁顺性别女性，横断面调查，仅关联不能推断因果。",
+   "evidence": "重复横断面全国代表性调查，Natsal-4概率样本3198人，英国",
+   "tags": [
+    "生殖健康",
+    "避孕",
+    "公共卫生"
+   ],
+   "confidence": "high"
+  }
+ ]
+}

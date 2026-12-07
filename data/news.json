@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-06T08:38:51+00:00",
+ "generated_at": "2026-12-07T09:35:50+00:00",
  "window_days": 180,
  "count": 1614,
  "journals": [
@@ -42,7 +42,7 @@
  ],
  "failures": [],
  "stats": {
-  "translate_used": 7,
+  "translate_used": 5,
   "cache_size": 1554,
   "translate_fails": 5
  },
@@ -387,7 +387,18 @@
    "pubtypes": [
     "Journal Article"
    ],
-   "mesh": [],
+   "mesh": [
+    "Humans",
+    "Female",
+    "United Kingdom",
+    "Male",
+    "Sexual Behavior",
+    "Adult",
+    "Cross-Sectional Studies",
+    "Adolescent",
+    "Sexual Health",
+    "Middle Aged"
+   ],
    "departments": [
     "综合"
    ]
@@ -410,7 +421,18 @@
    "pubtypes": [
     "Journal Article"
    ],
-   "mesh": [],
+   "mesh": [
+    "United Kingdom",
+    "Male",
+    "Female",
+    "Cross-Sectional Studies",
+    "Sexual Behavior",
+    "Humans",
+    "Prevalence",
+    "Adolescent",
+    "Adult",
+    "Middle Aged"
+   ],
    "departments": [
     "综合"
    ]
@@ -433,7 +455,18 @@
    "pubtypes": [
     "Journal Article"
    ],
-   "mesh": [],
+   "mesh": [
+    "Humans",
+    "Adult",
+    "Female",
+    "Cross-Sectional Studies",
+    "Male",
+    "Adolescent",
+    "Sexually Transmitted Diseases",
+    "Young Adult",
+    "United Kingdom",
+    "Sexual Behavior"
+   ],
    "departments": [
     "感染"
    ]
@@ -456,8 +489,20 @@
    "pubtypes": [
     "Journal Article"
    ],
-   "mesh": [],
+   "mesh": [
+    "Humans",
+    "Female",
+    "Cross-Sectional Studies",
+    "Papillomavirus Infections",
+    "Papillomavirus Vaccines",
+    "Adult",
+    "Uterine Cervical Neoplasms",
+    "Adolescent",
+    "United Kingdom",
+    "Young Adult"
+   ],
    "departments": [
+    "肿瘤",
     "感染",
     "疫苗"
    ]
@@ -526,7 +571,18 @@
    "pubtypes": [
     "Journal Article"
    ],
-   "mesh": [],
+   "mesh": [
+    "Female",
+    "Humans",
+    "Cross-Sectional Studies",
+    "United Kingdom",
+    "Reproductive Health",
+    "Adolescent",
+    "Adult",
+    "Middle Aged",
+    "Life Style",
+    "Young Adult"
+   ],
    "departments": [
     "综合"
    ]
@@ -574,8 +630,16 @@
     "Journal Article",
     "Review"
    ],
-   "mesh": [],
+   "mesh": [
+    "Osteoarthritis",
+    "Humans",
+    "Health Policy",
+    "Global Health",
+    "Delivery of Health Care",
+    "Health Priorities"
+   ],
    "departments": [
+    "消化器",
     "免疫/风湿",
     "公共卫生"
    ]
@@ -599,9 +663,16 @@
     "Case Reports",
     "Journal Article"
    ],
-   "mesh": [],
+   "mesh": [
+    "Humans",
+    "Male",
+    "Middle Aged",
+    "Lyme Neuroborreliosis",
+    "Magnetic Resonance Imaging",
+    "Encephalitis"
+   ],
    "departments": [
-    "综合"
+    "老年医学"
    ]
   },
   {

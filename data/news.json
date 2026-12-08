@@ -1,38 +1,38 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-07T09:35:50+00:00",
+ "generated_at": "2026-12-08T11:44:57+00:00",
  "window_days": 180,
- "count": 1614,
+ "count": 1640,
  "journals": [
   {
    "abbr": "N Engl J Med",
    "name": "New England Journal of Medicine",
-   "count": 216
+   "count": 220
   },
   {
    "abbr": "Lancet",
    "name": "The Lancet",
-   "count": 231
+   "count": 232
   },
   {
    "abbr": "JAMA",
    "name": "JAMA",
-   "count": 392
+   "count": 399
   },
   {
    "abbr": "BMJ",
    "name": "BMJ",
-   "count": 314
+   "count": 322
   },
   {
    "abbr": "Nat Med",
    "name": "Nature Medicine",
-   "count": 168
+   "count": 171
   },
   {
    "abbr": "Cell",
    "name": "Cell",
-   "count": 165
+   "count": 168
   },
   {
    "abbr": "Sci Transl Med",
@@ -42,11 +42,615 @@
  ],
  "failures": [],
  "stats": {
-  "translate_used": 5,
-  "cache_size": 1554,
+  "translate_used": 30,
+  "cache_size": 1576,
   "translate_fails": 5
  },
  "articles": [
+  {
+   "pmid": "43149731",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "The National Clinical Research Program: a new chapter for clinical research in Brazil.",
+   "title_zh": "国家临床研究计划：巴西临床研究的新篇章。",
+   "summary_en": "",
+   "summary_zh": "【通信】Nat Med 刊载。原文未附结构化摘要。",
+   "citation": "Nat Med. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43149731/",
+   "date": "2026-12-07",
+   "authors": "Padilha ARS, De Negri F, Freitas MS, Lupatini EO, Araújo de França GV",
+   "author_count": 5,
+   "doi": "10.1038/s41591-026-04788-7",
+   "study_type": "通信",
+   "pubtypes": [
+    "Letter"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43149730",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Acute infections and long-term conditions.",
+   "title_zh": "急性感染与长期疾病。",
+   "summary_en": "Acute infections and long-term conditions (LTCs) are traditionally managed as separate medical disciplines, despite bidirectional interactions that substantially influence morbidity, mortality and healthcare utilization. In this Perspective, we argue that acute infections and LTCs constitute a reciprocally reinforcing syndemic operating across the life course, and that a fundamental mismatch exists between how disease occurs and how research, policy, clinical guidelines and health systems are organized. We describe three principal biological pathways underpinning this interaction: (1) acute infections worsening outcomes in LTCs; (2) LTCs increasing susceptibility to and worsening the outcomes of infections; and (3) persistent or recurrent infections driving the development of LTCs. These p",
+   "summary_zh": "【综述】Nat Med 刊载。结论要点见下方原文摘要。",
+   "citation": "Nat Med. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43149730/",
+   "date": "2026-12-07",
+   "authors": "Hurst JR, Calderwood CJ, Loffreda G, Al Sharmah SN, Anza-Ramirez C, Bandurek I",
+   "author_count": 19,
+   "doi": "10.1038/s41591-026-04779-8",
+   "study_type": "综述",
+   "pubtypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "mesh": [],
+   "departments": [
+    "感染"
+   ]
+  },
+  {
+   "pmid": "43149729",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Inner hair cell-targeted AAV gene therapy in DFNB9 congenital deafness: a single-arm trial.",
+   "title_zh": "针对DFNB9先天性耳聋的内毛细胞靶向AAV基因治疗：一项单组试验。",
+   "summary_en": "Recent clinical trials have established proof of concept for adeno-associated virus (AAV)-mediated OTOF gene replacement in DFNB9 patients. Although currently available AAV vectors have demonstrated substantial efficacy and safety, further improvements in inner hair cell (IHC) specificity and transduction efficiency have the potential to optimize clinical translation. We previously showed in a preclinical model that IHC-targeted, high-efficiency AAV-WM04 gene therapy exhibits robust IHC tropism and AAV-WM04-hOTOF restores auditory function at low doses. Here we conducted a single-arm, dose-escalation clinical trial to evaluate the safety and efficacy of the AAV-WM04 gene therapy administered via a low-dose (8 × 1010 and 2 × 1011 vector genomes per ear) and minimal-volume (10 µl) intracochl",
+   "summary_zh": "【研究论文】Nat Med 刊载。结论要点见下方原文摘要。",
+   "citation": "Nat Med. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43149729/",
+   "date": "2026-12-07",
+   "authors": "Chen Y, Cheng Z, Han K, Li Y, Chen J, Ma Y",
+   "author_count": 18,
+   "doi": "10.1038/s41591-026-04763-2",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "遗传/基因"
+   ]
+  },
+  {
+   "pmid": "43149045",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "RCGP removes branding of Israeli drug company from its resources.",
+   "title_zh": "皇家全科医师学院（RCGP）从其资源中去除了以色列制药公司的品牌。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101692",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43149045/",
+   "date": "2026-12-07",
+   "authors": "Rimmer A",
+   "author_count": 1,
+   "doi": "10.1136/bmj-2026-101692",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43149032",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Marmot review: Widening health gap in England costs government at least £100bn a year.",
+   "title_zh": "Marmot报告：英格兰不断扩大的健康差距每年至少给政府造成1000亿英镑的损失。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101689",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43149032/",
+   "date": "2026-12-07",
+   "authors": "Iacobucci G",
+   "author_count": 1,
+   "doi": "10.1136/bmj-2026-101689",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43149025",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Fewer US infants are vaccinated against hepatitis B amid Trump administration overhauls.",
+   "title_zh": "在特朗普政府的改革下，接种乙肝疫苗的美国婴儿数量有所减少。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101695",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43149025/",
+   "date": "2026-12-07",
+   "authors": "Tanne JH",
+   "author_count": 1,
+   "doi": "10.1136/bmj-2026-101695",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "感染",
+    "消化器",
+    "儿科"
+   ]
+  },
+  {
+   "pmid": "43149024",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Can QOF drive equitable improvement in childhood immunisation?",
+   "title_zh": "QOF能否推动儿童免疫接种的公平改善？",
+   "summary_en": "",
+   "summary_zh": "【述评】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101663",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43149024/",
+   "date": "2026-12-07",
+   "authors": "Fisher B, Dezateux C",
+   "author_count": 2,
+   "doi": "10.1136/bmj-2026-101663",
+   "study_type": "述评",
+   "pubtypes": [
+    "Editorial"
+   ],
+   "mesh": [],
+   "departments": [
+    "儿科"
+   ]
+  },
+  {
+   "pmid": "43149023",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "A national drive for greater health equity in England is a national imperative.",
+   "title_zh": "在英格兰推动实现更大的健康公平是一项全国性的当务之急。",
+   "summary_en": "",
+   "summary_zh": "【述评】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101674",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43149023/",
+   "date": "2026-12-07",
+   "authors": "Marmot M, Allen J",
+   "author_count": 2,
+   "doi": "10.1136/bmj-2026-101674",
+   "study_type": "述评",
+   "pubtypes": [
+    "Editorial"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43149021",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Hospital bosses have until Christmas to report plans to end corridor care, says UK health secretary.",
+   "title_zh": "英国卫生大臣表示，医院负责人有到圣诞节前的时间来报告结束走廊护理的计划。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101694",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43149021/",
+   "date": "2026-12-07",
+   "authors": "Furneaux R",
+   "author_count": 1,
+   "doi": "10.1136/bmj-2026-101694",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43149020",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Mpox: Newborn deaths raise cover-up concerns and lax infection control in Pakistan.",
+   "title_zh": "猴痘：新生儿死亡引发对巴基斯坦隐瞒疫情和感染防控不力的担忧。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101558",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43149020/",
+   "date": "2026-12-07",
+   "authors": "Rid AM",
+   "author_count": 1,
+   "doi": "10.1136/bmj-2026-101558",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "感染"
+   ]
+  },
+  {
+   "pmid": "43149019",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Speaking up is only the first step: civility programmes should measure what happens next.",
+   "title_zh": "发声只是第一步：文明礼仪计划应衡量接下来会发生什么。",
+   "summary_en": "",
+   "summary_zh": "【通信】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101665",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43149019/",
+   "date": "2026-12-07",
+   "authors": "Liu J",
+   "author_count": 1,
+   "doi": "10.1136/bmj-2026-101665",
+   "study_type": "通信",
+   "pubtypes": [
+    "Letter"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43148586",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Pathway to harm: health effects of third-country removals.",
+   "title_zh": "通往伤害的途径：遣返至第三国对健康的影响。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43148586/",
+   "date": "2026-12-07",
+   "authors": "Lyons C, Heisler M, Shah PK, Cuneo CN",
+   "author_count": 4,
+   "doi": "10.1016/S0140-6736(26)02404-9",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43148566",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Targeting the methionine salvage pathway remodels the cardiac epigenome, rescues metabolism, and attenuates HFpEF.",
+   "title_zh": "靶向蛋氨酸补救途径可重塑心脏表观基因组、挽救代谢并减轻HFpEF。",
+   "summary_en": "Heart failure with preserved ejection fraction (HFpEF) is the most prevalent form of heart failure, yet no single metabolic pathway has emerged as a therapeutic target. Here, we demonstrate that the methionine salvage pathway (MSP), which salvages the essential amino acid methionine and maintains epigenome methylation, plays a pivotal role in HFpEF. Genetic disruption of the MSP by deleting the rate-limiting enzyme methylthioadenosine phosphorylase (MTAP) prevented and rescued HFpEF in animal models. Isotope labeling and single-nucleus multi-omics studies demonstrated that cardiac chromatin remodeling, transcriptional reprogramming, and rescue of metabolic defects were associated with the reversal of HFpEF. Retarding the MSP with a methionine-restricted diet recapitulated the protective ph",
+   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "citation": "Cell. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43148566/",
+   "date": "2026-12-07",
+   "authors": "Sun Q, Su L, Zhou Z, Wang Z, Li XS, Elbatreek MH",
+   "author_count": 28,
+   "doi": "10.1016/j.cell.2026.11.021",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "循环器",
+    "遗传/基因"
+   ]
+  },
+  {
+   "pmid": "43148565",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Engineered T cells extensively populate the healthy brain via calibrated signaling.",
+   "title_zh": "经过工程改造的T细胞通过校准的信号传导广泛分布于健康的大脑中。",
+   "summary_en": "Long considered immune-privileged, the central nervous system (CNS) restricts T cell accumulation through mechanisms that remain incompletely understood. Here, we show that T cell scarcity in the brain parenchyma is governed by a persistence checkpoint that selectively permits stem-like memory T cell states. We develop an immunoreceptor tyrosine-based activation motif (ITAM)-tuned chimeric antigen receptor (CAR) termed 4X3 that calibrates signaling to favor these states. One systemic injection of brain antigen-targeting 4X3 CAR T cells yields over 200,000 cells that durably persist in healthy mouse brains without compromising blood-brain barrier integrity. Conventional CARs with identical binders fail, even after direct CNS delivery. Antigen recognition and CNS access are thus insufficient",
+   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "citation": "Cell. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43148565/",
+   "date": "2026-12-07",
+   "authors": "Xie WH, Negahban M, Goktas S, Wen X, Nyberg WA, Ding B",
+   "author_count": 31,
+   "doi": "10.1016/j.cell.2026.11.019",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "神经"
+   ]
+  },
+  {
+   "pmid": "43148564",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Neuronal STRIP1 links stress to tumor immune evasion via meningeal lymphatics.",
+   "title_zh": "神经元STRIP1通过脑膜淋巴管将应激与肿瘤免疫逃逸联系起来。",
+   "summary_en": "Chronic stress promotes cancer progression through poorly understood brain-body interactions. Here, we identify the cytosolic scaffold protein STRIP1 as a stress-inducible neurosecretory factor linking central noradrenergic signaling to peripheral immune evasion. In mice, stress activates noradrenergic locus coeruleus neurons, triggering β2-adrenergic receptor-dependent, TMED10-mediated unconventional secretion of STRIP1 from cortical glutamatergic neurons. Meningeal lymphatic vessels transport STRIP1 into the circulation and tumor microenvironment, where it binds a CD44-TM4SF1 complex on tumor cells to activate SRC-STAT3 signaling and PD-L1 expression, paralyzing antitumor immunity. Disrupting this axis blocks stress-accelerated tumor growth and synergizes with PD-1 blockade to eradicate ",
+   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "citation": "Cell. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43148564/",
+   "date": "2026-12-07",
+   "authors": "Cao Z, Zhang H, Zhao Z, Tang Y, Zhu M, Zhang W",
+   "author_count": 41,
+   "doi": "10.1016/j.cell.2026.11.018",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "肿瘤",
+    "免疫/风湿"
+   ]
+  },
+  {
+   "pmid": "43147724",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "More JAMA, Less Print.",
+   "title_zh": "更多JAMA内容，更少纸质印刷。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43147724/",
+   "date": "2026-12-07",
+   "authors": "Bibbins-Domingo K, Christiansen SL, Shields B, Curfman G",
+   "author_count": 4,
+   "doi": "10.1001/jama.2026.27239",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43147576",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Guidance for Author Use of AI in Medical Publication.",
+   "title_zh": "作者在医学出版物中使用人工智能的指南。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43147576/",
+   "date": "2026-12-07",
+   "authors": "Binda DD, Ortega R",
+   "author_count": 2,
+   "doi": "10.1001/jama.2026.23249",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43147571",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "What Is Attention-Deficit/Hyperactivity Disorder?",
+   "title_zh": "什么是注意力缺陷/多动障碍？",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43147571/",
+   "date": "2026-12-07",
+   "authors": "Walter KL",
+   "author_count": 1,
+   "doi": "10.1001/jama.2026.24165",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43147570",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Guidance for Author Use of AI in Medical Publication-Reply.",
+   "title_zh": "作者在医学出版物中使用人工智能的指南——回复。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43147570/",
+   "date": "2026-12-07",
+   "authors": "Flanagin A, Perlis RH, Bibbins-Domingo K",
+   "author_count": 3,
+   "doi": "10.1001/jama.2026.23252",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43147548",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Attention-Deficit/Hyperactivity Disorder: A Review.",
+   "title_zh": "注意力缺陷/多动障碍：综述。",
+   "summary_en": "IMPORTANCE: Attention-deficit/hyperactivity disorder (ADHD) is defined by persistent and impairing inattention and/or hyperactivity-impulsivity. ADHD prevalence worldwide is 7.6% among children aged 3 to 12 years, 5.6% among adolescents aged 12 to 18 years, 5.1% among adults aged 25 to 29 years, and 0.8% by age 60 years. OBSERVATIONS: ADHD has 3 presentations: predominantly inattentive, predominantly hyperactive-impulsive, or combined. Diagnosis requires several ADHD symptoms before age 12 years that impair social, academic, and/or occupational activities; are inconsistent with developmental level; and occur in 2 or more settings (eg, home and school). Guidelines require interviewing a caregiver (for children/adolescents) or patient (for adolescents/adults) to assess 18 core symptoms, age ",
+   "summary_zh": "【研究论文】JAMA 刊载。关键数据：7.6%、5.6%、5.1%。结论要点见下方原文摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43147548/",
+   "date": "2026-12-07",
+   "authors": "Faraone SV, Brikell I, Doyle AE, Surman CBH, Froehlich TE, Cortese S",
+   "author_count": 6,
+   "doi": "10.1001/jama.2026.21381",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43147544",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Gender-Affirming Hormone Therapy for Youths After US State Bans and Shield Laws.",
+   "title_zh": "美国各州颁布禁令和保护法后，针对青少年的性别确认激素治疗。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43147544/",
+   "date": "2026-12-07",
+   "authors": "Cai CL, Neprash HT, Hamnvik OR, Weideman BCD, Miller KK, Rome BN",
+   "author_count": 6,
+   "doi": "10.1001/jama.2026.23827",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43147542",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Guidance for Author Use of AI in Medical Publication.",
+   "title_zh": "作者在医学出版物中使用人工智能的指南。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43147542/",
+   "date": "2026-12-07",
+   "authors": "Mehta NB, Mehta S, MacNeill H",
+   "author_count": 3,
+   "doi": "10.1001/jama.2026.23246",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43147047",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Bring Back the Storytellers.",
+   "title_zh": "让故事讲述者回归。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】N Engl J Med 刊载。原文未附结构化摘要。",
+   "citation": "N Engl J Med. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43147047/",
+   "date": "2026-12-05",
+   "authors": "Kassirer JP, Verghese A, Horwitz RI",
+   "author_count": 3,
+   "doi": "10.1056/NEJMp2610481",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43147046",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Beyond a Single Tragedy - Rethinking Postpartum Care in the United States.",
+   "title_zh": "超越单一悲剧——重新思考美国的产后照护。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】N Engl J Med 刊载。原文未附结构化摘要。",
+   "citation": "N Engl J Med. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43147046/",
+   "date": "2026-12-05",
+   "authors": "Sultan P",
+   "author_count": 1,
+   "doi": "10.1056/NEJMp2613252",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43147043",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Covering Clinical Trial Costs - Challenging Proposed Boundaries.",
+   "title_zh": "支付临床试验费用——对拟议界限的挑战。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】N Engl J Med 刊载。原文未附结构化摘要。",
+   "citation": "N Engl J Med. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43147043/",
+   "date": "2026-12-05",
+   "authors": "Singhal U, Stensland KD, Unger JM, Morgan TM",
+   "author_count": 4,
+   "doi": "10.1056/NEJMp2612545",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43147033",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Chemical Ocular Injury from Acid.",
+   "title_zh": "酸性化学品导致的眼部损伤。",
+   "summary_en": "",
+   "summary_zh": "【病例报告】N Engl J Med 刊载。原文未附结构化摘要。",
+   "citation": "N Engl J Med. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43147033/",
+   "date": "2026-12-05",
+   "authors": "Han S, Wang T",
+   "author_count": 2,
+   "doi": "10.1056/NEJMicm2609707",
+   "study_type": "病例报告",
+   "pubtypes": [
+    "Case Reports",
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
   {
    "pmid": "43132058",
    "journal": "The Lancet",
@@ -1017,9 +1621,9 @@
    "authors": "",
    "author_count": 0,
    "doi": "10.1001/jama.2026.20870",
-   "study_type": "研究论文",
+   "study_type": "",
    "pubtypes": [
-    "Journal Article"
+    "Webcast"
    ],
    "mesh": [],
    "departments": [
@@ -1065,7 +1669,7 @@
    "doi": "10.1001/jama.2026.25990",
    "study_type": "评论",
    "pubtypes": [
-    "Journal Article",
+    "News",
     "Comment"
    ],
    "mesh": [],
@@ -1747,7 +2351,7 @@
    "journal": "The Lancet",
    "journal_abbr": "Lancet",
    "title_en": "Autism.",
-   "title_zh": "",
+   "title_zh": "孤独症。",
    "summary_en": "In this Seminar, we highlight developments in the field of autism over the past decade. Autism was initially considered a rare childhood disorder, but based on clinical experience, increased awareness, and improved screening, has become a much more common and varied condition identified across the lifespan. Autism is a lifelong condition, though outcomes are highly variable. The condition is predominantly genetic, caused by the additive effect of both common and rare variants, probably with a small contribution of prenatal and perinatal environmental factors. No reliable biomarkers exist at an individual level and there are no medical treatments for core autism symptoms. Factors such as intellectual disability, seizures, spoken language level, and broader mental and physical health contrib",
    "summary_zh": "【综述】Lancet 刊载。结论要点见下方原文摘要。",
    "citation": "Lancet. 2026",
@@ -9930,7 +10534,7 @@
    "title_en": "Prehospital Antibiotics for Patients With Suspected Sepsis: The PITSTOP-Antibiotics Factorial Randomized Clinical Trial.",
    "title_zh": "疑似脓毒症患者的院前抗生素治疗：PITSTOP-抗生素因子随机临床试验。",
    "summary_en": "IMPORTANCE: Early treatment with antibiotics is considered an important intervention to reduce mortality for patients with sepsis. OBJECTIVE: To determine the effect of earlier treatment with antibiotics in the ambulance on 90-day mortality compared with usual treatment in the emergency department. DESIGN, SETTING, AND PARTICIPANTS: This multicenter, 2 × 2 factorial randomized, placebo-controlled trial was conducted among 4 paramedic services and their destination hospitals in Ontario, Canada. Participants were adults with suspected sepsis, defined as suspected infection, fever (≥38.0 °C), and hypotension (systolic blood pressure <100 mm Hg). Patients were enrolled between March 23, 2020, and August 20, 2025, with final follow-up in December 2025. INTERVENTIONS: Patients were randomized to",
-   "summary_zh": "【研究论文】JAMA 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
    "citation": "JAMA. 2026",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43076168/",
    "date": "2026-11-24",
@@ -12209,7 +12813,7 @@
    "title_en": "Migraine.",
    "title_zh": "偏头痛。",
    "summary_en": "Migraine is a chronic neurovascular disorder characterised by recurrent attacks of moderate-to-severe head pain, accompanied by transient but disabling symptoms such as aura, nausea, vomiting, phonophobia, and photophobia, reflecting the involvement of multiple systems. Migraine affects and disables a large proportion of the global population. The pathogenesis of migraine involves the interplay of genetic and epigenetic factors across complex neurosensory and neurovascular networks. Decades of research have elucidated key components of these pathways, driving the development of mechanism-based therapies that are now transforming clinical practice and substantially improving patients' lives.",
-   "summary_zh": "【综述】Lancet 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【综述】Lancet 刊载。原文未附结构化摘要。",
    "citation": "Lancet. 2026; 408(10569): 2239-2253",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42843399/",
    "date": "2026-11-21",
@@ -29263,7 +29867,7 @@
    "title_en": "Blood proteomics of menopause map to brain aging and dementia risk.",
    "title_zh": "绝经期血液蛋白质组学与大脑衰老和痴呆风险的关联。",
    "summary_en": "Menopause is a hallmark process in biological aging that has been implicated in later neurodegenerative risk, but the pathways underlying this connection remain unclear. Here we used blood proteomics data from several cohorts to identify biological changes associated with menopause and its links to brain aging. In n = 80 rigorously staged (STRAW+10) pre-, peri- and postmenopausal women (aged 43-58 years) with serum NULISAseq proteomics, we show that spontaneous menopause is characterized by dysregulation in inflammatory, synaptic, metabolic and Alzheimer's disease biologic processes, which tracked more strongly with hormones than with age. Validation analyses in age-matched pre-/peri- and postmenopausal women (n = 2,814) with plasma Olink proteomics replicated the observed proteomic shifts",
-   "summary_zh": "【研究论文】Nat Med 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Nat Med 刊载。原文未附结构化摘要。",
    "citation": "Nat Med. 2026; 32(11): 4244-4255",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42773212/",
    "date": "2026-11-01",
@@ -32131,7 +32735,7 @@
    "title_en": "Genome-scale perturb-seq in primary human CD4+ T cells maps context-specific regulators of T cell programs and human immune traits.",
    "title_zh": "原代人CD4+ T细胞中的基因组规模扰动测序绘制T细胞程序及人类免疫性状的情境特异性调控因子",
    "summary_en": "Gene regulatory networks encode the fundamental logic of cellular functions, but systematic network mapping remains challenging, especially in cell states relevant to human biology and disease. Here, we perturbed all expressed genes across 22 million primary human CD4+ T cells from four donors and developed a probe-based perturb-seq platform to measure the transcriptome effects in cells at rest and after stimulation. These data allowed us to map genes regulating immune pathways, including previously uncharacterized regulators of cytokine production. Importantly, active regulators and the gene programs they control changed dramatically across stimulation conditions. Perturbation signatures enabled us to model T cell states observed in population-scale transcriptomic atlases, nominating regu",
-   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Cell 刊载。原文未附结构化摘要。",
    "citation": "Cell. 2026; 189(22): 6988-7012.e17",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42664972/",
    "date": "2026-10-29",
@@ -32162,7 +32766,7 @@
    "title_en": "Integrative spatial profiling of 3D genome organization and gene expression in tissue.",
    "title_zh": "组织中三维基因组组织与基因表达的空间整合分析",
    "summary_en": "Three-dimensional genome organization shapes transcriptional regulation, yet measuring its spatial coordination in situ within intact tissues remains challenging. We present Spatial Hi-C-RNA, a multimodal platform that simultaneously maps genome-wide chromatin contacts and transcriptomes from the same tissue section at near-single-cell resolution. Across the mouse brain, developing embryos, and human melanoma, Spatial Hi-C-RNA generated multimodal maps that aligned with tissue anatomy while revealing complementary chromatin- and RNA-defined spatial patterns. Multiscale features, including A/B compartments, topologically associating domains, and chromatin loops, were associated with region- and cell-type-specific transcriptional programs. In mouse embryos, Spatial Hi-C-RNA resolved coordina",
-   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Cell 刊载。原文未附结构化摘要。",
    "citation": "Cell. 2026; 189(22): 7177-7195.e11",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42641604/",
    "date": "2026-10-29",
@@ -32197,7 +32801,7 @@
    "title_en": "Gut microbiota generate dinitrosyl iron complexes with cardiometabolic benefits.",
    "title_zh": "肠道微生物产生二亚硝基铁复合物并具有心脏代谢获益",
    "summary_en": "Gut bacteria affect host physiology, but the underlying mechanisms are not completely understood. We identify a pathway whereby gut microbes convert inorganic nitrate and non-heme iron into mobile bioactive dinitrosyl iron complexes (DNICs) that are distributed systemically and affect host metabolism. Electron paramagnetic resonance detected DNICs in tissues of conventional but not germ-free mice. Mouse and human feces and E. coli generated DNICs from nitrate and iron citrate, whereas a nitrate-reductase-deficient mutant did not. Dietary supplementation with nitrate+iron citrate or synthetic DNICs increased tissue DNIC levels and ameliorated cardiometabolic dysfunction in Western diet-fed mice. Additionally, in HepG2 cells and human hepatocyte spheroids, DNIC reduced fatty acid-induced ste",
-   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Cell 刊载。原文未附结构化摘要。",
    "citation": "Cell. 2026; 189(22): 6933-6950.e10",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42617596/",
    "date": "2026-10-29",

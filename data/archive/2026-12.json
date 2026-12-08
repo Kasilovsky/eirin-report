@@ -1,8 +1,362 @@
 {
  "schema_version": 2,
  "month": "2026-12",
- "count": 210,
+ "count": 236,
  "articles": [
+  {
+   "pmid": "43149731",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "The National Clinical Research Program: a new chapter for clinical research in Brazil.",
+   "citation": "Nat Med. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43149731/",
+   "date": "2026-12-07",
+   "authors": "Padilha ARS, De Negri F, Freitas MS, Lupatini EO, Araújo de França GV",
+   "doi": "10.1038/s41591-026-04788-7",
+   "study_type": "通信",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43149730",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Acute infections and long-term conditions.",
+   "citation": "Nat Med. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43149730/",
+   "date": "2026-12-07",
+   "authors": "Hurst JR, Calderwood CJ, Loffreda G, Al Sharmah SN, Anza-Ramirez C, Bandurek I",
+   "doi": "10.1038/s41591-026-04779-8",
+   "study_type": "综述",
+   "departments": [
+    "感染"
+   ]
+  },
+  {
+   "pmid": "43149729",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Inner hair cell-targeted AAV gene therapy in DFNB9 congenital deafness: a single-arm trial.",
+   "title_zh": "针对DFNB9先天性耳聋的内毛细胞靶向AAV基因治疗：一项单组试验。",
+   "citation": "Nat Med. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43149729/",
+   "date": "2026-12-07",
+   "authors": "Chen Y, Cheng Z, Han K, Li Y, Chen J, Ma Y",
+   "doi": "10.1038/s41591-026-04763-2",
+   "study_type": "研究论文",
+   "departments": [
+    "遗传/基因"
+   ]
+  },
+  {
+   "pmid": "43149045",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "RCGP removes branding of Israeli drug company from its resources.",
+   "title_zh": "皇家全科医师学院（RCGP）从其资源中去除了以色列制药公司的品牌。",
+   "citation": "BMJ. 2026; 395: e101692",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43149045/",
+   "date": "2026-12-07",
+   "authors": "Rimmer A",
+   "doi": "10.1136/bmj-2026-101692",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43149032",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Marmot review: Widening health gap in England costs government at least £100bn a year.",
+   "title_zh": "Marmot报告：英格兰不断扩大的健康差距每年至少给政府造成1000亿英镑的损失。",
+   "citation": "BMJ. 2026; 395: e101689",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43149032/",
+   "date": "2026-12-07",
+   "authors": "Iacobucci G",
+   "doi": "10.1136/bmj-2026-101689",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43149025",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Fewer US infants are vaccinated against hepatitis B amid Trump administration overhauls.",
+   "title_zh": "在特朗普政府的改革下，接种乙肝疫苗的美国婴儿数量有所减少。",
+   "citation": "BMJ. 2026; 395: e101695",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43149025/",
+   "date": "2026-12-07",
+   "authors": "Tanne JH",
+   "doi": "10.1136/bmj-2026-101695",
+   "study_type": "研究论文",
+   "departments": [
+    "感染",
+    "消化器",
+    "儿科"
+   ]
+  },
+  {
+   "pmid": "43149024",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Can QOF drive equitable improvement in childhood immunisation?",
+   "title_zh": "QOF能否推动儿童免疫接种的公平改善？",
+   "citation": "BMJ. 2026; 395: e101663",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43149024/",
+   "date": "2026-12-07",
+   "authors": "Fisher B, Dezateux C",
+   "doi": "10.1136/bmj-2026-101663",
+   "study_type": "述评",
+   "departments": [
+    "儿科"
+   ]
+  },
+  {
+   "pmid": "43149023",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "A national drive for greater health equity in England is a national imperative.",
+   "title_zh": "在英格兰推动实现更大的健康公平是一项全国性的当务之急。",
+   "citation": "BMJ. 2026; 395: e101674",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43149023/",
+   "date": "2026-12-07",
+   "authors": "Marmot M, Allen J",
+   "doi": "10.1136/bmj-2026-101674",
+   "study_type": "述评",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43149021",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Hospital bosses have until Christmas to report plans to end corridor care, says UK health secretary.",
+   "title_zh": "英国卫生大臣表示，医院负责人有到圣诞节前的时间来报告结束走廊护理的计划。",
+   "citation": "BMJ. 2026; 395: e101694",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43149021/",
+   "date": "2026-12-07",
+   "authors": "Furneaux R",
+   "doi": "10.1136/bmj-2026-101694",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43149020",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Mpox: Newborn deaths raise cover-up concerns and lax infection control in Pakistan.",
+   "title_zh": "猴痘：新生儿死亡引发对巴基斯坦隐瞒疫情和感染防控不力的担忧。",
+   "citation": "BMJ. 2026; 395: e101558",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43149020/",
+   "date": "2026-12-07",
+   "authors": "Rid AM",
+   "doi": "10.1136/bmj-2026-101558",
+   "study_type": "研究论文",
+   "departments": [
+    "感染"
+   ]
+  },
+  {
+   "pmid": "43149019",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Speaking up is only the first step: civility programmes should measure what happens next.",
+   "title_zh": "发声只是第一步：文明礼仪计划应衡量接下来会发生什么。",
+   "citation": "BMJ. 2026; 395: e101665",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43149019/",
+   "date": "2026-12-07",
+   "authors": "Liu J",
+   "doi": "10.1136/bmj-2026-101665",
+   "study_type": "通信",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43148586",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Pathway to harm: health effects of third-country removals.",
+   "title_zh": "通往伤害的途径：遣返至第三国对健康的影响。",
+   "citation": "Lancet. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43148586/",
+   "date": "2026-12-07",
+   "authors": "Lyons C, Heisler M, Shah PK, Cuneo CN",
+   "doi": "10.1016/S0140-6736(26)02404-9",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43148566",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Targeting the methionine salvage pathway remodels the cardiac epigenome, rescues metabolism, and attenuates HFpEF.",
+   "title_zh": "靶向蛋氨酸补救途径可重塑心脏表观基因组、挽救代谢并减轻HFpEF。",
+   "citation": "Cell. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43148566/",
+   "date": "2026-12-07",
+   "authors": "Sun Q, Su L, Zhou Z, Wang Z, Li XS, Elbatreek MH",
+   "doi": "10.1016/j.cell.2026.11.021",
+   "study_type": "研究论文",
+   "departments": [
+    "循环器",
+    "遗传/基因"
+   ]
+  },
+  {
+   "pmid": "43148565",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Engineered T cells extensively populate the healthy brain via calibrated signaling.",
+   "title_zh": "经过工程改造的T细胞通过校准的信号传导广泛分布于健康的大脑中。",
+   "citation": "Cell. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43148565/",
+   "date": "2026-12-07",
+   "authors": "Xie WH, Negahban M, Goktas S, Wen X, Nyberg WA, Ding B",
+   "doi": "10.1016/j.cell.2026.11.019",
+   "study_type": "研究论文",
+   "departments": [
+    "神经"
+   ]
+  },
+  {
+   "pmid": "43148564",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Neuronal STRIP1 links stress to tumor immune evasion via meningeal lymphatics.",
+   "title_zh": "神经元STRIP1通过脑膜淋巴管将应激与肿瘤免疫逃逸联系起来。",
+   "citation": "Cell. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43148564/",
+   "date": "2026-12-07",
+   "authors": "Cao Z, Zhang H, Zhao Z, Tang Y, Zhu M, Zhang W",
+   "doi": "10.1016/j.cell.2026.11.018",
+   "study_type": "研究论文",
+   "departments": [
+    "肿瘤",
+    "免疫/风湿"
+   ]
+  },
+  {
+   "pmid": "43147724",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "More JAMA, Less Print.",
+   "title_zh": "更多JAMA内容，更少纸质印刷。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43147724/",
+   "date": "2026-12-07",
+   "authors": "Bibbins-Domingo K, Christiansen SL, Shields B, Curfman G",
+   "doi": "10.1001/jama.2026.27239",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43147576",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Guidance for Author Use of AI in Medical Publication.",
+   "title_zh": "作者在医学出版物中使用人工智能的指南。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43147576/",
+   "date": "2026-12-07",
+   "authors": "Binda DD, Ortega R",
+   "doi": "10.1001/jama.2026.23249",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43147571",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "What Is Attention-Deficit/Hyperactivity Disorder?",
+   "title_zh": "什么是注意力缺陷/多动障碍？",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43147571/",
+   "date": "2026-12-07",
+   "authors": "Walter KL",
+   "doi": "10.1001/jama.2026.24165",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43147570",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Guidance for Author Use of AI in Medical Publication-Reply.",
+   "title_zh": "作者在医学出版物中使用人工智能的指南——回复。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43147570/",
+   "date": "2026-12-07",
+   "authors": "Flanagin A, Perlis RH, Bibbins-Domingo K",
+   "doi": "10.1001/jama.2026.23252",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43147548",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Attention-Deficit/Hyperactivity Disorder: A Review.",
+   "title_zh": "注意力缺陷/多动障碍：综述。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43147548/",
+   "date": "2026-12-07",
+   "authors": "Faraone SV, Brikell I, Doyle AE, Surman CBH, Froehlich TE, Cortese S",
+   "doi": "10.1001/jama.2026.21381",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43147544",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Gender-Affirming Hormone Therapy for Youths After US State Bans and Shield Laws.",
+   "title_zh": "美国各州颁布禁令和保护法后，针对青少年的性别确认激素治疗。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43147544/",
+   "date": "2026-12-07",
+   "authors": "Cai CL, Neprash HT, Hamnvik OR, Weideman BCD, Miller KK, Rome BN",
+   "doi": "10.1001/jama.2026.23827",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43147542",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Guidance for Author Use of AI in Medical Publication.",
+   "title_zh": "作者在医学出版物中使用人工智能的指南。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43147542/",
+   "date": "2026-12-07",
+   "authors": "Mehta NB, Mehta S, MacNeill H",
+   "doi": "10.1001/jama.2026.23246",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
   {
    "pmid": "43132058",
    "journal": "The Lancet",
@@ -391,6 +745,69 @@
    ]
   },
   {
+   "pmid": "43147047",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Bring Back the Storytellers.",
+   "title_zh": "让故事讲述者回归。",
+   "citation": "N Engl J Med. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43147047/",
+   "date": "2026-12-05",
+   "authors": "Kassirer JP, Verghese A, Horwitz RI",
+   "doi": "10.1056/NEJMp2610481",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43147046",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Beyond a Single Tragedy - Rethinking Postpartum Care in the United States.",
+   "citation": "N Engl J Med. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43147046/",
+   "date": "2026-12-05",
+   "authors": "Sultan P",
+   "doi": "10.1056/NEJMp2613252",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43147043",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Covering Clinical Trial Costs - Challenging Proposed Boundaries.",
+   "title_zh": "支付临床试验费用——对拟议界限的挑战。",
+   "citation": "N Engl J Med. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43147043/",
+   "date": "2026-12-05",
+   "authors": "Singhal U, Stensland KD, Unger JM, Morgan TM",
+   "doi": "10.1056/NEJMp2612545",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43147033",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Chemical Ocular Injury from Acid.",
+   "title_zh": "酸性化学品导致的眼部损伤。",
+   "citation": "N Engl J Med. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43147033/",
+   "date": "2026-12-05",
+   "authors": "Han S, Wang T",
+   "doi": "10.1056/NEJMicm2609707",
+   "study_type": "病例报告",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
    "pmid": "43139513",
    "journal": "BMJ",
    "journal_abbr": "BMJ",
@@ -596,7 +1013,6 @@
    "link": "https://pubmed.ncbi.nlm.nih.gov/43138039/",
    "date": "2026-12-04",
    "doi": "10.1001/jama.2026.20870",
-   "study_type": "研究论文",
    "departments": [
     "综合"
    ]

@@ -1,0 +1,241 @@
+{
+ "schema_version": 1,
+ "date": "2026-12-08",
+ "generated_at": "2026-12-08T11:45:12+00:00",
+ "provider": "deepseek-chat",
+ "degraded": false,
+ "window_days": 3,
+ "count": 10,
+ "items": [
+  {
+   "pmid": "43149730",
+   "journal": "Nat Med",
+   "date": "2026-12-07",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43149730/",
+   "title_en": "Acute infections and long-term conditions.",
+   "study_type": "综述",
+   "departments": [
+    "感染"
+   ],
+   "title_zh": "急性感染与长期疾病：被分割管理的共生健康危机",
+   "one_liner": "急性感染与长期疾病相互强化，现行医疗体系却把它们分开管。",
+   "key_finding": "综述提出三条生物学通路：感染恶化长期疾病、长期疾病增加感染易感性与不良结局、持续或反复感染促成长期疾病。",
+   "why_it_matters": "提示临床、科研与政策需以初级卫生保健为中心，采用整合照护与全生命周期视角，而非分科而治。",
+   "clinical_note": "为Perspective观点文章，非系统评价；低收入与中等收入国家、人道环境中影响被放大。",
+   "evidence": "综述/观点文章，无样本量",
+   "tags": [
+    "感染科",
+    "公共卫生",
+    "卫生政策"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "pmid": "43149729",
+   "journal": "Nat Med",
+   "date": "2026-12-07",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43149729/",
+   "title_en": "Inner hair cell-targeted AAV gene therapy in DFNB9 congenital deafness: a single-arm trial.",
+   "study_type": "研究论文",
+   "departments": [
+    "遗传/基因"
+   ],
+   "title_zh": "靶向内毛细胞的AAV基因治疗用于DFNB9先天性耳聋：单臂试验",
+   "one_liner": "低剂量AAV-WM04耳蜗注射后，8名DFNB9患者听力均改善。",
+   "key_finding": "8例（1.0-28.0岁）26周内无剂量限制毒性；49例不良事件全部痊愈，高胆固醇血症最常见（6人共7次）；听性脑干反应阈值由94.4±0.6和>95降至41.3±6.3和55.2±5.1 dB nHL。",
+   "why_it_matters": "为DFNB9先天性耳聋提供初步安全性与有效性证据，但试验仍在进行，长期安全有效待验证。",
+   "clinical_note": "单臂、剂量递增设计，样本仅8例，随访26周；平均中和抗体滴度1:184。",
+   "evidence": "单臂剂量递增试验，8例，中国",
+   "tags": [
+    "耳鼻喉科",
+    "基因治疗",
+    "儿科"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "pmid": "43149045",
+   "journal": "BMJ",
+   "date": "2026-12-07",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43149045/",
+   "title_en": "RCGP removes branding of Israeli drug company from its resources.",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ],
+   "title_zh": "RCGP移除其资料中以色列制药公司的品牌标识",
+   "one_liner": "摘要未给出结果",
+   "key_finding": "摘要未给出结果",
+   "why_it_matters": "摘要未给出结果",
+   "clinical_note": "",
+   "evidence": "摘要缺失",
+   "tags": [
+    "卫生政策",
+    "医学出版"
+   ],
+   "confidence": "low"
+  },
+  {
+   "pmid": "43149032",
+   "journal": "BMJ",
+   "date": "2026-12-07",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43149032/",
+   "title_en": "Marmot review: Widening health gap in England costs government at least £100bn a year.",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ],
+   "title_zh": "Marmot报告：英格兰健康差距扩大，每年至少耗费政府1000亿英镑",
+   "one_liner": "摘要未给出结果",
+   "key_finding": "摘要未给出结果",
+   "why_it_matters": "摘要未给出结果",
+   "clinical_note": "",
+   "evidence": "摘要缺失",
+   "tags": [
+    "公共卫生",
+    "卫生经济",
+    "卫生政策"
+   ],
+   "confidence": "low"
+  },
+  {
+   "pmid": "43149025",
+   "journal": "BMJ",
+   "date": "2026-12-07",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43149025/",
+   "title_en": "Fewer US infants are vaccinated against hepatitis B amid Trump administration overhauls.",
+   "study_type": "研究论文",
+   "departments": [
+    "感染",
+    "消化器",
+    "儿科"
+   ],
+   "title_zh": "特朗普政府改革期间美国婴儿乙肝疫苗接种率下降",
+   "one_liner": "摘要未给出结果",
+   "key_finding": "摘要未给出结果",
+   "why_it_matters": "摘要未给出结果",
+   "clinical_note": "",
+   "evidence": "摘要未提供",
+   "tags": [
+    "疫苗",
+    "公共卫生",
+    "儿科"
+   ],
+   "confidence": "low"
+  },
+  {
+   "pmid": "43149021",
+   "journal": "BMJ",
+   "date": "2026-12-07",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43149021/",
+   "title_en": "Hospital bosses have until Christmas to report plans to end corridor care, says UK health secretary.",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ],
+   "title_zh": "英国卫生大臣要求医院管理层在圣诞节前提交结束走廊照护的计划",
+   "one_liner": "摘要未给出结果",
+   "key_finding": "摘要未给出结果",
+   "why_it_matters": "摘要未给出结果",
+   "clinical_note": "",
+   "evidence": "摘要未提供",
+   "tags": [
+    "卫生政策",
+    "医院管理"
+   ],
+   "confidence": "low"
+  },
+  {
+   "pmid": "43149020",
+   "journal": "BMJ",
+   "date": "2026-12-07",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43149020/",
+   "title_en": "Mpox: Newborn deaths raise cover-up concerns and lax infection control in Pakistan.",
+   "study_type": "研究论文",
+   "departments": [
+    "感染"
+   ],
+   "title_zh": "Mpox：巴基斯坦新生儿死亡引发掩盖担忧与感染控制松懈问题",
+   "one_liner": "摘要未给出结果",
+   "key_finding": "摘要未给出结果",
+   "why_it_matters": "摘要未给出结果",
+   "clinical_note": "",
+   "evidence": "摘要未提供",
+   "tags": [
+    "传染病",
+    "感染控制",
+    "新生儿"
+   ],
+   "confidence": "low"
+  },
+  {
+   "pmid": "43148586",
+   "journal": "Lancet",
+   "date": "2026-12-07",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43148586/",
+   "title_en": "Pathway to harm: health effects of third-country removals.",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ],
+   "title_zh": "伤害之路：第三国遣返的健康影响",
+   "one_liner": "摘要未给出结果",
+   "key_finding": "摘要未给出结果",
+   "why_it_matters": "摘要未给出结果",
+   "clinical_note": "",
+   "evidence": "摘要未提供",
+   "tags": [
+    "公共卫生",
+    "移民健康"
+   ],
+   "confidence": "low"
+  },
+  {
+   "pmid": "43148566",
+   "journal": "Cell",
+   "date": "2026-12-07",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43148566/",
+   "title_en": "Targeting the methionine salvage pathway remodels the cardiac epigenome, rescues metabolism, and attenuates HFpEF.",
+   "study_type": "研究论文",
+   "departments": [
+    "循环器",
+    "遗传/基因"
+   ],
+   "title_zh": "靶向甲硫氨酸补救途径重塑心脏表观基因组、改善代谢并缓解HFpEF",
+   "one_liner": "阻断甲硫氨酸补救途径可预防并逆转动物模型中的HFpEF",
+   "key_finding": "敲除MTAP或限制甲硫氨酸饮食、给予MTA抑制MSP，均与HFpEF逆转相关；表观基因组重塑与代谢改善同步出现",
+   "why_it_matters": "HFpEF目前缺乏单一代谢靶点，该途径提示甲硫氨酸补救可能成为可干预的治疗方向",
+   "clinical_note": "证据来自动物模型，人体剂量与安全性未验证",
+   "evidence": "动物模型研究，含同位素标记与单核多组学",
+   "tags": [
+    "心血管",
+    "心力衰竭",
+    "代谢"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "pmid": "43148565",
+   "journal": "Cell",
+   "date": "2026-12-07",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43148565/",
+   "title_en": "Engineered T cells extensively populate the healthy brain via calibrated signaling.",
+   "study_type": "研究论文",
+   "departments": [
+    "神经"
+   ],
+   "title_zh": "经信号校准的工程化T细胞可广泛定植健康脑组织",
+   "one_liner": "调整CAR信号强度可让T细胞长期留在健康小鼠脑内",
+   "key_finding": "单次全身注射4X3 CAR T细胞后，逾200,000个细胞持久存留于健康小鼠脑内，血脑屏障完整性未受损",
+   "why_it_matters": "提示中枢神经系统免疫豁免可被T细胞状态调控，为全身给药的中枢T细胞疗法提供平台",
+   "clinical_note": "仅小鼠数据；阿尔茨海默病模型中的疗效需人体研究验证",
+   "evidence": "小鼠研究，含阿尔茨海默病模型",
+   "tags": [
+    "神经免疫",
+    "CAR-T",
+    "阿尔茨海默病"
+   ],
+   "confidence": "medium"
+  }
+ ]
+}

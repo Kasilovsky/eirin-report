@@ -1,0 +1,241 @@
+{
+ "schema_version": 1,
+ "date": "2026-12-09",
+ "generated_at": "2026-12-09T12:28:27+00:00",
+ "provider": "deepseek-chat",
+ "degraded": false,
+ "window_days": 3,
+ "count": 10,
+ "items": [
+  {
+   "pmid": "42931733",
+   "journal": "JAMA",
+   "date": "2026-12-08",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42931733/",
+   "title_en": "Single Intranasal Administration of the Psychedelic Mebufotenin for Treatment-Resistant Depression: A Randomized Clinical Trial.",
+   "study_type": "随机对照试验",
+   "departments": [
+    "精神"
+   ],
+   "title_zh": "单次鼻内给予致幻剂mebufotenin治疗难治性抑郁症：一项随机临床试验",
+   "one_liner": "单次鼻内mebufotenin可快速、持久改善难治性抑郁症状。",
+   "key_finding": "第29天MADRS评分变化：12mg组-11.1、8mg组-12.5、0.3mg组-5.5；12mg与0.3mg差值-5.3（95% CI -8.9至-1.8，P=.003）。",
+   "why_it_matters": "若获批，短监测期或让致幻剂治疗更易普及，减少门诊往返。",
+   "clinical_note": "18-75岁、当前发作对2-5种抗抑郁药无效者；多数不良事件轻中度。",
+   "evidence": "2b期双盲随机对照，193例，澳欧美38中心",
+   "tags": [
+    "精神科",
+    "抑郁症",
+    "致幻剂治疗"
+   ],
+   "confidence": "high"
+  },
+  {
+   "pmid": "42667231",
+   "journal": "JAMA",
+   "date": "2026-12-08",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42667231/",
+   "title_en": "Pulmonary Vein Isolation Using Pulsed Field Ablation With vs Without Posterior Wall Isolation in Patients With Symptomatic Persistent Atrial Fibrillation: The PIFPAF-PFA Randomized Clinical Trial.",
+   "study_type": "随机对照试验",
+   "departments": [
+    "循环器",
+    "呼吸器"
+   ],
+   "title_zh": "脉冲场消融肺静脉隔离联合或不联合后壁隔离治疗症状性持续性房颤：PIFPAF-PFA随机临床试验",
+   "one_liner": "加做后壁隔离未显著降低持续性房颤的房性心律失常复发。",
+   "key_finding": "复发率50.6% vs 60.6%（RR 0.75，95% CI 0.51-1.09，P=.13）；心律失常负荷6.9% vs 11.0%（差值-4.1个百分点，95% CI -8.0至-0.2，P=.04）。",
+   "why_it_matters": "主要终点未达标，提示后壁隔离不宜常规加做；负荷等次要结果需更大试验验证。",
+   "clinical_note": "瑞士6中心、症状性持续性房颤患者，均植入心电监测；次要终点为假设生成性。",
+   "evidence": "多中心随机优效性试验，206例，瑞士6中心",
+   "tags": [
+    "心内科",
+    "房颤",
+    "导管消融"
+   ],
+   "confidence": "high"
+  },
+  {
+   "pmid": "43155144",
+   "journal": "Nat Med",
+   "date": "2026-12-09",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43155144/",
+   "title_en": "Neoadjuvant endocrine therapy and ribociclib in high-risk HR+/HER2- early breast cancer: the phase 2 RIBOLARIS trial.",
+   "study_type": "研究论文",
+   "departments": [
+    "肿瘤",
+    "内分泌/代谢"
+   ],
+   "title_zh": "高危HR+/HER2-早期乳腺癌的新辅助内分泌治疗联合ribociclib：2期RIBOLARIS试验",
+   "one_liner": "新辅助ribociclib联合内分泌治疗可助半数高危患者免于化疗。",
+   "key_finding": "1055例可评估者中547例（51.8%，95% CI 48.8-54.8）达复合复发风险低标准并免化疗；新辅助期间进展1.9%（95% CI 1.1-2.7）。",
+   "why_it_matters": "展示将治疗后基因组分型纳入化疗决策的可行性，但免化疗的安全性待DMFS成熟。",
+   "clinical_note": "3级及以上不良事件57.6%，3级中性粒细胞减少47.3%；主要终点DMFS数据未成熟。",
+   "evidence": "2期单臂试验，1100例，SOLTI-UNICANCER",
+   "tags": [
+    "肿瘤科",
+    "乳腺癌",
+    "新辅助治疗"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "pmid": "43154635",
+   "journal": "BMJ",
+   "date": "2026-12-08",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43154635/",
+   "title_en": "Extend human embryo research from 14 days to 30, UK bioethics committee says.",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ],
+   "title_zh": "英国生物伦理委员会建议将人类胚胎研究期限从14天延长至30天",
+   "one_liner": "摘要未给出结果",
+   "key_finding": "摘要未给出结果",
+   "why_it_matters": "摘要未给出结果",
+   "clinical_note": "",
+   "evidence": "摘要未提供研究设计",
+   "tags": [
+    "伦理",
+    "胚胎研究"
+   ],
+   "confidence": "low"
+  },
+  {
+   "pmid": "43154634",
+   "journal": "BMJ",
+   "date": "2026-12-08",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43154634/",
+   "title_en": "Migrant doctors are being deported and targeted by far right politicians across Europe.",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ],
+   "title_zh": "欧洲多国移民医生遭驱逐并被极右翼政客针对",
+   "one_liner": "欧洲多国移民医生面临驱逐和极右翼政客针对。",
+   "key_finding": "摘要未给出结果",
+   "why_it_matters": "移民医生是欧洲医疗人力的一部分，其处境可能影响医疗队伍稳定与患者服务。",
+   "clinical_note": "",
+   "evidence": "摘要未提供研究设计、样本量与地点",
+   "tags": [
+    "卫生政策",
+    "医疗人力",
+    "欧洲"
+   ],
+   "confidence": "low"
+  },
+  {
+   "pmid": "43154632",
+   "journal": "BMJ",
+   "date": "2026-12-08",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43154632/",
+   "title_en": "UK's social media ban for under 16s will begin in May 2027.",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ],
+   "title_zh": "英国16岁以下社交媒体禁令将于2027年5月生效",
+   "one_liner": "英国16岁以下社交媒体禁令定于2027年5月启动。",
+   "key_finding": "摘要未给出结果",
+   "why_it_matters": "该政策将改变青少年社交媒体使用环境，公众与临床需关注其健康影响。",
+   "clinical_note": "",
+   "evidence": "摘要未提供研究设计、样本量与地点",
+   "tags": [
+    "公共卫生",
+    "青少年健康",
+    "卫生政策"
+   ],
+   "confidence": "low"
+  },
+  {
+   "pmid": "43154631",
+   "journal": "BMJ",
+   "date": "2026-12-08",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43154631/",
+   "title_en": "Strikes: Scotland's consultants and SAS doctors vote for industrial action.",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ],
+   "title_zh": "苏格兰顾问医师与SAS医生投票支持工业行动",
+   "one_liner": "苏格兰顾问医师和SAS医生投票支持罢工等工业行动。",
+   "key_finding": "摘要未给出结果",
+   "why_it_matters": "工业行动可能影响苏格兰医院服务安排与患者就诊，需关注后续进展。",
+   "clinical_note": "",
+   "evidence": "摘要未提供研究设计、样本量与地点",
+   "tags": [
+    "医疗人力",
+    "卫生政策",
+    "英国"
+   ],
+   "confidence": "low"
+  },
+  {
+   "pmid": "43154617",
+   "journal": "BMJ",
+   "date": "2026-12-08",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43154617/",
+   "title_en": "Transparent reporting of time-to-event outcomes in meta-analyses of randomised trials: META-TTE statement.",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ],
+   "title_zh": "随机试验meta分析中时间-事件结局的透明报告：META-TTE声明",
+   "one_liner": "META-TTE声明提出随机试验meta分析中时间-事件结局的透明报告规范。",
+   "key_finding": "摘要未给出结果",
+   "why_it_matters": "统一报告规范有助于读者判断生存类结局合并结果的可靠性与适用性。",
+   "clinical_note": "",
+   "evidence": "摘要未提供研究设计、样本量与地点",
+   "tags": [
+    "研究方法学",
+    "循证医学",
+    "统计报告"
+   ],
+   "confidence": "low"
+  },
+  {
+   "pmid": "43153286",
+   "journal": "JAMA",
+   "date": "2026-12-08",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43153286/",
+   "title_en": "What Is a Newborn Vitamin K Shot?",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ],
+   "title_zh": "什么是新生儿维生素K注射？",
+   "one_liner": "摘要未给出结果",
+   "key_finding": "摘要未给出结果",
+   "why_it_matters": "摘要未给出结果",
+   "clinical_note": "",
+   "evidence": "摘要未提供研究设计、样本量及地点",
+   "tags": [
+    "儿科",
+    "新生儿",
+    "维生素K"
+   ],
+   "confidence": "low"
+  },
+  {
+   "pmid": "43152908",
+   "journal": "JAMA",
+   "date": "2026-12-08",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43152908/",
+   "title_en": "The Art of Staying.",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ],
+   "title_zh": "《The Art of Staying》",
+   "one_liner": "摘要未给出结果",
+   "key_finding": "摘要未给出结果",
+   "why_it_matters": "摘要未给出结果",
+   "clinical_note": "",
+   "evidence": "摘要未提供研究设计、样本量及地点",
+   "tags": [
+    "综合医学",
+    "人文"
+   ],
+   "confidence": "low"
+  }
+ ]
+}

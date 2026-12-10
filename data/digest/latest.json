@@ -1,12 +1,105 @@
 {
  "schema_version": 1,
- "date": "2026-12-09",
- "generated_at": "2026-12-09T12:28:27+00:00",
+ "date": "2026-12-10",
+ "generated_at": "2026-12-10T15:11:27+00:00",
  "provider": "deepseek-chat",
  "degraded": false,
  "window_days": 3,
  "count": 10,
  "items": [
+  {
+   "pmid": "43111415",
+   "journal": "N Engl J Med",
+   "date": "2026-12-10",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43111415/",
+   "title_en": "Giredestrant in the Treatment of ER-Positive, HER2-Negative Early Breast Cancer.",
+   "study_type": "随机对照试验",
+   "departments": [
+    "肿瘤"
+   ],
+   "title_zh": "Giredestrant 治疗 ER 阳性、HER2 阴性早期乳腺癌",
+   "one_liner": "新药 giredestrant 比标准内分泌治疗更能减少乳腺癌复发。",
+   "key_finding": "2084 例用 giredestrant、2086 例用标准治疗；复发或死亡 6.7% 对 9.4%，HR 0.70（95% CI 0.57–0.87），P=0.001。",
+   "why_it_matters": "为术后 ER 阳性早期乳腺癌提供可能更优的口服内分泌治疗选择，但总生存获益尚未证实。",
+   "clinical_note": "入组为 I–III 期中高危、术后（必要时化疗后）患者；中位随访 32.3 个月，为预设中期分析。",
+   "evidence": "3 期跨国开放标签随机试验，4170 例",
+   "tags": [
+    "乳腺外科",
+    "肿瘤内科",
+    "内分泌治疗"
+   ],
+   "confidence": "high"
+  },
+  {
+   "pmid": "42929692",
+   "journal": "N Engl J Med",
+   "date": "2026-12-10",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42929692/",
+   "title_en": "Durvalumab, Tremelimumab, and Enfortumab Vedotin in Muscle-Invasive Bladder Cancer.",
+   "study_type": "随机对照试验",
+   "departments": [
+    "肿瘤",
+    "肾脏/泌尿"
+   ],
+   "title_zh": "Durvalumab、Tremelimumab 联合 Enfortumab Vedotin 治疗肌层浸润性膀胱癌",
+   "one_liner": "围手术期免疫联合方案比单纯手术更能延长膀胱癌患者的无事件生存。",
+   "key_finding": "24 个月无事件生存：durvalumab+enfortumab vedotin 63.5% 对单纯手术 45.1%，HR 0.51（95% CI 0.38–0.67）；24 个月总生存 78.4% 对 69.4%，HR 0.58。",
+   "why_it_matters": "为不适合或拒绝顺铂化疗的肌层浸润性膀胱癌患者提供新的围手术期治疗选择。",
+   "clinical_note": "三组各约 230 例；durvalumab 组 3 级及以上不良事件超半数，联合 tremelimumab 组更高。",
+   "evidence": "3 期开放标签随机试验，695 例，1:1:1",
+   "tags": [
+    "泌尿外科",
+    "肿瘤内科",
+    "免疫治疗"
+   ],
+   "confidence": "high"
+  },
+  {
+   "pmid": "42911185",
+   "journal": "N Engl J Med",
+   "date": "2026-12-10",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42911185/",
+   "title_en": "Sibeprenlimab in IgA Nephropathy - Final Phase 3 Trial Analysis.",
+   "study_type": "随机对照试验",
+   "departments": [
+    "肿瘤"
+   ],
+   "title_zh": "Sibeprenlimab 治疗 IgA 肾病——3 期试验最终分析",
+   "one_liner": "sibeprenlimab 使 IgA 肾病患者的肾功能下降速度明显放缓。",
+   "key_finding": "24 个月 eGFR 年化斜率 0.3 对 -4.2 ml/min/1.73m²/年，组间差 4.5（95% CI 3.6–5.4），P<0.001；复合肾脏终点事件 0.4% 对 11.2%。",
+   "why_it_matters": "提示靶向 APRIL 的抗体可能延缓 IgA 肾病患者肾功能恶化，减少肾衰竭风险。",
+   "clinical_note": "510 例成人，每 4 周皮下 400 mg；严重不良事件 8.1% 对 12.7%，无死亡报告。",
+   "evidence": "3 期随机双盲试验，510 例",
+   "tags": [
+    "肾内科",
+    "IgA 肾病",
+    "生物制剂"
+   ],
+   "confidence": "high"
+  },
+  {
+   "pmid": "42670987",
+   "journal": "N Engl J Med",
+   "date": "2026-12-10",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42670987/",
+   "title_en": "Timing of PCI in Patients Undergoing Transcatheter Aortic-Valve Implantation.",
+   "study_type": "随机对照试验",
+   "departments": [
+    "循环器"
+   ],
+   "title_zh": "TAVI 患者中 PCI 的时机选择",
+   "one_liner": "先做 TAVI 再做 PCI 不劣于先做 PCI 再做 TAVI。",
+   "key_finding": "1 年主要终点事件：TAVI 优先组 22.2%、PCI 优先组 24.2%，风险差 -2.0 个百分点（95% CI -7.4 至 3.4），非劣效 P<0.001。",
+   "why_it_matters": "为合并冠心病的重度主动脉瓣狭窄患者的手术顺序提供灵活选择依据。",
+   "clinical_note": "欧洲 48 中心，986 例；非劣效界值 6.6 个百分点，开放标签设计。",
+   "evidence": "国际开放标签随机非劣效试验，986 例",
+   "tags": [
+    "心内科",
+    "结构性心脏病",
+    "冠脉介入"
+   ],
+   "confidence": "high"
+  },
   {
    "pmid": "42931733",
    "journal": "JAMA",
@@ -17,16 +110,40 @@
    "departments": [
     "精神"
    ],
-   "title_zh": "单次鼻内给予致幻剂mebufotenin治疗难治性抑郁症：一项随机临床试验",
-   "one_liner": "单次鼻内mebufotenin可快速、持久改善难治性抑郁症状。",
-   "key_finding": "第29天MADRS评分变化：12mg组-11.1、8mg组-12.5、0.3mg组-5.5；12mg与0.3mg差值-5.3（95% CI -8.9至-1.8，P=.003）。",
-   "why_it_matters": "若获批，短监测期或让致幻剂治疗更易普及，减少门诊往返。",
-   "clinical_note": "18-75岁、当前发作对2-5种抗抑郁药无效者；多数不良事件轻中度。",
+   "title_zh": "单次鼻内给予致幻剂Mebufotenin治疗难治性抑郁：一项随机临床试验",
+   "one_liner": "单次鼻内Mebufotenin可快速持续改善难治性抑郁症状",
+   "key_finding": "12mg组第29天MADRS较基线降11.1，0.3mg组降5.5，差值-5.3（95% CI -8.9至-1.8，P=.003）；8mg组降12.5。",
+   "why_it_matters": "相比psilocybin和esketamine，鼻内给药监测时间更短，多数人2小时内可离院，有望提高治疗可及性。",
+   "clinical_note": "18-75岁、当前发作对2-5种抗抑郁药无效者；多数不良事件为轻中度。",
    "evidence": "2b期双盲随机对照，193例，澳欧美38中心",
    "tags": [
     "精神科",
-    "抑郁症",
+    "难治性抑郁",
     "致幻剂治疗"
+   ],
+   "confidence": "high"
+  },
+  {
+   "pmid": "42669133",
+   "journal": "JAMA",
+   "date": "2026-12-08",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42669133/",
+   "title_en": "Low-Voltage Ablation in Persistent Atrial Fibrillation: The IDEAL-AF Randomized Clinical Trial.",
+   "study_type": "随机对照试验",
+   "departments": [
+    "循环器",
+    "呼吸器"
+   ],
+   "title_zh": "持续性房颤的低电压区消融：IDEAL-AF随机临床试验",
+   "one_liner": "肺静脉隔离加低电压区消融提高持续性房颤无心律失常生存率",
+   "key_finding": "12个月无抗心律失常药且无房性心律失常：联合组67.6% vs 单纯隔离组37.4%，差值30.3%（95% CI 17.4%-43.2%）。",
+   "why_it_matters": "为存在显著低电压区的持续性房颤患者提供了可改善节律结局和生活质量的消融策略，且未增加严重不良事件。",
+   "clinical_note": "首次消融、低电压区≥3.0 cm2的持续性房颤成人；5家瑞典中心。",
+   "evidence": "多中心随机对照，209例，瑞典5中心，随访12个月",
+   "tags": [
+    "心内科",
+    "房颤",
+    "导管消融"
    ],
    "confidence": "high"
   },
@@ -41,199 +158,84 @@
     "循环器",
     "呼吸器"
    ],
-   "title_zh": "脉冲场消融肺静脉隔离联合或不联合后壁隔离治疗症状性持续性房颤：PIFPAF-PFA随机临床试验",
-   "one_liner": "加做后壁隔离未显著降低持续性房颤的房性心律失常复发。",
-   "key_finding": "复发率50.6% vs 60.6%（RR 0.75，95% CI 0.51-1.09，P=.13）；心律失常负荷6.9% vs 11.0%（差值-4.1个百分点，95% CI -8.0至-0.2，P=.04）。",
-   "why_it_matters": "主要终点未达标，提示后壁隔离不宜常规加做；负荷等次要结果需更大试验验证。",
-   "clinical_note": "瑞士6中心、症状性持续性房颤患者，均植入心电监测；次要终点为假设生成性。",
-   "evidence": "多中心随机优效性试验，206例，瑞士6中心",
+   "title_zh": "脉冲场消融肺静脉隔离联合与不联合后壁隔离治疗症状性持续性房颤：PIFPAF-PFA随机临床试验",
+   "one_liner": "加做后壁隔离未显著减少持续性房颤的房性心动过速复发",
+   "key_finding": "第91-365天复发：联合组50.6% vs 单纯组60.6%（RR 0.75，95% CI 0.51-1.09，P=.13）；房性心律失常负荷6.9% vs 11.0%。",
+   "why_it_matters": "主要终点未达显著，后壁隔离的获益尚不确定，需更大规模试验验证。",
+   "clinical_note": "症状性持续性房颤，植入心脏监测器连续监测；6家瑞士中心。",
+   "evidence": "多中心随机优效性试验，206例，瑞士6中心，随访1年",
    "tags": [
     "心内科",
     "房颤",
-    "导管消融"
+    "脉冲场消融"
    ],
    "confidence": "high"
   },
   {
-   "pmid": "43155144",
-   "journal": "Nat Med",
-   "date": "2026-12-09",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43155144/",
-   "title_en": "Neoadjuvant endocrine therapy and ribociclib in high-risk HR+/HER2- early breast cancer: the phase 2 RIBOLARIS trial.",
-   "study_type": "研究论文",
+   "pmid": "43159651",
+   "journal": "N Engl J Med",
+   "date": "2026-12-10",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43159651/",
+   "title_en": "Coronary-Artery Bypass Grafting.",
+   "study_type": "综述",
    "departments": [
-    "肿瘤",
-    "内分泌/代谢"
+    "循环器",
+    "外科"
    ],
-   "title_zh": "高危HR+/HER2-早期乳腺癌的新辅助内分泌治疗联合ribociclib：2期RIBOLARIS试验",
-   "one_liner": "新辅助ribociclib联合内分泌治疗可助半数高危患者免于化疗。",
-   "key_finding": "1055例可评估者中547例（51.8%，95% CI 48.8-54.8）达复合复发风险低标准并免化疗；新辅助期间进展1.9%（95% CI 1.1-2.7）。",
-   "why_it_matters": "展示将治疗后基因组分型纳入化疗决策的可行性，但免化疗的安全性待DMFS成熟。",
-   "clinical_note": "3级及以上不良事件57.6%，3级中性粒细胞减少47.3%；主要终点DMFS数据未成熟。",
-   "evidence": "2期单臂试验，1100例，SOLTI-UNICANCER",
+   "title_zh": "冠状动脉旁路移植术",
+   "one_liner": "综述：冠脉搭桥手术死亡率低，多数患者症状和生活质量明显持久改善",
+   "key_finding": "摘要未给出结果",
+   "why_it_matters": "梳理了搭桥术式演变、主要并发症及技术改良证据，并指出女性、非白人患者及低收入国家数据的需求。",
+   "clinical_note": "综述，无原始数据；多种动脉桥、no-touch取静脉、off-pump等改良未一致改善结局。",
+   "evidence": "综述，无样本量",
    "tags": [
-    "肿瘤科",
-    "乳腺癌",
-    "新辅助治疗"
+    "心外科",
+    "冠心病",
+    "冠脉搭桥"
    ],
-   "confidence": "medium"
+   "confidence": "low"
   },
   {
-   "pmid": "43154635",
-   "journal": "BMJ",
-   "date": "2026-12-08",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43154635/",
-   "title_en": "Extend human embryo research from 14 days to 30, UK bioethics committee says.",
+   "pmid": "43147047",
+   "journal": "N Engl J Med",
+   "date": "2026-12-10",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43147047/",
+   "title_en": "Bring Back the Storytellers.",
    "study_type": "研究论文",
    "departments": [
     "综合"
    ],
-   "title_zh": "英国生物伦理委员会建议将人类胚胎研究期限从14天延长至30天",
+   "title_zh": "Bring Back the Storytellers（让讲故事的人回来）",
    "one_liner": "摘要未给出结果",
    "key_finding": "摘要未给出结果",
-   "why_it_matters": "摘要未给出结果",
-   "clinical_note": "",
-   "evidence": "摘要未提供研究设计",
-   "tags": [
-    "伦理",
-    "胚胎研究"
-   ],
-   "confidence": "low"
-  },
-  {
-   "pmid": "43154634",
-   "journal": "BMJ",
-   "date": "2026-12-08",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43154634/",
-   "title_en": "Migrant doctors are being deported and targeted by far right politicians across Europe.",
-   "study_type": "研究论文",
-   "departments": [
-    "综合"
-   ],
-   "title_zh": "欧洲多国移民医生遭驱逐并被极右翼政客针对",
-   "one_liner": "欧洲多国移民医生面临驱逐和极右翼政客针对。",
-   "key_finding": "摘要未给出结果",
-   "why_it_matters": "移民医生是欧洲医疗人力的一部分，其处境可能影响医疗队伍稳定与患者服务。",
+   "why_it_matters": "摘要未给出结果，无法判断对临床或公众的意义",
    "clinical_note": "",
    "evidence": "摘要未提供研究设计、样本量与地点",
    "tags": [
-    "卫生政策",
-    "医疗人力",
-    "欧洲"
+    "医学人文",
+    "医学教育"
    ],
    "confidence": "low"
   },
   {
-   "pmid": "43154632",
-   "journal": "BMJ",
-   "date": "2026-12-08",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43154632/",
-   "title_en": "UK's social media ban for under 16s will begin in May 2027.",
+   "pmid": "43147046",
+   "journal": "N Engl J Med",
+   "date": "2026-12-10",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43147046/",
+   "title_en": "Beyond a Single Tragedy - Rethinking Postpartum Care in the United States.",
    "study_type": "研究论文",
    "departments": [
     "综合"
    ],
-   "title_zh": "英国16岁以下社交媒体禁令将于2027年5月生效",
-   "one_liner": "英国16岁以下社交媒体禁令定于2027年5月启动。",
-   "key_finding": "摘要未给出结果",
-   "why_it_matters": "该政策将改变青少年社交媒体使用环境，公众与临床需关注其健康影响。",
-   "clinical_note": "",
-   "evidence": "摘要未提供研究设计、样本量与地点",
-   "tags": [
-    "公共卫生",
-    "青少年健康",
-    "卫生政策"
-   ],
-   "confidence": "low"
-  },
-  {
-   "pmid": "43154631",
-   "journal": "BMJ",
-   "date": "2026-12-08",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43154631/",
-   "title_en": "Strikes: Scotland's consultants and SAS doctors vote for industrial action.",
-   "study_type": "研究论文",
-   "departments": [
-    "综合"
-   ],
-   "title_zh": "苏格兰顾问医师与SAS医生投票支持工业行动",
-   "one_liner": "苏格兰顾问医师和SAS医生投票支持罢工等工业行动。",
-   "key_finding": "摘要未给出结果",
-   "why_it_matters": "工业行动可能影响苏格兰医院服务安排与患者就诊，需关注后续进展。",
-   "clinical_note": "",
-   "evidence": "摘要未提供研究设计、样本量与地点",
-   "tags": [
-    "医疗人力",
-    "卫生政策",
-    "英国"
-   ],
-   "confidence": "low"
-  },
-  {
-   "pmid": "43154617",
-   "journal": "BMJ",
-   "date": "2026-12-08",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43154617/",
-   "title_en": "Transparent reporting of time-to-event outcomes in meta-analyses of randomised trials: META-TTE statement.",
-   "study_type": "研究论文",
-   "departments": [
-    "综合"
-   ],
-   "title_zh": "随机试验meta分析中时间-事件结局的透明报告：META-TTE声明",
-   "one_liner": "META-TTE声明提出随机试验meta分析中时间-事件结局的透明报告规范。",
-   "key_finding": "摘要未给出结果",
-   "why_it_matters": "统一报告规范有助于读者判断生存类结局合并结果的可靠性与适用性。",
-   "clinical_note": "",
-   "evidence": "摘要未提供研究设计、样本量与地点",
-   "tags": [
-    "研究方法学",
-    "循证医学",
-    "统计报告"
-   ],
-   "confidence": "low"
-  },
-  {
-   "pmid": "43153286",
-   "journal": "JAMA",
-   "date": "2026-12-08",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43153286/",
-   "title_en": "What Is a Newborn Vitamin K Shot?",
-   "study_type": "研究论文",
-   "departments": [
-    "综合"
-   ],
-   "title_zh": "什么是新生儿维生素K注射？",
+   "title_zh": "超越单一悲剧——重新思考美国产后照护",
    "one_liner": "摘要未给出结果",
    "key_finding": "摘要未给出结果",
-   "why_it_matters": "摘要未给出结果",
+   "why_it_matters": "摘要未给出结果，无法判断对临床或公众的意义",
    "clinical_note": "",
-   "evidence": "摘要未提供研究设计、样本量及地点",
+   "evidence": "摘要未提供研究设计、样本量与地点",
    "tags": [
-    "儿科",
-    "新生儿",
-    "维生素K"
-   ],
-   "confidence": "low"
-  },
-  {
-   "pmid": "43152908",
-   "journal": "JAMA",
-   "date": "2026-12-08",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43152908/",
-   "title_en": "The Art of Staying.",
-   "study_type": "研究论文",
-   "departments": [
-    "综合"
-   ],
-   "title_zh": "《The Art of Staying》",
-   "one_liner": "摘要未给出结果",
-   "key_finding": "摘要未给出结果",
-   "why_it_matters": "摘要未给出结果",
-   "clinical_note": "",
-   "evidence": "摘要未提供研究设计、样本量及地点",
-   "tags": [
-    "综合医学",
-    "人文"
+    "产科",
+    "产后照护"
    ],
    "confidence": "low"
   }

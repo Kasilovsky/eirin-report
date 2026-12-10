@@ -1,52 +1,1603 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-09T12:28:13+00:00",
+ "generated_at": "2026-12-10T15:11:11+00:00",
  "window_days": 180,
- "count": 1663,
+ "count": 1716,
  "journals": [
   {
    "abbr": "N Engl J Med",
    "name": "New England Journal of Medicine",
-   "count": 220
+   "count": 238
   },
   {
    "abbr": "Lancet",
    "name": "The Lancet",
-   "count": 232
+   "count": 234
   },
   {
    "abbr": "JAMA",
    "name": "JAMA",
-   "count": 414
+   "count": 427
   },
   {
    "abbr": "BMJ",
    "name": "BMJ",
-   "count": 329
+   "count": 340
   },
   {
    "abbr": "Nat Med",
    "name": "Nature Medicine",
-   "count": 172
+   "count": 173
   },
   {
    "abbr": "Cell",
    "name": "Cell",
-   "count": 168
+   "count": 170
   },
   {
    "abbr": "Sci Transl Med",
    "name": "Science Translational Medicine",
-   "count": 128
+   "count": 134
   }
  ],
  "failures": [],
  "stats": {
-  "translate_used": 26,
-  "cache_size": 1600,
+  "translate_used": 55,
+  "cache_size": 1649,
   "translate_fails": 5
  },
  "articles": [
+  {
+   "pmid": "43159665",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Functional Coronary Angiography in STEMI. Reply.",
+   "title_zh": "STEMI中的功能性冠状动脉造影。答复。",
+   "summary_en": "",
+   "summary_zh": "【评论】N Engl J Med 刊载。原文未附结构化摘要。",
+   "citation": "N Engl J Med. 2026; 395(23): 2388",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43159665/",
+   "date": "2026-12-10",
+   "authors": "Biscaglia S, Erriquez A, Campo G",
+   "author_count": 3,
+   "doi": "10.1056/NEJMc2613283",
+   "study_type": "评论",
+   "pubtypes": [
+    "Letter",
+    "Comment"
+   ],
+   "mesh": [],
+   "departments": [
+    "循环器"
+   ]
+  },
+  {
+   "pmid": "43159664",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Functional Coronary Angiography in STEMI.",
+   "title_zh": "STEMI中的功能性冠状动脉造影。",
+   "summary_en": "",
+   "summary_zh": "【评论】N Engl J Med 刊载。原文未附结构化摘要。",
+   "citation": "N Engl J Med. 2026; 395(23): 2387-2388",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43159664/",
+   "date": "2026-12-10",
+   "authors": "Skalidis I, Togni M, Cook S",
+   "author_count": 3,
+   "doi": "10.1056/NEJMc2613283",
+   "study_type": "评论",
+   "pubtypes": [
+    "Letter",
+    "Comment"
+   ],
+   "mesh": [],
+   "departments": [
+    "循环器"
+   ]
+  },
+  {
+   "pmid": "43159663",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Functional Coronary Angiography in STEMI.",
+   "title_zh": "STEMI中的功能性冠状动脉造影。",
+   "summary_en": "",
+   "summary_zh": "【评论】N Engl J Med 刊载。原文未附结构化摘要。",
+   "citation": "N Engl J Med. 2026; 395(23): 2387",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43159663/",
+   "date": "2026-12-10",
+   "authors": "Magouliotis DE, Sicouri S, Ramlawi B",
+   "author_count": 3,
+   "doi": "10.1056/NEJMc2613283",
+   "study_type": "评论",
+   "pubtypes": [
+    "Letter",
+    "Comment"
+   ],
+   "mesh": [],
+   "departments": [
+    "循环器"
+   ]
+  },
+  {
+   "pmid": "43159662",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "In Vivo Base Editing of PCSK9 with VERVE-102 for Hypercholesterolemia. Reply.",
+   "title_zh": "使用VERVE-102对PCSK9进行体内碱基编辑以治疗高胆固醇血症。回复。",
+   "summary_en": "",
+   "summary_zh": "【评论】N Engl J Med 刊载。原文未附结构化摘要。",
+   "citation": "N Engl J Med. 2026; 395(23): 2386",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43159662/",
+   "date": "2026-12-10",
+   "authors": "Vafai SB, Flight PA, Kathiresan S",
+   "author_count": 3,
+   "doi": "10.1056/NEJMc2612946",
+   "study_type": "评论",
+   "pubtypes": [
+    "Letter",
+    "Comment"
+   ],
+   "mesh": [],
+   "departments": [
+    "内分泌/代谢"
+   ]
+  },
+  {
+   "pmid": "43159661",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "In Vivo Base Editing of PCSK9 with VERVE-102 for Hypercholesterolemia.",
+   "title_zh": "使用VERVE-102对PCSK9进行体内碱基编辑以治疗高胆固醇血症。",
+   "summary_en": "",
+   "summary_zh": "【评论】N Engl J Med 刊载。原文未附结构化摘要。",
+   "citation": "N Engl J Med. 2026; 395(23): 2385-2386",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43159661/",
+   "date": "2026-12-10",
+   "authors": "Fan J, Zhao S, Zhang K",
+   "author_count": 3,
+   "doi": "10.1056/NEJMc2612946",
+   "study_type": "评论",
+   "pubtypes": [
+    "Letter",
+    "Comment"
+   ],
+   "mesh": [],
+   "departments": [
+    "内分泌/代谢"
+   ]
+  },
+  {
+   "pmid": "43159660",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "In Vivo Base Editing of PCSK9 with VERVE-102 for Hypercholesterolemia.",
+   "title_zh": "使用VERVE-102对PCSK9进行体内碱基编辑以治疗高胆固醇血症。",
+   "summary_en": "",
+   "summary_zh": "【评论】N Engl J Med 刊载。原文未附结构化摘要。",
+   "citation": "N Engl J Med. 2026; 395(23): 2385",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43159660/",
+   "date": "2026-12-10",
+   "authors": "Delrue C, Speeckaert MM",
+   "author_count": 2,
+   "doi": "10.1056/NEJMc2612946",
+   "study_type": "评论",
+   "pubtypes": [
+    "Letter",
+    "Comment"
+   ],
+   "mesh": [],
+   "departments": [
+    "内分泌/代谢"
+   ]
+  },
+  {
+   "pmid": "43159659",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "In Vivo Base Editing of PCSK9 with VERVE-102 for Hypercholesterolemia.",
+   "title_zh": "使用VERVE-102对PCSK9进行体内碱基编辑以治疗高胆固醇血症。",
+   "summary_en": "",
+   "summary_zh": "【评论】N Engl J Med 刊载。原文未附结构化摘要。",
+   "citation": "N Engl J Med. 2026; 395(23): 2384-2385",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43159659/",
+   "date": "2026-12-10",
+   "authors": "Groothof D, Bakker SJL, Gans ROB",
+   "author_count": 3,
+   "doi": "10.1056/NEJMc2612946",
+   "study_type": "评论",
+   "pubtypes": [
+    "Letter",
+    "Comment"
+   ],
+   "mesh": [],
+   "departments": [
+    "内分泌/代谢"
+   ]
+  },
+  {
+   "pmid": "43159658",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Blue Diaper Syndrome, Absorptive Hypercalciuria, and ACE2 Variants.",
+   "title_zh": "蓝尿布综合征、吸收性高钙尿症和ACE2变异。",
+   "summary_en": "",
+   "summary_zh": "【通信】N Engl J Med 刊载。原文未附结构化摘要。",
+   "citation": "N Engl J Med. 2026; 395(23): 2382-2384",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43159658/",
+   "date": "2026-12-10",
+   "authors": "Schlingmann KP, Halwish MI, Mansouri M, Hernando N, Beck BB, Thiele H",
+   "author_count": 31,
+   "doi": "10.1056/NEJMc2602781",
+   "study_type": "通信",
+   "pubtypes": [
+    "Letter"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43159657",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Early Clinical Manifestations of IEC-HS after CAR T-Cell Therapy.",
+   "title_zh": "CAR T细胞治疗后IEC-HS的早期临床表现。",
+   "summary_en": "",
+   "summary_zh": "【通信】N Engl J Med 刊载。原文未附结构化摘要。",
+   "citation": "N Engl J Med. 2026; 395(23): 2380-2381",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43159657/",
+   "date": "2026-12-10",
+   "authors": "Zhang T, Zhao Y, Liu L, Wu H, Xue J",
+   "author_count": 5,
+   "doi": "10.1056/NEJMc2613590",
+   "study_type": "通信",
+   "pubtypes": [
+    "Letter"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43159656",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Mitigating Toxic Effects of CAR T-Cell Therapy for Autoimmune Disease.",
+   "title_zh": "减轻CAR T细胞疗法对自身免疫性疾病的毒性作用。",
+   "summary_en": "",
+   "summary_zh": "【述评】N Engl J Med 刊载。原文未附结构化摘要。",
+   "citation": "N Engl J Med. 2026; 395(23): 2377-2379",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43159656/",
+   "date": "2026-12-10",
+   "authors": "Schett G, June C",
+   "author_count": 2,
+   "doi": "10.1056/NEJMe2612937",
+   "study_type": "述评",
+   "pubtypes": [
+    "Editorial"
+   ],
+   "mesh": [],
+   "departments": [
+    "免疫/风湿"
+   ]
+  },
+  {
+   "pmid": "43159655",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "The Valve before the Stent - Sequencing Coronary Revascularization and TAVI.",
+   "title_zh": "先瓣膜后支架——冠状动脉血运重建和TAVI的顺序。",
+   "summary_en": "",
+   "summary_zh": "【述评】N Engl J Med 刊载。原文未附结构化摘要。",
+   "citation": "N Engl J Med. 2026; 395(23): 2374-2377",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43159655/",
+   "date": "2026-12-10",
+   "authors": "Kapadia SR",
+   "author_count": 1,
+   "doi": "10.1056/NEJMe2612574",
+   "study_type": "述评",
+   "pubtypes": [
+    "Editorial"
+   ],
+   "mesh": [],
+   "departments": [
+    "循环器"
+   ]
+  },
+  {
+   "pmid": "43159654",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Perioperative Enfortumab Vedotin in Bladder Cancer.",
+   "title_zh": "膀胱癌围手术期恩福妥单抗vedotin。",
+   "summary_en": "",
+   "summary_zh": "【述评】N Engl J Med 刊载。原文未附结构化摘要。",
+   "citation": "N Engl J Med. 2026; 395(23): 2372-2374",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43159654/",
+   "date": "2026-12-10",
+   "authors": "Bedke J",
+   "author_count": 1,
+   "doi": "10.1056/NEJMe2613109",
+   "study_type": "述评",
+   "pubtypes": [
+    "Editorial"
+   ],
+   "mesh": [],
+   "departments": [
+    "肿瘤",
+    "肾脏/泌尿"
+   ]
+  },
+  {
+   "pmid": "43159653",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Case 35-2026: A 76-Year-Old Woman with Vertigo and a Left Atrial Mass.",
+   "title_zh": "病例35-2026：一名76岁女性，有眩晕症状，左心房有肿块。",
+   "summary_en": "",
+   "summary_zh": "【病例报告】N Engl J Med 刊载。原文未附结构化摘要。",
+   "citation": "N Engl J Med. 2026; 395(23): 2359-2368",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43159653/",
+   "date": "2026-12-10",
+   "authors": "Sarma AA, Kozak BM, Chatur S, Mehla P, Langer NB, Fisch AS",
+   "author_count": 6,
+   "doi": "10.1056/NEJMcpc2603188",
+   "study_type": "病例报告",
+   "pubtypes": [
+    "Case Reports",
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43159652",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Mature Cystic Teratoma of the Ovary.",
+   "title_zh": "卵巢成熟性囊性畸胎瘤。",
+   "summary_en": "",
+   "summary_zh": "【病例报告】N Engl J Med 刊载。原文未附结构化摘要。",
+   "citation": "N Engl J Med. 2026; 395(23): 2358",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43159652/",
+   "date": "2026-12-10",
+   "authors": "Xie P, Zhang X",
+   "author_count": 2,
+   "doi": "10.1056/NEJMicm2611291",
+   "study_type": "病例报告",
+   "pubtypes": [
+    "Case Reports",
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43159651",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Coronary-Artery Bypass Grafting.",
+   "title_zh": "冠状动脉旁路移植术。",
+   "summary_en": "Coronary-artery bypass grafting is the most common cardiac operation worldwide. Evolving from early indirect procedures and enabled by coronary angiography in the late 1950s, contemporary coronary surgery includes median sternotomy, cardiopulmonary bypass, and grafting of the left internal thoracic artery to the left anterior descending artery and of the saphenous vein to the remaining coronary targets. Despite an increasingly older population with an increasing incidence of coexisting conditions, operative mortality remains low, with outcomes largely driven by the risk profile of patients. Major complications include myocardial infarction, stroke, delirium, acute kidney injury, postoperative atrial fibrillation, surgical-wound complications, and early readmissions, but most patients have ",
+   "summary_zh": "【综述】N Engl J Med 刊载。结论要点见下方原文摘要。",
+   "citation": "N Engl J Med. 2026; 395(23): 2344-2357",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43159651/",
+   "date": "2026-12-10",
+   "authors": "Gaudino M, Sandner S",
+   "author_count": 2,
+   "doi": "10.1056/NEJMra2516382",
+   "study_type": "综述",
+   "pubtypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "mesh": [
+    "Humans",
+    "Coronary Artery Bypass",
+    "Postoperative Complications"
+   ],
+   "departments": [
+    "循环器",
+    "外科"
+   ]
+  },
+  {
+   "pmid": "43147047",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Bring Back the Storytellers.",
+   "title_zh": "让故事讲述者回归。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】N Engl J Med 刊载。原文未附结构化摘要。",
+   "citation": "N Engl J Med. 2026; 395(23): 2290-2291",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43147047/",
+   "date": "2026-12-10",
+   "authors": "Kassirer JP, Verghese A, Horwitz RI",
+   "author_count": 3,
+   "doi": "10.1056/NEJMp2610481",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43147046",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Beyond a Single Tragedy - Rethinking Postpartum Care in the United States.",
+   "title_zh": "超越单一悲剧——重新思考美国的产后照护。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】N Engl J Med 刊载。原文未附结构化摘要。",
+   "citation": "N Engl J Med. 2026; 395(23): 2285-2287",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43147046/",
+   "date": "2026-12-10",
+   "authors": "Sultan P",
+   "author_count": 1,
+   "doi": "10.1056/NEJMp2613252",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43147043",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Covering Clinical Trial Costs - Challenging Proposed Boundaries.",
+   "title_zh": "支付临床试验费用——对拟议界限的挑战。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】N Engl J Med 刊载。原文未附结构化摘要。",
+   "citation": "N Engl J Med. 2026; 395(23): 2287-2289",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43147043/",
+   "date": "2026-12-10",
+   "authors": "Singhal U, Stensland KD, Unger JM, Morgan TM",
+   "author_count": 4,
+   "doi": "10.1056/NEJMp2612545",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43147033",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Chemical Ocular Injury from Acid.",
+   "title_zh": "酸性化学品导致的眼部损伤。",
+   "summary_en": "",
+   "summary_zh": "【病例报告】N Engl J Med 刊载。原文未附结构化摘要。",
+   "citation": "N Engl J Med. 2026; 395(23): e37",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43147033/",
+   "date": "2026-12-10",
+   "authors": "Han S, Wang T",
+   "author_count": 2,
+   "doi": "10.1056/NEJMicm2609707",
+   "study_type": "病例报告",
+   "pubtypes": [
+    "Case Reports",
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43111416",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Selective Estrogen Receptor Degraders for Early-Stage ER-Positive Breast Cancer - Dawn of a New Era?",
+   "title_zh": "用于早期ER阳性乳腺癌的选择性雌激素受体降解剂——新时代的曙光？",
+   "summary_en": "",
+   "summary_zh": "【述评】N Engl J Med 刊载。原文未附结构化摘要。",
+   "citation": "N Engl J Med. 2026; 395(23): 2370-2371",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43111416/",
+   "date": "2026-12-10",
+   "authors": "Goetz MP",
+   "author_count": 1,
+   "doi": "10.1056/NEJMe2613377",
+   "study_type": "述评",
+   "pubtypes": [
+    "Editorial"
+   ],
+   "mesh": [],
+   "departments": [
+    "肿瘤"
+   ]
+  },
+  {
+   "pmid": "43111415",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Giredestrant in the Treatment of ER-Positive, HER2-Negative Early Breast Cancer.",
+   "title_zh": "Giredestrant在ER阳性、HER2阴性早期乳腺癌治疗中的应用。",
+   "summary_en": "BACKGROUND: Adjuvant endocrine therapy remains the cornerstone of treatment for patients with estrogen receptor (ER)-positive early breast cancer. However, recurrence develops in up to one quarter of patients within 5 years after diagnosis, and a continuous risk persists for decades. METHODS: In this phase 3, multinational, open-label, randomized trial, we enrolled patients with ER-positive, human epidermal growth factor receptor 2 (HER2)-negative, stage I, II, or III, intermediate- or high-risk early breast cancer after surgery and chemotherapy (if administered). The patients were randomly assigned in a 1:1 ratio to receive giredestrant (a new oral selective ER degrader and full ER antagonist) or standard endocrine therapy. The primary end point was invasive disease-free survival. We repo",
+   "summary_zh": "【随机对照试验】N Engl J Med 刊载。结论要点见下方原文摘要。",
+   "citation": "N Engl J Med. 2026; 395(23): 2293-2305",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43111415/",
+   "date": "2026-12-10",
+   "authors": "Geyer CE, Bardia A, Hurvitz SA, Martín M, Jung KH, Rimawi MF",
+   "author_count": 27,
+   "doi": "10.1056/NEJMoa2608669",
+   "study_type": "随机对照试验",
+   "pubtypes": [
+    "Journal Article",
+    "Randomized Controlled Trial",
+    "Multicenter Study",
+    "Clinical Trial, Phase III"
+   ],
+   "mesh": [
+    "Humans",
+    "Female",
+    "Breast Neoplasms",
+    "Middle Aged",
+    "Erb-b2 Receptor Tyrosine Kinases",
+    "Receptors, Estrogen",
+    "Aged",
+    "Adult",
+    "Disease-Free Survival",
+    "Chemotherapy, Adjuvant"
+   ],
+   "departments": [
+    "肿瘤"
+   ]
+  },
+  {
+   "pmid": "42929692",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Durvalumab, Tremelimumab, and Enfortumab Vedotin in Muscle-Invasive Bladder Cancer.",
+   "title_zh": "Durvalumab、Tremelimumab和Enfortumab Vedotin治疗肌层浸润性膀胱癌。",
+   "summary_en": "BACKGROUND: The standard of care for patients with muscle-invasive bladder cancer continues to evolve. Whether perioperative durvalumab, with or without tremelimumab, plus neoadjuvant enfortumab vedotin is effective in such patients is unknown. METHODS: In this phase 3 open-label trial, we randomly assigned, in a 1:1:1 ratio, patients with muscle-invasive bladder cancer who were ineligible for or declined cisplatin-based chemotherapy to receive neoadjuvant durvalumab-enfortumab vedotin every 3 weeks for three cycles, followed by radical cystectomy and then adjuvant durvalumab every 4 weeks for nine cycles; neoadjuvant durvalumab-tremelimumab-enfortumab vedotin (tremelimumab for two cycles only), radical cystectomy, and adjuvant durvalumab-tremelimumab (tremelimumab for one cycle only); or ",
+   "summary_zh": "【随机对照试验】N Engl J Med 刊载。结论要点见下方原文摘要。",
+   "citation": "N Engl J Med. 2026; 395(23): 2306-2318",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42929692/",
+   "date": "2026-12-10",
+   "authors": "Powles T, Grande E, Simone G, Gómez de Liaño A, Maruzzo M, Velho PI",
+   "author_count": 26,
+   "doi": "10.1056/NEJMoa2608323",
+   "study_type": "随机对照试验",
+   "pubtypes": [
+    "Journal Article",
+    "Randomized Controlled Trial",
+    "Clinical Trial, Phase III",
+    "Multicenter Study"
+   ],
+   "mesh": [
+    "Humans",
+    "Urinary Bladder Neoplasms",
+    "Female",
+    "Antibodies, Monoclonal",
+    "Antibodies, Monoclonal, Humanized",
+    "Aged",
+    "Middle Aged",
+    "Male",
+    "Antineoplastic Combined Chemotherapy Protocols",
+    "Neoadjuvant Therapy"
+   ],
+   "departments": [
+    "肿瘤",
+    "肾脏/泌尿"
+   ]
+  },
+  {
+   "pmid": "42911185",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Sibeprenlimab in IgA Nephropathy - Final Phase 3 Trial Analysis.",
+   "title_zh": "Sibeprenlimab治疗IgA肾病——最终3期试验分析。",
+   "summary_en": "BACKGROUND: Sibeprenlimab, a humanized monoclonal antibody, selectively inhibits the cytokine A proliferation-inducing ligand (APRIL), a key driver of IgA nephropathy. Preliminary trial results with regard to the primary end point of the 24-hour urinary protein-to-creatinine ratio at 9 months after treatment as compared with baseline have been reported, but secondary end points, including outcomes regarding estimated glomerular filtration rate (eGFR), have not. METHODS: We randomly assigned adults with IgA nephropathy to receive subcutaneous sibeprenlimab (at a dose of 400 mg) or placebo every 4 weeks. The key secondary end point was the annualized slope of the eGFR over 24 months. Other secondary end points included the change in eGFR from baseline to 24 months, a composite kidney end poi",
+   "summary_zh": "【随机对照试验】N Engl J Med 刊载。结论要点见下方原文摘要。",
+   "citation": "N Engl J Med. 2026; 395(23): 2332-2343",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42911185/",
+   "date": "2026-12-10",
+   "authors": "Rizk DV, Barratt J, Suzuki Y, Zhang H, Wong MG, Liew A",
+   "author_count": 26,
+   "doi": "10.1056/NEJMoa2609127",
+   "study_type": "随机对照试验",
+   "pubtypes": [
+    "Journal Article",
+    "Randomized Controlled Trial",
+    "Multicenter Study",
+    "Clinical Trial, Phase III"
+   ],
+   "mesh": [
+    "Humans",
+    "Female",
+    "Glomerulonephritis, IGA",
+    "Glomerular Filtration Rate",
+    "Male",
+    "Adult",
+    "Double-Blind Method",
+    "Middle Aged",
+    "Antibodies, Monoclonal, Humanized",
+    "Tumor Necrosis Factor Ligand Superfamily Member 13"
+   ],
+   "departments": [
+    "肿瘤"
+   ]
+  },
+  {
+   "pmid": "42670987",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Timing of PCI in Patients Undergoing Transcatheter Aortic-Valve Implantation.",
+   "title_zh": "接受经导管主动脉瓣植入术患者的PCI时机。",
+   "summary_en": "BACKGROUND: Approximately one half of patients undergoing transcatheter aortic-valve implantation (TAVI) have concomitant coronary artery disease. Although percutaneous coronary intervention (PCI) is often performed before TAVI, the preferred treatment strategy has not been established. METHODS: We conducted an international, open-label, randomized, noninferiority trial at 48 centers in Europe. Patients with severe aortic stenosis and coronary artery disease were randomly assigned in a 1:1 ratio to a strategy of either TAVI before PCI (TAVI-first group) or PCI before TAVI (PCI-first group). The primary end point was a composite of death from any cause; nonfatal myocardial infarction; ischemia-driven revascularization; rehospitalization related to the valve, procedure, or heart failure; or ",
+   "summary_zh": "【随机对照试验】N Engl J Med 刊载。结论要点见下方原文摘要。",
+   "citation": "N Engl J Med. 2026; 395(23): 2319-2331",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42670987/",
+   "date": "2026-12-10",
+   "authors": "Stähli BE, Ruschitzka F, Westermann D, Linke A, Mangner N, Van Mieghem NM",
+   "author_count": 45,
+   "doi": "10.1056/NEJMoa2606924",
+   "study_type": "随机对照试验",
+   "pubtypes": [
+    "Journal Article",
+    "Randomized Controlled Trial",
+    "Multicenter Study",
+    "Equivalence Trial"
+   ],
+   "mesh": [
+    "Humans",
+    "Aortic Valve Stenosis",
+    "Transcatheter Aortic Valve Replacement",
+    "Female",
+    "Percutaneous Coronary Intervention",
+    "Male",
+    "Aged, 80 and over",
+    "Aged",
+    "Coronary Artery Disease",
+    "Kaplan-Meier Estimate"
+   ],
+   "departments": [
+    "循环器"
+   ]
+  },
+  {
+   "pmid": "43161440",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "A reasoning large language model for rare-disease diagnosis: a randomized AI physician-assistance trial.",
+   "title_zh": "用于罕见病诊断的推理型大型语言模型：一项随机的 AI 辅助医生试验。",
+   "summary_en": "Rare diseases affect millions of individuals worldwide, yet timely diagnosis remains a major public health challenge. Although large language models (LLMs) have shown promise for supporting rare-disease diagnosis, current models are constrained by insufficient clinical deployability, limited clinically grounded evidence and scarce training data. Here we present RaDaR (Rare Disease Navigator), an open-source reasoning LLM (32 billion parameters) for rare-disease diagnosis. RaDaR was trained on 49,170 publicly available free-text cases and 104,666 synthetic cases using reasoning distillation and direct preference optimization. RaDaR showed the strongest performance among evaluated open-source models, including 671-billion-parameter DeepSeek-R1, across public benchmarks and four external vali",
+   "summary_zh": "【研究论文】Nat Med 刊载。结论要点见下方原文摘要。",
+   "citation": "Nat Med. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43161440/",
+   "date": "2026-12-09",
+   "authors": "Chen H, Zhou S, Zhao Z, Hu S, Jin X, Ji H",
+   "author_count": 31,
+   "doi": "10.1038/s41591-026-04765-0",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43160837",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Universal basic services is a model for greater equality in wellbeing.",
+   "title_zh": "普遍基本服务是实现福祉更加平等的模式。",
+   "summary_en": "",
+   "summary_zh": "【述评】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101437",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43160837/",
+   "date": "2026-12-09",
+   "authors": "Coote A",
+   "author_count": 1,
+   "doi": "10.1136/bmj-2026-101437",
+   "study_type": "述评",
+   "pubtypes": [
+    "Editorial"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43160836",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Ehlers-Danlos syndromes: What you need to know about classification changes amid patient backlash and U turn.",
+   "title_zh": "埃勒斯-当洛斯综合征：在患者强烈不满和政策大转弯的背景下，您需要了解有关分类变更的信息。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101698",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43160836/",
+   "date": "2026-12-09",
+   "authors": "Iacobucci G",
+   "author_count": 1,
+   "doi": "10.1136/bmj-2026-101698",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43160835",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Good news from 2026.",
+   "title_zh": "来自2026年的好消息。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101413",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43160835/",
+   "date": "2026-12-09",
+   "authors": "Looi MK",
+   "author_count": 1,
+   "doi": "10.1136/bmj-2026-101413",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43160832",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "The randomised controlled trail: exploratory study of an emerging clinical trial variant of unknown virulence.",
+   "title_zh": "随机对照试验：对一种毒力未知的新兴临床试验变体的探索性研究。",
+   "summary_en": "OBJECTIVE: To hunt for evidence of a potentially novel clinical trial variant, the randomised controlled trail, in the scientific literature. DESIGN: Exploratory investigation. SAMPLE: 3336 identified articles in a PubMed search from inception to 24 March 2026 for \"randomised controlled trail.\" MAIN OUTCOME MEASURES: The emergence, temporal spread, and distribution of randomised controlled trails in the scientific literature. RESULTS: 1961 of 3336 identified articles appeared to be a randomised controlled trail, or a reference to one. The first randomised controlled trail appeared in May 1974, followed by sporadic appearances (<10 yearly) over the next 20 years. Since 1994, however, growth has been exponential, peaking at 194 in 2022 followed by a plateau. Most identified cases were parall",
+   "summary_zh": "【综述】BMJ 刊载。结论要点见下方原文摘要。",
+   "citation": "BMJ. 2026; 395: e101346",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43160832/",
+   "date": "2026-12-09",
+   "authors": "Bolland MJ, Avenell A, Grey A",
+   "author_count": 3,
+   "doi": "10.1136/bmj-2026-101346",
+   "study_type": "综述",
+   "pubtypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "mesh": [
+    "Humans",
+    "Randomized Controlled Trials as Topic"
+   ],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43160831",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Whitty's report provides a route to improving primary care in rural areas.",
+   "title_zh": "惠蒂的报告为改善农村地区初级医疗提供了途径。",
+   "summary_en": "",
+   "summary_zh": "【述评】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101707",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43160831/",
+   "date": "2026-12-09",
+   "authors": "Majeed A, Wang H, Weber J",
+   "author_count": 3,
+   "doi": "10.1136/bmj-2026-101707",
+   "study_type": "述评",
+   "pubtypes": [
+    "Editorial"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43160813",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "\"Canadian covid\": What do we know about the PJ.2.1 variant?",
+   "title_zh": "“加拿大新冠病毒”：我们对PJ.2.1变异株了解多少？",
+   "summary_en": "",
+   "summary_zh": "【研究论文】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101697",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43160813/",
+   "date": "2026-12-09",
+   "authors": "Mahase E",
+   "author_count": 1,
+   "doi": "10.1136/bmj-2026-101697",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "感染"
+   ]
+  },
+  {
+   "pmid": "43160810",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "The joy of Statistics Notes.",
+   "title_zh": "《统计学的乐趣》笔记。",
+   "summary_en": "",
+   "summary_zh": "【述评】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101528",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43160810/",
+   "date": "2026-12-09",
+   "authors": "Collins GS, Riley RD",
+   "author_count": 2,
+   "doi": "10.1136/bmj-2026-101528",
+   "study_type": "述评",
+   "pubtypes": [
+    "Editorial"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43160809",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Visualising the world of health: map projections at The BMJ.",
+   "title_zh": "可视化健康世界：BMJ的地图投影。",
+   "summary_en": "",
+   "summary_zh": "【述评】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101468",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43160809/",
+   "date": "2026-12-09",
+   "authors": "Stahl-Timmins W, Clark J",
+   "author_count": 2,
+   "doi": "10.1136/bmj-2026-101468",
+   "study_type": "述评",
+   "pubtypes": [
+    "Editorial"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43160808",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "False hope in cancer drug trials: how consent forms keep patients in the dark.",
+   "title_zh": "抗癌药物试验中的虚假希望：知情同意书如何让患者蒙在鼓里。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101611",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43160808/",
+   "date": "2026-12-09",
+   "authors": "Menikoff J, Doshi P",
+   "author_count": 2,
+   "doi": "10.1136/bmj-2026-101611",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "肿瘤"
+   ]
+  },
+  {
+   "pmid": "43160807",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Randox rolls out controversial Galleri cancer test despite failure in NHS trial.",
+   "title_zh": "尽管在英国国民保健服务（NHS）的试验中失败，Randox仍推出有争议的Galleri癌症检测。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101713",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43160807/",
+   "date": "2026-12-09",
+   "authors": "Mahase E",
+   "author_count": 1,
+   "doi": "10.1136/bmj-2026-101713",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "肿瘤"
+   ]
+  },
+  {
+   "pmid": "43160804",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Ultraprocessed foods: US government proposes new definition.",
+   "title_zh": "超加工食品：美国政府提出新定义。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101708",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43160804/",
+   "date": "2026-12-09",
+   "authors": "Furneaux R",
+   "author_count": 1,
+   "doi": "10.1136/bmj-2026-101708",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43160238",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Ending violence against women: focusing on early intervention and prevention with boys and men.",
+   "title_zh": "消除暴力侵害妇女行为：重点关注对男孩和男子的早期干预和预防。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43160238/",
+   "date": "2026-12-09",
+   "authors": "Flood M, Dembele L, Hegarty K",
+   "author_count": 3,
+   "doi": "10.1016/S0140-6736(26)02405-0",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43160237",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Reforming the global health architecture for true country ownership.",
+   "title_zh": "改革全球卫生架构，实现真正的国家自主权。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43160237/",
+   "date": "2026-12-09",
+   "authors": "Merson M, Ratevosian J",
+   "author_count": 2,
+   "doi": "10.1016/S0140-6736(26)02409-8",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "公共卫生"
+   ]
+  },
+  {
+   "pmid": "43160209",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Cryo-EM structures of brain-derived metabotropic glutamate receptors.",
+   "title_zh": "脑源性代谢型谷氨酸受体的冷冻电镜结构。",
+   "summary_en": "Glutamate is the main excitatory neurotransmitter in the brain and mediates its actions through both ionotropic (e.g., NMDA and AMPA) and metabotropic glutamate receptors (mGluRs). Group II and III mGluRs, which presynaptically inhibit glutamate release, are important for synaptic plasticity, modulating neuronal excitation, learning, and memory. Our current understanding of the structural organization and dynamics of mGluRs relies mainly on studies using recombinant and highly engineered systems in vitro. Here, we combine CRISPR-mediated protein tagging, proteomics, and rapid immunoaffinity purification to isolate endogenous mGluR2-containing assemblies from mouse brain and visualize them via cryo-electron microscopy (cryo-EM). Analysis of the particle sets reveals receptor assemblies that",
+   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "citation": "Cell. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43160209/",
+   "date": "2026-12-09",
+   "authors": "Wright NJ, Chiu YT, Sakamoto K, Dewran Kocak D, Llorach P, Fordyce BA",
+   "author_count": 14,
+   "doi": "10.1016/j.cell.2026.11.012",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "神经"
+   ]
+  },
+  {
+   "pmid": "43160208",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Transposable element co-option drives transcription factor neofunctionalization.",
+   "title_zh": "转座元件的协同选择驱动转录因子新功能化。",
+   "summary_en": "Gene duplication and domain acquisition are key mechanisms driving protein diversification. However, the impact of these processes on the function and evolution of transcription factors (TFs) remains poorly characterized. Here, we show that the domain of unknown function 3669 (DUF3669), found in a subset of KRAB zinc-finger proteins (KZFPs), originated from the co-option of a fragment of a LINE 1 (L1) transposable element (TE). Like its L1-encoded ancestor, the DUF3669 promotes KZFP trimerization, foci formation, and RNA-associated features. Notably, the TE-derived domain influences genomic recruitment and lineage-specifying activity of these TFs in human embryonic stem cells. Our findings establish a direct link between TE co-option and TF neofunctionalization, illustrating how mobile gen",
+   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "citation": "Cell. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43160208/",
+   "date": "2026-12-09",
+   "authors": "Rosspopoff O, Milovanović D, Gralak A, Martins F, Offner S, Raclot C",
+   "author_count": 15,
+   "doi": "10.1016/j.cell.2026.11.011",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43159668",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Azithromycin to Prevent Infection in Child Contacts of Patients with Cholera.",
+   "title_zh": "阿奇霉素用于预防霍乱患者儿童密切接触者的感染。",
+   "summary_en": "BACKGROUND: Whether azithromycin prophylaxis is effective in preventing Vibrio cholerae infection among household contacts of patients with cholera is uncertain. METHODS: We conducted a double-blind, household-randomized, placebo-controlled trial in Bangladesh involving children 1 to 15 years of age who were household contacts of patients with acute watery diarrhea and a positive rapid test for V. cholerae O1. Participants were randomly assigned by household to receive a single dose of azithromycin or placebo. The primary outcome was culture-confirmed infection within 7 days after dose administration. Antimicrobial resistance was assessed by susceptibility testing of incident V. cholerae isolates and metagenomic profiling of resistance genes in stool at baseline, on day 4, and at 6 months.",
+   "summary_zh": "【研究论文】N Engl J Med 刊载。结论要点见下方原文摘要。",
+   "citation": "N Engl J Med. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43159668/",
+   "date": "2026-12-09",
+   "authors": "Akter A, Rao SR, Bhuiyan MTR, Chac D, Ahmmed F, Slater DM",
+   "author_count": 17,
+   "doi": "10.1056/NEJMoa2600885",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "感染",
+    "儿科"
+   ]
+  },
+  {
+   "pmid": "43159451",
+   "journal": "Science Translational Medicine",
+   "journal_abbr": "Sci Transl Med",
+   "title_en": "Targeting potassium chloride cotransporter KCC2 to restore motor neuron function in models of amyotrophic lateral sclerosis.",
+   "title_zh": "靶向氯化钾共转运蛋白KCC2以恢复肌萎缩侧索硬化症模型中的运动神经元功能。",
+   "summary_en": "Hyperexcitability in cells throughout the corticospinal tract is a presymptomatic feature of amyotrophic lateral sclerosis (ALS) associated with lethal motor degeneration. Disinhibition is a possible cause of this hyperexcitability, potentially implicating the central nervous system-specific potassium chloride cotransporter KCC2. As a core regulator of GABAergic inhibition, KCC2 has been implicated in several neurological disorders. Here, we show that KCC2 is down-regulated in the membranes of motor cortex neurons in postmortem tissue from patients with SOD1-ALS, C9orf72-ALS, and sporadic ALS. Increased protein levels of KCC2 were found in plasma and cerebrospinal fluid of patients with ALS and mice harboring the SOD1G93A mutation. Longitudinal analysis of disease progression in both SOD1G",
+   "summary_zh": "【研究论文】Sci Transl Med 刊载。结论要点见下方原文摘要。",
+   "citation": "Sci Transl Med. 2026; 18(879): eadx3674",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43159451/",
+   "date": "2026-12-09",
+   "authors": "Khademullah CS, Bourbonnais J, Demers J, Chaineau M, Castellanos-Montiel MJ, Keramidis I",
+   "author_count": 21,
+   "doi": "10.1126/scitranslmed.adx3674",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [
+    "Animals",
+    "K Cl- Cotransporters",
+    "Symporters",
+    "Amyotrophic Lateral Sclerosis",
+    "Humans",
+    "Motor Neurons",
+    "Disease Models, Animal",
+    "Mice",
+    "Female",
+    "Mice, Transgenic"
+   ],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43159450",
+   "journal": "Science Translational Medicine",
+   "journal_abbr": "Sci Transl Med",
+   "title_en": "Lipid mobilization establishes metabolic tolerance and prevents physiologic collapse in infection.",
+   "title_zh": "脂质动员建立代谢耐受并防止感染中的生理崩溃",
+   "summary_en": "Survival during infection depends on both pathogen clearance and the ability to tolerate infection-induced physiological changes. Metabolic adaptations are a central component of this tolerance, but the mechanisms underlying these responses remain incompletely defined. We identify white adipose tissue (WAT) lipolysis as a central regulator of metabolic tolerance to infection. In patients with sepsis, higher circulating nonesterified fatty acid (NEFA) levels were associated with reduced mortality. In mouse models of polymicrobial sepsis, infection induced adipose lipolysis and increased circulating NEFAs. Genetic ablation of adipose triglyceride lipase (ATGL) in mouse adipose tissue impaired lipolysis, leading to hypothermia, bradycardia, and increased mortality without altering immune cell",
+   "summary_zh": "【研究论文】Sci Transl Med 刊载。结论要点见下方原文摘要。",
+   "citation": "Sci Transl Med. 2026; 18(879): eaeh6571",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43159450/",
+   "date": "2026-12-09",
+   "authors": "Sarkar A, Xie S, Alipanah-Lechner N, Rizvi SMMA, Gwatiringa T, Heston S",
+   "author_count": 35,
+   "doi": "10.1126/scitranslmed.aeh6571",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [
+    "Animals",
+    "Lipolysis",
+    "Humans",
+    "Sepsis",
+    "Lipase",
+    "Fatty Acids, Nonesterified",
+    "Adipose Tissue, White",
+    "Mice",
+    "Acyltransferases",
+    "Lipid Metabolism"
+   ],
+   "departments": [
+    "感染"
+   ]
+  },
+  {
+   "pmid": "43159449",
+   "journal": "Science Translational Medicine",
+   "journal_abbr": "Sci Transl Med",
+   "title_en": "Phylogeny-driven design of broadly protective sarbecovirus receptor binding domain nanoparticle vaccines.",
+   "title_zh": "基于系统发育的广谱保护性萨贝科病毒受体结合域纳米颗粒疫苗的设计。",
+   "summary_en": "Vaccines against emerging severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) variants and other sarbecoviruses with pandemic potential must elicit robust humoral immune responses in naive and SARS-CoV-2 spike (S) protein-imprinted populations. Here, we designed mosaic protein nanoparticle (NP) vaccines codisplaying distinct receptor binding domains (RBDs) from phylogenetic clades with zoonotic potential and evaluated their immunogenicity in both naive and preimmune animals. These vaccines elicited plasma antibody responses that broadly neutralized and triggered Fc-dependent effector functions against vaccine-matched and vaccine-mismatched SARS-CoV-2 variants and against other sarbecoviruses in a clade-specific manner in both naive and mRNA-1273-vaccinated animals. Mosaic RBD-NPs ",
+   "summary_zh": "【研究论文】Sci Transl Med 刊载。结论要点见下方原文摘要。",
+   "citation": "Sci Transl Med. 2026; 18(879): eaeh3325",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43159449/",
+   "date": "2026-12-09",
+   "authors": "Addetia A, Schäfer A, Sprouse KR, Valdez A, Taylor A, Navarro MJ",
+   "author_count": 33,
+   "doi": "10.1126/scitranslmed.aeh3325",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [
+    "Animals",
+    "Spike Glycoprotein, Coronavirus",
+    "SARS-CoV-2",
+    "Phylogeny",
+    "Nanovaccines",
+    "COVID-19 Vaccines",
+    "Mice",
+    "Antibodies, Viral",
+    "COVID-19",
+    "Protein Domains"
+   ],
+   "departments": [
+    "感染",
+    "疫苗"
+   ]
+  },
+  {
+   "pmid": "43159448",
+   "journal": "Science Translational Medicine",
+   "journal_abbr": "Sci Transl Med",
+   "title_en": "DCAF7 orchestrates a proinflammatory switch in hepatocytes to trigger steatosis-to-steatohepatitis progression via HDAC1 ubiquitination.",
+   "title_zh": "DCAF7通过HDAC1泛素化在肝细胞中介导促炎性开关，从而引发脂肪变性向脂肪性肝炎的进展。",
+   "summary_en": "Metabolic dysfunction-associated steatohepatitis (MASH) develops after the acquisition of a proinflammatory phenotype in hepatocytes with progressive steatosis. However, the early-stage mechanisms triggering this phenotypic switch remain largely elusive. Here, through a phenotype-based high-throughput screen targeting ubiquitin-modifying enzymes, DDB1- and CUL4-associated factor 7 (DCAF7) was identified as a key determinant of a proinflammatory and steatotic epigenomic landscape of hepatocytes in mice and humans, thereby facilitating steatosis-to-steatohepatitis transition. Hepatocyte-specific knockout of Dcaf7 suppressed progression of hepatic steatosis into steatohepatitis in multiple murine models. Clinically, up-regulation of hepatocytic DCAF7 correlated with MASH severity in patients.",
+   "summary_zh": "【研究论文】Sci Transl Med 刊载。结论要点见下方原文摘要。",
+   "citation": "Sci Transl Med. 2026; 18(879): eaeg4258",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43159448/",
+   "date": "2026-12-09",
+   "authors": "Yin X, Hou Y, Zhong H, Chen X, Wang S, Chu Z",
+   "author_count": 30,
+   "doi": "10.1126/scitranslmed.aeg4258",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [
+    "Animals",
+    "Hepatocytes",
+    "Ubiquitination",
+    "Fatty Liver",
+    "Humans",
+    "Disease Progression",
+    "Histone Deacetylase 1",
+    "Inflammation",
+    "Mice, Inbred C57BL",
+    "Mice"
+   ],
+   "departments": [
+    "消化器"
+   ]
+  },
+  {
+   "pmid": "43159447",
+   "journal": "Science Translational Medicine",
+   "journal_abbr": "Sci Transl Med",
+   "title_en": "AAV-delivered IgG therapeutics targeting HIV-1 prevent virus rebound after ART cessation in SHIV-infected infant macaques.",
+   "title_zh": "靶向HIV-1的AAV递送IgG治疗药物可预防SHIV感染的幼年猕猴在停用ART后病毒反弹。",
+   "summary_en": "Passive immunization with HIV-1 broadly neutralizing antibodies (bNAbs) promises to improve virologic outcomes in children living with HIV (CLWH), but reliance on repeated dosing limits feasibility. Because adeno-associated virus (AAV)-mediated gene transfer can lead to prolonged bNAb expression after a one-time intramuscular administration, we evaluated whether this approach could prevent virus rebound after analytical treatment interruption (ATI) in orally simian-HIV-infected infant rhesus macaques, a model for peripartum transmission. Here, we report the therapeutic efficacy of AAV-vectored codelivery of the bNAb 10-1074 and the immunoadhesin eCD4-Ig in two independent studies, in which antiretroviral therapy (ART) and AAV vectors were administered at either week 1 or week 3 postinfecti",
+   "summary_zh": "【研究论文】Sci Transl Med 刊载。结论要点见下方原文摘要。",
+   "citation": "Sci Transl Med. 2026; 18(879): eaei2422",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43159447/",
+   "date": "2026-12-09",
+   "authors": "O'Hagan D, Da Silva LCF, Wolters R, Fennessey CM, Ordonez T, Pandey S",
+   "author_count": 27,
+   "doi": "10.1126/scitranslmed.aei2422",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [
+    "Animals",
+    "Dependovirus",
+    "HIV-1",
+    "Immunoglobulin G",
+    "Macaca mulatta",
+    "Simian Acquired Immunodeficiency Syndrome",
+    "Simian Immunodeficiency Virus",
+    "Antibodies, Neutralizing",
+    "Viral Load",
+    "Genetic Vectors"
+   ],
+   "departments": [
+    "感染",
+    "遗传/基因"
+   ]
+  },
+  {
+   "pmid": "43159446",
+   "journal": "Science Translational Medicine",
+   "journal_abbr": "Sci Transl Med",
+   "title_en": "Epigenetic reprogramming alters human intestinal stem cell fate in pouchitis.",
+   "title_zh": "表观遗传重编程改变了回肠囊炎中的人肠道干细胞命运。",
+   "summary_en": "Intestinal stem cells (ISCs) mediate the continuous renewal of the epithelium during homeostasis and recovery from injury. Inflammatory mediators linked to intestinal diseases activate the Janus kinase (JAK)/signal transducer and activator of transcription (STAT) pathway. To investigate the molecular impact of inflammation on human ISCs and the role of JAK/STAT signaling, we established an organoid model derived from individuals with pouchitis, a poorly understood and difficult to treat form of inflammatory bowel disease that develops in an organ generated from ileal pouch-anal anastomosis surgery. Compared with noninflamed specimens, pouchitis organoids exhibited increased apoptosis and secretory lineage differentiation that were stable after multiple passages, similar to findings in prim",
+   "summary_zh": "【研究论文】Sci Transl Med 刊载。结论要点见下方原文摘要。",
+   "citation": "Sci Transl Med. 2026; 18(879): eaec8669",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43159446/",
+   "date": "2026-12-09",
+   "authors": "Zhou C, Liu S, Cen Feng JYC, Ventre KS, Li T, Axelrad JE",
+   "author_count": 8,
+   "doi": "10.1126/scitranslmed.aec8669",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [
+    "Humans",
+    "Stem Cells",
+    "Epigenesis, Genetic",
+    "Cell Differentiation",
+    "Janus Kinases",
+    "Pouchitis",
+    "Intestines",
+    "Organoids",
+    "Signal Transduction",
+    "Cellular Reprogramming"
+   ],
+   "departments": [
+    "消化器",
+    "遗传/基因"
+   ]
+  },
+  {
+   "pmid": "43159110",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Such slight ligaments.",
+   "title_zh": "如此轻微的韧带",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43159110/",
+   "date": "2026-12-09",
+   "authors": "Sheppe AH",
+   "author_count": 1,
+   "doi": "10.1001/jama.2026.20328",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43159106",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Coronary Artery Calcium Score Added to the PREVENT-ASCVD Equations-Reply.",
+   "title_zh": "将冠状动脉钙化评分纳入PREVENT-ASCVD方程——答复。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43159106/",
+   "date": "2026-12-09",
+   "authors": "Shah NS, Greenland P, Khan SS",
+   "author_count": 3,
+   "doi": "10.1001/jama.2026.23307",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "循环器"
+   ]
+  },
+  {
+   "pmid": "43159102",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Coronary Artery Calcium Score Added to the PREVENT-ASCVD Equations.",
+   "title_zh": "将冠状动脉钙化评分纳入PREVENT-ASCVD方程。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43159102/",
+   "date": "2026-12-09",
+   "authors": "Agatston A, Naghavi M, Williams K",
+   "author_count": 3,
+   "doi": "10.1001/jama.2026.23303",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "循环器"
+   ]
+  },
+  {
+   "pmid": "43159101",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Long-Term Legacy of Statins for Primary Cardiovascular Disease Prevention in Men: The West of Scotland Coronary Prevention Study.",
+   "title_zh": "他汀类药物在男性中用于心血管疾病一级预防的长期影响：苏格兰西部冠心病预防研究。",
+   "summary_en": "IMPORTANCE: Uncertainty regarding long-term efficacy and safety of statins may contribute to suboptimal uptake for primary prevention of cardiovascular disease. OBJECTIVE: To report long-term outcomes for men randomized to low-density lipoprotein cholesterol (LDL-C) lowering with pravastatin in the West of Scotland Coronary Prevention Study. DESIGN, SETTING, AND PARTICIPANTS: Remote follow-up at up to 29.8 years (November 1, 2018) of 6595 men aged 45 to 64 years with high LDL-C levels (≥155 mg/dL [4.0 mmol/L] on 2 separate occasions) and no history of myocardial infarction who were randomized in 120 primary care screening clinics in Scotland (February 1, 1989, through September 30, 1991). Incident events and long-term posttrial statin use were ascertained via linkage to routine electronic ",
+   "summary_zh": "【研究论文】JAMA 刊载。结论要点见下方原文摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43159101/",
+   "date": "2026-12-09",
+   "authors": "Petrie JR, Young R, Wilson R, Packard CJ, Macfarlane PW, Ford I",
+   "author_count": 6,
+   "doi": "10.1001/jama.2026.22665",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "循环器"
+   ]
+  },
+  {
+   "pmid": "43159097",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Transthyretin Amyloid Cardiomyopathy in Gene Silencer Therapy-Reply.",
+   "title_zh": "基因沉默疗法中的甲状腺素结合蛋白淀粉样心肌病——答复。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43159097/",
+   "date": "2026-12-09",
+   "authors": "Gillmore JD, Hamatani Y, Solomon SD",
+   "author_count": 3,
+   "doi": "10.1001/jama.2026.23668",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43159096",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Transthyretin Amyloid Cardiomyopathy in Gene Silencer Therapy.",
+   "title_zh": "基因沉默疗法中的甲状腺素运载蛋白淀粉样心肌病。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43159096/",
+   "date": "2026-12-09",
+   "authors": "Grübler MR, König L, Verheyen N",
+   "author_count": 3,
+   "doi": "10.1001/jama.2026.23665",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43159083",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Long-Term Legacy of Statins for Primary Cardiovascular Disease Prevention in Men: Research Summary.",
+   "title_zh": "他汀类药物在男性中用于心血管疾病一级预防的长期影响：研究综述。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026: e2623157",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43159083/",
+   "date": "2026-12-09",
+   "authors": "",
+   "author_count": 0,
+   "doi": "10.1001/jama.2026.23157",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "循环器"
+   ]
+  },
+  {
+   "pmid": "43159078",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Ties That Bind: Medicine, Poetry, and Monstrous Death.",
+   "title_zh": "纽带：医学、诗歌和骇人听闻的死亡。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43159078/",
+   "date": "2026-12-09",
+   "authors": "Campo R",
+   "author_count": 1,
+   "doi": "10.1001/jama.2026.20331",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43159070",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "The 30-Year Legacy of Statin Therapy.",
+   "title_zh": "他汀类药物治疗的30年传承。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43159070/",
+   "date": "2026-12-09",
+   "authors": "Strandberg TE, Kivimäki M",
+   "author_count": 2,
+   "doi": "10.1001/jama.2026.23201",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43159068",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Anomalous Aortic Origin of a Coronary Artery.",
+   "title_zh": "冠状动脉异常性主动脉起源。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43159068/",
+   "date": "2026-12-09",
+   "authors": "Sperotto F, Gräni C, Newburger JW",
+   "author_count": 3,
+   "doi": "10.1001/jama.2026.20682",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "循环器"
+   ]
+  },
+  {
+   "pmid": "43158684",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Umbilical Cord Milking vs Early Cord Clamping in Nonvigorous Late Preterm and Term Infants: Research Summary.",
+   "title_zh": "对非活力晚期早产儿和足月儿进行脐带挤压与早期脐带结扎的比较：研究综述。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026: e2624943",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43158684/",
+   "date": "2026-12-09",
+   "authors": "",
+   "author_count": 0,
+   "doi": "10.1001/jama.2026.24943",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "儿科"
+   ]
+  },
+  {
+   "pmid": "43158683",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Rethinking Cord Management for Nonvigorous Newborn Infants.",
+   "title_zh": "重新思考对非活力型新生儿的脐带处理。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43158683/",
+   "date": "2026-12-09",
+   "authors": "Kong JY, Solevåg AL, Oei JL",
+   "author_count": 3,
+   "doi": "10.1001/jama.2026.24804",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "儿科"
+   ]
+  },
+  {
+   "pmid": "43158682",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Umbilical Cord Milking vs Early Cord Clamping in Nonvigorous Late Preterm and Term Infants: The CORDMILK Randomized Clinical Trial.",
+   "title_zh": "对非活力晚期早产儿和足月儿进行脐带挤压与早期脐带结扎的比较：CORDMILK随机临床试验。",
+   "summary_en": "IMPORTANCE: Nonvigorous infants may benefit from placental transfusion, but delayed cord clamping is often not feasible when immediate resuscitation is required. Umbilical cord milking is a rapid method of placental transfusion that can be performed before resuscitation; however, evidence regarding its safety and effectiveness in this population is limited. OBJECTIVE: To determine whether umbilical cord milking, compared with early cord clamping, reduces the composite outcome of death during the birth hospitalization or moderate to severe hypoxic-ischemic encephalopathy among nonvigorous late preterm and term infants. DESIGN, SETTING, AND PARTICIPANTS: Pragmatic, multicenter, cluster-randomized crossover trial conducted in 7 hospitals in India between October 2022 and September 2025 and en",
+   "summary_zh": "【研究论文】JAMA 刊载。结论要点见下方原文摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43158682/",
+   "date": "2026-12-09",
+   "authors": "Aghai ZH, Dhaded SM, Katheria A, Yogeshkumar S, Vernekar SS, Parvekar S",
+   "author_count": 36,
+   "doi": "10.1001/jama.2026.24529",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "儿科"
+   ]
+  },
+  {
+   "pmid": "43158512",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Sacituzumab Tirumotecan in Untreated Advanced Triple-Negative Breast Cancer.",
+   "title_zh": "未接受治疗的晚期三阴性乳腺癌患者使用 Sacituzumab Tirumotecan。",
+   "summary_en": "BACKGROUND: Sacituzumab tirumotecan, a trophoblast cell-surface antigen 2-directed antibody-drug conjugate, has clinical activity in patients with previously treated advanced triple-negative breast cancer. METHODS: In a phase 3, open-label trial conducted at 71 centers in China, we randomly assigned, in a 1:1 ratio, patients with untreated, unresectable recurrent or metastatic triple-negative breast cancer to receive sacituzumab tirumotecan or investigator's choice of chemotherapy. Randomization was stratified according to the disease-free interval and presence or absence of liver metastases. Eligible patients had a programmed death ligand 1 (PD-L1) combined positive score of less than 10 or a score of 10 or higher with recurrence after programmed cell death 1 or PD-L1 inhibitor treatment ",
+   "summary_zh": "【研究论文】N Engl J Med 刊载。结论要点见下方原文摘要。",
+   "citation": "N Engl J Med. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43158512/",
+   "date": "2026-12-09",
+   "authors": "Fan L, Li H, Liu X, Zhang Q, Liu Y, Cui J",
+   "author_count": 33,
+   "doi": "10.1056/NEJMoa2611997",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "肿瘤"
+   ]
+  },
   {
    "pmid": "43155144",
    "journal": "Nature Medicine",
@@ -534,15 +2085,15 @@
    ],
    "mesh": [
     "Humans",
-    "Ischemic Stroke",
-    "Fibrinolytic Agents",
-    "Thrombolytic Therapy",
-    "Thrombectomy",
-    "Time-to-Treatment",
-    "Stroke",
     "Endovascular Procedures",
+    "Fibrinolytic Agents",
+    "Ischemic Stroke",
+    "Practice Guidelines as Topic",
+    "Thrombectomy",
+    "Thrombolytic Therapy",
+    "Time-to-Treatment",
     "Tissue Plasminogen Activator",
-    "Brain Ischemia"
+    "Tomography, X-Ray Computed"
    ],
    "departments": [
     "循环器",
@@ -812,16 +2363,17 @@
    "title_en": "Communicating Risk of Intramuscular Vitamin K Declination in the US.",
    "title_zh": "美国关于拒绝肌内注射维生素K的风险沟通",
    "summary_en": "",
-   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "summary_zh": "【评论】JAMA 刊载。原文未附结构化摘要。",
    "citation": "JAMA. 2026; 336(22): 2041-2042",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42986724/",
    "date": "2026-12-08",
    "authors": "Kair LR, Goyal N, Phillipi CA",
    "author_count": 3,
    "doi": "10.1001/jama.2026.23146",
-   "study_type": "研究论文",
+   "study_type": "评论",
    "pubtypes": [
-    "Journal Article"
+    "Journal Article",
+    "Comment"
    ],
    "mesh": [],
    "departments": [
@@ -835,29 +2387,28 @@
    "title_en": "Nonreceipt of Newborn Vitamin K and Risk of Bleeding.",
    "title_zh": "新生儿未接受维生素K与出血风险",
    "summary_en": "IMPORTANCE: Refusal of newborn prophylactic vitamin K has been increasing in the US, placing more infants at risk for vitamin K deficiency bleeding. OBJECTIVE: To describe US trends in nonreceipt of newborn vitamin K and infant bleeding, and to compare risks of bleeding and mortality with concurrent bleeding among infants who did and did not receive newborn intramuscular (IM) vitamin K. DESIGN, SETTING, AND PARTICIPANTS: This retrospective cohort study included infants born at 35 to 43 weeks' gestation between January 1, 2017, and December 31, 2025, at hospitals and health systems from 50 states contributing to the Epic Cosmos dataset. EXPOSURE: Nonreceipt of newborn IM vitamin K. MAIN OUTCOMES AND MEASURES: The primary outcome was bleeding within the first 6 months of life based on Intern",
-   "summary_zh": "【评论】JAMA 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】JAMA 刊载。结论要点见下方原文摘要。",
    "citation": "JAMA. 2026; 336(22): 2078-2085",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42986716/",
    "date": "2026-12-08",
    "authors": "Scott K, Handley SC, Lo JY, Culhane JF, Greenspan J, Knake LA",
    "author_count": 13,
    "doi": "10.1001/jama.2026.21764",
-   "study_type": "评论",
+   "study_type": "研究论文",
    "pubtypes": [
-    "Journal Article",
-    "Comment"
+    "Journal Article"
    ],
    "mesh": [
-    "Humans",
-    "Vitamin K",
-    "Infant, Newborn",
-    "Vitamin K Deficiency Bleeding",
     "Female",
-    "Retrospective Studies",
-    "Injections, Intramuscular",
+    "Humans",
+    "Infant",
+    "Infant, Newborn",
     "Male",
-    "United States",
-    "Infant"
+    "Incidence",
+    "Injections, Intramuscular",
+    "Intracranial Hemorrhages",
+    "Retrospective Studies",
+    "Treatment Refusal"
    ],
    "departments": [
     "儿科"
@@ -1009,16 +2560,17 @@
    "title_en": "Treatment Approach to Major Depressive Disorder: It's Time for a Paradigm Shift.",
    "title_zh": "重度抑郁障碍的治疗方法：是时候进行范式转变了。",
    "summary_en": "",
-   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "summary_zh": "【评论】JAMA 刊载。原文未附结构化摘要。",
    "citation": "JAMA. 2026; 336(22): 2038-2040",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42931753/",
    "date": "2026-12-08",
    "authors": "Andrade C",
    "author_count": 1,
    "doi": "10.1001/jama.2026.17333",
-   "study_type": "研究论文",
+   "study_type": "评论",
    "pubtypes": [
-    "Journal Article"
+    "Journal Article",
+    "Comment"
    ],
    "mesh": [],
    "departments": [
@@ -1087,22 +2639,22 @@
    "doi": "10.1001/jama.2026.18380",
    "study_type": "随机对照试验",
    "pubtypes": [
+    "Clinical Trial, Phase II",
     "Journal Article",
-    "Randomized Controlled Trial",
     "Multicenter Study",
-    "Clinical Trial, Phase II"
+    "Randomized Controlled Trial"
    ],
    "mesh": [
-    "Humans",
-    "Administration, Intranasal",
-    "Double-Blind Method",
-    "Female",
+    "Adolescent",
     "Adult",
-    "Middle Aged",
+    "Aged",
+    "Female",
+    "Humans",
     "Male",
-    "Hallucinogens",
-    "Depressive Disorder, Treatment-Resistant",
-    "Aged"
+    "Middle Aged",
+    "Young Adult",
+    "Administration, Intranasal",
+    "Depressive Disorder, Treatment-Resistant"
    ],
    "departments": [
     "精神"
@@ -1218,19 +2770,18 @@
    "pubtypes": [
     "Journal Article",
     "Randomized Controlled Trial",
-    "Multicenter Study",
-    "Comment"
+    "Multicenter Study"
    ],
    "mesh": [
-    "Humans",
-    "Atrial Fibrillation",
-    "Female",
-    "Catheter Ablation",
-    "Middle Aged",
     "Aged",
-    "Quality of Life",
-    "Pulmonary Veins",
+    "Female",
+    "Humans",
     "Male",
+    "Middle Aged",
+    "Atrial Fibrillation",
+    "Catheter Ablation",
+    "Pulmonary Veins",
+    "Quality of Life",
     "Recurrence"
    ],
    "departments": [
@@ -1245,16 +2796,17 @@
    "title_en": "Beyond the Pulmonary Veins in Atrial Fibrillation-Are We There Yet?",
    "title_zh": "房颤中肺静脉以外的因素——我们是否已经找到答案？",
    "summary_en": "",
-   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "summary_zh": "【评论】JAMA 刊载。原文未附结构化摘要。",
    "citation": "JAMA. 2026; 336(22): 2035-2037",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42669128/",
    "date": "2026-12-08",
    "authors": "Kistler PM, Chieng D",
    "author_count": 2,
    "doi": "10.1001/jama.2026.17688",
-   "study_type": "研究论文",
+   "study_type": "评论",
    "pubtypes": [
-    "Journal Article"
+    "Journal Article",
+    "Comment"
    ],
    "mesh": [],
    "departments": [
@@ -1284,16 +2836,16 @@
     "Equivalence Trial"
    ],
    "mesh": [
-    "Humans",
-    "Atrial Fibrillation",
-    "Male",
-    "Pulmonary Veins",
-    "Female",
-    "Middle Aged",
     "Aged",
+    "Female",
+    "Humans",
+    "Male",
+    "Middle Aged",
+    "Atrial Fibrillation",
     "Catheter Ablation",
-    "Recurrence",
-    "Heart Atria"
+    "Heart Atria",
+    "Pulmonary Veins",
+    "Recurrence"
    ],
    "departments": [
     "循环器",
@@ -1828,99 +3380,6 @@
    "doi": "10.1001/jama.2026.23246",
    "study_type": "研究论文",
    "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
-   ]
-  },
-  {
-   "pmid": "43147047",
-   "journal": "New England Journal of Medicine",
-   "journal_abbr": "N Engl J Med",
-   "title_en": "Bring Back the Storytellers.",
-   "title_zh": "让故事讲述者回归。",
-   "summary_en": "",
-   "summary_zh": "【研究论文】N Engl J Med 刊载。原文未附结构化摘要。",
-   "citation": "N Engl J Med. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43147047/",
-   "date": "2026-12-05",
-   "authors": "Kassirer JP, Verghese A, Horwitz RI",
-   "author_count": 3,
-   "doi": "10.1056/NEJMp2610481",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
-   ]
-  },
-  {
-   "pmid": "43147046",
-   "journal": "New England Journal of Medicine",
-   "journal_abbr": "N Engl J Med",
-   "title_en": "Beyond a Single Tragedy - Rethinking Postpartum Care in the United States.",
-   "title_zh": "超越单一悲剧——重新思考美国的产后照护。",
-   "summary_en": "",
-   "summary_zh": "【研究论文】N Engl J Med 刊载。原文未附结构化摘要。",
-   "citation": "N Engl J Med. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43147046/",
-   "date": "2026-12-05",
-   "authors": "Sultan P",
-   "author_count": 1,
-   "doi": "10.1056/NEJMp2613252",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
-   ]
-  },
-  {
-   "pmid": "43147043",
-   "journal": "New England Journal of Medicine",
-   "journal_abbr": "N Engl J Med",
-   "title_en": "Covering Clinical Trial Costs - Challenging Proposed Boundaries.",
-   "title_zh": "支付临床试验费用——对拟议界限的挑战。",
-   "summary_en": "",
-   "summary_zh": "【研究论文】N Engl J Med 刊载。原文未附结构化摘要。",
-   "citation": "N Engl J Med. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43147043/",
-   "date": "2026-12-05",
-   "authors": "Singhal U, Stensland KD, Unger JM, Morgan TM",
-   "author_count": 4,
-   "doi": "10.1056/NEJMp2612545",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
-   ]
-  },
-  {
-   "pmid": "43147033",
-   "journal": "New England Journal of Medicine",
-   "journal_abbr": "N Engl J Med",
-   "title_en": "Chemical Ocular Injury from Acid.",
-   "title_zh": "酸性化学品导致的眼部损伤。",
-   "summary_en": "",
-   "summary_zh": "【病例报告】N Engl J Med 刊载。原文未附结构化摘要。",
-   "citation": "N Engl J Med. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43147033/",
-   "date": "2026-12-05",
-   "authors": "Han S, Wang T",
-   "author_count": 2,
-   "doi": "10.1056/NEJMicm2609707",
-   "study_type": "病例报告",
-   "pubtypes": [
-    "Case Reports",
     "Journal Article"
    ],
    "mesh": [],
@@ -2937,17 +4396,16 @@
    "title_en": "Combination Weight Loss Drugs, Food Noise, Pediatric GLP-1 Medications, and More From ObesityWeek.",
    "title_zh": "减肥药物组合、食物杂念、儿童GLP-1药物以及更多来自ObesityWeek的信息。",
    "summary_en": "",
-   "summary_zh": "【评论】JAMA 刊载。原文未附结构化摘要。",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
    "citation": "JAMA. 2026",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43137958/",
    "date": "2026-12-04",
    "authors": "Schweitzer K",
    "author_count": 1,
    "doi": "10.1001/jama.2026.25990",
-   "study_type": "评论",
+   "study_type": "",
    "pubtypes": [
-    "News",
-    "Comment"
+    "News"
    ],
    "mesh": [],
    "departments": [
@@ -9643,52 +11101,6 @@
    ]
   },
   {
-   "pmid": "43111416",
-   "journal": "New England Journal of Medicine",
-   "journal_abbr": "N Engl J Med",
-   "title_en": "Selective Estrogen Receptor Degraders for Early-Stage ER-Positive Breast Cancer - Dawn of a New Era?",
-   "title_zh": "用于早期ER阳性乳腺癌的选择性雌激素受体降解剂——新时代的曙光？",
-   "summary_en": "",
-   "summary_zh": "【述评】N Engl J Med 刊载。原文未附结构化摘要。",
-   "citation": "N Engl J Med. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43111416/",
-   "date": "2026-11-25",
-   "authors": "Goetz MP",
-   "author_count": 1,
-   "doi": "10.1056/NEJMe2613377",
-   "study_type": "述评",
-   "pubtypes": [
-    "Editorial"
-   ],
-   "mesh": [],
-   "departments": [
-    "肿瘤"
-   ]
-  },
-  {
-   "pmid": "43111415",
-   "journal": "New England Journal of Medicine",
-   "journal_abbr": "N Engl J Med",
-   "title_en": "Giredestrant in the Treatment of ER-Positive, HER2-Negative Early Breast Cancer.",
-   "title_zh": "Giredestrant在ER阳性、HER2阴性早期乳腺癌治疗中的应用。",
-   "summary_en": "BACKGROUND: Adjuvant endocrine therapy remains the cornerstone of treatment for patients with estrogen receptor (ER)-positive early breast cancer. However, recurrence develops in up to one quarter of patients within 5 years after diagnosis, and a continuous risk persists for decades. METHODS: In this phase 3, multinational, open-label, randomized trial, we enrolled patients with ER-positive, human epidermal growth factor receptor 2 (HER2)-negative, stage I, II, or III, intermediate- or high-risk early breast cancer after surgery and chemotherapy (if administered). The patients were randomly assigned in a 1:1 ratio to receive giredestrant (a new oral selective ER degrader and full ER antagonist) or standard endocrine therapy. The primary end point was invasive disease-free survival. We repo",
-   "summary_zh": "【研究论文】N Engl J Med 刊载。结论要点见下方原文摘要。",
-   "citation": "N Engl J Med. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43111415/",
-   "date": "2026-11-25",
-   "authors": "Geyer CE, Bardia A, Hurvitz SA, Martín M, Jung KH, Rimawi MF",
-   "author_count": 27,
-   "doi": "10.1056/NEJMoa2608669",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "肿瘤"
-   ]
-  },
-  {
    "pmid": "43086467",
    "journal": "Nature Medicine",
    "journal_abbr": "Nat Med",
@@ -9948,7 +11360,7 @@
    "title_en": "Prenatal exposure to drug treatment for attention deficit/hyperactivity disorder and risk of neurodevelopmental disorders: Scandinavian multinational cohort study.",
    "title_zh": "产前接触用于治疗注意力缺陷/多动障碍的药物与神经发育障碍风险：一项斯堪的纳维亚多国队列研究。",
    "summary_en": "OBJECTIVE: To assess whether prenatal exposure to drug treatment for attention deficit/hyperactivity disorder (ADHD) increases the risk of neurodevelopmental disorders in children. DESIGN: Population based cohort study. SETTING: Nationwide register data on births, dispensed drugs, and specialist healthcare diagnoses from Denmark, Norway, and Sweden. PARTICIPANTS: 3 643 376 children born in 2000-21 followed up for a median 9 years after birth in Sweden and 10 years in Norway and Denmark. INTERVENTIONS: Prenatal exposure, defined as ≥1 filled prescription for ADHD drug treatment anytime during pregnancy or in the second/third trimester (≥98 days after the last menstrual period). Analyses were also done for monotherapy with methylphenidate, amphetamines, and atomoxetine. Unexposed pregnancies",
-   "summary_zh": "【研究论文】BMJ 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】BMJ 刊载。原文未附结构化摘要。",
    "citation": "BMJ. 2026; 395: e101236",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43085815/",
    "date": "2026-11-25",
@@ -10008,7 +11420,7 @@
    "title_en": "Advances in the management of myasthenia gravis.",
    "title_zh": "重症肌无力管理进展。",
    "summary_en": "Myasthenia gravis is an autoimmune disorder of the neuromuscular junction characterised by fluctuating fatigable weakness of skeletal muscles. Advances have led to the identification of distinct antibody subtypes and expanding therapeutic options, transforming myasthenia gravis from a disease of significant morbidity and mortality to one that is increasingly manageable. This review presents a comprehensive overview of myasthenia gravis, including its epidemiology, pathogenesis, classification, diagnostic strategies, and treatment modalities. Established therapies are discussed, including acetylcholinesterase inhibitors, corticosteroids, conventional oral immunosuppressants, intravenous immunoglobulin, plasma exchange, B cell depleting agents, complement inhibitors, neonatal fragment crysta",
-   "summary_zh": "【综述】BMJ 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【综述】BMJ 刊载。原文未附结构化摘要。",
    "citation": "BMJ. 2026; 395: e085090",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43085813/",
    "date": "2026-11-25",
@@ -14018,7 +15430,7 @@
    "title_en": "Sacituzumab tirumotecan versus treatment of physician's choice in previously treated endometrial cancer (TroFuse-005/ENGOT-en23/GOG-3095): a randomised, open-label, phase 3 trial.",
    "title_zh": "Sacituzumab tirumotecan对比医生选择方案治疗经治子宫内膜癌（TroFuse-005/ENGOT-en23/GOG-3095）：随机、开放标签、3期试验",
    "summary_en": "BACKGROUND: Therapeutic options for patients with endometrial cancer who progress after platinum-based chemotherapy and immunotherapy are scarce, and prognosis is poor. Sacituzumab tirumotecan (sac-TMT) is a trophoblast cell-surface antigen 2-directed antibody-drug conjugate with a unique, bifunctional linker that maximises delivery of a belotecan-derived topoisomerase I inhibitor payload to tumour cells. This study aimed to compare sac-TMT with the treatment of physician's choice (TPC) in patients with endometrial cancer who had been previously treated with platinum-based chemotherapy and immunotherapy. METHODS: In this randomised, open-label, phase 3 trial, patients were recruited from 242 gynaecological oncology centres across 31 countries and regions. Participating centres were selecte",
-   "summary_zh": "【随机对照试验】Lancet 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【随机对照试验】Lancet 刊载。原文未附结构化摘要。",
    "citation": "Lancet. 2026; 408(10569): 2224-2238",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42933460/",
    "date": "2026-11-21",
@@ -14053,7 +15465,7 @@
    "title_en": "Remibrutinib versus teriflunomide in relapsing multiple sclerosis (REMODEL-1 and REMODEL-2): two randomised, phase 3 trials.",
    "title_zh": "remibrutinib对比teriflunomide治疗复发型多发性硬化（REMODEL-1和REMODEL-2）：两项随机3期试验",
    "summary_en": "BACKGROUND: Remibrutinib is a highly selective, potent, covalent, CNS-penetrant, oral BTK inhibitor. We assessed the efficacy and safety of remibrutinib in adult patients with relapsing multiple sclerosis. METHODS: REMODEL-1 and REMODEL-2 are two identical, randomised, double-blind, double-dummy, active comparator-controlled, parallel-group, event-driven, phase 3 trials conducted at 407 centres in 46 countries. Patients aged 18-55 years with relapsing multiple sclerosis, an Expanded Disability Status Scale score of 0-5·5, and evidence of recent disease activity were randomly assigned 1:1 to oral remibrutinib 100 mg twice daily or teriflunomide 14 mg once daily via interactive response technology. Randomisation was stratified by geographical region, MRI cohort participation, and multiple sc",
-   "summary_zh": "【随机对照试验】Lancet 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【随机对照试验】Lancet 刊载。原文未附结构化摘要。",
    "citation": "Lancet. 2026; 408(10569): 2201-2211",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42915009/",
    "date": "2026-11-21",
@@ -15806,7 +17218,7 @@
    "title_en": "Anbenitamab plus HB1801 for HER2-Positive Advanced Breast Cancer.",
    "title_zh": "Anbenitamab联合HB1801治疗HER2阳性晚期乳腺癌。",
    "summary_en": "BACKGROUND: The combination of docetaxel, trastuzumab, and pertuzumab (THP) is an established first-line treatment for human epidermal growth factor receptor 2 (HER2)-positive advanced breast cancer. The efficacy and safety of anbenitamab, a HER2-targeted bispecific antibody, plus albumin-bound docetaxel (HB1801) in this context are unknown. METHODS: In this phase 3, multicenter, open-label, randomized trial conducted in China, we randomly assigned patients with HER2-positive advanced breast cancer in a 1:1 ratio to receive either anbenitamab plus HB1801 or THP. The primary end point was progression-free survival, as assessed by blinded independent central review. Objective response was a secondary end point. RESULTS: A total of 885 patients were enrolled (445 were assigned to receive anbe",
-   "summary_zh": "【随机对照试验】N Engl J Med 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【随机对照试验】N Engl J Med 刊载。原文未附结构化摘要。",
    "citation": "N Engl J Med. 2026; 395(20): 1981-1992",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42929681/",
    "date": "2026-11-19",
@@ -15867,7 +17279,7 @@
    "title_en": "Trial of Endovascular Therapy for Mild Stroke with Large-Vessel Occlusion.",
    "title_zh": "大血管闭塞性轻型卒中的血管内治疗试验",
    "summary_en": "BACKGROUND: Whether endovascular therapy benefits patients with mild acute ischemic stroke from large-vessel occlusion involving the anterior circulation is uncertain. METHODS: We conducted a multicenter, open-label, randomized trial in China involving patients with acute ischemic stroke of mild clinical severity (defined by a score of <6 on the National Institutes of Health Stroke Scale) that had resulted from large-vessel occlusion involving the anterior circulation. Patients also had neuroimaging features of a small infarct core and a large perfusion-mismatch volume, representing substantial at-risk tissue, within 24 hours after symptom onset or after they were last known to be well. The patients were randomly assigned to undergo endovascular therapy and receive medical management or to",
-   "summary_zh": "【随机对照试验】N Engl J Med 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【随机对照试验】N Engl J Med 刊载。原文未附结构化摘要。",
    "citation": "N Engl J Med. 2026; 395(20): 2015-2026",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42929671/",
    "date": "2026-11-19",
@@ -15905,7 +17317,7 @@
    "title_en": "Mechanical Thrombectomy 24 to 72 Hours after Large-Vessel Ischemic Stroke.",
    "title_zh": "大血管闭塞性缺血性卒中后24至72小时行机械取栓",
    "summary_en": "BACKGROUND: Endovascular thrombectomy is an established treatment for acute ischemic stroke. Whether the benefit extends to patients with salvageable brain tissue in the infarct who present more than 24 hours after symptom onset or the time when they were last known to be well is uncertain. METHODS: We conducted an open-label, randomized trial with blinded outcome assessment at comprehensive stroke centers in China. Patients with acute ischemic stroke from large-vessel occlusion of the anterior circulation and imaging-identified salvageable brain tissue at 24 to 72 hours were assigned to receive endovascular therapy plus standard medical care (intervention group) or standard medical care alone (control group). The primary outcome was functional status, defined by the score on the modified ",
-   "summary_zh": "【随机对照试验】N Engl J Med 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【随机对照试验】N Engl J Med 刊载。原文未附结构化摘要。",
    "citation": "N Engl J Med. 2026; 395(20): 2004-2014",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42929656/",
    "date": "2026-11-19",
@@ -15942,7 +17354,7 @@
    "title_en": "Aspirin Omission at the Time of Primary Percutaneous Coronary Intervention in STEMI.",
    "title_zh": "STEMI患者行原发性经皮冠状动脉介入治疗时未用阿司匹林。",
    "summary_en": "BACKGROUND: The safety of omitting up-front treatment with aspirin during primary percutaneous coronary intervention (PCI) in patients with ST-segment elevation myocardial infarction (STEMI) remains unclear. METHODS: We conducted a multicenter, open-label, randomized trial in Japan involving patients with STEMI who were undergoing primary PCI. Patients were randomly assigned in a 1:1 ratio before PCI to receive low-dose prasugrel monotherapy or dual antiplatelet therapy (DAPT) with aspirin and low-dose prasugrel for 12 months. The primary outcome was a composite of death from any cause, stroke, or myocardial infarction at 12 months, which was assessed for noninferiority with a prespecified noninferiority margin of 1.50 for the 95% confidence interval of the hazard ratio. The major secondar",
-   "summary_zh": "【随机对照试验】N Engl J Med 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【随机对照试验】N Engl J Med 刊载。原文未附结构化摘要。",
    "citation": "N Engl J Med. 2026; 395(20): 1993-2003",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42670955/",
    "date": "2026-11-19",
@@ -18470,7 +19882,7 @@
    "title_en": "Semaglutide for the Treatment of Obesity in Children 6 to <12 Years of Age.",
    "title_zh": "司美格鲁肽用于治疗6至<12岁儿童的肥胖症。",
    "summary_en": "BACKGROUND: Childhood obesity is a chronic, neurometabolic disease with limited options for medical treatments that are efficacious and durable. Once-weekly subcutaneous semaglutide is approved for the treatment of obesity in adolescents and adults, but data for its use in young children are lacking. METHODS: We conducted a phase 3, double-blind, randomized, placebo-controlled trial involving children (6 to <12 years of age) with obesity. Participants were randomly assigned in a 2:1 ratio to receive once-weekly subcutaneous semaglutide or placebo for a period of 104 weeks, after which participants stopped taking semaglutide or placebo for a 7-week washout period. Both groups received counseling for lifestyle modification. The primary end point was the percent change in the body-mass index ",
-   "summary_zh": "【研究论文】N Engl J Med 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】N Engl J Med 刊载。原文未附结构化摘要。",
    "citation": "N Engl J Med. 2026",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43037562/",
    "date": "2026-11-16",
@@ -33240,7 +34652,7 @@
    "title_en": "Tabula Sapiens 2.0: A comprehensive transcriptomic atlas of human cell types.",
    "title_zh": "Tabula Sapiens 2.0：人类细胞类型的综合转录组图谱",
    "summary_en": "The Tabula Sapiens is a reference human cell atlas containing single-cell transcriptomic data from more than two dozen organs and tissues. Here, we report Tabula Sapiens 2.0, which includes data from nine new donors, doubles the number of cells, and adds four new tissues. These new data include four donors with multiple organs contributed, thus providing a unique dataset in which genetic background, age, and epigenetic effects are controlled for. We illustrate applications of the Tabula Sapiens data in areas as diverse as gene regulation and aging. The Tabula Sapiens contains transcripts from nearly all human transcription factors, thereby providing putative cell-type specificity for nearly every human transcription factor and insights into their potential regulatory roles. We also analyze",
-   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Cell 刊载。原文未附结构化摘要。",
    "citation": "Cell. 2026; 189(22): 7212-7227.e8",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42685689/",
    "date": "2026-10-29",
@@ -33273,7 +34685,7 @@
    "title_en": "De novo pan-rhodamine binders for fluorescence microscopy from mammalian cells to extremophiles.",
    "title_zh": "从哺乳动物细胞到极端微生物的荧光显微镜用新型泛罗丹明结合剂",
    "summary_en": "Fluorescent imaging in live cells is a cornerstone of life sciences. While natural fluorescent proteins have been engineered to enhance individual features, no existing tag combines ideal properties into a single system: high brightness, reversible binding, compact size, and stability across diverse conditions. Here, we achieve this through de novo design of rhodamine binders (Rhobin). To harness the broad repertoire of rhodamine fluorophores, we developed a generalizable design strategy for a pan-rhodamine binder compatible with diverse wavelengths and applications. Rhobin enables live- and fixed-cell imaging of various subcellular targets in mammalian cells, showing brightness surpassing existing tags. Its reversible fluorophore binding supports super-resolution stimulated emission deple",
-   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Cell 刊载。原文未附结构化摘要。",
    "citation": "Cell. 2026; 189(22): 7228-7242.e10",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42679818/",
    "date": "2026-10-29",
@@ -35199,30 +36611,6 @@
    ]
   },
   {
-   "pmid": "42929692",
-   "journal": "New England Journal of Medicine",
-   "journal_abbr": "N Engl J Med",
-   "title_en": "Durvalumab, Tremelimumab, and Enfortumab Vedotin in Muscle-Invasive Bladder Cancer.",
-   "title_zh": "Durvalumab、Tremelimumab和Enfortumab Vedotin治疗肌层浸润性膀胱癌。",
-   "summary_en": "BACKGROUND: The standard of care for patients with muscle-invasive bladder cancer continues to evolve. Whether perioperative durvalumab, with or without tremelimumab, plus neoadjuvant enfortumab vedotin is effective in such patients is unknown. METHODS: In this phase 3 open-label trial, we randomly assigned, in a 1:1:1 ratio, patients with muscle-invasive bladder cancer who were ineligible for or declined cisplatin-based chemotherapy to receive neoadjuvant durvalumab-enfortumab vedotin every 3 weeks for three cycles, followed by radical cystectomy and then adjuvant durvalumab every 4 weeks for nine cycles; neoadjuvant durvalumab-tremelimumab-enfortumab vedotin (tremelimumab for two cycles only), radical cystectomy, and adjuvant durvalumab-tremelimumab (tremelimumab for one cycle only); or ",
-   "summary_zh": "【研究论文】N Engl J Med 刊载。原文未附结构化摘要。",
-   "citation": "N Engl J Med. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42929692/",
-   "date": "2026-10-24",
-   "authors": "Powles T, Grande E, Simone G, Gómez de Liaño A, Maruzzo M, Velho PI",
-   "author_count": 26,
-   "doi": "10.1056/NEJMoa2608323",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "肿瘤",
-    "肾脏/泌尿"
-   ]
-  },
-  {
    "pmid": "42926233",
    "journal": "Nature Medicine",
    "journal_abbr": "Nat Med",
@@ -36383,29 +37771,6 @@
    "mesh": [],
    "departments": [
     "消化器"
-   ]
-  },
-  {
-   "pmid": "42911185",
-   "journal": "New England Journal of Medicine",
-   "journal_abbr": "N Engl J Med",
-   "title_en": "Sibeprenlimab in IgA Nephropathy - Final Phase 3 Trial Analysis.",
-   "title_zh": "Sibeprenlimab治疗IgA肾病——最终3期试验分析。",
-   "summary_en": "BACKGROUND: Sibeprenlimab, a humanized monoclonal antibody, selectively inhibits the cytokine A proliferation-inducing ligand (APRIL), a key driver of IgA nephropathy. Preliminary trial results with regard to the primary end point of the 24-hour urinary protein-to-creatinine ratio at 9 months after treatment as compared with baseline have been reported, but secondary end points, including outcomes regarding estimated glomerular filtration rate (eGFR), have not. METHODS: We randomly assigned adults with IgA nephropathy to receive subcutaneous sibeprenlimab (at a dose of 400 mg) or placebo every 4 weeks. The key secondary end point was the annualized slope of the eGFR over 24 months. Other secondary end points included the change in eGFR from baseline to 24 months, a composite kidney end poi",
-   "summary_zh": "【研究论文】N Engl J Med 刊载。原文未附结构化摘要。",
-   "citation": "N Engl J Med. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42911185/",
-   "date": "2026-10-22",
-   "authors": "Rizk DV, Barratt J, Suzuki Y, Zhang H, Wong MG, Liew A",
-   "author_count": 26,
-   "doi": "10.1056/NEJMoa2609127",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
    ]
   },
   {
@@ -41894,7 +43259,7 @@
    "title_en": "Proteomics identify disease-associated variants in patients with rare diseases undiagnosed after genome sequencing.",
    "title_zh": "蛋白质组学鉴定基因组测序后仍未确诊的罕见病患者的疾病相关变异",
    "summary_en": "Despite the introduction of genome sequencing (GS) for rare disease diagnostics, a genetic cause is not identified in most patients. Here, we explored the potential of proteomics to improve the diagnostic yield in 424 patients with rare diseases from the 100,000 Genomes Project (100kGP) without a genetic diagnosis. Serum proteomic profiling was performed using the Olink Explore 1536 assay (N = 1463 proteins). For 13 patients without genetic diagnoses, detection of lower serum protein \"outliers\" (z-score < -2) led to confirmed genetic diagnoses by resolving variants of uncertain significance or prioritizing genes for targeted GS reanalysis. For 23 additional patients without genetic diagnoses (64% of findings), we identified candidate gene-disease links and variants through convergent evide",
-   "summary_zh": "【研究论文】Sci Transl Med 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Sci Transl Med 刊载。原文未附结构化摘要。",
    "citation": "Sci Transl Med. 2026; 18(866): eaeb1331",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42715344/",
    "date": "2026-09-09",
@@ -41926,7 +43291,7 @@
    "title_en": "Monoclonal antibodies inhibiting MMP-9 activity alleviate peripheral neuropathy in diabetic mice.",
    "title_zh": "抑制MMP-9活性的单克隆抗体减轻糖尿病小鼠周围神经病变",
    "summary_en": "Diabetic peripheral neuropathy (DPN) is a debilitating medical condition that affects millions of individuals, causing neuropathic pain and chronic wounds. Despite its substantial impact, there are currently no effective disease-modifying treatments available to prevent or reverse the progression of nerve damage. By regulating neuroinflammation, matrix metalloproteinase-9 (MMP-9) is both sufficient and required for the pathogenesis of neuropathy, representing a promising drug target for DPN; however, small-molecule inhibitors often lack target specificity. We developed a panel of selective, potent, and proteolytically stable monoclonal antibodies (mAbs) that inhibit MMP-9 activity as a treatment for DPN. We found that systematic administration of MMP-9 inhibitory mAbs alleviated mechanical",
-   "summary_zh": "【研究论文】Sci Transl Med 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Sci Transl Med 刊载。原文未附结构化摘要。",
    "citation": "Sci Transl Med. 2026; 18(866): eadw3558",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42715343/",
    "date": "2026-09-09",
@@ -41961,7 +43326,7 @@
    "title_en": "Elevated translocator protein in skull bone marrow is linked to human chronic pain.",
    "title_zh": "颅骨骨髓中转位蛋白升高与人类慢性疼痛相关",
    "summary_en": "The skull bone marrow (SBM) is emerging as a critical hub for neuroimmune signaling, yet its role in chronic pain is unknown. Using integrated positron emission tomography/magnetic resonance imaging, here, we show that the levels of 18-kilodalton translocator protein (TSPO), a putative marker of immune cell density, are elevated in the SBM of individuals with chronic pain [n = 125; chronic low back pain (cLBP), n = 88; knee osteoarthritis (KOA), n = 37] compared with healthy controls (n = 22). These elevations were widespread, generally more pronounced for KOA than cLBP, associated with pain and pain-comorbid symptoms in partially segregated spatial patterns, and supported by preliminary immunohistochemical evidence in human SBM samples from a donor with a history of chronic pain (compared",
-   "summary_zh": "【研究论文】Sci Transl Med 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Sci Transl Med 刊载。原文未附结构化摘要。",
    "citation": "Sci Transl Med. 2026; 18(865): eaed8729",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42685155/",
    "date": "2026-09-02",
@@ -41996,7 +43361,7 @@
    "title_en": "Metabolic reallocation in spinal cord oligodendrocytes drives chronic pain in mice through neuronal Aβ42 production.",
    "title_zh": "脊髓少突胶质细胞的代谢重分配通过神经元Aβ42生成驱动小鼠慢性疼痛",
    "summary_en": "Recent evidence implicates a metabolic switch in afferent spinal circuits as a key driver of the transition from acute pain- to chronic pain-related behaviors in mice after tissue injury, yet the cellular substrates and functional consequences remain incompletely defined. Using a combination of pharmacological and genetic approaches, we investigated whether metabolic reprogramming in spinal cord cell populations constitutes a causal mechanism linking peripheral injury to the progression to pain chronicity. After peripheral injury induced by a hindpaw formalin injection in mice, single-nucleus RNA sequencing (snRNA-seq) revealed that spinal oligodendrocytes down-regulated transcripts for myelin protein synthesis and up-regulated transcripts important for lipid biosynthesis. Comparative lipi",
-   "summary_zh": "【研究论文】Sci Transl Med 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Sci Transl Med 刊载。原文未附结构化摘要。",
    "citation": "Sci Transl Med. 2026; 18(865): eaea8738",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42685154/",
    "date": "2026-09-02",
@@ -42030,7 +43395,7 @@
    "title_en": "MicroRNA-224 orchestrates BMP and TGFβ signaling and is a therapeutic target in preclinical pulmonary arterial hypertension.",
    "title_zh": "MicroRNA-224协调BMP和TGFβ信号通路，是临床前肺动脉高压的治疗靶点",
    "summary_en": "Pulmonary arterial hypertension (PAH) is a progressive pulmonary vascular disease that leads to right heart failure and ultimately death. Therapeutic options targeting the underlying mechanisms of the disease are urgently needed. MicroRNAs (miRs) have emerged as critical regulators of cardiovascular homeostasis and disease. Here, we identified microRNA-224-5p (miR-224) as a regulator of pulmonary vascular remodeling and delineate its mechanism of action in PAH. miR-224 expression was increased in the lungs of patients with PAH and across multiple experimental models of pulmonary hypertension, including mouse, rat, and pig models, as well as in pulmonary arterial smooth muscle cells (PASMCs) isolated from patients with PAH. In vitro, miR-224 overexpression was sufficient to induce PASMC pro",
-   "summary_zh": "【研究论文】Sci Transl Med 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Sci Transl Med 刊载。原文未附结构化摘要。",
    "citation": "Sci Transl Med. 2026; 18(865): eaef6676",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42685153/",
    "date": "2026-09-02",
@@ -42066,7 +43431,7 @@
    "title_en": "Tissue origins and immune correlates of viral rebound in SIV-infected rhesus macaques after ART discontinuation.",
    "title_zh": "SIV感染恒河猴停用ART后病毒反弹的组织来源及免疫相关因素",
    "summary_en": "Most persons living with HIV-1 who discontinue antiretroviral therapy (ART) demonstrate viral rebound, but the tissue-level events that lead to rebound viremia remain poorly understood. Here, we report the origin, dynamics, and correlates of viral rebound in 16 rhesus macaques (RMs) infected with molecularly barcoded SIVmac239M, treated with ART for 70 weeks, and necropsied on day 12 after ART discontinuation. Barcode analysis of plasma during daily post-ART sampling identified 1 to 38 rebounding viral lineages per animal, with a mean of 2.4 lineages contributing to initial rebound viremia. Analysis of barcode viral RNA expression in tissues revealed presumptive anatomic origin sites for 56 of 175 rebounding viral lineages, with enrichment in the gastrointestinal (GI) tract and GI-associat",
-   "summary_zh": "【研究论文】Sci Transl Med 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Sci Transl Med 刊载。原文未附结构化摘要。",
    "citation": "Sci Transl Med. 2026; 18(865): eaeg7776",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42685152/",
    "date": "2026-09-02",

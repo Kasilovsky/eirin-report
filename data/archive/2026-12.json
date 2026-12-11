@@ -1,8 +1,137 @@
 {
  "schema_version": 2,
  "month": "2026-12",
- "count": 345,
+ "count": 401,
  "articles": [
+  {
+   "pmid": "43118979",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Lula's victory is a defeat for neofascism and a guarantee for democracy and the universal right to health.",
+   "title_zh": "卢拉的胜利是对新法西斯主义的胜利，也是对民主和普遍健康权的保障。",
+   "citation": "Lancet. 2026; 408(10572): 2504-2507",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43118979/",
+   "date": "2026-12-12",
+   "authors": "Buss PM, de Freitas Lima Ventura D, Barreto ML",
+   "doi": "10.1016/S0140-6736(26)02350-0",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43057279",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Spontaneous coronary artery dissection: implications for women's health, clinical care, and future research.",
+   "title_zh": "自发性冠状动脉夹层：对女性健康、临床护理和未来研究的影响。",
+   "citation": "Lancet. 2026; 408(10572): 2564-2576",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43057279/",
+   "date": "2026-12-12",
+   "authors": "Bay B, Magnussen C, Adlam D, Al-Nasser LA, Al-Lamee R, Appelman Y",
+   "doi": "10.1016/S0140-6736(26)01485-6",
+   "study_type": "综述",
+   "departments": [
+    "循环器"
+   ]
+  },
+  {
+   "pmid": "43057278",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Seasonal mass vaccination for malaria control in west Africa.",
+   "title_zh": "西非疟疾防控季节性大规模疫苗接种。",
+   "citation": "Lancet. 2026; 408(10572): 2502-2504",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43057278/",
+   "date": "2026-12-12",
+   "authors": "Kajubi R, Parikh S",
+   "doi": "10.1016/S0140-6736(26)01870-2",
+   "study_type": "研究论文",
+   "departments": [
+    "疫苗"
+   ]
+  },
+  {
+   "pmid": "43057277",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Seasonal mass vaccination with R21/Matrix-M against malaria in The Gambia and Burkina Faso: an open-label, cluster-randomised, controlled trial.",
+   "title_zh": "在冈比亚和布基纳法索开展的R21/Matrix-M季节性大规模疟疾疫苗接种：一项开放标签、群组随机、对照试验。",
+   "citation": "Lancet. 2026; 408(10572): 2553-2563",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43057277/",
+   "date": "2026-12-12",
+   "authors": "Dabira ED, Natama HM, Erhart A, Bihoun B, Keita ML, Derra K",
+   "doi": "10.1016/S0140-6736(26)01562-X",
+   "study_type": "随机对照试验",
+   "departments": [
+    "儿科",
+    "疫苗"
+   ]
+  },
+  {
+   "pmid": "43003106",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Cardiovascular outcomes with survodutide in adults with obesity at increased cardiovascular risk (SYNCHRONIZE-CVOT): a double-blind, randomised, placebo-controlled, phase 3 trial.",
+   "title_zh": "成年肥胖者心血管风险增加时使用survodutide的心血管结局（ SYNCHRONIZE-CVOT ） ：一项双盲、随机、安慰剂对照的3期临床试验。",
+   "citation": "Lancet. 2026; 408(10572): 2525-2539",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43003106/",
+   "date": "2026-12-12",
+   "authors": "Bozkurt B, le Roux CW, Wharton S, Butt JH, Startseva E, Sumin M",
+   "doi": "10.1016/S0140-6736(26)02140-9",
+   "study_type": "随机对照试验",
+   "departments": [
+    "循环器",
+    "内分泌/代谢"
+   ]
+  },
+  {
+   "pmid": "42994447",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Preparing for dialysis when dialysis might never begin?",
+   "title_zh": "准备在透析可能永远不会开始时进行透析？",
+   "citation": "Lancet. 2026; 408(10572): 2499-2502",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42994447/",
+   "date": "2026-12-12",
+   "authors": "Strippoli GFM",
+   "doi": "10.1016/S0140-6736(26)02004-0",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "42982076",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Preparing for responsive management versus renal dialysis in older people living with kidney failure and frailty or multimorbidity in the UK (Prepare for Kidney Care): a two-arm, superiority, parallel-group, open-label, pragmatic, phase 3, individually randomised controlled trial.",
+   "title_zh": "英国老年肾衰竭合并衰弱或多种疾病患者接受反应性管理对比肾脏透析的准备（Prepare for Kidney Care）：一项双臂、优效性、平行组、开放标签、实用性、3期、个体随机对照试验。",
+   "citation": "Lancet. 2026; 408(10572): 2540-2552",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42982076/",
+   "date": "2026-12-12",
+   "authors": "Caskey FJ, Worthington J, Liu Y, MacNeill SJ, Rooshenas L, Garfield K",
+   "doi": "10.1016/S0140-6736(26)01818-0",
+   "study_type": "随机对照试验",
+   "departments": [
+    "肾脏/泌尿"
+   ]
+  },
+  {
+   "pmid": "42759527",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Precision prevention and early detection: framework for a new clinical cancer control pathway.",
+   "citation": "Lancet. 2026; 408(10572): 2577-2580",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42759527/",
+   "date": "2026-12-12",
+   "authors": "Rebbeck TR",
+   "doi": "10.1016/S0140-6736(26)01669-7",
+   "study_type": "综述",
+   "departments": [
+    "肿瘤"
+   ]
+  },
   {
    "pmid": "43147047",
    "journal": "New England Journal of Medicine",
@@ -371,7 +500,7 @@
    "doi": "10.1056/NEJMoa2609127",
    "study_type": "随机对照试验",
    "departments": [
-    "肿瘤"
+    "综合"
    ]
   },
   {
@@ -388,6 +517,770 @@
    "study_type": "随机对照试验",
    "departments": [
     "循环器"
+   ]
+  },
+  {
+   "pmid": "43118932",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Ultra-rare coding variants implicate 41 genes in educational attainment and broaden insight into psychiatric risk and genic constraint.",
+   "title_zh": "超罕见编码变异涉及41个与受教育程度相关的基因，并拓宽了对精神疾病风险和基因约束的认识。",
+   "citation": "Cell. 2026; 189(25): 8168-8183.e9",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43118932/",
+   "date": "2026-12-10",
+   "authors": "Gunn S, Lazcano P, Jakubiak K, Merolli G, Shiau F, Wang D",
+   "doi": "10.1016/j.cell.2026.11.022",
+   "study_type": "Meta 分析",
+   "departments": [
+    "精神",
+    "遗传/基因"
+   ]
+  },
+  {
+   "pmid": "43167390",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "IL-1β-neutralizing antibody canakinumab for lung precancer interception: phase 2 Can-Prevent-Lung trial interim results.",
+   "citation": "Nat Med. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43167390/",
+   "date": "2026-12-10",
+   "authors": "Hu X, Park MD, Montégut L, Zhu B, Li H, Salehjahromi M",
+   "doi": "10.1038/s41591-026-04780-1",
+   "study_type": "研究论文",
+   "departments": [
+    "肿瘤",
+    "呼吸器"
+   ]
+  },
+  {
+   "pmid": "43167389",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Targeting inflammation to intercept lung precancers.",
+   "citation": "Nat Med. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43167389/",
+   "date": "2026-12-10",
+   "authors": "Zitvogel L, Boulate D, Kroemer G",
+   "doi": "10.1038/s41591-026-04753-4",
+   "study_type": "研究论文",
+   "departments": [
+    "肿瘤",
+    "呼吸器"
+   ]
+  },
+  {
+   "pmid": "43167388",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Single-cell and spatial transcriptomic atlas of skin pathological niches.",
+   "citation": "Nat Med. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43167388/",
+   "date": "2026-12-10",
+   "authors": "Steele L, Foster AR, Admane C, Roberts K, Birk S, Mazin PV",
+   "doi": "10.1038/s41591-026-04738-3",
+   "study_type": "研究论文",
+   "departments": [
+    "皮肤"
+   ]
+  },
+  {
+   "pmid": "43166948",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "NICE approves new treatment for parasitic eye infection.",
+   "citation": "BMJ. 2026; 395: e101716",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43166948/",
+   "date": "2026-12-10",
+   "authors": "Wang C",
+   "doi": "10.1136/bmj-2026-101716",
+   "study_type": "研究论文",
+   "departments": [
+    "感染"
+   ]
+  },
+  {
+   "pmid": "43166947",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "A plea to improve how we talk about death and dying.",
+   "citation": "BMJ. 2026; 395: e101289",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43166947/",
+   "date": "2026-12-10",
+   "authors": "Wakefield D, Mannix K",
+   "doi": "10.1136/bmj-2026-101289",
+   "study_type": "述评",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43166946",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Partha Kar: Supportive colleagues are a light in dark times.",
+   "citation": "BMJ. 2026; 395: e101705",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43166946/",
+   "date": "2026-12-10",
+   "authors": "Kar P",
+   "doi": "10.1136/bmj-2026-101705",
+   "study_type": "述评",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43166945",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Zog and the medical specialties: what kind of doctors are the Flying Doctors?",
+   "citation": "BMJ. 2026; 395: e101603",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43166945/",
+   "date": "2026-12-10",
+   "authors": "Looi MK, Ladher N, Cook S",
+   "doi": "10.1136/bmj-2026-101603",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43166941",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Maternity safety: Named midwife promised for all pregnant women in England.",
+   "citation": "BMJ. 2026; 395: e101718",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43166941/",
+   "date": "2026-12-10",
+   "authors": "Iacobucci G",
+   "doi": "10.1136/bmj-2026-101718",
+   "study_type": "研究论文",
+   "departments": [
+    "妇产"
+   ]
+  },
+  {
+   "pmid": "43166940",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "David Oliver: Ending NHS corridor care will take more than league tables and tough soundbites.",
+   "citation": "BMJ. 2026; 395: e101711",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43166940/",
+   "date": "2026-12-10",
+   "authors": "Oliver D",
+   "doi": "10.1136/bmj-2026-101711",
+   "study_type": "述评",
+   "departments": [
+    "消化器"
+   ]
+  },
+  {
+   "pmid": "43166939",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Geopolitical threats are undermining health and human rights.",
+   "citation": "BMJ. 2026; 395: e101688",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43166939/",
+   "date": "2026-12-10",
+   "authors": "Sun N, Beyrer C, Clayton M, Yamey G",
+   "doi": "10.1136/bmj-2026-101688",
+   "study_type": "述评",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43166938",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "One in five A&E visits in England are \"non-urgent,\" review suggests.",
+   "citation": "BMJ. 2026; 395: e101726",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43166938/",
+   "date": "2026-12-10",
+   "authors": "Furneaux R",
+   "doi": "10.1136/bmj-2026-101726",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43166937",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Beyond ikigai: from pin-pin korori to happy longevity.",
+   "citation": "BMJ. 2026; 395: e101679",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43166937/",
+   "date": "2026-12-10",
+   "authors": "Jimba M",
+   "doi": "10.1136/bmj-2026-101679",
+   "study_type": "通信",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43166934",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "BMA slams \"disturbing\" proposals for physician assistants to assess undiagnosed patients in GP clinics, emergency departments, and mental health units.",
+   "citation": "BMJ. 2026; 395: e101717",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43166934/",
+   "date": "2026-12-10",
+   "authors": "Mahase E",
+   "doi": "10.1136/bmj-2026-101717",
+   "study_type": "研究论文",
+   "departments": [
+    "精神"
+   ]
+  },
+  {
+   "pmid": "43166527",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "From surviving to thriving: fourth report of the Lancet Commission on Investing in Health.",
+   "citation": "Lancet. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43166527/",
+   "date": "2026-12-10",
+   "authors": "Jamison DT, Chang AY, Chen S, Horton R, Salti N, Wang H",
+   "doi": "10.1016/S0140-6736(26)02355-X",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43166526",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Global adoption of a new universal definition of myocardial infarction.",
+   "citation": "Lancet. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43166526/",
+   "date": "2026-12-10",
+   "authors": "Thurston AJF, Lindahl B, Zaman S, Newby LK, Mills NL",
+   "doi": "10.1016/S0140-6736(26)02414-1",
+   "study_type": "研究论文",
+   "departments": [
+    "循环器"
+   ]
+  },
+  {
+   "pmid": "43166480",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Catecholamines confer cuproptosis susceptibility for cancer therapy.",
+   "citation": "Cell. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43166480/",
+   "date": "2026-12-10",
+   "authors": "Xu Z, Hong T, Yang Z, Lu Z, Tan L, Siepe DH",
+   "doi": "10.1016/j.cell.2026.11.024",
+   "study_type": "研究论文",
+   "departments": [
+    "肿瘤"
+   ]
+  },
+  {
+   "pmid": "43166479",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Learning patient similarity from tumor genomics for precision oncology.",
+   "citation": "Cell. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43166479/",
+   "date": "2026-12-10",
+   "authors": "Shady M, Reardon B, Jiang S, Pimenta E, O'Meara T, Park J",
+   "doi": "10.1016/j.cell.2026.11.017",
+   "study_type": "研究论文",
+   "departments": [
+    "肿瘤"
+   ]
+  },
+  {
+   "pmid": "43166466",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Genome reprogramming drives life cycle reversal and organismal rejuvenation.",
+   "citation": "Cell. 2026; 189(25): 7994-8015.e12",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43166466/",
+   "date": "2026-12-10",
+   "authors": "Grigorenko AP, Gusev FE, Erofeeva TV, Nikishina VA, Sun L, Leone A",
+   "doi": "10.1016/j.cell.2026.10.048",
+   "study_type": "研究论文",
+   "departments": [
+    "遗传/基因"
+   ]
+  },
+  {
+   "pmid": "43166465",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Everything everywhere all at once: Will spatial transcriptomics dethrone mutants?",
+   "citation": "Cell. 2026; 189(25): 7972-7973",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43166465/",
+   "date": "2026-12-10",
+   "authors": "Melzer R",
+   "doi": "10.1016/j.cell.2026.11.006",
+   "study_type": "评论",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43166464",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "When development runs in reverse: Lessons from a jellyfish that reverses its life cycle.",
+   "citation": "Cell. 2026; 189(25): 7969-7971",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43166464/",
+   "date": "2026-12-10",
+   "authors": "Rechsteiner C, Seluanov A, Gorbunova V",
+   "doi": "10.1016/j.cell.2026.11.015",
+   "study_type": "评论",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43166463",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Glioma metabolism rewires neuron-tumor communication to promote tumor growth.",
+   "citation": "Cell. 2026; 189(25): 7967-7968",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43166463/",
+   "date": "2026-12-10",
+   "authors": "Zhou W, Wahl DR",
+   "doi": "10.1016/j.cell.2026.10.043",
+   "study_type": "评论",
+   "departments": [
+    "神经",
+    "肿瘤"
+   ]
+  },
+  {
+   "pmid": "43166462",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "The Picasso principle for AI-assisted science.",
+   "citation": "Cell. 2026; 189(25): 7965-7966",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43166462/",
+   "date": "2026-12-10",
+   "authors": "Quake SR",
+   "doi": "10.1016/j.cell.2026.10.030",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43165351",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "The World Medical Association Declaration of Rotterdam: A Call to Action for the Protection of Medical Neutrality in Times of Armed Conflict and Other Situations of Violence.",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43165351/",
+   "date": "2026-12-10",
+   "authors": "Resneck JS, Parsa-Parsi RW",
+   "doi": "10.1001/jama.2026.27277",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43165322",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Errors in Date Ranges.",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43165322/",
+   "date": "2026-12-10",
+   "doi": "10.1001/jama.2026.26172",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43165201",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Loberamisal and Functional Outcomes After Acute Ischemic Stroke.",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43165201/",
+   "date": "2026-12-10",
+   "authors": "Sheng H, Shen F, Lin J",
+   "doi": "10.1001/jama.2026.24987",
+   "study_type": "研究论文",
+   "departments": [
+    "神经"
+   ]
+  },
+  {
+   "pmid": "43165196",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Breast Masses in Adult Men.",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43165196/",
+   "date": "2026-12-10",
+   "authors": "Palmquist E, Dontchos BN, Yung RL",
+   "doi": "10.1001/jama.2026.25057",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43165193",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Psilocybin and the Gastrointestinal Tract.",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43165193/",
+   "date": "2026-12-10",
+   "authors": "Demas A",
+   "doi": "10.1001/jama.2026.23993",
+   "study_type": "研究论文",
+   "departments": [
+    "消化器"
+   ]
+  },
+  {
+   "pmid": "43165188",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Retail Prescription Drug Spending Concentration Among US Patients.",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43165188/",
+   "date": "2026-12-10",
+   "authors": "Sahu M, Lescinsky HK, Feldman WB, Anderson KE, Dieleman JL, Kesselheim AS",
+   "doi": "10.1001/jama.2026.24103",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43165168",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Psilocybin and the Gastrointestinal Tract-Reply.",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43165168/",
+   "date": "2026-12-10",
+   "authors": "Husain MI, Rosenblat JD",
+   "doi": "10.1001/jama.2026.23996",
+   "study_type": "研究论文",
+   "departments": [
+    "消化器"
+   ]
+  },
+  {
+   "pmid": "43165165",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "The Hospital Dietary.",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43165165/",
+   "date": "2026-12-10",
+   "doi": "10.1001/jama.2026.20871",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43165163",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Loberamisal and Functional Outcomes After Acute Ischemic Stroke-Reply.",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43165163/",
+   "date": "2026-12-10",
+   "authors": "Li S, Wang Y",
+   "doi": "10.1001/jama.2026.24990",
+   "study_type": "研究论文",
+   "departments": [
+    "神经"
+   ]
+  },
+  {
+   "pmid": "43165162",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "You Are My Sunshine.",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43165162/",
+   "date": "2026-12-10",
+   "authors": "Graham K",
+   "doi": "10.1001/jama.2026.25236",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43165161",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "A Tobacco Regulatory Science Framework for Cannabis Research.",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43165161/",
+   "date": "2026-12-10",
+   "authors": "Tackett AP, El-Hellani A, Zettler PJ, Berman M",
+   "doi": "10.1001/jama.2026.25533",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43078101",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "A shared interbacterial membrane underlies mycobacterial cording.",
+   "title_zh": "分枝杆菌索状结构的基础是共有的菌间膜。",
+   "citation": "Cell. 2026; 189(25): 8035-8058.e18",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43078101/",
+   "date": "2026-12-10",
+   "authors": "Petersen M, Mishra R, Weber MS, Rafalik A, Acharya B, Brown TP",
+   "doi": "10.1016/j.cell.2026.11.002",
+   "study_type": "研究论文",
+   "departments": [
+    "感染"
+   ]
+  },
+  {
+   "pmid": "42950816",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Long-range actin-driven endosymbiont mobility in an animal-algal symbiosis.",
+   "title_zh": "动物-藻类共生中长程肌动蛋白驱动的内共生体移动。",
+   "citation": "Cell. 2026; 189(25): 8016-8034.e7",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42950816/",
+   "date": "2026-12-10",
+   "authors": "Zhong G, Toullec G, Jouneau PH, Decelle J, Prakash M",
+   "doi": "10.1016/j.cell.2026.10.003",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "42869023",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "A high-dimensional population code in the bat motor cortex during natural dexterous flight.",
+   "title_zh": "蝙蝠运动皮层在自然灵巧飞行中的高维群体编码",
+   "citation": "Cell. 2026; 189(25): 8201-8214.e9",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42869023/",
+   "date": "2026-12-10",
+   "authors": "Styr B, Qi KK, Chen X, Liberti WA, Yartsev MM",
+   "doi": "10.1016/j.cell.2026.09.029",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "42869022",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "PTPRS mediates invasion of tetanus neurotoxin into the central nervous system.",
+   "title_zh": "PTPRS介导破伤风神经毒素侵入中枢神经系统",
+   "citation": "Cell. 2026; 189(25): 8184-8200.e8",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42869022/",
+   "date": "2026-12-10",
+   "authors": "Chen P, Wang H, Manion J, Zähringer J, Liang J, Mohammed A",
+   "doi": "10.1016/j.cell.2026.09.026",
+   "study_type": "研究论文",
+   "departments": [
+    "神经"
+   ]
+  },
+  {
+   "pmid": "42869021",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Mechanisms of transcription control by distal enhancers from single-gene nanoscopy.",
+   "title_zh": "单基因纳米显微术揭示远端增强子调控转录的机制",
+   "citation": "Cell. 2026; 189(25): 8059-8076.e19",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42869021/",
+   "date": "2026-12-10",
+   "authors": "Cheng L, De C, Li J, Korff R, Pertsinidis A",
+   "doi": "10.1016/j.cell.2026.09.028",
+   "study_type": "研究论文",
+   "departments": [
+    "遗传/基因"
+   ]
+  },
+  {
+   "pmid": "42869020",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Rare k-mers reveal centromere haplogroups underlying human diversity and cancer translocations.",
+   "title_zh": "罕见k-mer揭示构成人类多样性和癌症易位的着丝粒单倍群",
+   "citation": "Cell. 2026; 189(25): 8152-8167.e9",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42869020/",
+   "date": "2026-12-10",
+   "authors": "Shiraishi Y, Ochi Y, Sugawa M, Sakamoto Y, Kimura K, Tsujimura T",
+   "doi": "10.1016/j.cell.2026.08.053",
+   "study_type": "研究论文",
+   "departments": [
+    "遗传/基因"
+   ]
+  },
+  {
+   "pmid": "42854686",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Mapping transcriptional responses to cellular perturbations with RNA fingerprinting.",
+   "title_zh": "利用RNA指纹图谱绘制细胞扰动转录反应图谱",
+   "citation": "Cell. 2026; 189(25): 8250-8268.e16",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42854686/",
+   "date": "2026-12-10",
+   "authors": "Grabski IN, Lee J, Blair JD, Dalgarno C, Mascio I, Bradu A",
+   "doi": "10.1016/j.cell.2026.09.017",
+   "study_type": "研究论文",
+   "departments": [
+    "肿瘤",
+    "遗传/基因"
+   ]
+  },
+  {
+   "pmid": "42810340",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Spatial evolution of a cachexia-promoting microenvironment in pancreatic cancer.",
+   "citation": "Cell. 2026; 189(25): 8133-8151.e10",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42810340/",
+   "date": "2026-12-10",
+   "authors": "Hu Y, Lv G, Yuan H, Zhou Z, Zhang S, Ye Y",
+   "doi": "10.1016/j.cell.2026.09.012",
+   "study_type": "研究论文",
+   "departments": [
+    "肿瘤",
+    "消化器"
+   ]
+  },
+  {
+   "pmid": "42805175",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Non-invasive control of gene editing in vivo by photoswitchable Cas12f and focused ultrasound.",
+   "citation": "Cell. 2026; 189(25): 8269-8283.e5",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42805175/",
+   "date": "2026-12-10",
+   "authors": "Song D, Malinao MG, Wu X, Jiang S, Jiang D, Westberg M",
+   "doi": "10.1016/j.cell.2026.09.005",
+   "study_type": "研究论文",
+   "departments": [
+    "感染",
+    "遗传/基因"
+   ]
+  },
+  {
+   "pmid": "42777707",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Projection-defined modules reveal mouse motor cortex architecture.",
+   "citation": "Cell. 2026; 189(25): 8215-8231.e7",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42777707/",
+   "date": "2026-12-10",
+   "authors": "Falasconi A, Kanodia H, Lusk N, Yao S, Costa RM, Zeng H",
+   "doi": "10.1016/j.cell.2026.08.046",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "42777706",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Direct cell-to-cell transmission of retrotransposons.",
+   "citation": "Cell. 2026; 189(25): 8077-8094.e11",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42777706/",
+   "date": "2026-12-10",
+   "authors": "Voichek M, Bernhard A, Lauterjung L, Novatchkova M, Handler D, Möseneder P",
+   "doi": "10.1016/j.cell.2026.08.047",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "42759514",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "mRNA-encoding CD19-targeting T cell engager for refractory immune thrombocytopenia.",
+   "citation": "Cell. 2026; 189(25): 8095-8111.e10",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42759514/",
+   "date": "2026-12-10",
+   "authors": "Wang M, Liu T, Dai Q, Teng J, Wu Y, Jia J",
+   "doi": "10.1016/j.cell.2026.08.039",
+   "study_type": "研究论文",
+   "departments": [
+    "血液"
+   ]
+  },
+  {
+   "pmid": "42748920",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "3D chromatin remodeling during domestication defines novel targets for crop improvement.",
+   "citation": "Cell. 2026; 189(25): 7974-7993.e10",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42748920/",
+   "date": "2026-12-10",
+   "authors": "Huang X, Peng Y, Hu X, Wang Y, Zhang Z, Huang X",
+   "doi": "10.1016/j.cell.2026.08.038",
+   "study_type": "研究论文",
+   "departments": [
+    "遗传/基因"
+   ]
+  },
+  {
+   "pmid": "42743926",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Gliomas phenocopy an inborn error of metabolism to drive neuronal activity and tumor growth.",
+   "citation": "Cell. 2026; 189(25): 8112-8132.e32",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42743926/",
+   "date": "2026-12-10",
+   "authors": "Abdullah KG, Miki K, Edgar CK, Wu SA, Xiao Y, Huang YT",
+   "doi": "10.1016/j.cell.2026.08.037",
+   "study_type": "研究论文",
+   "departments": [
+    "神经",
+    "肿瘤"
+   ]
+  },
+  {
+   "pmid": "42735688",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Norway spruce spatiotemporal programs of conifer reproductive development.",
+   "citation": "Cell. 2026; 189(25): 8284-8304.e13",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42735688/",
+   "date": "2026-12-10",
+   "authors": "Saarenpää S, Zivi N, Masarapu Y, Mishra LS, Rouot S, Orozco A",
+   "doi": "10.1016/j.cell.2026.08.033",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "42721962",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Architecture of the serotonergic projectome in the mouse brain.",
+   "citation": "Cell. 2026; 189(25): 8232-8249.e11",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42721962/",
+   "date": "2026-12-10",
+   "authors": "Song JH, Friedmann D, Wu Y, Moses A, Baruni JK, Yuan Y",
+   "doi": "10.1016/j.cell.2026.08.022",
+   "study_type": "研究论文",
+   "departments": [
+    "神经"
    ]
   },
   {
@@ -701,6 +1594,7 @@
    "journal": "Science Translational Medicine",
    "journal_abbr": "Sci Transl Med",
    "title_en": "Lipid mobilization establishes metabolic tolerance and prevents physiologic collapse in infection.",
+   "title_zh": "脂质动员建立代谢耐受并防止感染中的生理崩溃",
    "citation": "Sci Transl Med. 2026; 18(879): eaeh6571",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43159450/",
    "date": "2026-12-09",
@@ -783,6 +1677,7 @@
    "journal": "JAMA",
    "journal_abbr": "JAMA",
    "title_en": "Such slight ligaments.",
+   "title_zh": "如此轻微的韧带",
    "citation": "JAMA. 2026",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43159110/",
    "date": "2026-12-09",
@@ -1506,7 +2401,7 @@
    "date": "2026-12-08",
    "authors": "Kair LR, Goyal N, Phillipi CA",
    "doi": "10.1001/jama.2026.23146",
-   "study_type": "评论",
+   "study_type": "述评",
    "departments": [
     "综合"
    ]
@@ -1634,7 +2529,7 @@
    "date": "2026-12-08",
    "authors": "Andrade C",
    "doi": "10.1001/jama.2026.17333",
-   "study_type": "评论",
+   "study_type": "述评",
    "departments": [
     "精神"
    ]
@@ -1777,7 +2672,7 @@
    "date": "2026-12-08",
    "authors": "Kistler PM, Chieng D",
    "doi": "10.1001/jama.2026.17688",
-   "study_type": "评论",
+   "study_type": "述评",
    "departments": [
     "循环器",
     "呼吸器"
@@ -2930,6 +3825,22 @@
    ]
   },
   {
+   "pmid": "43139034",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Pedigree T2T genomes reveal stability and epigenetic plasticity of human centromeres.",
+   "title_zh": "谱系T2T基因组揭示了人类着丝粒的稳定性和表观遗传可塑性。",
+   "citation": "Cell. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43139034/",
+   "date": "2026-12-04",
+   "authors": "Dong S, Xing X, Cechova M, Loucks H, Vijayalingam S, Neilson A",
+   "doi": "10.1016/j.cell.2026.11.010",
+   "study_type": "研究论文",
+   "departments": [
+    "遗传/基因"
+   ]
+  },
+  {
    "pmid": "43131036",
    "journal": "JAMA",
    "journal_abbr": "JAMA",
@@ -3510,22 +4421,6 @@
    "study_type": "随机对照试验",
    "departments": [
     "药学"
-   ]
-  },
-  {
-   "pmid": "43139034",
-   "journal": "Cell",
-   "journal_abbr": "Cell",
-   "title_en": "Pedigree T2T genomes reveal stability and epigenetic plasticity of human centromeres.",
-   "title_zh": "谱系T2T基因组揭示了人类着丝粒的稳定性和表观遗传可塑性。",
-   "citation": "Cell. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43139034/",
-   "date": "2026-12-03",
-   "authors": "Dong S, Xing X, Cechova M, Loucks H, Vijayalingam S, Neilson A",
-   "doi": "10.1016/j.cell.2026.11.010",
-   "study_type": "研究论文",
-   "departments": [
-    "遗传/基因"
    ]
   },
   {
@@ -4890,38 +5785,6 @@
    "study_type": "述评",
    "departments": [
     "综合"
-   ]
-  },
-  {
-   "pmid": "43118979",
-   "journal": "The Lancet",
-   "journal_abbr": "Lancet",
-   "title_en": "Lula's victory is a defeat for neofascism and a guarantee for democracy and the universal right to health.",
-   "title_zh": "卢拉的胜利是对新法西斯主义的胜利，也是对民主和普遍健康权的保障。",
-   "citation": "Lancet. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43118979/",
-   "date": "2026-12-01",
-   "authors": "Buss PM, de Freitas Lima Ventura D, Barreto ML",
-   "doi": "10.1016/S0140-6736(26)02350-0",
-   "study_type": "研究论文",
-   "departments": [
-    "综合"
-   ]
-  },
-  {
-   "pmid": "43118932",
-   "journal": "Cell",
-   "journal_abbr": "Cell",
-   "title_en": "Ultra-rare coding variants implicate 41 genes in educational attainment and broaden insight into psychiatric risk and genic constraint.",
-   "title_zh": "超罕见编码变异涉及41个与受教育程度相关的基因，并拓宽了对精神疾病风险和基因约束的认识。",
-   "citation": "Cell. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43118932/",
-   "date": "2026-12-01",
-   "authors": "Gunn S, Lazcano P, Jakubiak K, Merolli G, Shiau F, Wang D",
-   "doi": "10.1016/j.cell.2026.11.022",
-   "study_type": "研究论文",
-   "departments": [
-    "精神"
    ]
   },
   {

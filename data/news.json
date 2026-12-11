@@ -1,8 +1,8 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-10T15:11:11+00:00",
+ "generated_at": "2026-12-11T16:11:11+00:00",
  "window_days": 180,
- "count": 1716,
+ "count": 1759,
  "journals": [
   {
    "abbr": "N Engl J Med",
@@ -12,27 +12,27 @@
   {
    "abbr": "Lancet",
    "name": "The Lancet",
-   "count": 234
+   "count": 237
   },
   {
    "abbr": "JAMA",
    "name": "JAMA",
-   "count": 427
+   "count": 438
   },
   {
    "abbr": "BMJ",
    "name": "BMJ",
-   "count": 340
+   "count": 350
   },
   {
    "abbr": "Nat Med",
    "name": "Nature Medicine",
-   "count": 173
+   "count": 176
   },
   {
    "abbr": "Cell",
    "name": "Cell",
-   "count": 170
+   "count": 186
   },
   {
    "abbr": "Sci Transl Med",
@@ -42,11 +42,1044 @@
  ],
  "failures": [],
  "stats": {
-  "translate_used": 55,
-  "cache_size": 1649,
+  "translate_used": 0,
+  "cache_size": 1651,
   "translate_fails": 5
  },
  "articles": [
+  {
+   "pmid": "43118979",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Lula's victory is a defeat for neofascism and a guarantee for democracy and the universal right to health.",
+   "title_zh": "卢拉的胜利是对新法西斯主义的胜利，也是对民主和普遍健康权的保障。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2026; 408(10572): 2504-2507",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43118979/",
+   "date": "2026-12-12",
+   "authors": "Buss PM, de Freitas Lima Ventura D, Barreto ML",
+   "author_count": 3,
+   "doi": "10.1016/S0140-6736(26)02350-0",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43057279",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Spontaneous coronary artery dissection: implications for women's health, clinical care, and future research.",
+   "title_zh": "自发性冠状动脉夹层：对女性健康、临床护理和未来研究的影响。",
+   "summary_en": "Spontaneous coronary artery dissection (SCAD) is an increasingly recognised cause of acute coronary syndromes, characterised by spontaneous separation of the layers of the coronary arterial wall. It predominantly affects younger women, and recent registry and imaging studies indicate that SCAD is more common than previously appreciated, challenging its historical classification as a rare condition. Clinically, SCAD is associated with a substantial early risk of adverse events, particularly in the first weeks after the index dissection. Given the high frequency of spontaneous healing, conservative management is preferred for most patients, whereas revascularisation is generally reserved for ongoing ischaemia or haemodynamic compromise. However, evidence to guide both pharmacological and int",
+   "summary_zh": "【综述】Lancet 刊载。结论要点见下方原文摘要。",
+   "citation": "Lancet. 2026; 408(10572): 2564-2576",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43057279/",
+   "date": "2026-12-12",
+   "authors": "Bay B, Magnussen C, Adlam D, Al-Nasser LA, Al-Lamee R, Appelman Y",
+   "author_count": 14,
+   "doi": "10.1016/S0140-6736(26)01485-6",
+   "study_type": "综述",
+   "pubtypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "mesh": [
+    "Humans",
+    "Female",
+    "Coronary Vessel Anomalies",
+    "Women's Health",
+    "Vascular Diseases",
+    "Dissection, Blood Vessel"
+   ],
+   "departments": [
+    "循环器"
+   ]
+  },
+  {
+   "pmid": "43057278",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Seasonal mass vaccination for malaria control in west Africa.",
+   "title_zh": "西非疟疾防控季节性大规模疫苗接种。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2026; 408(10572): 2502-2504",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43057278/",
+   "date": "2026-12-12",
+   "authors": "Kajubi R, Parikh S",
+   "author_count": 2,
+   "doi": "10.1016/S0140-6736(26)01870-2",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "疫苗"
+   ]
+  },
+  {
+   "pmid": "43057277",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Seasonal mass vaccination with R21/Matrix-M against malaria in The Gambia and Burkina Faso: an open-label, cluster-randomised, controlled trial.",
+   "title_zh": "在冈比亚和布基纳法索开展的R21/Matrix-M季节性大规模疟疾疫苗接种：一项开放标签、群组随机、对照试验。",
+   "summary_en": "BACKGROUND: The R21/Matrix-M (R21) malaria vaccine candidate, recommended by WHO for use in young children, could be extended to the whole population. Seasonal mass vaccination (SMV) before peak malaria transmission could be a promising tool to accelerate progress towards malaria elimination. We aimed to evaluate the safety and effectiveness of SMV with R21 in two malaria-endemic settings in west Africa. METHODS: This open-label, cluster-randomised, controlled trial was conducted in The Gambia, a setting with low-to-moderate seasonal transmission, and Burkina Faso, a setting with intense seasonal transmission. 54 medium-sized villages (30 in The Gambia and 24 in Burkina Faso) were randomly assigned (1:1) by use of computer-restricted randomisation to receive either SMV with R21 (interventi",
+   "summary_zh": "【随机对照试验】Lancet 刊载。结论要点见下方原文摘要。",
+   "citation": "Lancet. 2026; 408(10572): 2553-2563",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43057277/",
+   "date": "2026-12-12",
+   "authors": "Dabira ED, Natama HM, Erhart A, Bihoun B, Keita ML, Derra K",
+   "author_count": 25,
+   "doi": "10.1016/S0140-6736(26)01562-X",
+   "study_type": "随机对照试验",
+   "pubtypes": [
+    "Journal Article",
+    "Randomized Controlled Trial"
+   ],
+   "mesh": [
+    "Humans",
+    "Gambia",
+    "Burkina Faso",
+    "Malaria Vaccines",
+    "Female",
+    "Male",
+    "Child",
+    "Adolescent",
+    "Seasons",
+    "Infant"
+   ],
+   "departments": [
+    "儿科",
+    "疫苗"
+   ]
+  },
+  {
+   "pmid": "43003106",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Cardiovascular outcomes with survodutide in adults with obesity at increased cardiovascular risk (SYNCHRONIZE-CVOT): a double-blind, randomised, placebo-controlled, phase 3 trial.",
+   "title_zh": "成年肥胖者心血管风险增加时使用survodutide的心血管结局（ SYNCHRONIZE-CVOT ） ：一项双盲、随机、安慰剂对照的3期临床试验。",
+   "summary_en": "BACKGROUND: Survodutide, a glucagon receptor and GLP-1 receptor dual agonist, improved markers of cardiometabolic health in people with obesity, but cardiovascular safety for this new class remains to be established. METHODS: SYNCHRONIZE-CVOT was a global, phase 3, randomised, double-blind, parallel-group, placebo-controlled, multicentre, event-driven, cardiovascular safety trial conducted at 524 clinical sites in 34 countries. We included participants aged 18 years or older with a BMI of 27 kg/m2 or greater and established cardiovascular disease or at least two obesity complications or risk factors for cardiovascular disease; participants with chronic kidney disease were eligible if they also had a BMI of 30 kg/m2 or greater. Participants were randomly assigned by interactive response tec",
+   "summary_zh": "【随机对照试验】Lancet 刊载。结论要点见下方原文摘要。",
+   "citation": "Lancet. 2026; 408(10572): 2525-2539",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43003106/",
+   "date": "2026-12-12",
+   "authors": "Bozkurt B, le Roux CW, Wharton S, Butt JH, Startseva E, Sumin M",
+   "author_count": 40,
+   "doi": "10.1016/S0140-6736(26)02140-9",
+   "study_type": "随机对照试验",
+   "pubtypes": [
+    "Journal Article",
+    "Randomized Controlled Trial",
+    "Clinical Trial, Phase III",
+    "Multicenter Study"
+   ],
+   "mesh": [
+    "Humans",
+    "Double-Blind Method",
+    "Female",
+    "Male",
+    "Obesity",
+    "Middle Aged",
+    "Cardiovascular Diseases",
+    "Aged",
+    "Adult",
+    "Heart Disease Risk Factors"
+   ],
+   "departments": [
+    "循环器",
+    "内分泌/代谢"
+   ]
+  },
+  {
+   "pmid": "42994447",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Preparing for dialysis when dialysis might never begin?",
+   "title_zh": "准备在透析可能永远不会开始时进行透析？",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2026; 408(10572): 2499-2502",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42994447/",
+   "date": "2026-12-12",
+   "authors": "Strippoli GFM",
+   "author_count": 1,
+   "doi": "10.1016/S0140-6736(26)02004-0",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "42982076",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Preparing for responsive management versus renal dialysis in older people living with kidney failure and frailty or multimorbidity in the UK (Prepare for Kidney Care): a two-arm, superiority, parallel-group, open-label, pragmatic, phase 3, individually randomised controlled trial.",
+   "title_zh": "英国老年肾衰竭合并衰弱或多种疾病患者接受反应性管理对比肾脏透析的准备（Prepare for Kidney Care）：一项双臂、优效性、平行组、开放标签、实用性、3期、个体随机对照试验。",
+   "summary_en": "BACKGROUND: The comparative effectiveness of conservative kidney management and dialysis in older people (aged ≥80 years regardless of frailty and comorbidity or aged 65-79 years if frailty or multimorbidity are present) living with kidney failure is unknown. We aimed to assess the relative effectiveness of preparing for responsive management-a protocolised version of conservative kidney management-and preparing for renal dialysis. METHODS: Prepare for Kidney Care was a two-arm, superiority, parallel-group, open-label, pragmatic, phase 3, individually randomised controlled trial conducted in 31 kidney centres in England, Wales, Scotland, and Northern Ireland. Eligible patients had an estimated glomerular filtration rate below 15 mL/min per 1·73 m2, confirmed by at least one confirmatory re",
+   "summary_zh": "【随机对照试验】Lancet 刊载。结论要点见下方原文摘要。",
+   "citation": "Lancet. 2026; 408(10572): 2540-2552",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42982076/",
+   "date": "2026-12-12",
+   "authors": "Caskey FJ, Worthington J, Liu Y, MacNeill SJ, Rooshenas L, Garfield K",
+   "author_count": 34,
+   "doi": "10.1016/S0140-6736(26)01818-0",
+   "study_type": "随机对照试验",
+   "pubtypes": [
+    "Journal Article",
+    "Randomized Controlled Trial",
+    "Pragmatic Clinical Trial",
+    "Clinical Trial, Phase III"
+   ],
+   "mesh": [
+    "Humans",
+    "Female",
+    "Male",
+    "Aged",
+    "Renal Dialysis",
+    "Aged, 80 and over",
+    "United Kingdom",
+    "Quality of Life",
+    "Multimorbidity",
+    "Frailty"
+   ],
+   "departments": [
+    "肾脏/泌尿"
+   ]
+  },
+  {
+   "pmid": "42759527",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Precision prevention and early detection: framework for a new clinical cancer control pathway.",
+   "title_zh": "精准预防与早期发现：新临床癌症控制路径的框架",
+   "summary_en": "Stage at diagnosis remains the strongest determinant of cancer survival, yet only 13% of cancers are detected through guideline-based screening, and 20-50% first present in an emergency department. Precision prevention and early detection (PPED) tailors cancer control by asking who is at elevated risk of developing cancer, what preventive intervention is appropriate, when should intervention be applied and at what intensity, and how and where preventive services should be delivered. De-escalation of preventive interventions in low-risk individuals is as important as preventive care escalation in high-risk individuals. The hereditary cancer syndromes demonstrate that this logic works when cancer risk is sufficiently enriched. Although the science must continue to mature, the health-system i",
+   "summary_zh": "【综述】Lancet 刊载。结论要点见下方原文摘要。",
+   "citation": "Lancet. 2026; 408(10572): 2577-2580",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42759527/",
+   "date": "2026-12-12",
+   "authors": "Rebbeck TR",
+   "author_count": 1,
+   "doi": "10.1016/S0140-6736(26)01669-7",
+   "study_type": "综述",
+   "pubtypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "mesh": [
+    "Humans",
+    "Early Detection of Cancer",
+    "Neoplasms",
+    "Precision Medicine"
+   ],
+   "departments": [
+    "肿瘤"
+   ]
+  },
+  {
+   "pmid": "43167390",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "IL-1β-neutralizing antibody canakinumab for lung precancer interception: phase 2 Can-Prevent-Lung trial interim results.",
+   "title_zh": "IL-1β中和抗体canakinumab用于肺癌前病变拦截：2期Can-Prevent-Lung试验中期结果",
+   "summary_en": "Although low-dose computed tomography screening reduces overall lung cancer-associated mortality, effective strategies for intercepting precancerous lung nodules before their progression into invasive disease remain lacking. To fill this gap, we performed multiomic profiling on a biobank of lung adenocarcinoma and its precursors. Profiling the local tissue microenvironment revealed that interleukin-1 (IL-1)-expressing phagocytes, predominantly alveolar macrophages, accumulate and signal to IL-1 receptor 1+ (IL-1R1+) nonimmune cells with protumorigenic roles in precancers. These findings motivated a single-arm phase 2 trial, evaluating IL-1 blockade using the IL-1β-neutralizing antibody canakinumab in patients with persistent or progressive lung nodules. The primary endpoint of the trial wa",
+   "summary_zh": "【研究论文】Nat Med 刊载。结论要点见下方原文摘要。",
+   "citation": "Nat Med. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43167390/",
+   "date": "2026-12-10",
+   "authors": "Hu X, Park MD, Montégut L, Zhu B, Li H, Salehjahromi M",
+   "author_count": 88,
+   "doi": "10.1038/s41591-026-04780-1",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "肿瘤",
+    "呼吸器"
+   ]
+  },
+  {
+   "pmid": "43167389",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Targeting inflammation to intercept lung precancers.",
+   "title_zh": "靶向炎症以拦截肺癌前病变",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Nat Med 刊载。原文未附结构化摘要。",
+   "citation": "Nat Med. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43167389/",
+   "date": "2026-12-10",
+   "authors": "Zitvogel L, Boulate D, Kroemer G",
+   "author_count": 3,
+   "doi": "10.1038/s41591-026-04753-4",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "肿瘤",
+    "呼吸器"
+   ]
+  },
+  {
+   "pmid": "43167388",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Single-cell and spatial transcriptomic atlas of skin pathological niches.",
+   "title_zh": "皮肤病理微环境的单细胞与空间转录组图谱",
+   "summary_en": "Histopathological features are widely used for diagnostics in clinical practice. However, despite its widespread use, histopathology does not reveal the full cellular and molecular composition of known pathological niches. Here we generated a spatially resolved molecular atlas of approximately 3.7 million human skin cells to decode 26 skin niches in health and disease. Several disease-associated niches corresponded to known histopathological features, and we defined their cellular and molecular features, co-localizations and interactions. Additionally, we identify niches not recognized from standard histopathological analysis, including an immunologically active role for skin appendageal structures that potentially contribute to inflammatory memory and a resident memory T cell-rich niche i",
+   "summary_zh": "【研究论文】Nat Med 刊载。结论要点见下方原文摘要。",
+   "citation": "Nat Med. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43167388/",
+   "date": "2026-12-10",
+   "authors": "Steele L, Foster AR, Admane C, Roberts K, Birk S, Mazin PV",
+   "author_count": 43,
+   "doi": "10.1038/s41591-026-04738-3",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "皮肤"
+   ]
+  },
+  {
+   "pmid": "43166948",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "NICE approves new treatment for parasitic eye infection.",
+   "title_zh": "NICE批准寄生虫性眼部感染的新疗法",
+   "summary_en": "",
+   "summary_zh": "【研究论文】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101716",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43166948/",
+   "date": "2026-12-10",
+   "authors": "Wang C",
+   "author_count": 1,
+   "doi": "10.1136/bmj-2026-101716",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "感染"
+   ]
+  },
+  {
+   "pmid": "43166947",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "A plea to improve how we talk about death and dying.",
+   "title_zh": "呼吁改进我们谈论死亡与临终的方式",
+   "summary_en": "",
+   "summary_zh": "【述评】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101289",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43166947/",
+   "date": "2026-12-10",
+   "authors": "Wakefield D, Mannix K",
+   "author_count": 2,
+   "doi": "10.1136/bmj-2026-101289",
+   "study_type": "述评",
+   "pubtypes": [
+    "Editorial"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43166946",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Partha Kar: Supportive colleagues are a light in dark times.",
+   "title_zh": "Partha Kar：支持你的同事是黑暗中的一束光",
+   "summary_en": "",
+   "summary_zh": "【述评】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101705",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43166946/",
+   "date": "2026-12-10",
+   "authors": "Kar P",
+   "author_count": 1,
+   "doi": "10.1136/bmj-2026-101705",
+   "study_type": "述评",
+   "pubtypes": [
+    "Editorial"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43166945",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Zog and the medical specialties: what kind of doctors are the Flying Doctors?",
+   "title_zh": "Zog与医学专科：飞行医生是什么样的医生？",
+   "summary_en": "",
+   "summary_zh": "【研究论文】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101603",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43166945/",
+   "date": "2026-12-10",
+   "authors": "Looi MK, Ladher N, Cook S",
+   "author_count": 3,
+   "doi": "10.1136/bmj-2026-101603",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43166941",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Maternity safety: Named midwife promised for all pregnant women in England.",
+   "title_zh": "产科安全：英格兰承诺为所有孕妇配备指定助产士",
+   "summary_en": "",
+   "summary_zh": "【研究论文】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101718",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43166941/",
+   "date": "2026-12-10",
+   "authors": "Iacobucci G",
+   "author_count": 1,
+   "doi": "10.1136/bmj-2026-101718",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "妇产"
+   ]
+  },
+  {
+   "pmid": "43166940",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "David Oliver: Ending NHS corridor care will take more than league tables and tough soundbites.",
+   "title_zh": "David Oliver：终结NHS走廊医疗需要的不仅仅是排行榜和强硬口号",
+   "summary_en": "",
+   "summary_zh": "【述评】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101711",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43166940/",
+   "date": "2026-12-10",
+   "authors": "Oliver D",
+   "author_count": 1,
+   "doi": "10.1136/bmj-2026-101711",
+   "study_type": "述评",
+   "pubtypes": [
+    "Editorial"
+   ],
+   "mesh": [],
+   "departments": [
+    "消化器"
+   ]
+  },
+  {
+   "pmid": "43166939",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Geopolitical threats are undermining health and human rights.",
+   "title_zh": "地缘政治威胁正在损害健康与人权",
+   "summary_en": "",
+   "summary_zh": "【述评】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101688",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43166939/",
+   "date": "2026-12-10",
+   "authors": "Sun N, Beyrer C, Clayton M, Yamey G",
+   "author_count": 4,
+   "doi": "10.1136/bmj-2026-101688",
+   "study_type": "述评",
+   "pubtypes": [
+    "Editorial"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43166938",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "One in five A&E visits in England are \"non-urgent,\" review suggests.",
+   "title_zh": "综述提示英格兰五分之一急诊就诊为“非紧急”",
+   "summary_en": "",
+   "summary_zh": "【研究论文】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101726",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43166938/",
+   "date": "2026-12-10",
+   "authors": "Furneaux R",
+   "author_count": 1,
+   "doi": "10.1136/bmj-2026-101726",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43166937",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Beyond ikigai: from pin-pin korori to happy longevity.",
+   "title_zh": "超越ikigai：从pin-pin korori到幸福长寿",
+   "summary_en": "",
+   "summary_zh": "【通信】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101679",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43166937/",
+   "date": "2026-12-10",
+   "authors": "Jimba M",
+   "author_count": 1,
+   "doi": "10.1136/bmj-2026-101679",
+   "study_type": "通信",
+   "pubtypes": [
+    "Letter"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43166934",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "BMA slams \"disturbing\" proposals for physician assistants to assess undiagnosed patients in GP clinics, emergency departments, and mental health units.",
+   "title_zh": "BMA抨击允许医师助理在全科诊所、急诊科和精神卫生单位评估未确诊患者的“令人不安”提案",
+   "summary_en": "",
+   "summary_zh": "【研究论文】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101717",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43166934/",
+   "date": "2026-12-10",
+   "authors": "Mahase E",
+   "author_count": 1,
+   "doi": "10.1136/bmj-2026-101717",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "精神"
+   ]
+  },
+  {
+   "pmid": "43166527",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "From surviving to thriving: fourth report of the Lancet Commission on Investing in Health.",
+   "title_zh": "从生存到蓬勃发展：柳叶刀健康投资委员会第四份报告",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43166527/",
+   "date": "2026-12-10",
+   "authors": "Jamison DT, Chang AY, Chen S, Horton R, Salti N, Wang H",
+   "author_count": 7,
+   "doi": "10.1016/S0140-6736(26)02355-X",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43166526",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Global adoption of a new universal definition of myocardial infarction.",
+   "title_zh": "心肌梗死新通用定义在全球的采用",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43166526/",
+   "date": "2026-12-10",
+   "authors": "Thurston AJF, Lindahl B, Zaman S, Newby LK, Mills NL",
+   "author_count": 5,
+   "doi": "10.1016/S0140-6736(26)02414-1",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "循环器"
+   ]
+  },
+  {
+   "pmid": "43166480",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Catecholamines confer cuproptosis susceptibility for cancer therapy.",
+   "title_zh": "儿茶酚胺赋予肿瘤治疗铜死亡易感性",
+   "summary_en": "Cuproptosis is a recently identified form of copper-dependent cell death implicated in tumor suppression and cancer therapy. Here, we identify metabolites associated with catecholamine metabolism as sensitizers of cuproptosis in cancer cells and tumors. Mechanistically, metabolites containing a catechol moiety-such as L-DOPA and dopamine-increase intracellular levels of monovalent copper (Cu+), likely by facilitating the reduction of divalent copper (Cu2+) to Cu+. Consequently, elevated Cu+ levels promote cuproptosis triggered by copper ionophores or radiotherapy. Conversely, inhibition of tyrosine hydroxylase (TH), the rate-limiting enzyme in catecholamine biosynthesis, confers resistance to cuproptosis. Treatment with FDA-approved catechol-containing metabolites (L-DOPA or dopamine) and/",
+   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "citation": "Cell. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43166480/",
+   "date": "2026-12-10",
+   "authors": "Xu Z, Hong T, Yang Z, Lu Z, Tan L, Siepe DH",
+   "author_count": 32,
+   "doi": "10.1016/j.cell.2026.11.024",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "肿瘤"
+   ]
+  },
+  {
+   "pmid": "43166479",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Learning patient similarity from tumor genomics for precision oncology.",
+   "title_zh": "从肿瘤基因组学学习患者相似性以助力精准肿瘤学",
+   "summary_en": "Precision oncology is challenging for patients without actionable biomarkers or with resistance to biomarker-directed therapies. Using real-world clinicogenomic data from breast cancer and pan-cancer cohorts, we developed a deep learning framework to measure patient similarity based on embedded tumor genomic profiles and associate patient subgroups with shared therapeutic outcomes. This framework recovered clinically meaningful patient clusters reflecting expected and previously unknown therapeutic associations, as well as patient-specific neighborhoods that could inform therapeutic trajectories across multiple clinical contexts, including patients without actionable genomic biomarkers and those with cancer of unknown primary. This patient-similarity-based modeling framework distills compl",
+   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "citation": "Cell. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43166479/",
+   "date": "2026-12-10",
+   "authors": "Shady M, Reardon B, Jiang S, Pimenta E, O'Meara T, Park J",
+   "author_count": 10,
+   "doi": "10.1016/j.cell.2026.11.017",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "肿瘤"
+   ]
+  },
+  {
+   "pmid": "43166466",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Genome reprogramming drives life cycle reversal and organismal rejuvenation.",
+   "title_zh": "基因组重编程驱动生命周期逆转与机体年轻化",
+   "summary_en": "The jellyfish Turritopsis dohrnii can break the linear animal life path and rejuvenate via reverse development (RD). We developed a laboratory model of T. dohrnii and explored cell type composition, genome structure, chromatin state, gene activity, and signaling pathways during RD. Single-nucleus transcriptomics revealed that during RD, somatic cells transdifferentiate through a process that we termed reverse organismal transmorphosis (ROT). Genome, epigenome, and transcriptome analyses revealed the specific transcriptional factors and genes of expanded GTPase/RAS, Wnt11, and T. dohrnii-specific families involved in this process. We found that chromatin remodeling drives genome reprogramming and that histone deacetylase modifiers induce ROT. Using chemical genetics, we found that ROT is di",
+   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "citation": "Cell. 2026; 189(25): 7994-8015.e12",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43166466/",
+   "date": "2026-12-10",
+   "authors": "Grigorenko AP, Gusev FE, Erofeeva TV, Nikishina VA, Sun L, Leone A",
+   "author_count": 21,
+   "doi": "10.1016/j.cell.2026.10.048",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [
+    "Animals",
+    "Signal Transduction",
+    "Rejuvenation",
+    "Cellular Reprogramming",
+    "Genome",
+    "Chromatin Assembly and Disassembly",
+    "Phosphatidylinositol 3-Kinases",
+    "Cell Transdifferentiation"
+   ],
+   "departments": [
+    "遗传/基因"
+   ]
+  },
+  {
+   "pmid": "43166465",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Everything everywhere all at once: Will spatial transcriptomics dethrone mutants?",
+   "title_zh": "无处不在同时发生：空间转录组学将取代突变体吗？",
+   "summary_en": "In this issue of Cell, Saarenpää et al. present a detailed time-resolved spatial transcriptomic analysis of reproductive development in Norway spruce. This breakthrough in the molecular analysis of non-model organisms may change the way we conduct genetics research.",
+   "summary_zh": "【评论】Cell 刊载。结论要点见下方原文摘要。",
+   "citation": "Cell. 2026; 189(25): 7972-7973",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43166465/",
+   "date": "2026-12-10",
+   "authors": "Melzer R",
+   "author_count": 1,
+   "doi": "10.1016/j.cell.2026.11.006",
+   "study_type": "评论",
+   "pubtypes": [
+    "Journal Article",
+    "Comment"
+   ],
+   "mesh": [
+    "Spatial Transcriptomics",
+    "Picea",
+    "Mutation"
+   ],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43166464",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "When development runs in reverse: Lessons from a jellyfish that reverses its life cycle.",
+   "title_zh": "当发育逆向而行：来自一种逆转生命周期水母的启示",
+   "summary_en": "In this issue of Cell, Grigorenko et al. combine genomic, transcriptomic, epigenomic, and single-nucleus analyses to investigate the cellular and molecular basis of life-cycle reversal.",
+   "summary_zh": "【评论】Cell 刊载。结论要点见下方原文摘要。",
+   "citation": "Cell. 2026; 189(25): 7969-7971",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43166464/",
+   "date": "2026-12-10",
+   "authors": "Rechsteiner C, Seluanov A, Gorbunova V",
+   "author_count": 3,
+   "doi": "10.1016/j.cell.2026.11.015",
+   "study_type": "评论",
+   "pubtypes": [
+    "Journal Article",
+    "Comment"
+   ],
+   "mesh": [
+    "Animals",
+    "Scyphozoa"
+   ],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43166463",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Glioma metabolism rewires neuron-tumor communication to promote tumor growth.",
+   "title_zh": "胶质瘤代谢重编程神经元-肿瘤通讯以促进肿瘤生长",
+   "summary_en": "Brain cancers rewire their metabolism to fuel growth and are supported by neuronal activity. In this issue of Cell, Abdullah et al. show that these paradigms are linked through a mechanism resembling an inborn error of metabolism. Metabolites secreted by tumors directly stimulate nearby neurons, in turn promoting cancer aggressiveness.",
+   "summary_zh": "【评论】Cell 刊载。结论要点见下方原文摘要。",
+   "citation": "Cell. 2026; 189(25): 7967-7968",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43166463/",
+   "date": "2026-12-10",
+   "authors": "Zhou W, Wahl DR",
+   "author_count": 2,
+   "doi": "10.1016/j.cell.2026.10.043",
+   "study_type": "评论",
+   "pubtypes": [
+    "Journal Article",
+    "Comment"
+   ],
+   "mesh": [
+    "Humans",
+    "Neurons",
+    "Brain Neoplasms",
+    "Glioma",
+    "Animals"
+   ],
+   "departments": [
+    "神经",
+    "肿瘤"
+   ]
+  },
+  {
+   "pmid": "43166462",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "The Picasso principle for AI-assisted science.",
+   "title_zh": "AI辅助科学的毕加索原则",
+   "summary_en": "Pablo Picasso spent decades industrializing the production of his artwork. The results teach us something about which parts of a creative act can be delegated and suggest criteria for scientific authorship in the age of machine collaborators.",
+   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "citation": "Cell. 2026; 189(25): 7965-7966",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43166462/",
+   "date": "2026-12-10",
+   "authors": "Quake SR",
+   "author_count": 1,
+   "doi": "10.1016/j.cell.2026.10.030",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article",
+    "Historical Article"
+   ],
+   "mesh": [
+    "Artificial Intelligence",
+    "History, 20th Century",
+    "Humans"
+   ],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43165351",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "The World Medical Association Declaration of Rotterdam: A Call to Action for the Protection of Medical Neutrality in Times of Armed Conflict and Other Situations of Violence.",
+   "title_zh": "世界医学协会鹿特丹宣言：武装冲突及其他暴力局势下保护医疗中立性的行动呼吁",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43165351/",
+   "date": "2026-12-10",
+   "authors": "Resneck JS, Parsa-Parsi RW",
+   "author_count": 2,
+   "doi": "10.1001/jama.2026.27277",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43165322",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Errors in Date Ranges.",
+   "title_zh": "日期范围错误",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43165322/",
+   "date": "2026-12-10",
+   "authors": "",
+   "author_count": 0,
+   "doi": "10.1001/jama.2026.26172",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article",
+    "Published Erratum"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43165201",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Loberamisal and Functional Outcomes After Acute Ischemic Stroke.",
+   "title_zh": "Loberamisal与急性缺血性卒中后的功能结局",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43165201/",
+   "date": "2026-12-10",
+   "authors": "Sheng H, Shen F, Lin J",
+   "author_count": 3,
+   "doi": "10.1001/jama.2026.24987",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "神经"
+   ]
+  },
+  {
+   "pmid": "43165196",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Breast Masses in Adult Men.",
+   "title_zh": "成年男性乳腺肿块",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43165196/",
+   "date": "2026-12-10",
+   "authors": "Palmquist E, Dontchos BN, Yung RL",
+   "author_count": 3,
+   "doi": "10.1001/jama.2026.25057",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43165193",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Psilocybin and the Gastrointestinal Tract.",
+   "title_zh": "裸盖菇素与胃肠道",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43165193/",
+   "date": "2026-12-10",
+   "authors": "Demas A",
+   "author_count": 1,
+   "doi": "10.1001/jama.2026.23993",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "消化器"
+   ]
+  },
+  {
+   "pmid": "43165188",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Retail Prescription Drug Spending Concentration Among US Patients.",
+   "title_zh": "美国患者零售处方药支出的集中度",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43165188/",
+   "date": "2026-12-10",
+   "authors": "Sahu M, Lescinsky HK, Feldman WB, Anderson KE, Dieleman JL, Kesselheim AS",
+   "author_count": 6,
+   "doi": "10.1001/jama.2026.24103",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43165168",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Psilocybin and the Gastrointestinal Tract-Reply.",
+   "title_zh": "裸盖菇素与胃肠道——回复",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43165168/",
+   "date": "2026-12-10",
+   "authors": "Husain MI, Rosenblat JD",
+   "author_count": 2,
+   "doi": "10.1001/jama.2026.23996",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "消化器"
+   ]
+  },
+  {
+   "pmid": "43165165",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "The Hospital Dietary.",
+   "title_zh": "医院饮食",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43165165/",
+   "date": "2026-12-10",
+   "authors": "",
+   "author_count": 0,
+   "doi": "10.1001/jama.2026.20871",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43165163",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Loberamisal and Functional Outcomes After Acute Ischemic Stroke-Reply.",
+   "title_zh": "Loberamisal与急性缺血性卒中后的功能结局——回复",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43165163/",
+   "date": "2026-12-10",
+   "authors": "Li S, Wang Y",
+   "author_count": 2,
+   "doi": "10.1001/jama.2026.24990",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "神经"
+   ]
+  },
+  {
+   "pmid": "43165162",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "You Are My Sunshine.",
+   "title_zh": "你是我的阳光",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43165162/",
+   "date": "2026-12-10",
+   "authors": "Graham K",
+   "author_count": 1,
+   "doi": "10.1001/jama.2026.25236",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43165161",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "A Tobacco Regulatory Science Framework for Cannabis Research.",
+   "title_zh": "大麻研究的烟草监管科学框架",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43165161/",
+   "date": "2026-12-10",
+   "authors": "Tackett AP, El-Hellani A, Zettler PJ, Berman M",
+   "author_count": 4,
+   "doi": "10.1001/jama.2026.25533",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
   {
    "pmid": "43159665",
    "journal": "New England Journal of Medicine",
@@ -401,7 +1434,14 @@
    "mesh": [
     "Humans",
     "Coronary Artery Bypass",
-    "Postoperative Complications"
+    "Postoperative Complications",
+    "Treatment Outcome",
+    "Male",
+    "Female",
+    "Sex Factors",
+    "Coronary Artery Disease",
+    "Coronary Angiography",
+    "Sternotomy"
    ],
    "departments": [
     "循环器",
@@ -502,6 +1542,39 @@
    ]
   },
   {
+   "pmid": "43118932",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Ultra-rare coding variants implicate 41 genes in educational attainment and broaden insight into psychiatric risk and genic constraint.",
+   "title_zh": "超罕见编码变异涉及41个与受教育程度相关的基因，并拓宽了对精神疾病风险和基因约束的认识。",
+   "summary_en": "Educational attainment (EA) is a quantitative, heritable trait that reflects cognitive and behavioral variation and correlates with neuropsychiatric (NPD) and neurodevelopmental disorders (NDDs). We performed a multi-ancestry meta-analysis of sequence data from 722,803 individuals across biobanks to identify genes in which ultra-rare protein-coding variants (URVs) significantly impact EA. We identified 41 genes at Bonferroni significance and 144 at a false discovery rate (FDR) < 5%, most not previously linked to EA or cognition. 19 of the 41 Bonferroni genes overlap with known NPD/NDD risk genes, and URVs in these genes broadly reduce EA, even in individuals without any diagnosed disorders. EA genes are under moderate evolutionary constraint-significantly more tolerant than severe NDD gene",
+   "summary_zh": "【Meta 分析】Cell 刊载。结论要点见下方原文摘要。",
+   "citation": "Cell. 2026; 189(25): 8168-8183.e9",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43118932/",
+   "date": "2026-12-10",
+   "authors": "Gunn S, Lazcano P, Jakubiak K, Merolli G, Shiau F, Wang D",
+   "author_count": 11,
+   "doi": "10.1016/j.cell.2026.11.022",
+   "study_type": "Meta 分析",
+   "pubtypes": [
+    "Journal Article",
+    "Meta-Analysis"
+   ],
+   "mesh": [
+    "Humans",
+    "Mental Disorders",
+    "Genetic Predisposition to Disease",
+    "Neurodevelopmental Disorders",
+    "Genetic Variation",
+    "Academic Success",
+    "Open Reading Frames"
+   ],
+   "departments": [
+    "精神",
+    "遗传/基因"
+   ]
+  },
+  {
    "pmid": "43111416",
    "journal": "New England Journal of Medicine",
    "journal_abbr": "N Engl J Med",
@@ -546,19 +1619,75 @@
     "Clinical Trial, Phase III"
    ],
    "mesh": [
-    "Humans",
-    "Female",
-    "Breast Neoplasms",
-    "Middle Aged",
-    "Erb-b2 Receptor Tyrosine Kinases",
-    "Receptors, Estrogen",
-    "Aged",
     "Adult",
+    "Aged",
+    "Female",
+    "Humans",
+    "Middle Aged",
+    "Antineoplastic Agents, Hormonal",
+    "Breast Neoplasms",
+    "Chemotherapy, Adjuvant",
     "Disease-Free Survival",
-    "Chemotherapy, Adjuvant"
+    "Erb-b2 Receptor Tyrosine Kinases"
    ],
    "departments": [
     "肿瘤"
+   ]
+  },
+  {
+   "pmid": "43078101",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "A shared interbacterial membrane underlies mycobacterial cording.",
+   "title_zh": "分枝杆菌索状结构的基础是共有的菌间膜。",
+   "summary_en": "Virulent mycobacteria grow into mechanically resilient serpentine cords, yet how individual cells coordinate growth, division, and adhesion to form cords remains unknown. Here, combining live-cell fluorescence microscopy with cryo-electron tomography, we show that snapping division generates a shared interbacterial membrane (IBM) between daughter cells, in which each bacterium contributes one leaflet continuous with the inner leaflet of the mycomembrane. During cord formation, the IBM extends laterally as the daughter cells align along a common axis, restricting the outer mycomembrane leaflet largely to the exterior. The increased IBM interleaflet spacing is consistent with the retention of trehalose mycolates in both leaflets. In Mycobacterium tuberculosis, an interleaflet density is asso",
+   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "citation": "Cell. 2026; 189(25): 8035-8058.e18",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43078101/",
+   "date": "2026-12-10",
+   "authors": "Petersen M, Mishra R, Weber MS, Rafalik A, Acharya B, Brown TP",
+   "author_count": 23,
+   "doi": "10.1016/j.cell.2026.11.002",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [
+    "Mycobacterium tuberculosis",
+    "Cell Membrane",
+    "Cryoelectron Microscopy",
+    "Bacterial Proteins"
+   ],
+   "departments": [
+    "感染"
+   ]
+  },
+  {
+   "pmid": "42950816",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Long-range actin-driven endosymbiont mobility in an animal-algal symbiosis.",
+   "title_zh": "动物-藻类共生中长程肌动蛋白驱动的内共生体移动。",
+   "summary_en": "In animal-microbe symbioses, established symbionts are often thought to be confined to a niche and to lose motile appendages such as flagella. Whether this loss implies immobility within the host remains poorly understood. We report long-range, host-driven symbiont mobility in a dinoflagellate-acoel worm symbiosis. Using long-term tracking, fluorescence, and electron microscopy, we find that hundreds of dinoflagellate symbionts (Amphidinium sp., 10-20 μm in size) travel across the body of an acoel worm host (Waminoa sp.) at around 1 μm/s while confined inside a network of ultra-thin (∼200 nm) host parenchymal cells. We show this mobility is driven by host actin machinery, with symbionts moving faster than comparable actin-based transport systems despite confinement. We further show spatiot",
+   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "citation": "Cell. 2026; 189(25): 8016-8034.e7",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42950816/",
+   "date": "2026-12-10",
+   "authors": "Zhong G, Toullec G, Jouneau PH, Decelle J, Prakash M",
+   "author_count": 5,
+   "doi": "10.1016/j.cell.2026.10.003",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [
+    "Animals",
+    "Dinoflagellida",
+    "Symbiosis",
+    "Actins"
+   ],
+   "departments": [
+    "综合"
    ]
   },
   {
@@ -583,16 +1712,16 @@
     "Multicenter Study"
    ],
    "mesh": [
-    "Humans",
-    "Urinary Bladder Neoplasms",
+    "Aged",
     "Female",
+    "Humans",
+    "Male",
+    "Middle Aged",
     "Antibodies, Monoclonal",
     "Antibodies, Monoclonal, Humanized",
-    "Aged",
-    "Middle Aged",
-    "Male",
     "Antineoplastic Combined Chemotherapy Protocols",
-    "Neoadjuvant Therapy"
+    "Chemotherapy, Adjuvant",
+    "Cystectomy"
    ],
    "departments": [
     "肿瘤",
@@ -621,19 +1750,487 @@
     "Clinical Trial, Phase III"
    ],
    "mesh": [
-    "Humans",
-    "Female",
-    "Glomerulonephritis, IGA",
-    "Glomerular Filtration Rate",
-    "Male",
+    "Adolescent",
     "Adult",
-    "Double-Blind Method",
+    "Aged",
+    "Aged, 80 and over",
+    "Female",
+    "Humans",
+    "Male",
     "Middle Aged",
-    "Antibodies, Monoclonal, Humanized",
-    "Tumor Necrosis Factor Ligand Superfamily Member 13"
+    "Young Adult",
+    "Antibodies, Monoclonal, Humanized"
    ],
    "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "42869023",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "A high-dimensional population code in the bat motor cortex during natural dexterous flight.",
+   "title_zh": "蝙蝠运动皮层在自然灵巧飞行中的高维群体编码",
+   "summary_en": "Elucidating the neural computations underlying natural, complex movement remains a fundamental challenge in neuroscience. Bat flight presents a formidable motor control challenge, requiring hand-like wings whose many degrees of freedom must be precisely coordinated to enable rapid three-dimensional (3D) maneuvers. Here, we performed large-scale wireless recordings from the wing motor cortex of freely flying bats, combined with 3D tracking of wing kinematics. Despite the complexity of flight control, bats repeatedly executed accurate flights through precise adjustments of individual wingbeats. Surprisingly, motor cortical activity was not dominated by the wingbeat cycle. Instead, neurons were sparsely active, exhibiting mixed selectivity for flight kinematics and variable entrainment to the",
+   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "citation": "Cell. 2026; 189(25): 8201-8214.e9",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42869023/",
+   "date": "2026-12-10",
+   "authors": "Styr B, Qi KK, Chen X, Liberti WA, Yartsev MM",
+   "author_count": 5,
+   "doi": "10.1016/j.cell.2026.09.029",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [
+    "Animals",
+    "Chiroptera",
+    "Flight, Animal",
+    "Motor Cortex",
+    "Biomechanical Phenomena",
+    "Neurons",
+    "Wings, Animal"
+   ],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "42869022",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "PTPRS mediates invasion of tetanus neurotoxin into the central nervous system.",
+   "title_zh": "PTPRS介导破伤风神经毒素侵入中枢神经系统",
+   "summary_en": "Tetanus neurotoxin (TeNT) invades the central nervous system (CNS) via retrograde transport through motoneurons. Whether a host factor is needed to mediate TeNT trafficking has remained unknown. Here, using pull-down and mass spectrometry analysis, and by developing a luciferase-based in vivo transport assay, we identify receptor protein tyrosine phosphatase sigma (PTPRS; PTPσ) as the retrograde transport receptor for TeNT. Global or motoneuron-specific PTPRS knockout (KO) abolishes TeNT entry into the CNS in mouse models. PTPRS-TeNT interactions occur in endosomes, prevent toxin translocation, and direct TeNT trafficking in neurons. Structural studies establish that the TeNT light chain and belt region bind to the immunoglobulin domain of PTPRS. Disrupting TeNT-PTPRS interactions blocks T",
+   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "citation": "Cell. 2026; 189(25): 8184-8200.e8",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42869022/",
+   "date": "2026-12-10",
+   "authors": "Chen P, Wang H, Manion J, Zähringer J, Liang J, Mohammed A",
+   "author_count": 17,
+   "doi": "10.1016/j.cell.2026.09.026",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [
+    "Animals",
+    "Tetanus Toxin",
+    "Mice",
+    "Motor Neurons",
+    "Receptor-Like Protein Tyrosine Phosphatases, Class 2",
+    "Spinal Cord",
+    "Central Nervous System",
+    "Metalloendopeptidases",
+    "Humans",
+    "Endosomes"
+   ],
+   "departments": [
+    "神经"
+   ]
+  },
+  {
+   "pmid": "42869021",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Mechanisms of transcription control by distal enhancers from single-gene nanoscopy.",
+   "title_zh": "单基因纳米显微术揭示远端增强子调控转录的机制",
+   "summary_en": "Distal enhancers activate genes over vast genomic distances, but how this communication occurs and what signals are transmitted are poorly understood. Using real-time single-gene nanoscopy and targeted perturbations, we define physical parameters and mechanisms of enhancer-promoter communication. We find that productive interactions are dynamic, occur at a proximity of ≲100 nm, and are coordinated with transcriptional bursts. Enhancers and promoters find one another not only through passive diffusion; we often directly observe them being actively brought together by cohesin-mediated loop extrusion, which is a key determinant of transcriptional burst frequency. We also discover that specific general transcription factors (GTFs) of RNA polymerase II machinery are key to initiating transcript",
+   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "citation": "Cell. 2026; 189(25): 8059-8076.e19",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42869021/",
+   "date": "2026-12-10",
+   "authors": "Cheng L, De C, Li J, Korff R, Pertsinidis A",
+   "author_count": 5,
+   "doi": "10.1016/j.cell.2026.09.028",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [
+    "Enhancer Elements, Genetic",
+    "Promoter Regions, Genetic",
+    "Animals",
+    "Transcription, Genetic",
+    "Cohesins",
+    "Transcription Factors",
+    "RNA Polymerase II",
+    "Cell Cycle Proteins",
+    "Chromosomal Proteins, Non-Histone",
+    "Gene Expression Regulation"
+   ],
+   "departments": [
+    "遗传/基因"
+   ]
+  },
+  {
+   "pmid": "42869020",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Rare k-mers reveal centromere haplogroups underlying human diversity and cancer translocations.",
+   "title_zh": "罕见k-mer揭示构成人类多样性和癌症易位的着丝粒单倍群",
+   "summary_en": "Human centromeres are highly variable but remain among the least characterized regions of the genome because their repetitive structure has hindered conventional analysis of population diversity and disease relevance. Here, we show that rare k-mers in centromeric regions capture lineage-specific variation, defining discrete haplogroups with distinct structural features. We developed ascairn to infer these haplogroups from short-read whole-genome sequencing (WGS) data. Applying this framework to >3,300 genomes reveals extensive global diversity in centromere haplogroups and signatures of population history. Analyzing short-read WGS data from 142 oligodendroglioma cases with 1p/19q co-deletion, we mapped breakpoints to the centromere regions of chromosomes 1 and 19, revealing a clear positio",
+   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "citation": "Cell. 2026; 189(25): 8152-8167.e9",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42869020/",
+   "date": "2026-12-10",
+   "authors": "Shiraishi Y, Ochi Y, Sugawa M, Sakamoto Y, Kimura K, Tsujimura T",
+   "author_count": 29,
+   "doi": "10.1016/j.cell.2026.08.053",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [
+    "Humans",
+    "Centromere",
+    "Haplotypes",
+    "Translocation, Genetic",
+    "Oligodendroglioma",
+    "Chromosomes, Human, Pair 19",
+    "Chromosomes, Human, Pair 1",
+    "Genetic Variation"
+   ],
+   "departments": [
+    "遗传/基因"
+   ]
+  },
+  {
+   "pmid": "42854686",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Mapping transcriptional responses to cellular perturbations with RNA fingerprinting.",
+   "title_zh": "利用RNA指纹图谱绘制细胞扰动转录反应图谱",
+   "summary_en": "Single-cell perturbation dictionaries measure how cells respond to genetic and chemical perturbations, creating the opportunity to assign causal interpretations to observational data. We introduce RNA fingerprinting, a statistical framework that maps transcriptional responses from new experiments onto reference perturbation dictionaries. RNA fingerprinting learns perturbation representations, or \"fingerprints,\" from single-cell data, then probabilistically assigns query cells to one or more candidate perturbations. We benchmark on ground-truth datasets, demonstrating accurate assignments at single-cell resolution, scalability to genome-wide screens, and the ability to resolve combinatorial perturbations. We demonstrate broad utility across diverse biological settings: identifying context-s",
+   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "citation": "Cell. 2026; 189(25): 8250-8268.e16",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42854686/",
+   "date": "2026-12-10",
+   "authors": "Grabski IN, Lee J, Blair JD, Dalgarno C, Mascio I, Bradu A",
+   "author_count": 8,
+   "doi": "10.1016/j.cell.2026.09.017",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [
+    "Animals",
+    "Single-Cell Analysis",
+    "Single-Cell Gene Expression Analysis",
+    "Mice",
+    "RNA",
+    "Transcription, Genetic",
+    "B-Lymphocytes",
+    "Humans",
+    "Tumor Suppressor Protein p53",
+    "Gene Expression Profiling"
+   ],
+   "departments": [
+    "肿瘤",
+    "遗传/基因"
+   ]
+  },
+  {
+   "pmid": "42810340",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Spatial evolution of a cachexia-promoting microenvironment in pancreatic cancer.",
+   "title_zh": "胰腺癌中促进恶病质微环境的空间演化",
+   "summary_en": "Cachexia is a major cause of morbidity in pancreatic cancer, but the cellular circuitry linking tumor progression to systemic wasting remains incompletely understood. Integrating single-cell RNA sequencing, Xenium spatial transcriptomics, multiplex immunohistochemistry, bulk transcriptomics, and functional studies across human non-cachexia, pre-cachexia, and cachexia samples, together with mouse models, we define a cachexia-associated microenvironmental niche composed of SEMA4A+ tumor cells, AQP9+ macrophages, and LOXL2+ cancer-associated fibroblasts. Mechanistically, SEMA4A-associated signaling promotes bone morphogenetic protein-2 (BMP2)-dependent acquisition of an AQP9-associated macrophage phenotype, and macrophage-derived CXCL8 activates LOXL2+ fibroblasts. LOXL2+ fibroblasts reciproc",
+   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "citation": "Cell. 2026; 189(25): 8133-8151.e10",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42810340/",
+   "date": "2026-12-10",
+   "authors": "Hu Y, Lv G, Yuan H, Zhou Z, Zhang S, Ye Y",
+   "author_count": 19,
+   "doi": "10.1016/j.cell.2026.09.012",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [
+    "Cachexia",
+    "Humans",
+    "Animals",
+    "Tumor Microenvironment",
+    "Pancreatic Neoplasms",
+    "Mice",
+    "Macrophages",
+    "Cell Line, Tumor",
+    "Signal Transduction",
+    "Cancer-Associated Fibroblasts"
+   ],
+   "departments": [
+    "肿瘤",
+    "消化器"
+   ]
+  },
+  {
+   "pmid": "42805175",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Non-invasive control of gene editing in vivo by photoswitchable Cas12f and focused ultrasound.",
+   "title_zh": "光开关Cas12f与聚焦超声对体内基因编辑的非侵入性调控",
+   "summary_en": "A spatiotemporally controllable CRISPR-Cas system would be highly desirable for restricting gene editing to specific times and locations in vivo. Ideally, such a system would be compatible with tissue- or cell-type-specific delivery by adeno-associated virus (AAV) and could be controlled from outside the body. However, neither the delivery of controllable CRISPR-Cas systems by single AAV particles nor their noninvasive activation deep within tissue has yet been achieved. In this study, we address both of these limitations. We engineer compact photoswitchable Cas12f (psCas12f) proteins that are co-deliverable with their single guide RNA (sgRNA) in a single AAV particle. We then activate psCas12f in vivo using focused ultrasound (FUS) and mechanoluminescent particles, enabling precise spatio",
+   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "citation": "Cell. 2026; 189(25): 8269-8283.e5",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42805175/",
+   "date": "2026-12-10",
+   "authors": "Song D, Malinao MG, Wu X, Jiang S, Jiang D, Westberg M",
+   "author_count": 14,
+   "doi": "10.1016/j.cell.2026.09.005",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [
+    "Animals",
+    "Dependovirus",
+    "Mice",
+    "Gene Editing",
+    "CRISPR-Cas Systems",
+    "Humans",
+    "RNA, Guide, CRISPR-Cas Systems",
+    "CRISPR-Associated Proteins",
+    "Muscle, Skeletal",
+    "HEK293 Cells"
+   ],
+   "departments": [
+    "感染",
+    "遗传/基因"
+   ]
+  },
+  {
+   "pmid": "42777707",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Projection-defined modules reveal mouse motor cortex architecture.",
+   "title_zh": "投射定义的模块揭示小鼠运动皮层架构",
+   "summary_en": "The motor cortex (MO) coordinates movement through its complex connectivity. However, despite evidence for functionally and anatomically distinct areas, organizing principles of MO lack consensus. Here, we show that the subcortical projections of mouse MO define 16 different modules. Subcortical output divergence aligns with variation in modular corticocortical connectivity and cell-type composition, delineating two spatial MO axes. Along one axis, primary MO couples reciprocally to somatosensory cortex and secondary MO to frontal areas, with differential excitatory neuron compositions specifying the two regions. Along the orthogonal axis, somatosensory cortex inputs stratify modules, together with non-sensorimotor cortical wiring and aligned cell-type signatures. The cortical two-axis log",
+   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "citation": "Cell. 2026; 189(25): 8215-8231.e7",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42777707/",
+   "date": "2026-12-10",
+   "authors": "Falasconi A, Kanodia H, Lusk N, Yao S, Costa RM, Zeng H",
+   "author_count": 7,
+   "doi": "10.1016/j.cell.2026.08.046",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [
+    "Animals",
+    "Motor Cortex",
+    "Mice",
+    "Somatosensory Cortex",
+    "Thalamus",
+    "Neural Pathways",
+    "Neurons",
+    "Mice, Inbred C57BL",
+    "Nerve Net",
+    "Female"
+   ],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "42777706",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Direct cell-to-cell transmission of retrotransposons.",
+   "title_zh": "逆转录转座子的直接细胞间传播",
+   "summary_en": "Transposable elements are abundant in host genomes but are generally considered to be confined to the cell in which they are expressed, with the notable exception of endogenous retroviruses. Here, we identify a group of long terminal repeat (LTR) retrotransposons that infect the germline from somatic cells within the Drosophila ovary, despite lacking the fusogenic Envelope protein typically required for retroviral entry. Instead, these elements encode a short transmembrane protein, sORF2, which bears structural features reminiscent of viral cell-cell fusogens. Through genetics, imaging, and electron microscopy, we show that sORF2 localizes to invasive somatic protrusions that contain retroviral capsids and establish physical contact with the oocyte membrane. In the absence of sORF2, protru",
+   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "citation": "Cell. 2026; 189(25): 8077-8094.e11",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42777706/",
+   "date": "2026-12-10",
+   "authors": "Voichek M, Bernhard A, Lauterjung L, Novatchkova M, Handler D, Möseneder P",
+   "author_count": 12,
+   "doi": "10.1016/j.cell.2026.08.047",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [
+    "Animals",
+    "Retroelements",
+    "Female",
+    "Drosophila Proteins",
+    "Ovary",
+    "Drosophila melanogaster",
+    "Oocytes",
+    "Terminal Repeat Sequences",
+    "Membrane Proteins",
+    "Capsid"
+   ],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "42759514",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "mRNA-encoding CD19-targeting T cell engager for refractory immune thrombocytopenia.",
+   "title_zh": "编码CD19靶向T细胞衔接器的mRNA用于难治性免疫性血小板减少症",
+   "summary_en": "While T cell engagers (TCEs) and chimeric antigen receptor (CAR)-T cell therapy show clinical promise for B cell depletion, challenges regarding safety, efficacy, and durability persist. ABO2203 is a lipid nanoparticle-formulated messenger RNA (mRNA) encoding a CD19-targeting TCE. In transgenic mice, ABO2203 induced complete B cell depletion with attenuated cytokine release compared with TCE protein. In a first-in-human study involving three patients with refractory secondary immune thrombocytopenia, ABO2203 achieved rapid and complete peripheral B cell depletion, with sustained depletion in bone marrow. Patients exhibited durable platelet recovery, improved serology, and reduced disease activity through 6 months of follow-up. ABO2203 was well tolerated, presenting only grade 1 and 2 adver",
+   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "citation": "Cell. 2026; 189(25): 8095-8111.e10",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42759514/",
+   "date": "2026-12-10",
+   "authors": "Wang M, Liu T, Dai Q, Teng J, Wu Y, Jia J",
+   "author_count": 25,
+   "doi": "10.1016/j.cell.2026.08.039",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [
+    "Humans",
+    "Animals",
+    "Antigens, CD19",
+    "RNA, Messenger",
+    "B-Lymphocytes",
+    "T-Lymphocytes",
+    "Female",
+    "Mice",
+    "Purpura, Thrombocytopenic, Idiopathic",
+    "Mice, Transgenic"
+   ],
+   "departments": [
+    "血液"
+   ]
+  },
+  {
+   "pmid": "42748920",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "3D chromatin remodeling during domestication defines novel targets for crop improvement.",
+   "title_zh": "驯化过程中的3D染色质重塑定义了作物改良的新靶点",
+   "summary_en": "Three-dimensional (3D) genome folding shapes gene regulation, yet the genetic underpinnings linking 3D genome evolution to phenotypic innovation during domestication remain elusive. Using population-scale Hi-C profiling of 34 semi-wild and 267 cultivated allotetraploid cottons, we generated a pan-3D genome atlas capturing extensive diversity in topologically associating domains (TADs) and chromatin loops. Chromatin interactome-wide association studies identified 105 TAD reconfigurations and 58 loop rewirings that were established as the 3D chromatin basis of fiber quality, boosting heritability estimates for fiber strength by 16% and fiber length by 20%. We reveal that domestication selection within sequence-defined sweeps fixed 57% of 3D conformation signatures, thereby decoupling sequenc",
+   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "citation": "Cell. 2026; 189(25): 7974-7993.e10",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42748920/",
+   "date": "2026-12-10",
+   "authors": "Huang X, Peng Y, Hu X, Wang Y, Zhang Z, Huang X",
+   "author_count": 35,
+   "doi": "10.1016/j.cell.2026.08.038",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [
+    "Domestication",
+    "Chromatin Assembly and Disassembly",
+    "Genome, Plant",
+    "Gossypium",
+    "Chromatin",
+    "Crops, Agricultural",
+    "Plant Proteins"
+   ],
+   "departments": [
+    "遗传/基因"
+   ]
+  },
+  {
+   "pmid": "42743926",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Gliomas phenocopy an inborn error of metabolism to drive neuronal activity and tumor growth.",
+   "title_zh": "胶质瘤拟表型模拟先天性代谢缺陷以驱动神经元活动和肿瘤生长",
+   "summary_en": "The metabolic hallmarks of high-grade glioma (HGG) are not fully understood. Human brain tissue metabolomics revealed that the creatine synthesis pathway intermediate guanidinoacetate (GAA) accumulated ∼100-fold in HGGs relative to controls, which was caused by imbalanced activities of enzymes in this pathway. Glioma cells secreted GAA rather than using it to produce creatine, implicating an alternative function. GAA accumulates in GAA N-methyltransferase (GAMT) deficiency, an inborn error of metabolism, and elevates neuronal excitability. Neuronal excitability is also increased in glioma and drives tumor growth through neuron-glioma interactions. We hypothesized that glioma-generated GAA excites surrounding neurons. Indeed, GAA induced neuronal hyperactivity by activating GABAA receptors ",
+   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "citation": "Cell. 2026; 189(25): 8112-8132.e32",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42743926/",
+   "date": "2026-12-10",
+   "authors": "Abdullah KG, Miki K, Edgar CK, Wu SA, Xiao Y, Huang YT",
+   "author_count": 68,
+   "doi": "10.1016/j.cell.2026.08.037",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [
+    "Humans",
+    "Glioma",
+    "Neurons",
+    "Animals",
+    "Brain Neoplasms",
+    "Glycine",
+    "Mice",
+    "Guanidinoacetate N-Methyltransferase",
+    "Cell Line, Tumor",
+    "Receptors, GABA-A"
+   ],
+   "departments": [
+    "神经",
     "肿瘤"
+   ]
+  },
+  {
+   "pmid": "42735688",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Norway spruce spatiotemporal programs of conifer reproductive development.",
+   "title_zh": "挪威云杉针叶树生殖发育的时空程序",
+   "summary_en": "Conifers are essential components of forest ecosystems; however, their reproductive development remains largely understudied due to their genomes' complexity. Here, we present a time-resolved spatial transcriptomics (ST) atlas of 88 tissue sections across three time points from developing reproductive and vegetative shoots in wild-type Norway spruce (Picea abies), as well as transition shoots from the acrocona mutant. By studying their different spatiotemporal gene expression dynamics, we identified molecular processes active during the vegetative-to-reproductive shift and their specific spatial domains in the shoots. We also identified and experimentally characterized the MADS-box gene DAL55, which is active during lateral organ development. Moreover, we shed light on the evolutionary rel",
+   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "citation": "Cell. 2026; 189(25): 8284-8304.e13",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42735688/",
+   "date": "2026-12-10",
+   "authors": "Saarenpää S, Zivi N, Masarapu Y, Mishra LS, Rouot S, Orozco A",
+   "author_count": 14,
+   "doi": "10.1016/j.cell.2026.08.033",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [
+    "Picea",
+    "Gene Expression Regulation, Plant",
+    "Reproduction",
+    "Plant Proteins",
+    "Plant Shoots",
+    "Spatial Transcriptomics"
+   ],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "42721962",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Architecture of the serotonergic projectome in the mouse brain.",
+   "title_zh": "小鼠脑内5-羟色胺能投射组的架构",
+   "summary_en": "The serotonin system innervates nearly the entire brain to support diverse functions, and its dysfunction is implicated in multiple psychiatric disorders. Although recent studies suggested that this anatomically diffuse system supports differentiated rather than uniform modulation, its overall organization is unclear. Here, using systematic whole-brain axon tracing and integrated analyses, we show that the serotonergic projectome is organized by functional relatedness rather than the physical proximity of its targets. Dorsal and median raphe serotonin neurons partition into five projectomic groups, each preferentially innervating the hippocampus, basal ganglia, cortex, medial interbrain, or brainstem/lateral thalamus, with within-group structure ranging from discrete subgroups to continuou",
+   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "citation": "Cell. 2026; 189(25): 8232-8249.e11",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42721962/",
+   "date": "2026-12-10",
+   "authors": "Song JH, Friedmann D, Wu Y, Moses A, Baruni JK, Yuan Y",
+   "author_count": 14,
+   "doi": "10.1016/j.cell.2026.08.022",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [
+    "Animals",
+    "Mice",
+    "Serotonin",
+    "Serotonergic Neurons",
+    "Brain",
+    "Axons",
+    "Spatial Transcriptomics",
+    "Male",
+    "Transcriptome",
+    "Mice, Inbred C57BL"
+   ],
+   "departments": [
+    "神经"
    ]
   },
   {
@@ -658,16 +2255,16 @@
     "Equivalence Trial"
    ],
    "mesh": [
-    "Humans",
-    "Aortic Valve Stenosis",
-    "Transcatheter Aortic Valve Replacement",
-    "Female",
-    "Percutaneous Coronary Intervention",
-    "Male",
-    "Aged, 80 and over",
     "Aged",
+    "Aged, 80 and over",
+    "Female",
+    "Humans",
+    "Male",
+    "Aortic Valve Stenosis",
     "Coronary Artery Disease",
-    "Kaplan-Meier Estimate"
+    "Percutaneous Coronary Intervention",
+    "Time Factors",
+    "Transcatheter Aortic Valve Replacement"
    ],
    "departments": [
     "循环器"
@@ -2363,16 +3960,16 @@
    "title_en": "Communicating Risk of Intramuscular Vitamin K Declination in the US.",
    "title_zh": "美国关于拒绝肌内注射维生素K的风险沟通",
    "summary_en": "",
-   "summary_zh": "【评论】JAMA 刊载。原文未附结构化摘要。",
+   "summary_zh": "【述评】JAMA 刊载。原文未附结构化摘要。",
    "citation": "JAMA. 2026; 336(22): 2041-2042",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42986724/",
    "date": "2026-12-08",
    "authors": "Kair LR, Goyal N, Phillipi CA",
    "author_count": 3,
    "doi": "10.1001/jama.2026.23146",
-   "study_type": "评论",
+   "study_type": "述评",
    "pubtypes": [
-    "Journal Article",
+    "Editorial",
     "Comment"
    ],
    "mesh": [],
@@ -2560,16 +4157,16 @@
    "title_en": "Treatment Approach to Major Depressive Disorder: It's Time for a Paradigm Shift.",
    "title_zh": "重度抑郁障碍的治疗方法：是时候进行范式转变了。",
    "summary_en": "",
-   "summary_zh": "【评论】JAMA 刊载。原文未附结构化摘要。",
+   "summary_zh": "【述评】JAMA 刊载。原文未附结构化摘要。",
    "citation": "JAMA. 2026; 336(22): 2038-2040",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42931753/",
    "date": "2026-12-08",
    "authors": "Andrade C",
    "author_count": 1,
    "doi": "10.1001/jama.2026.17333",
-   "study_type": "评论",
+   "study_type": "述评",
    "pubtypes": [
-    "Journal Article",
+    "Editorial",
     "Comment"
    ],
    "mesh": [],
@@ -2796,16 +4393,16 @@
    "title_en": "Beyond the Pulmonary Veins in Atrial Fibrillation-Are We There Yet?",
    "title_zh": "房颤中肺静脉以外的因素——我们是否已经找到答案？",
    "summary_en": "",
-   "summary_zh": "【评论】JAMA 刊载。原文未附结构化摘要。",
+   "summary_zh": "【述评】JAMA 刊载。原文未附结构化摘要。",
    "citation": "JAMA. 2026; 336(22): 2035-2037",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42669128/",
    "date": "2026-12-08",
    "authors": "Kistler PM, Chieng D",
    "author_count": 2,
    "doi": "10.1001/jama.2026.17688",
-   "study_type": "评论",
+   "study_type": "述评",
    "pubtypes": [
-    "Journal Article",
+    "Editorial",
     "Comment"
    ],
    "mesh": [],
@@ -4296,6 +5893,29 @@
    ]
   },
   {
+   "pmid": "43139034",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Pedigree T2T genomes reveal stability and epigenetic plasticity of human centromeres.",
+   "title_zh": "谱系T2T基因组揭示了人类着丝粒的稳定性和表观遗传可塑性。",
+   "summary_en": "Centromeres are essential for faithful chromosome segregation yet remain among the least characterized regions of the human genome because of their repetitive sequence architecture. Here, we integrate fully phased telomere-to-telomere diploid assemblies from a three-generation pedigree with long-read epigenomic profiling of matched peripheral blood mononuclear cells, induced pluripotent stem cells (iPSCs), and differentiated cell types to generate allele-resolved maps of centromere organization across inheritance, reprogramming, and differentiation. We show that centromeric dip regions (CDRs) maintain stable positions but undergo extensive epigenetic remodeling. Reprogramming markedly attenuates CDR hypomethylation, whereas differentiation restores CDR methylation architecture together wit",
+   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "citation": "Cell. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43139034/",
+   "date": "2026-12-04",
+   "authors": "Dong S, Xing X, Cechova M, Loucks H, Vijayalingam S, Neilson A",
+   "author_count": 30,
+   "doi": "10.1016/j.cell.2026.11.010",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "遗传/基因"
+   ]
+  },
+  {
    "pmid": "43139033",
    "journal": "Cell",
    "journal_abbr": "Cell",
@@ -4549,29 +6169,6 @@
    "mesh": [],
    "departments": [
     "综合"
-   ]
-  },
-  {
-   "pmid": "43139034",
-   "journal": "Cell",
-   "journal_abbr": "Cell",
-   "title_en": "Pedigree T2T genomes reveal stability and epigenetic plasticity of human centromeres.",
-   "title_zh": "谱系T2T基因组揭示了人类着丝粒的稳定性和表观遗传可塑性。",
-   "summary_en": "Centromeres are essential for faithful chromosome segregation yet remain among the least characterized regions of the human genome because of their repetitive sequence architecture. Here, we integrate fully phased telomere-to-telomere diploid assemblies from a three-generation pedigree with long-read epigenomic profiling of matched peripheral blood mononuclear cells, induced pluripotent stem cells (iPSCs), and differentiated cell types to generate allele-resolved maps of centromere organization across inheritance, reprogramming, and differentiation. We show that centromeric dip regions (CDRs) maintain stable positions but undergo extensive epigenetic remodeling. Reprogramming markedly attenuates CDR hypomethylation, whereas differentiation restores CDR methylation architecture together wit",
-   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
-   "citation": "Cell. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43139034/",
-   "date": "2026-12-03",
-   "authors": "Dong S, Xing X, Cechova M, Loucks H, Vijayalingam S, Neilson A",
-   "author_count": 30,
-   "doi": "10.1016/j.cell.2026.11.010",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "遗传/基因"
    ]
   },
   {
@@ -7489,52 +9086,6 @@
    ]
   },
   {
-   "pmid": "43118979",
-   "journal": "The Lancet",
-   "journal_abbr": "Lancet",
-   "title_en": "Lula's victory is a defeat for neofascism and a guarantee for democracy and the universal right to health.",
-   "title_zh": "卢拉的胜利是对新法西斯主义的胜利，也是对民主和普遍健康权的保障。",
-   "summary_en": "",
-   "summary_zh": "【研究论文】Lancet 刊载。原文未附结构化摘要。",
-   "citation": "Lancet. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43118979/",
-   "date": "2026-12-01",
-   "authors": "Buss PM, de Freitas Lima Ventura D, Barreto ML",
-   "author_count": 3,
-   "doi": "10.1016/S0140-6736(26)02350-0",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
-   ]
-  },
-  {
-   "pmid": "43118932",
-   "journal": "Cell",
-   "journal_abbr": "Cell",
-   "title_en": "Ultra-rare coding variants implicate 41 genes in educational attainment and broaden insight into psychiatric risk and genic constraint.",
-   "title_zh": "超罕见编码变异涉及41个与受教育程度相关的基因，并拓宽了对精神疾病风险和基因约束的认识。",
-   "summary_en": "Educational attainment (EA) is a quantitative, heritable trait that reflects cognitive and behavioral variation and correlates with neuropsychiatric (NPD) and neurodevelopmental disorders (NDDs). We performed a multi-ancestry meta-analysis of sequence data from 722,803 individuals across biobanks to identify genes in which ultra-rare protein-coding variants (URVs) significantly impact EA. We identified 41 genes at Bonferroni significance and 144 at a false discovery rate (FDR) < 5%, most not previously linked to EA or cognition. 19 of the 41 Bonferroni genes overlap with known NPD/NDD risk genes, and URVs in these genes broadly reduce EA, even in individuals without any diagnosed disorders. EA genes are under moderate evolutionary constraint-significantly more tolerant than severe NDD gene",
-   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
-   "citation": "Cell. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43118932/",
-   "date": "2026-12-01",
-   "authors": "Gunn S, Lazcano P, Jakubiak K, Merolli G, Shiau F, Wang D",
-   "author_count": 11,
-   "doi": "10.1016/j.cell.2026.11.022",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "精神"
-   ]
-  },
-  {
    "pmid": "43118931",
    "journal": "Cell",
    "journal_abbr": "Cell",
@@ -7564,7 +9115,7 @@
    "title_en": "Antiretroviral Drugs for Treatment of HIV Infection in Adults: 2026 Recommendations of the International Antiviral Society-USA Panel.",
    "title_zh": "用于治疗成人 HIV 感染的抗逆转录病毒药物：美国国际抗病毒学会专家组 2026 年建议。",
    "summary_en": "IMPORTANCE: New antiretroviral drugs and formulations continue to become available for the treatment of HIV infection, and new challenges have emerged as people with HIV are living longer than ever before. OBJECTIVE: To provide updated recommendations for treatment and clinical management for adults with HIV. EVIDENCE REVIEW: An international panel of volunteer expert physician scientists was appointed to provide updated consensus recommendations. Relevant evidence in the literature since the last report was identified from PubMed and Embase searches; from monitoring of the literature by the panel members; from data submitted by product manufacturers; and from studies presented at peer-reviewed scientific conferences between October 2024 and September 2026. FINDINGS: Antiretroviral therapy",
-   "summary_zh": "【研究论文】JAMA 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
    "citation": "JAMA. 2026",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43117133/",
    "date": "2026-12-01",
@@ -7587,7 +9138,7 @@
    "title_en": "Biomedical Prevention of HIV and Sexually Transmitted Infections: 2026 Recommendations of the International Antiviral Society-USA Panel.",
    "title_zh": "艾滋病毒和性传播感染的生物医学预防：国际抗病毒学会-美国专家组2026年建议。",
    "summary_en": "IMPORTANCE: Effective strategies for the biomedical prevention of HIV infection are available, including preexposure and postexposure prophylaxis, but the rate of new HIV infections remains high, indicating inadequate uptake. Similarly, vaccines and doxycycline postexposure prophylaxis are effective in preventing some sexually transmitted infections (STIs), including viral hepatitis, mpox, syphilis, chlamydia, and, to a lesser degree, gonorrhea, but are underutilized. OBJECTIVE: To update and expand evidence-based guidelines for the prevention of HIV and other STIs for clinicians who can implement these prevention strategies to help reduce new infections. EVIDENCE REVIEW: A volunteer panel of 13 experts was appointed by the International Antiviral Society-USA, a not-for-profit, nonmembersh",
-   "summary_zh": "【研究论文】JAMA 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
    "citation": "JAMA. 2026",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43117132/",
    "date": "2026-12-01",
@@ -13078,29 +14629,6 @@
    ]
   },
   {
-   "pmid": "43078101",
-   "journal": "Cell",
-   "journal_abbr": "Cell",
-   "title_en": "A shared interbacterial membrane underlies mycobacterial cording.",
-   "title_zh": "分枝杆菌索状结构的基础是共有的菌间膜。",
-   "summary_en": "Virulent mycobacteria grow into mechanically resilient serpentine cords, yet how individual cells coordinate growth, division, and adhesion to form cords remains unknown. Here, combining live-cell fluorescence microscopy with cryo-electron tomography, we show that snapping division generates a shared interbacterial membrane (IBM) between daughter cells, in which each bacterium contributes one leaflet continuous with the inner leaflet of the mycomembrane. During cord formation, the IBM extends laterally as the daughter cells align along a common axis, restricting the outer mycomembrane leaflet largely to the exterior. The increased IBM interleaflet spacing is consistent with the retention of trehalose mycolates in both leaflets. In Mycobacterium tuberculosis, an interleaflet density is asso",
-   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
-   "citation": "Cell. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43078101/",
-   "date": "2026-11-24",
-   "authors": "Petersen M, Mishra R, Weber MS, Rafalik A, Acharya B, Brown TP",
-   "author_count": 23,
-   "doi": "10.1016/j.cell.2026.11.002",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "感染"
-   ]
-  },
-  {
    "pmid": "43076905",
    "journal": "JAMA",
    "journal_abbr": "JAMA",
@@ -15361,7 +16889,7 @@
    "title_en": "Irritable bowel syndrome and related disorders of gut-brain interaction.",
    "title_zh": "肠易激综合征及相关脑肠互动障碍。",
    "summary_en": "Irritable bowel syndrome, chronic constipation, and functional diarrhoea are disorders of gut-brain interaction, the symptoms of which include abnormal stool consistency or frequency accompanied by varying degrees of abdominal pain, discomfort, bloating, or distension. These conditions affect 20% of the global population with a relapsing and remitting course. Risk factors include female sex, younger age, a history of common mental disorders, and acute enteric infection. The pathophysiology of irritable bowel syndrome, chronic constipation, and functional diarrhoea remain incompletely understood, but are thought to be secondary to aberrant interactions throughout the gut-brain axis, resulting in disordered gut motility and visceral hypersensitivity. These conditions are diagnosed with a com",
-   "summary_zh": "【综述】Lancet 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【综述】Lancet 刊载。原文未附结构化摘要。",
    "citation": "Lancet. 2026; 408(10569): 2254-2270",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42956794/",
    "date": "2026-11-21",
@@ -15392,7 +16920,7 @@
    "title_en": "Izalontamab brengitecan versus platinum-based chemotherapy in EGFR-mutated advanced non-squamous non-small-cell lung cancer after progression on third-generation EGFR tyrosine kinase inhibitors (PANKU-Lung01): a multicentre, randomised, open-label, phase 3 trial in China.",
    "title_zh": "Izalontamab brengitecan对比铂类化疗治疗第三代EGFR酪氨酸激酶抑制剂进展后的EGFR突变晚期非鳞状非小细胞肺癌（PANKU-Lung01）：中国多中心、随机、开放标签、3期试验",
    "summary_en": "BACKGROUND: Izalontamab brengitecan (iza-bren) is a first-in-class bispecific antibody-drug conjugate targeting epidermal growth factor receptor (EGFR) and human epidermal growth factor receptor 3 (HER3) and has shown antitumour activity in EGFR-mutated non-small-cell lung cancer (NSCLC). We compared iza-bren with platinum-based chemotherapy in participants with EGFR-mutated advanced non-squamous NSCLC after progression on third-generation EGFR tyrosine kinase inhibitors (TKIs). METHODS: In this multicentre, randomised, open-label, phase 3 trial (PANKU-Lung01) conducted at 73 sites in China, eligible participants had EGFR-mutated locally advanced or metastatic non-squamous NSCLC, disease progression after third-generation EGFR TKIs, and had received no previous chemotherapy for advanced di",
-   "summary_zh": "【随机对照试验】Lancet 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【随机对照试验】Lancet 刊载。原文未附结构化摘要。",
    "citation": "Lancet. 2026; 408(10569): 2212-2223",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42933461/",
    "date": "2026-11-21",
@@ -16306,76 +17834,6 @@
    "mesh": [],
    "departments": [
     "综合"
-   ]
-  },
-  {
-   "pmid": "43057279",
-   "journal": "The Lancet",
-   "journal_abbr": "Lancet",
-   "title_en": "Spontaneous coronary artery dissection: implications for women's health, clinical care, and future research.",
-   "title_zh": "自发性冠状动脉夹层：对女性健康、临床护理和未来研究的影响。",
-   "summary_en": "Spontaneous coronary artery dissection (SCAD) is an increasingly recognised cause of acute coronary syndromes, characterised by spontaneous separation of the layers of the coronary arterial wall. It predominantly affects younger women, and recent registry and imaging studies indicate that SCAD is more common than previously appreciated, challenging its historical classification as a rare condition. Clinically, SCAD is associated with a substantial early risk of adverse events, particularly in the first weeks after the index dissection. Given the high frequency of spontaneous healing, conservative management is preferred for most patients, whereas revascularisation is generally reserved for ongoing ischaemia or haemodynamic compromise. However, evidence to guide both pharmacological and int",
-   "summary_zh": "【综述】Lancet 刊载。原文未附结构化摘要。",
-   "citation": "Lancet. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43057279/",
-   "date": "2026-11-19",
-   "authors": "Bay B, Magnussen C, Adlam D, Al-Nasser LA, Al-Lamee R, Appelman Y",
-   "author_count": 14,
-   "doi": "10.1016/S0140-6736(26)01485-6",
-   "study_type": "综述",
-   "pubtypes": [
-    "Journal Article",
-    "Review"
-   ],
-   "mesh": [],
-   "departments": [
-    "循环器"
-   ]
-  },
-  {
-   "pmid": "43057278",
-   "journal": "The Lancet",
-   "journal_abbr": "Lancet",
-   "title_en": "Seasonal mass vaccination for malaria control in west Africa.",
-   "title_zh": "西非疟疾防控季节性大规模疫苗接种。",
-   "summary_en": "",
-   "summary_zh": "【研究论文】Lancet 刊载。原文未附结构化摘要。",
-   "citation": "Lancet. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43057278/",
-   "date": "2026-11-19",
-   "authors": "Kajubi R, Parikh S",
-   "author_count": 2,
-   "doi": "10.1016/S0140-6736(26)01870-2",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "疫苗"
-   ]
-  },
-  {
-   "pmid": "43057277",
-   "journal": "The Lancet",
-   "journal_abbr": "Lancet",
-   "title_en": "Seasonal mass vaccination with R21/Matrix-M against malaria in The Gambia and Burkina Faso: an open-label, cluster-randomised, controlled trial.",
-   "title_zh": "在冈比亚和布基纳法索开展的R21/Matrix-M季节性大规模疟疾疫苗接种：一项开放标签、群组随机、对照试验。",
-   "summary_en": "BACKGROUND: The R21/Matrix-M (R21) malaria vaccine candidate, recommended by WHO for use in young children, could be extended to the whole population. Seasonal mass vaccination (SMV) before peak malaria transmission could be a promising tool to accelerate progress towards malaria elimination. We aimed to evaluate the safety and effectiveness of SMV with R21 in two malaria-endemic settings in west Africa. METHODS: This open-label, cluster-randomised, controlled trial was conducted in The Gambia, a setting with low-to-moderate seasonal transmission, and Burkina Faso, a setting with intense seasonal transmission. 54 medium-sized villages (30 in The Gambia and 24 in Burkina Faso) were randomly assigned (1:1) by use of computer-restricted randomisation to receive either SMV with R21 (interventi",
-   "summary_zh": "【研究论文】Lancet 刊载。原文未附结构化摘要。",
-   "citation": "Lancet. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43057277/",
-   "date": "2026-11-19",
-   "authors": "Dabira ED, Natama HM, Erhart A, Bihoun B, Keita ML, Derra K",
-   "author_count": 25,
-   "doi": "10.1016/S0140-6736(26)01562-X",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "疫苗"
    ]
   },
   {
@@ -25381,30 +26839,6 @@
    ]
   },
   {
-   "pmid": "43003106",
-   "journal": "The Lancet",
-   "journal_abbr": "Lancet",
-   "title_en": "Cardiovascular outcomes with survodutide in adults with obesity at increased cardiovascular risk (SYNCHRONIZE-CVOT): a double-blind, randomised, placebo-controlled, phase 3 trial.",
-   "title_zh": "成年肥胖者心血管风险增加时使用survodutide的心血管结局（ SYNCHRONIZE-CVOT ） ：一项双盲、随机、安慰剂对照的3期临床试验。",
-   "summary_en": "BACKGROUND: Survodutide, a glucagon receptor and GLP-1 receptor dual agonist, improved markers of cardiometabolic health in people with obesity, but cardiovascular safety for this new class remains to be established. METHODS: SYNCHRONIZE-CVOT was a global, phase 3, randomised, double-blind, parallel-group, placebo-controlled, multicentre, event-driven, cardiovascular safety trial conducted at 524 clinical sites in 34 countries. We included participants aged 18 years or older with a BMI of 27 kg/m2 or greater and established cardiovascular disease or at least two obesity complications or risk factors for cardiovascular disease; participants with chronic kidney disease were eligible if they also had a BMI of 30 kg/m2 or greater. Participants were randomly assigned by interactive response tec",
-   "summary_zh": "【研究论文】Lancet 刊载。原文未附结构化摘要。",
-   "citation": "Lancet. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43003106/",
-   "date": "2026-11-09",
-   "authors": "Bozkurt B, le Roux CW, Wharton S, Butt JH, Startseva E, Sumin M",
-   "author_count": 40,
-   "doi": "10.1016/S0140-6736(26)02140-9",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "循环器",
-    "内分泌/代谢"
-   ]
-  },
-  {
    "pmid": "43003088",
    "journal": "Cell",
    "journal_abbr": "Cell",
@@ -26747,29 +28181,6 @@
    "departments": [
     "神经",
     "皮肤"
-   ]
-  },
-  {
-   "pmid": "42994447",
-   "journal": "The Lancet",
-   "journal_abbr": "Lancet",
-   "title_en": "Preparing for dialysis when dialysis might never begin?",
-   "title_zh": "准备在透析可能永远不会开始时进行透析？",
-   "summary_en": "",
-   "summary_zh": "【研究论文】Lancet 刊载。原文未附结构化摘要。",
-   "citation": "Lancet. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42994447/",
-   "date": "2026-11-06",
-   "authors": "Strippoli GFM",
-   "author_count": 1,
-   "doi": "10.1016/S0140-6736(26)02004-0",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
    ]
   },
   {
@@ -28341,9 +29752,9 @@
    "pmid": "42982426",
    "journal": "Nature Medicine",
    "journal_abbr": "Nat Med",
-   "title_en": "Global temperature-related mortality associated with El-Nino Southern Oscillation.",
+   "title_en": "Global temperature-related mortality associated with El Niño-Southern Oscillation.",
    "title_zh": "与厄尔尼诺-南方涛动相关的全球温度相关死亡率",
-   "summary_en": "El Niño-Southern Oscillation (ENSO) influences the global climate through interconnected atmospheric processes, yet its impact on global and regional temperature-related mortality burden remains unquantified. Here, we integrate global temperature and mortality databases with epidemiological models to assess temperature-related mortality associated with ENSO variability and intensity. During very strong El Niño years, the large amounts of heat released into the atmosphere are associated with an increase in global heat-related mortality of +28.87% (+107,035 annual deaths; 95% eCI: 27,336 to 176,312), and a decrease in global cold-related mortality of -3.70% (-112,681 annual deaths; 95% eCI: -207,619 to -22,203). Increase in heat-related mortality was concentrated in low and medium HDI countr",
+   "summary_en": "El Niño-Southern Oscillation influences the global climate through interconnected atmospheric processes, yet its impact on global and regional temperature-related mortality burden remains unquantified. Here we integrate global temperature and mortality databases with epidemiological models to assess temperature-related mortality associated with El Niño-Southern Oscillation variability and intensity. During very strong El Niño years, the large amounts of heat released into the atmosphere are associated with an increase in global heat-related mortality of +28.87% (+107,035 annual deaths; 95% empirical confidence interval (eCI) 27,336-176,312) and a decrease in global cold-related mortality of -3.70% (-112,681 annual deaths; 95% eCI -207,619 to -22,203). Increase in heat-related mortality was",
    "summary_zh": "【研究论文】Nat Med 刊载。关键数据：67.65%、95%。结论要点见下方原文摘要。",
    "citation": "Nat Med. 2026",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42982426/",
@@ -28382,29 +29793,6 @@
    "mesh": [],
    "departments": [
     "综合"
-   ]
-  },
-  {
-   "pmid": "42982076",
-   "journal": "The Lancet",
-   "journal_abbr": "Lancet",
-   "title_en": "Preparing for responsive management versus renal dialysis in older people living with kidney failure and frailty or multimorbidity in the UK (Prepare for Kidney Care): a two-arm, superiority, parallel-group, open-label, pragmatic, phase 3, individually randomised controlled trial.",
-   "title_zh": "英国老年肾衰竭合并衰弱或多种疾病患者接受反应性管理对比肾脏透析的准备（Prepare for Kidney Care）：一项双臂、优效性、平行组、开放标签、实用性、3期、个体随机对照试验。",
-   "summary_en": "BACKGROUND: The comparative effectiveness of conservative kidney management and dialysis in older people (aged ≥80 years regardless of frailty and comorbidity or aged 65-79 years if frailty or multimorbidity are present) living with kidney failure is unknown. We aimed to assess the relative effectiveness of preparing for responsive management-a protocolised version of conservative kidney management-and preparing for renal dialysis. METHODS: Prepare for Kidney Care was a two-arm, superiority, parallel-group, open-label, pragmatic, phase 3, individually randomised controlled trial conducted in 31 kidney centres in England, Wales, Scotland, and Northern Ireland. Eligible patients had an estimated glomerular filtration rate below 15 mL/min per 1·73 m2, confirmed by at least one additional read",
-   "summary_zh": "【研究论文】Lancet 刊载。原文未附结构化摘要。",
-   "citation": "Lancet. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42982076/",
-   "date": "2026-11-04",
-   "authors": "Caskey FJ, Worthington J, Liu Y, MacNeill SJ, Rooshenas L, Garfield K",
-   "author_count": 34,
-   "doi": "10.1016/S0140-6736(26)01818-0",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "肾脏/泌尿"
    ]
   },
   {
@@ -30288,7 +31676,7 @@
    "title_en": "Convergent genomic evolution of human gut bacteria along an industrialization gradient.",
    "title_zh": "人类肠道细菌沿工业化梯度的趋同基因组进化",
    "summary_en": "Whether human-associated environments drive adaptive genome evolution in gut commensal bacteria remains largely unknown. Here, we investigate how genomic adaptation in gut bacteria differs between industrialized and non-industrialized human populations. We generated a collection of isolate genomes spanning diverse host geographies, lifestyles, species, and strains. We first found that, compared with metagenome-assembled genomes (MAGs), paired isolate genomes recover more functional elements and signals of horizontal gene transfer (HGT). Leveraging isolate genomes from multiple species, we find that strains from industrialized hosts experience an expansion of proteome size and harbor greater pangenome fluidity, driven by recent HGT events. Gene- and variant-level analyses reveal convergent ",
-   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Cell 刊载。原文未附结构化摘要。",
    "citation": "Cell. 2026",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42971204/",
    "date": "2026-11-02",
@@ -30311,7 +31699,7 @@
    "title_en": "Industrialization drives convergent microbiome and host physiological shifts in the human metaorganism.",
    "title_zh": "工业化驱动人类元生物体微生物组与宿主生理的趋同变化",
    "summary_en": "Understanding how industrialization reshapes the human metaorganism requires integrating microbiome ecology with host physiology across globally diverse populations. Here, we generate multivariate data from the Global Microbiome Conservancy cohort, including gut microbiome, immunoglobulin A (IgA) sequencing, host genotyping, diet, lifestyle, and fecal biomarker profiles, to investigate host-microbiome interactions across gradients of industrialization and geography. We show that industrialization is associated with homogenized microbial compositions, reduced microbial diversity, and lower community stability, independent of host confounders. We further show that industrialization is linked to elevated markers of gut stress, increased IgA secretion, and altered patterns of IgA-bacteria inte",
-   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Cell 刊载。原文未附结构化摘要。",
    "citation": "Cell. 2026",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42971202/",
    "date": "2026-11-02",
@@ -30334,7 +31722,7 @@
    "title_en": "Fatty acid desaturation controls cellular fate decisions between senescence and ferroptosis.",
    "title_zh": "脂肪酸去饱和控制衰老与铁死亡之间的细胞命运决定",
    "summary_en": "When subject to damage or stress, cells develop responses in order to maintain tissue homeostasis. Two such responses are ferroptosis and cellular senescence, but how cells decide between these outcomes remains unclear. Here, we show that senescent cells increase import and membrane levels of multiple polyunsaturated fatty acids (PUFAs), but a specific intermediate PUFA, dihomo-gamma-linolenic acid (DGLA, 20:3ω-6), is reduced. Exogenous repletion of DGLA instead results in cell death by ferroptosis. Senescent cells manifest additional features associated with ferroptosis, including labile iron and expression of lipoxygenases as well as low-level membrane peroxidation. Oral DGLA supplementation lowers markers of senescence in aged mice and improves age-related functional outcomes. Finally, ",
-   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Cell 刊载。原文未附结构化摘要。",
    "citation": "Cell. 2026",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42971201/",
    "date": "2026-11-02",
@@ -31719,7 +33107,7 @@
    "title_en": "Werner helicase inhibitor for advanced microsatellite instability solid tumors: a phase 1 trial.",
    "title_zh": "用于晚期微卫星不稳定性实体瘤的维尔纳解旋酶抑制剂：一项1期试验。",
    "summary_en": "Werner syndrome helicase (WRN) is a synthetic lethal target for microsatellite instability (MSI) cancers. In part 1 of this ongoing first-in-human, phase 1 trial, escalating doses of RO7589831 (VVD-133214), a first-in-class, WRN covalent inhibitor, were evaluated in 88 patients with MSI and/or deficient DNA mismatch repair advanced solid tumors. RO7589831 was administered once daily (150 mg), twice daily (BID; 150-1,000 mg) or three-times daily (TID; 200-600 mg). Primary objectives were to evaluate safety and tolerability, and identify the recommended phase 2 dose and schedule (RP2D). Secondary objectives included evaluation of antitumor activity (end points: disease control rate (DCR), objective response rate (ORR), duration of response (DOR), progression-free survival (PFS) and overall s",
-   "summary_zh": "【I 期临床试验】Nat Med 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【I 期临床试验】Nat Med 刊载。原文未附结构化摘要。",
    "citation": "Nat Med. 2026; 32(11): 4068-4078",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42811189/",
    "date": "2026-11-01",
@@ -31778,7 +33166,7 @@
    "title_en": "Oral small-molecule GLP-1 receptor agonist safiglipron in early type 2 diabetes: a randomized, double-blind, placebo-controlled trial.",
    "title_zh": "口服小分子GLP-1受体激动剂safiglipron用于早期2型糖尿病：一项随机、双盲、安慰剂对照试验。",
    "summary_en": "Safiglipron is an oral small-molecule glucagon-like peptide-1 (GLP-1) receptor agonist administered without fasting or dietary restrictions. We evaluated its efficacy and safety in OUTSTAND-1, a phase 3, multicenter, randomized, double-blind, placebo-controlled trial at 46 sites in China. We randomized 284 adults with type 2 diabetes managed with diet and exercise alone (mean baseline HbA1c 7.95%, median diabetes duration 1.6 years, 33.1% women) to once-daily safiglipron 30 mg (n = 70), 60 mg (n = 70), 90 mg (n = 72) or placebo (n = 72) for 32 weeks, followed by a 20-week active-treatment extension. For the primary endpoint, placebo-adjusted treatment differences in HbA1c change from baseline to week 32 were -1.22% (95% CI, -1.53 to -0.91), -1.20% (95% CI, -1.52 to -0.89) and -1.45% (95% C",
-   "summary_zh": "【随机对照试验】Nat Med 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【随机对照试验】Nat Med 刊载。原文未附结构化摘要。",
    "citation": "Nat Med. 2026; 32(11): 4330-4339",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42811187/",
    "date": "2026-11-01",
@@ -33166,7 +34554,7 @@
    "title_en": "Age-dependent structural evolution of a functional amyloid contributes to memory impairment in Drosophila.",
    "title_zh": "功能性淀粉样蛋白的年龄依赖性结构演变导致果蝇记忆障碍",
    "summary_en": "Cryogenic electron microscopy has revealed endpoint structures of ex vivo amyloid filaments, but how amyloids assemble and evolve in living organisms-and how these transitions affect physiology-remains poorly understood. Here, we map the age-dependent structural landscape of Orb2 amyloid, a synaptic translation regulator required for long-term memory, across the adult lifespan of Drosophila melanogaster. By determining multiple Orb2 amyloid structures, we uncover a dynamic, age-linked progression of amyloid states. Translation-promoting assemblies predominate early in life, whereas aging shifts the Orb2 amyloid ensemble toward structurally distinct, destabilization-resistant assemblies with reduced translational activity, coinciding with memory impairment. Manipulating memory-related chape",
-   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Cell 刊载。原文未附结构化摘要。",
    "citation": "Cell. 2026",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42962658/",
    "date": "2026-10-30",
@@ -33420,7 +34808,7 @@
    "title_en": "Genetic coupling of floral rewards and signals underlies pollinator attraction.",
    "title_zh": "花部报酬与信号的遗传耦合是传粉者吸引的基础。",
    "summary_en": "Animal pollinators underpin biodiversity and global agriculture, yet the molecular mechanisms that coordinate floral rewards and signals to attract pollinators remain poorly understood. Through phenotyping melon genetic diversity, we identified nectarless1 (nls1), encoding the YABBY-family transcription factor YABBY5 (YAB5), as a central integrator of pollinator-attracting traits. YAB5 interacts with CRABS CLAW (CRC) during nectary initiation to specify nectary identity by repressing alternative floral organ fates. As flowers mature, YAB5 directly activates 4-α-glucanotransferase 2 (DPE2) to promote starch remobilization required for nectar secretion and promotes petal growth and flower opening. In petals, YAB5 directly engages an MYB111-dependent flavonoid pathway that generates UV nectar",
-   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Cell 刊载。原文未附结构化摘要。",
    "citation": "Cell. 2026",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42956739/",
    "date": "2026-10-29",
@@ -33443,7 +34831,7 @@
    "title_en": "Innate sensor responses set a supra-unitary threshold for viral replication.",
    "title_zh": "先天传感器反应设定了病毒复制的超单位阈值。",
    "summary_en": "Cells resist viral infection by triggering rapid and sensitive innate immune responses, initiated by cytoplasmic viral sensor proteins (CyVSP), retinoic acid-inducible gene I (RIG-I), melanoma differentiation-associated protein 5 (MDA-5), and protein kinase R (PKR). Our single-cell analysis reveals that viral replication requires a supra-unitary viral genome input, significantly more than one, which we define as the virion input threshold for replication (VITREP). This threshold varies depending on viruses and cell types, independently of viral protein synthesis. Through mathematical modeling and experimental testing, we uncover that supra-unitary viral genome quantities activate negative feedback regulators (NFR) of CyVSP, including death-associated protein kinase 1 (DAPK1), Rio kinase 3 ",
-   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Cell 刊载。原文未附结构化摘要。",
    "citation": "Cell. 2026",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42956738/",
    "date": "2026-10-29",
@@ -33466,7 +34854,7 @@
    "title_en": "Toward planetary microbial systems biology.",
    "title_zh": "迈向行星微生物系统生物学。",
    "summary_en": "Microorganisms underpin Earth's biosphere, sustaining life, shaping biogeochemical cycles, and maintaining ecosystem stability. In an era of scientific and geopolitical fragmentation, we advocate for a \"planetary microbial systems biology\" (PMSB) framework to uncover the mechanisms and organizational principles governing Earth's interconnected microbial systems across scales of matter, space, and time and in relation to underlying natural and anthropogenic drivers. PMSB combines molecular and cellular technologies, multi-omics data, artificial intelligence (AI), and integrated transdisciplinary research across ecosystems. By federating open data and combining field observations, experimentation, and modeling, PMSB enables predictive understanding of microbiome dynamics across planetary sca",
-   "summary_zh": "【综述】Cell 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【综述】Cell 刊载。原文未附结构化摘要。",
    "citation": "Cell. 2026; 189(22): 6907-6921",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42956717/",
    "date": "2026-10-29",
@@ -33496,7 +34884,7 @@
    "title_en": "Guardians at the gate: cMAF keeps the brain's vasculature in check.",
    "title_zh": "守门卫士：cMAF维持脑血管稳态。",
    "summary_en": "In this issue of Cell, Brioschi et al. identify cellular musculoaponeurotic fibrosarcoma (cMAF) as a key regulator of brain perivascular macrophages that supports cerebrovascular function through insulin-like growth factor 1 (IGF1) production. This cMAF-IGF1 program is enhanced in Alzheimer's disease (AD), potentially reflecting a protective response that is lost in APOE4 carriers.",
-   "summary_zh": "【评论】Cell 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【评论】Cell 刊载。原文未附结构化摘要。",
    "citation": "Cell. 2026; 189(22): 6904-6906",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42956716/",
    "date": "2026-10-29",
@@ -33528,7 +34916,7 @@
    "title_en": "Calorie restriction uncouples mutation rate from lifespan.",
    "title_zh": "热量限制使突变率与寿命解偶联。",
    "summary_en": "In this issue of Cell, Grońska-Pęski et al. examine how calorie restriction (CR) affects DNA mutation rates. While CR lowers the accumulation of mutations, this effect does not scale with the degree of lifespan extension. Their work raises important new questions about how CR impacts the causal mechanisms of aging.",
-   "summary_zh": "【评论】Cell 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【评论】Cell 刊载。原文未附结构化摘要。",
    "citation": "Cell. 2026; 189(22): 6902-6903",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42956715/",
    "date": "2026-10-29",
@@ -33561,7 +34949,7 @@
    "title_en": "Roads not taken: The mismatch between safety and regulation of plant breeding innovation.",
    "title_zh": "未走之路：植物育种创新的安全性与监管之间的错配。",
    "summary_en": "Meeting global food security goals while reducing agriculture's environmental impact requires continued crop improvement and innovation. Advances in transgenesis, cisgenesis, and genome editing now enable increasingly precise genetic modification with risks comparable to those of conventional breeding, yet regulatory frameworks remain focused on the method used rather than the product. We highlight recent examples, including immune receptor transfer, cisgenesis-based disease resistance stacking, photosynthesis engineering, and AI-guided protein design, that illustrate innovations constrained by current regulatory approaches. A decisive shift toward science-based, proportionate, and product-focused regulation is needed so that improved crops are evaluated on the basis of their properties, n",
-   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Cell 刊载。原文未附结构化摘要。",
    "citation": "Cell. 2026; 189(22): 6899-6901",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42956714/",
    "date": "2026-10-29",
@@ -34291,7 +35679,7 @@
    "title_en": "A fluctuation test for gastruloid heterogeneity.",
    "title_zh": "胃类器官异质性的波动检验",
    "summary_en": "Stem cells self-organize into models of early development, but even under carefully controlled conditions, the resulting organoids exhibit substantial \"inter-individual\" heterogeneity. To explore its origins, we generated monoclonal gastruloids, each derived from a single mouse embryonic stem cell (mESC). Molecular profiling revealed extensive heterogeneity: some gastruloids failed to develop, others were biased toward mesodermal or neural fates, and yet others contained cell types atypical of conventional polyclonal gastruloids. Applying DNA Typewriter, a cell lineage recorder, we identified heritable fate biases arising prior to gastruloid induction and found that more closely related founder mESCs give rise to more phenotypically similar gastruloids. Linking mESC subclones to their desc",
-   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Cell 刊载。原文未附结构化摘要。",
    "citation": "Cell. 2026; 189(22): 7139-7153.e12",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42849438/",
    "date": "2026-10-29",
@@ -34325,7 +35713,7 @@
    "title_en": "Comprehensive lineage tracing maps the landscape of cell fate decisions in mouse embryogenesis.",
    "title_zh": "综合谱系追踪绘制小鼠胚胎发生中细胞命运决定图谱",
    "summary_en": "A comprehensive cell fate map of mammalian embryogenesis has remained out of reach given the scale, cellular diversity, and non-deterministic nature of development in utero. Here, we use PEtracer to continuously install heritable genetic marks as development progresses, reconstructing lineage trees that resolve ∼75% of cell divisions across >1.4 million cells from 16 replicate embryos. We pair these trees with deep transcriptional profiling to resolve cell fate biases, restriction timing, progenitor pool sizes, and lineage relationships throughout embryogenesis. Using this quantitative reference, we uncover strikingly reproducible lineage architecture between replicate embryos and chart the lineage dynamics driving fate specification across diverse tissues. Specific biological insights inc",
-   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Cell 刊载。原文未附结构化摘要。",
    "citation": "Cell. 2026; 189(22): 7154-7176.e20",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42849436/",
    "date": "2026-10-29",
@@ -34382,7 +35770,7 @@
    "title_en": "Opposing functions of gut immunomodulatory metabolites on CAR-T therapy.",
    "title_zh": "肠道免疫调节代谢物对CAR-T疗法的相反作用",
    "summary_en": "Chimeric antigen receptor (CAR)-T cell therapy has transformed hematological cancer treatment, yet nearly half of patients still relapse or progress. Increasing evidence implicates the gut microbiome and antibiotic exposure as key modulators of clinical outcomes. In a cohort of 129 patients across three German centers, shotgun metagenomics and targeted mass spectrometry revealed that reduced short-chain fatty acids, particularly valeric acid, prior to CAR-T cell therapy correlated with increased risk of disease progression. Conversely, high levels of indole metabolites, including indole-3-carboxaldehyde and indole-3-acetic acid as well as the branched-chain fatty acid isovaleric acid, were linked to adverse outcomes. Functional validation in human and murine CAR-T cell models demonstrated ",
-   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Cell 刊载。原文未附结构化摘要。",
    "citation": "Cell. 2026; 189(22): 6968-6987.e14",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42805174/",
    "date": "2026-10-29",
@@ -34416,7 +35804,7 @@
    "title_en": "Copper ion-induced MYH9 polymerization executes cuproptosis.",
    "title_zh": "铜离子诱导的MYH9聚合执行铜死亡",
    "summary_en": "Cuproptosis is a recently identified form of copper-dependent cell death implicated in various physiological and pathological processes. However, the executive proteins involved and the role of physiological intracellular copper in cuproptosis remain unclear. Herein, we identified myosin heavy-chain 9 (MYH9) as a cuproptosis executioner. Copper binding induced MYH9 polymerization, which disrupted the actin cytoskeleton and led to cuproptotic cell death. Hexyl 2-(3,4,5-trihydroxy-phenyl) acetate (HThPA) was shown to induce cuproptosis by binding to the nuclear receptor Nur77, leading to depletion of copper chelate glutathione (GSH) and release of free copper from intracellular copper stores. Acetylation of MYH9 by acetyltransferase dihydrolipoamide S-acetyltransferase (DLAT) facilitated cop",
-   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Cell 刊载。原文未附结构化摘要。",
    "citation": "Cell. 2026; 189(22): 6951-6967.e12",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42735689/",
    "date": "2026-10-29",
@@ -34447,7 +35835,7 @@
    "title_en": "Glycocalyx-edited mesenchymal stem/stromal cell therapy in advanced osteoporosis.",
    "title_zh": "糖萼编辑间充质干/基质细胞治疗晚期骨质疏松症",
    "summary_en": "Mesenchymal stem/stromal cells (MSCs) are osteoregenerative; however, their therapeutic efficacy for skeletal conditions is hampered by poor bone-homing (\"osteotropism\"). In preclinical models, this deficit is correctable by MSC glycocalyx editing to enforce sialylated Lewis X (sLeX) expression, thereby programming osteotropism. We conducted a first-in-human clinical trial (ClinicalTrials.gov: NCT02566655) involving a single intravenous infusion of glycocalyx-edited autologous bone marrow-derived MSCs in ten women with advanced-stage osteoporosis. The protocol-mandated evaluation spanned 2 years and included clinical assessments, radiographic studies, and measurements of bone turnover markers (BTMs), bone tissue area (BTA), and bone mineral density (BMD). Thereafter, fracture and safety mo",
-   "summary_zh": "【临床试验】Cell 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【临床试验】Cell 刊载。原文未附结构化摘要。",
    "citation": "Cell. 2026; 189(22): 7075-7089.e5",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42727576/",
    "date": "2026-10-29",
@@ -34482,7 +35870,7 @@
    "title_en": "Metax enables accurate cross-domain taxonomic profiling of metagenomes.",
    "title_zh": "Metax实现宏基因组准确的跨域分类学分析",
    "summary_en": "Taxonomic profiling is fundamental to microbiome research, yet achieving high species-level accuracy remains challenging for complex communities that span bacteria, viruses, eukaryotes, and archaea, and these limitations are exacerbated in low-biomass, host-dominated samples. We introduce Metax, a cross-domain taxonomic profiler that integrates coverage-based probabilistic modeling with an expectation-maximization framework to distinguish true microbial signals from artifacts. Across >600 samples from host-associated, environmental, wastewater, and low-biomass clinical settings, including benchmarks with limited reference representation, Metax improved profiling accuracy, achieving on average 55% higher F1 scores and 45% lower Bray-Curtis dissimilarity than other methods. Moreover, this br",
-   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Cell 刊载。原文未附结构化摘要。",
    "citation": "Cell. 2026; 189(22): 7196-7211.e7",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42727575/",
    "date": "2026-10-29",
@@ -34511,7 +35899,7 @@
    "title_en": "Caloric restriction modulates genome-wide somatic mutation in mice.",
    "title_zh": "热量限制调节小鼠全基因组体细胞突变",
    "summary_en": "Somatic mutations accumulate throughout life in every cell, and this process constitutes one of the hallmarks of aging-genomic instability. Caloric restriction (CR) has been shown to extend lifespan across diverse species. Using high-fidelity duplex DNA sequencing of bulk liver, bulk kidney, hepatocytes, and cerebellar neurons, we found that CR in mice reduces genome-wide somatic mutation burdens across multiple tissues and cell types. CR reduced both substitution and insertion/deletion burdens, with the magnitude of these effects varying across sample types. CR also decreased the activity of the enigmatic single-base substitution (SBS) mutational process SBS5 that gives rise to most mutations in mammals. Surprisingly, the mutation burden reduction from CR was greatest in transcriptionally",
-   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Cell 刊载。原文未附结构化摘要。",
    "citation": "Cell. 2026; 189(22): 6922-6932.e11",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42716011/",
    "date": "2026-10-29",
@@ -34547,7 +35935,7 @@
    "title_en": "Structural basis of a SWI/SNF-associated transcription pre-initiation complex.",
    "title_zh": "SWI/SNF相关转录预起始复合物的结构基础",
    "summary_en": "The mating type switching/sucrose non-fermenting (SWI/SNF) chromatin remodeling complex removes and repositions nucleosomes at promoters for the initiation of transcription. Though long thought to function independently, we find that SWI/SNF is an integral component of the transcription machinery. SWI/SNF associates with an RNA polymerase II pre-initiation complex (PIC), Mediator, and a nucleosome, and the entire assembly dimerizes to form a giant 7-megadalton complex. We present high-resolution cryo-electron microscopy (cryo-EM) structures of both PIC-Mediator-SWI/SNF and PIC-Mediator-SWI/SNF-nucleosome complexes, together with results of cross-linking and mass spectrometry. The structures reveal how SWI/SNF enhances the initiation of transcription through stabilization of PIC organizatio",
-   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Cell 刊载。原文未附结构化摘要。",
    "citation": "Cell. 2026; 189(22): 7121-7138.e13",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42710485/",
    "date": "2026-10-29",
@@ -34618,7 +36006,7 @@
    "title_en": "Identification of the tendon/ligament stem cell in mice and humans.",
    "title_zh": "小鼠和人类肌腱/韧带干细胞的鉴定",
    "summary_en": "Ligamentum flavum (LF) hypertrophy resulting in spinal cord compression is a key cause of lumbar spinal stenosis (LSS). There are no medical therapies for LSS, in part because the identity of the tendon/ligament stem cell (TLSC) mediating LSS remains unclear. Here, we identify the TLSC present in all tendons and ligaments in humans and mice as Lin-Thy1.2-Sca-1-CD73+CD140α- cells that display self-renewal and give rise to all other tenocyte lineage cells. This TLSC also sits at the apex of their differentiation hierarchy, as determined by in vivo somatic-variant-based lineage tracing. LSS induction led to druggable, calcium signaling-dependent, cell-intrinsic reprogramming of the TLSCs to increase their tenocyte output. Overall, this work identifies the TLSC and establishes dysregulated dif",
-   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Cell 刊载。原文未附结构化摘要。",
    "citation": "Cell. 2026; 189(22): 7058-7074.e5",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42705230/",
    "date": "2026-10-29",
@@ -35411,29 +36799,6 @@
    "authors": "Kashin S, Lee WS, McDonald TM, Morris K, Handsaker RE, Mello CJ",
    "author_count": 13,
    "doi": "10.1016/j.cell.2026.10.001",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
-   ]
-  },
-  {
-   "pmid": "42950816",
-   "journal": "Cell",
-   "journal_abbr": "Cell",
-   "title_en": "Long-range actin-driven endosymbiont mobility in an animal-algal symbiosis.",
-   "title_zh": "动物-藻类共生中长程肌动蛋白驱动的内共生体移动。",
-   "summary_en": "In animal-microbe symbioses, established symbionts are often thought to be confined to a niche and to lose motile appendages such as flagella. Whether this loss implies immobility within the host remains poorly understood. We report long-range, host-driven symbiont mobility in a dinoflagellate-acoel worm symbiosis. Using long-term tracking, fluorescence, and electron microscopy, we find that hundreds of dinoflagellate symbionts (Amphidinium sp., 10-20 μm in size) travel across the body of an acoel worm host (Waminoa sp.) at around 1 μm/s while confined inside a network of ultra-thin (∼200 nm) host parenchymal cells. We show this mobility is driven by host actin machinery, with symbionts moving faster than comparable actin-based transport systems despite confinement. We further show spatiot",
-   "summary_zh": "【研究论文】Cell 刊载。原文未附结构化摘要。",
-   "citation": "Cell. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42950816/",
-   "date": "2026-10-28",
-   "authors": "Zhong G, Toullec G, Jouneau PH, Decelle J, Prakash M",
-   "author_count": 5,
-   "doi": "10.1016/j.cell.2026.10.003",
    "study_type": "研究论文",
    "pubtypes": [
     "Journal Article"
@@ -40638,98 +42003,6 @@
    ]
   },
   {
-   "pmid": "42869023",
-   "journal": "Cell",
-   "journal_abbr": "Cell",
-   "title_en": "A high-dimensional population code in the bat motor cortex during natural dexterous flight.",
-   "title_zh": "蝙蝠运动皮层在自然灵巧飞行中的高维群体编码",
-   "summary_en": "Elucidating the neural computations underlying natural, complex movement remains a fundamental challenge in neuroscience. Bat flight presents a formidable motor control challenge, requiring hand-like wings whose many degrees of freedom must be precisely coordinated to enable rapid three-dimensional (3D) maneuvers. Here, we performed large-scale wireless recordings from the wing motor cortex of freely flying bats, combined with 3D tracking of wing kinematics. Despite the complexity of flight control, bats repeatedly executed accurate flights through precise adjustments of individual wingbeats. Surprisingly, motor cortical activity was not dominated by the wingbeat cycle. Instead, neurons were sparsely active, exhibiting mixed selectivity for flight kinematics and variable entrainment to the",
-   "summary_zh": "【研究论文】Cell 刊载。原文未附结构化摘要。",
-   "citation": "Cell. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42869023/",
-   "date": "2026-10-13",
-   "authors": "Styr B, Qi KK, Chen X, Liberti WA, Yartsev MM",
-   "author_count": 5,
-   "doi": "10.1016/j.cell.2026.09.029",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
-   ]
-  },
-  {
-   "pmid": "42869022",
-   "journal": "Cell",
-   "journal_abbr": "Cell",
-   "title_en": "PTPRS mediates invasion of tetanus neurotoxin into the central nervous system.",
-   "title_zh": "PTPRS介导破伤风神经毒素侵入中枢神经系统",
-   "summary_en": "Tetanus neurotoxin (TeNT) invades the central nervous system (CNS) via retrograde transport through motoneurons. Whether a host factor is needed to mediate TeNT trafficking has remained unknown. Here, using pull-down and mass spectrometry analysis, and by developing a luciferase-based in vivo transport assay, we identify receptor protein tyrosine phosphatase sigma (PTPRS; PTPσ) as the retrograde transport receptor for TeNT. Global or motoneuron-specific PTPRS knockout (KO) abolishes TeNT entry into the CNS in mouse models. PTPRS-TeNT interactions occur in endosomes, prevent toxin translocation, and direct TeNT trafficking in neurons. Structural studies establish that the TeNT light chain and belt region bind to the immunoglobulin domain of PTPRS. Disrupting TeNT-PTPRS interactions blocks T",
-   "summary_zh": "【研究论文】Cell 刊载。原文未附结构化摘要。",
-   "citation": "Cell. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42869022/",
-   "date": "2026-10-13",
-   "authors": "Chen P, Wang H, Manion J, Zähringer J, Liang J, Mohammed A",
-   "author_count": 17,
-   "doi": "10.1016/j.cell.2026.09.026",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "神经"
-   ]
-  },
-  {
-   "pmid": "42869021",
-   "journal": "Cell",
-   "journal_abbr": "Cell",
-   "title_en": "Mechanisms of transcription control by distal enhancers from single-gene nanoscopy.",
-   "title_zh": "单基因纳米显微术揭示远端增强子调控转录的机制",
-   "summary_en": "Distal enhancers activate genes over vast genomic distances, but how this communication occurs and what signals are transmitted are poorly understood. Using real-time single-gene nanoscopy and targeted perturbations, we define physical parameters and mechanisms of enhancer-promoter communication. We find that productive interactions are dynamic, occur at a proximity of ≲100 nm, and are coordinated with transcriptional bursts. Enhancers and promoters find one another not only through passive diffusion; we often directly observe them being actively brought together by cohesin-mediated loop extrusion, which is a key determinant of transcriptional burst frequency. We also discover that specific general transcription factors (GTFs) of RNA polymerase II machinery are key to initiating transcript",
-   "summary_zh": "【研究论文】Cell 刊载。原文未附结构化摘要。",
-   "citation": "Cell. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42869021/",
-   "date": "2026-10-13",
-   "authors": "Cheng L, De C, Li J, Korff R, Pertsinidis A",
-   "author_count": 5,
-   "doi": "10.1016/j.cell.2026.09.028",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
-   ]
-  },
-  {
-   "pmid": "42869020",
-   "journal": "Cell",
-   "journal_abbr": "Cell",
-   "title_en": "Rare k-mers reveal centromere haplogroups underlying human diversity and cancer translocations.",
-   "title_zh": "罕见k-mer揭示构成人类多样性和癌症易位的着丝粒单倍群",
-   "summary_en": "Human centromeres are highly variable but remain among the least characterized regions of the genome because their repetitive structure has hindered conventional analysis of population diversity and disease relevance. Here, we show that rare k-mers in centromeric regions capture lineage-specific variation, defining discrete haplogroups with distinct structural features. We developed ascairn to infer these haplogroups from short-read whole-genome sequencing (WGS) data. Applying this framework to >3,300 genomes reveals extensive global diversity in centromere haplogroups and signatures of population history. Analyzing short-read WGS data from 142 oligodendroglioma cases with 1p/19q co-deletion, we mapped breakpoints to the centromere regions of chromosomes 1 and 19, revealing a clear positio",
-   "summary_zh": "【研究论文】Cell 刊载。原文未附结构化摘要。",
-   "citation": "Cell. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42869020/",
-   "date": "2026-10-13",
-   "authors": "Shiraishi Y, Ochi Y, Sugawa M, Sakamoto Y, Kimura K, Tsujimura T",
-   "author_count": 29,
-   "doi": "10.1016/j.cell.2026.08.053",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "肿瘤"
-   ]
-  },
-  {
    "pmid": "42855584",
    "journal": "Nature Medicine",
    "journal_abbr": "Nat Med",
@@ -40743,29 +42016,6 @@
    "authors": "Sounack T, Giancotti R, Gao CA, Barreñada L, Lee H, Lee HC",
    "author_count": 11,
    "doi": "10.1038/s41591-026-04691-1",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
-   ]
-  },
-  {
-   "pmid": "42854686",
-   "journal": "Cell",
-   "journal_abbr": "Cell",
-   "title_en": "Mapping transcriptional responses to cellular perturbations with RNA fingerprinting.",
-   "title_zh": "利用RNA指纹图谱绘制细胞扰动转录反应图谱",
-   "summary_en": "Single-cell perturbation dictionaries measure how cells respond to genetic and chemical perturbations, creating the opportunity to assign causal interpretations to observational data. We introduce RNA fingerprinting, a statistical framework that maps transcriptional responses from new experiments onto reference perturbation dictionaries. RNA fingerprinting learns perturbation representations, or \"fingerprints,\" from single-cell data, then probabilistically assigns query cells to one or more candidate perturbations. We benchmark on ground-truth datasets, demonstrating accurate assignments at single-cell resolution, scalability to genome-wide screens, and the ability to resolve combinatorial perturbations. We demonstrate broad utility across diverse biological settings: identifying context-s",
-   "summary_zh": "【研究论文】Cell 刊载。原文未附结构化摘要。",
-   "citation": "Cell. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42854686/",
-   "date": "2026-10-09",
-   "authors": "Grabski IN, Lee J, Blair JD, Dalgarno C, Mascio I, Bradu A",
-   "author_count": 8,
-   "doi": "10.1016/j.cell.2026.09.017",
    "study_type": "研究论文",
    "pubtypes": [
     "Journal Article"

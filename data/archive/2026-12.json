@@ -1,7 +1,7 @@
 {
  "schema_version": 2,
  "month": "2026-12",
- "count": 401,
+ "count": 447,
  "articles": [
   {
    "pmid": "43118979",
@@ -122,6 +122,7 @@
    "journal": "The Lancet",
    "journal_abbr": "Lancet",
    "title_en": "Precision prevention and early detection: framework for a new clinical cancer control pathway.",
+   "title_zh": "精准预防与早期发现：新临床癌症控制路径的框架",
    "citation": "Lancet. 2026; 408(10572): 2577-2580",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42759527/",
    "date": "2026-12-12",
@@ -130,6 +131,736 @@
    "study_type": "综述",
    "departments": [
     "肿瘤"
+   ]
+  },
+  {
+   "pmid": "43166515",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Department of Error.",
+   "title_zh": "勘误。",
+   "citation": "Lancet. 2026; 408(10572): 2524",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43166515/",
+   "date": "2026-12-12",
+   "doi": "10.1016/S0140-6736(26)02469-4",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43166514",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Department of Error.",
+   "title_zh": "勘误。",
+   "citation": "Lancet. 2026; 408(10572): 2524",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43166514/",
+   "date": "2026-12-12",
+   "doi": "10.1016/S0140-6736(26)02470-0",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43166513",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Department of Error.",
+   "title_zh": "勘误。",
+   "citation": "Lancet. 2026; 408(10572): 2524",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43166513/",
+   "date": "2026-12-12",
+   "doi": "10.1016/S0140-6736(26)02468-2",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43166512",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Department of Error.",
+   "title_zh": "勘误。",
+   "citation": "Lancet. 2026; 408(10572): 2524",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43166512/",
+   "date": "2026-12-12",
+   "doi": "10.1016/S0140-6736(26)02467-0",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43166511",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "The RATE trial: anticoagulation during ECMO - Authors' reply.",
+   "title_zh": "RATE试验：ECMO期间的抗凝治疗 - 作者的回复。",
+   "citation": "Lancet. 2026; 408(10572): 2523-2524",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43166511/",
+   "date": "2026-12-12",
+   "authors": "van Minnen O, Lansink-Hartgring AO, van den Bergh WM, Dutch ECLS Study Group",
+   "doi": "10.1016/S0140-6736(26)02289-0",
+   "study_type": "通信",
+   "departments": [
+    "血液"
+   ]
+  },
+  {
+   "pmid": "43166510",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "The RATE trial: anticoagulation during ECMO.",
+   "title_zh": "RATE 试验：ECMO 期间的抗凝治疗。",
+   "citation": "Lancet. 2026; 408(10572): 2523",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43166510/",
+   "date": "2026-12-12",
+   "authors": "Téllez A, Díaz-Ricart M, Castro P, Bastida C",
+   "doi": "10.1016/S0140-6736(26)01994-X",
+   "study_type": "通信",
+   "departments": [
+    "血液"
+   ]
+  },
+  {
+   "pmid": "43166509",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "The RATE trial: anticoagulation during ECMO.",
+   "title_zh": "RATE 试验：ECMO 期间的抗凝治疗。",
+   "citation": "Lancet. 2026; 408(10572): 2522-2523",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43166509/",
+   "date": "2026-12-12",
+   "authors": "Erdoes G, Mazzeffi MA, Koster A, Frere C",
+   "doi": "10.1016/S0140-6736(26)01993-8",
+   "study_type": "通信",
+   "departments": [
+    "血液"
+   ]
+  },
+  {
+   "pmid": "43166508",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "HIV as an overlooked modifier of sickle cell disease.",
+   "title_zh": "HIV作为镰状细胞病的一个被忽视的修饰因素。",
+   "citation": "Lancet. 2026; 408(10572): 2521",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43166508/",
+   "date": "2026-12-12",
+   "authors": "Bibas M, Gagliardini R, Mazzotta V",
+   "doi": "10.1016/S0140-6736(26)02120-3",
+   "study_type": "通信",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43166507",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "HIV as an overlooked modifier of sickle cell disease - Authors' reply.",
+   "title_zh": "HIV作为镰状细胞病的一个被忽视的修饰因素——作者的回复。",
+   "citation": "Lancet. 2026; 408(10572): 2521-2522",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43166507/",
+   "date": "2026-12-12",
+   "authors": "Colombatti R, Jastaniah W, Makani J, Donà D, Andemariam B",
+   "doi": "10.1016/S0140-6736(26)02339-1",
+   "study_type": "通信",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43166506",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Greece is getting its doctors back. Now what?",
+   "title_zh": "希腊正在召回其医生。接下来该怎么办？",
+   "citation": "Lancet. 2026; 408(10572): 2520-2521",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43166506/",
+   "date": "2026-12-12",
+   "authors": "Moris D, Ktistakis NT, Drosatos K",
+   "doi": "10.1016/S0140-6736(26)02371-8",
+   "study_type": "通信",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43166505",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Drug-related deaths in Scotland: more urgency required.",
+   "title_zh": "苏格兰与毒品相关的死亡：需要采取更加紧急的措施。",
+   "citation": "Lancet. 2026; 408(10572): 2519-2520",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43166505/",
+   "date": "2026-12-12",
+   "authors": "Matheson C, McAuley A, Buxton J, Hickman M",
+   "doi": "10.1016/S0140-6736(26)02369-X",
+   "study_type": "通信",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43166504",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "WHO Disability Health Equity Network: road to 2030 and beyond.",
+   "title_zh": "世卫组织残疾与健康公平网络：通往2030年及之后的道路。",
+   "citation": "Lancet. 2026; 408(10572): 2519",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43166504/",
+   "date": "2026-12-12",
+   "authors": "Kamenov K, Gréaux M, Williamson C, Fones G",
+   "doi": "10.1016/S0140-6736(26)02367-6",
+   "study_type": "通信",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43166503",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Nathaniel Pierce.",
+   "title_zh": "内森尼尔·皮尔斯。",
+   "citation": "Lancet. 2026; 408(10572): 2518",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43166503/",
+   "date": "2026-12-12",
+   "authors": "Green A",
+   "doi": "10.1016/S0140-6736(26)02465-7",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43166502",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Critical interculturality: an Indigenous Yanomami woman with fever in Brazil.",
+   "title_zh": "批判性跨文化性：巴西一位发烧的雅诺马米族原住民妇女。",
+   "citation": "Lancet. 2026; 408(10572): 2516-2517",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43166502/",
+   "date": "2026-12-12",
+   "authors": "Dumont É, Opoxina C, Moura M, Macedo VM, Holmes SM, Queiroz MM",
+   "doi": "10.1016/S0140-6736(26)02464-5",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43166501",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Margaret Kruk: a health systems thinker.",
+   "title_zh": "Margaret Kruk：一位卫生系统思想家。",
+   "citation": "Lancet. 2026; 408(10572): 2513",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43166501/",
+   "date": "2026-12-12",
+   "authors": "McLellan F",
+   "doi": "10.1016/S0140-6736(26)02462-1",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43166500",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Offline: How to defeat diabetes.",
+   "title_zh": "离线：如何战胜糖尿病。",
+   "citation": "Lancet. 2026; 408(10572): 2508",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43166500/",
+   "date": "2026-12-12",
+   "authors": "Horton R",
+   "doi": "10.1016/S0140-6736(26)02506-7",
+   "study_type": "述评",
+   "departments": [
+    "内分泌/代谢"
+   ]
+  },
+  {
+   "pmid": "43166499",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Survodutide and the heart: cardiovascular safety established but MACE reduction unproven.",
+   "title_zh": "Survodutide与心脏：已确立心血管安全性，但尚未证实可降低MACE。",
+   "citation": "Lancet. 2026; 408(10572): 2498-2499",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43166499/",
+   "date": "2026-12-12",
+   "authors": "Carbone F, Montecucco F",
+   "doi": "10.1016/S0140-6736(26)02309-3",
+   "study_type": "研究论文",
+   "departments": [
+    "循环器"
+   ]
+  },
+  {
+   "pmid": "43166498",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Health and science after the US midterm elections.",
+   "title_zh": "美国中期选举后的健康与科学。",
+   "citation": "Lancet. 2026; 408(10572): 2497",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43166498/",
+   "date": "2026-12-12",
+   "authors": "The Lancet",
+   "doi": "10.1016/S0140-6736(26)02505-5",
+   "study_type": "述评",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43173277",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Author Correction: Immune impacts of fire smoke exposure.",
+   "title_zh": "作者勘误：烟雾暴露的免疫影响。",
+   "citation": "Nat Med. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43173277/",
+   "date": "2026-12-11",
+   "authors": "Johnson MM, Kaushik A, Kline OA, Smith EM, Zhou X, Pat Y",
+   "doi": "10.1038/s41591-026-04840-6",
+   "departments": [
+    "免疫/风湿"
+   ]
+  },
+  {
+   "pmid": "43173276",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Accuracy and clinical utility of near-point-of-care blood tests for predicting incident tuberculosis in exposed contacts in high-burden settings.",
+   "title_zh": "在高负担环境中，近乎即时床边血液检测对预测接触者新发结核病的准确性和临床实用性。",
+   "citation": "Nat Med. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43173276/",
+   "date": "2026-12-11",
+   "authors": "Abdulgader SM, Chiwaya AM, Nguenha D, Ssengooba W, Banuls M, Sserubiri J",
+   "doi": "10.1038/s41591-026-04766-z",
+   "study_type": "研究论文",
+   "departments": [
+    "感染"
+   ]
+  },
+  {
+   "pmid": "43173275",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Delivering on the promise of cancer vaccines.",
+   "citation": "Nat Med. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43173275/",
+   "date": "2026-12-11",
+   "doi": "10.1038/s41591-026-04827-3",
+   "study_type": "述评",
+   "departments": [
+    "肿瘤",
+    "消化器",
+    "疫苗"
+   ]
+  },
+  {
+   "pmid": "43172767",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "\"But can I play on Saturday?\" Life as a doctor in elite football.",
+   "title_zh": "“但我周六能上场吗？” 精英足球队医生的生活。",
+   "citation": "BMJ. 2026; 395: e101561",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43172767/",
+   "date": "2026-12-11",
+   "authors": "Coombes R",
+   "doi": "10.1136/bmj-2026-101561",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43172740",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Flu admissions hit record levels: what's driving this year's surge?",
+   "title_zh": "流感住院人数创历史新高：是什么导致了今年的激增？",
+   "citation": "BMJ. 2026; 395: e101731",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43172740/",
+   "date": "2026-12-11",
+   "authors": "Furneaux R",
+   "doi": "10.1136/bmj-2026-101731",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43172736",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Malaria cases and deaths rise as progress stalls, WHO warns.",
+   "title_zh": "世界卫生组织警告称，随着进展停滞，疟疾病例和死亡人数正在增加。",
+   "citation": "BMJ. 2026; 395: e101732",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43172736/",
+   "date": "2026-12-11",
+   "authors": "Rimmer A",
+   "doi": "10.1136/bmj-2026-101732",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43172735",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Nepal flood: survivors left without clean water amid fears over cholera outbreaks.",
+   "title_zh": "尼泊尔洪灾：幸存者面临饮用水短缺，同时担心霍乱爆发。",
+   "citation": "BMJ. 2026; 395: e101580",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43172735/",
+   "date": "2026-12-11",
+   "authors": "Mahase E",
+   "doi": "10.1136/bmj-2026-101580",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43172734",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Religion and spirituality revisited: keeping the faith in clinical medicine.",
+   "title_zh": "宗教与灵性再探：在临床医学中保持信仰。",
+   "citation": "BMJ. 2026; 395: e101645",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43172734/",
+   "date": "2026-12-11",
+   "authors": "Milstein G, Mir FA, Walsh A, Currier JM",
+   "doi": "10.1136/bmj-2026-101645",
+   "study_type": "述评",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43172733",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "The importance of being an ENT surgeon.",
+   "title_zh": "成为耳鼻喉科医生的重要性。",
+   "citation": "BMJ. 2026; 395: e101498",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43172733/",
+   "date": "2026-12-11",
+   "authors": "Speth MM, Onderková A, Saleh HA, Košec A",
+   "doi": "10.1136/bmj-2026-101498",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43172732",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Bah, bureaucracy! The ghosts of NHS past and present.",
+   "title_zh": "唉，官僚主义！NHS过去和现在的幽灵。",
+   "citation": "BMJ. 2026; 395: e101422",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43172732/",
+   "date": "2026-12-11",
+   "authors": "Reynolds E, Morgan M",
+   "doi": "10.1136/bmj-2026-101422",
+   "study_type": "述评",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43172731",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Palantir's NHS contract is set to triple in costs to £570m, auditor finds.",
+   "title_zh": "审计师发现，Palantir与英国国民保健服务局（NHS）的合同成本将增加两倍，达到5.7亿英镑。",
+   "citation": "BMJ. 2026; 395: e101735",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43172731/",
+   "date": "2026-12-11",
+   "authors": "Furneaux R",
+   "doi": "10.1136/bmj-2026-101735",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43172678",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Multiomic determinants of adjuvant abemaciclib benefit in HR+, HER2- early breast cancer in the monarchE trial.",
+   "title_zh": "在 monarchE 试验中，HR+、HER2- 早期乳腺癌辅助治疗阿贝西利获益的多组学决定因素。",
+   "citation": "Nat Med. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43172678/",
+   "date": "2026-12-11",
+   "authors": "Turner N, Goetz MP, Liu D, Neven P, Desmedt C, Loi S",
+   "doi": "10.1038/s41591-026-04841-5",
+   "study_type": "研究论文",
+   "departments": [
+    "肿瘤"
+   ]
+  },
+  {
+   "pmid": "43172233",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Etentamig versus standard available therapies in patients with relapsed or refractory multiple myeloma (CERVINO): interim analysis results from an open-label, randomised, phase 3 trial.",
+   "title_zh": "Etentamig与标准可用疗法在复发性或难治性多发性骨髓瘤患者中的对比（CERVINO）：一项开放标签、随机、III期试验的期中分析结果。",
+   "citation": "Lancet. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43172233/",
+   "date": "2026-12-11",
+   "authors": "Kumar S, Manteca MVM, Costa LJ, Midha S, Pianko MJ, Dimopoulos MA",
+   "doi": "10.1016/S0140-6736(26)02365-2",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43172232",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Targeting BCMA with etentamig in multiple myeloma: balancing safety with efficacy.",
+   "title_zh": "在多发性骨髓瘤中用etentamig靶向BCMA：在安全性和有效性之间取得平衡。",
+   "citation": "Lancet. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43172232/",
+   "date": "2026-12-11",
+   "authors": "van de Donk NWCJ, Mohan M",
+   "doi": "10.1016/S0140-6736(26)02445-1",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43171261",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "JAMA Editors' Summary Podcast: December 11, 2026.",
+   "title_zh": "《美国医学会杂志》编辑摘要播客：2026年12月11日。",
+   "citation": "JAMA. 2026: e2620878",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43171261/",
+   "date": "2026-12-11",
+   "doi": "10.1001/jama.2026.20878",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43171103",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "WHO Issues First Guidelines for Type 1 Diabetes in Adults.",
+   "title_zh": "世卫组织发布首份成人1型糖尿病指南。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43171103/",
+   "date": "2026-12-11",
+   "authors": "Richmond S",
+   "doi": "10.1001/jama.2026.24064",
+   "study_type": "研究论文",
+   "departments": [
+    "内分泌/代谢"
+   ]
+  },
+  {
+   "pmid": "43171089",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Research of the Year 2026.",
+   "title_zh": "2026年度研究。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43171089/",
+   "date": "2026-12-11",
+   "authors": "Abbasi J, Anderer S, Rubin R, Schweitzer K",
+   "doi": "10.1001/jama.2026.22545",
+   "study_type": "评论",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43171087",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "FDA Grants Accelerated Approval to Squamous Cell Carcinoma Treatment.",
+   "title_zh": "FDA 批准加速审批鳞状细胞癌治疗药物。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43171087/",
+   "date": "2026-12-11",
+   "authors": "Richmond S",
+   "doi": "10.1001/jama.2026.24062",
+   "study_type": "研究论文",
+   "departments": [
+    "肿瘤"
+   ]
+  },
+  {
+   "pmid": "43171084",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Surveillance Mammography May Not Reduce Advanced Second Cancers in Older Women.",
+   "title_zh": "监测性乳腺X线摄影可能不会降低老年女性晚期第二原发癌的发病率。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43171084/",
+   "date": "2026-12-11",
+   "authors": "Richmond S",
+   "doi": "10.1001/jama.2026.24067",
+   "study_type": "研究论文",
+   "departments": [
+    "肿瘤"
+   ]
+  },
+  {
+   "pmid": "43171076",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Chronic Hand Eczema Affects Nearly 1 in 10 US Adults.",
+   "title_zh": "慢性手部湿疹影响着近十分之一的美国成年人。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43171076/",
+   "date": "2026-12-11",
+   "authors": "Richmond S",
+   "doi": "10.1001/jama.2026.24063",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43171075",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "P-tau217 May Predict Future Cognitive Decline Risk.",
+   "title_zh": "P-tau217可能预测未来认知能力下降的风险。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43171075/",
+   "date": "2026-12-11",
+   "authors": "Richmond S",
+   "doi": "10.1001/jama.2026.24065",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43171074",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Sodium Intake Declined in US Children and Adults.",
+   "title_zh": "美国儿童和成年人的钠摄入量有所下降。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43171074/",
+   "date": "2026-12-11",
+   "authors": "Richmond S",
+   "doi": "10.1001/jama.2026.24066",
+   "study_type": "研究论文",
+   "departments": [
+    "儿科"
+   ]
+  },
+  {
+   "pmid": "43170721",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Intra-Arterial Cooled Saline During Endovascular Thrombectomy for Acute Ischemic Stroke: Research Summary.",
+   "title_zh": "急性缺血性卒中血管内取栓术中动脉内冷却盐水：研究综述。",
+   "citation": "JAMA. 2026: e2624388",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43170721/",
+   "date": "2026-12-11",
+   "doi": "10.1001/jama.2026.24388",
+   "study_type": "研究论文",
+   "departments": [
+    "循环器",
+    "神经",
+    "血液"
+   ]
+  },
+  {
+   "pmid": "43170720",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Intra-Arterial Cooled Saline During Endovascular Thrombectomy for Acute Ischemic Stroke: A Randomized Clinical Trial.",
+   "title_zh": "急性缺血性卒中血管内取栓术期间的动脉内冷却盐水：一项随机临床试验。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43170720/",
+   "date": "2026-12-11",
+   "authors": "Huang ZX, Zhang X, Nogueira RG, Xu G, Hong Q, Huang X",
+   "doi": "10.1001/jama.2026.23982",
+   "study_type": "研究论文",
+   "departments": [
+    "循环器",
+    "神经",
+    "血液"
+   ]
+  },
+  {
+   "pmid": "43170719",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Selective Intra-Arterial Cooling With Endovascular Thrombectomy for Acute Ischemic Stroke: The FOCUS Randomized Clinical Trial.",
+   "title_zh": "急性缺血性卒中患者行选择性动脉内降温联合血管内取栓术：FOCUS随机临床试验。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43170719/",
+   "date": "2026-12-11",
+   "authors": "Che R, Shi H, Nogueira RG, Li D, Li Z, Feng Y",
+   "doi": "10.1001/jama.2026.23967",
+   "study_type": "研究论文",
+   "departments": [
+    "循环器",
+    "神经",
+    "血液"
+   ]
+  },
+  {
+   "pmid": "43170718",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Beyond Reperfusion-The Next Frontiers in Targeted Hypothermia After Thrombectomy.",
+   "title_zh": "超越再灌注——血栓切除术后靶向低温治疗的下一个前沿。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43170718/",
+   "date": "2026-12-11",
+   "authors": "Mistry EA",
+   "doi": "10.1001/jama.2026.24585",
+   "study_type": "研究论文",
+   "departments": [
+    "血液"
+   ]
+  },
+  {
+   "pmid": "43170716",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Selective Intra-Arterial Cooling With Endovascular Thrombectomy for Acute Ischemic Stroke: Research Summary.",
+   "title_zh": "急性缺血性卒中患者行选择性动脉内降温联合血管内取栓术：研究综述。",
+   "citation": "JAMA. 2026: e2624093",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43170716/",
+   "date": "2026-12-11",
+   "doi": "10.1001/jama.2026.24093",
+   "study_type": "研究论文",
+   "departments": [
+    "循环器",
+    "神经",
+    "血液"
+   ]
+  },
+  {
+   "pmid": "43170714",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Error in Table 5.",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43170714/",
+   "date": "2026-12-11",
+   "doi": "10.1001/jama.2026.28066",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
    ]
   },
   {
@@ -541,6 +1272,7 @@
    "journal": "Nature Medicine",
    "journal_abbr": "Nat Med",
    "title_en": "IL-1β-neutralizing antibody canakinumab for lung precancer interception: phase 2 Can-Prevent-Lung trial interim results.",
+   "title_zh": "IL-1β中和抗体canakinumab用于肺癌前病变拦截：2期Can-Prevent-Lung试验中期结果",
    "citation": "Nat Med. 2026",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43167390/",
    "date": "2026-12-10",
@@ -557,6 +1289,7 @@
    "journal": "Nature Medicine",
    "journal_abbr": "Nat Med",
    "title_en": "Targeting inflammation to intercept lung precancers.",
+   "title_zh": "靶向炎症以拦截肺癌前病变",
    "citation": "Nat Med. 2026",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43167389/",
    "date": "2026-12-10",
@@ -573,6 +1306,7 @@
    "journal": "Nature Medicine",
    "journal_abbr": "Nat Med",
    "title_en": "Single-cell and spatial transcriptomic atlas of skin pathological niches.",
+   "title_zh": "皮肤病理微环境的单细胞与空间转录组图谱",
    "citation": "Nat Med. 2026",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43167388/",
    "date": "2026-12-10",
@@ -588,6 +1322,7 @@
    "journal": "BMJ",
    "journal_abbr": "BMJ",
    "title_en": "NICE approves new treatment for parasitic eye infection.",
+   "title_zh": "NICE批准寄生虫性眼部感染的新疗法",
    "citation": "BMJ. 2026; 395: e101716",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43166948/",
    "date": "2026-12-10",
@@ -603,6 +1338,7 @@
    "journal": "BMJ",
    "journal_abbr": "BMJ",
    "title_en": "A plea to improve how we talk about death and dying.",
+   "title_zh": "呼吁改进我们谈论死亡与临终的方式",
    "citation": "BMJ. 2026; 395: e101289",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43166947/",
    "date": "2026-12-10",
@@ -618,6 +1354,7 @@
    "journal": "BMJ",
    "journal_abbr": "BMJ",
    "title_en": "Partha Kar: Supportive colleagues are a light in dark times.",
+   "title_zh": "Partha Kar：支持你的同事是黑暗中的一束光",
    "citation": "BMJ. 2026; 395: e101705",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43166946/",
    "date": "2026-12-10",
@@ -633,6 +1370,7 @@
    "journal": "BMJ",
    "journal_abbr": "BMJ",
    "title_en": "Zog and the medical specialties: what kind of doctors are the Flying Doctors?",
+   "title_zh": "Zog与医学专科：飞行医生是什么样的医生？",
    "citation": "BMJ. 2026; 395: e101603",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43166945/",
    "date": "2026-12-10",
@@ -648,6 +1386,7 @@
    "journal": "BMJ",
    "journal_abbr": "BMJ",
    "title_en": "Maternity safety: Named midwife promised for all pregnant women in England.",
+   "title_zh": "产科安全：英格兰承诺为所有孕妇配备指定助产士",
    "citation": "BMJ. 2026; 395: e101718",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43166941/",
    "date": "2026-12-10",
@@ -663,6 +1402,7 @@
    "journal": "BMJ",
    "journal_abbr": "BMJ",
    "title_en": "David Oliver: Ending NHS corridor care will take more than league tables and tough soundbites.",
+   "title_zh": "David Oliver：终结NHS走廊医疗需要的不仅仅是排行榜和强硬口号",
    "citation": "BMJ. 2026; 395: e101711",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43166940/",
    "date": "2026-12-10",
@@ -678,6 +1418,7 @@
    "journal": "BMJ",
    "journal_abbr": "BMJ",
    "title_en": "Geopolitical threats are undermining health and human rights.",
+   "title_zh": "地缘政治威胁正在损害健康与人权",
    "citation": "BMJ. 2026; 395: e101688",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43166939/",
    "date": "2026-12-10",
@@ -693,6 +1434,7 @@
    "journal": "BMJ",
    "journal_abbr": "BMJ",
    "title_en": "One in five A&E visits in England are \"non-urgent,\" review suggests.",
+   "title_zh": "综述提示英格兰五分之一急诊就诊为“非紧急”",
    "citation": "BMJ. 2026; 395: e101726",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43166938/",
    "date": "2026-12-10",
@@ -708,6 +1450,7 @@
    "journal": "BMJ",
    "journal_abbr": "BMJ",
    "title_en": "Beyond ikigai: from pin-pin korori to happy longevity.",
+   "title_zh": "超越ikigai：从pin-pin korori到幸福长寿",
    "citation": "BMJ. 2026; 395: e101679",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43166937/",
    "date": "2026-12-10",
@@ -723,6 +1466,7 @@
    "journal": "BMJ",
    "journal_abbr": "BMJ",
    "title_en": "BMA slams \"disturbing\" proposals for physician assistants to assess undiagnosed patients in GP clinics, emergency departments, and mental health units.",
+   "title_zh": "BMA抨击允许医师助理在全科诊所、急诊科和精神卫生单位评估未确诊患者的“令人不安”提案",
    "citation": "BMJ. 2026; 395: e101717",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43166934/",
    "date": "2026-12-10",
@@ -738,6 +1482,7 @@
    "journal": "The Lancet",
    "journal_abbr": "Lancet",
    "title_en": "From surviving to thriving: fourth report of the Lancet Commission on Investing in Health.",
+   "title_zh": "从生存到蓬勃发展：柳叶刀健康投资委员会第四份报告",
    "citation": "Lancet. 2026",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43166527/",
    "date": "2026-12-10",
@@ -753,6 +1498,7 @@
    "journal": "The Lancet",
    "journal_abbr": "Lancet",
    "title_en": "Global adoption of a new universal definition of myocardial infarction.",
+   "title_zh": "心肌梗死新通用定义在全球的采用",
    "citation": "Lancet. 2026",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43166526/",
    "date": "2026-12-10",
@@ -768,6 +1514,7 @@
    "journal": "Cell",
    "journal_abbr": "Cell",
    "title_en": "Catecholamines confer cuproptosis susceptibility for cancer therapy.",
+   "title_zh": "儿茶酚胺赋予肿瘤治疗铜死亡易感性",
    "citation": "Cell. 2026",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43166480/",
    "date": "2026-12-10",
@@ -783,6 +1530,7 @@
    "journal": "Cell",
    "journal_abbr": "Cell",
    "title_en": "Learning patient similarity from tumor genomics for precision oncology.",
+   "title_zh": "从肿瘤基因组学学习患者相似性以助力精准肿瘤学",
    "citation": "Cell. 2026",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43166479/",
    "date": "2026-12-10",
@@ -798,6 +1546,7 @@
    "journal": "Cell",
    "journal_abbr": "Cell",
    "title_en": "Genome reprogramming drives life cycle reversal and organismal rejuvenation.",
+   "title_zh": "基因组重编程驱动生命周期逆转与机体年轻化",
    "citation": "Cell. 2026; 189(25): 7994-8015.e12",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43166466/",
    "date": "2026-12-10",
@@ -813,6 +1562,7 @@
    "journal": "Cell",
    "journal_abbr": "Cell",
    "title_en": "Everything everywhere all at once: Will spatial transcriptomics dethrone mutants?",
+   "title_zh": "无处不在同时发生：空间转录组学将取代突变体吗？",
    "citation": "Cell. 2026; 189(25): 7972-7973",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43166465/",
    "date": "2026-12-10",
@@ -828,6 +1578,7 @@
    "journal": "Cell",
    "journal_abbr": "Cell",
    "title_en": "When development runs in reverse: Lessons from a jellyfish that reverses its life cycle.",
+   "title_zh": "当发育逆向而行：来自一种逆转生命周期水母的启示",
    "citation": "Cell. 2026; 189(25): 7969-7971",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43166464/",
    "date": "2026-12-10",
@@ -843,6 +1594,7 @@
    "journal": "Cell",
    "journal_abbr": "Cell",
    "title_en": "Glioma metabolism rewires neuron-tumor communication to promote tumor growth.",
+   "title_zh": "胶质瘤代谢重编程神经元-肿瘤通讯以促进肿瘤生长",
    "citation": "Cell. 2026; 189(25): 7967-7968",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43166463/",
    "date": "2026-12-10",
@@ -859,6 +1611,7 @@
    "journal": "Cell",
    "journal_abbr": "Cell",
    "title_en": "The Picasso principle for AI-assisted science.",
+   "title_zh": "AI辅助科学的毕加索原则",
    "citation": "Cell. 2026; 189(25): 7965-7966",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43166462/",
    "date": "2026-12-10",
@@ -874,6 +1627,7 @@
    "journal": "JAMA",
    "journal_abbr": "JAMA",
    "title_en": "The World Medical Association Declaration of Rotterdam: A Call to Action for the Protection of Medical Neutrality in Times of Armed Conflict and Other Situations of Violence.",
+   "title_zh": "世界医学协会鹿特丹宣言：武装冲突及其他暴力局势下保护医疗中立性的行动呼吁",
    "citation": "JAMA. 2026",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43165351/",
    "date": "2026-12-10",
@@ -889,6 +1643,7 @@
    "journal": "JAMA",
    "journal_abbr": "JAMA",
    "title_en": "Errors in Date Ranges.",
+   "title_zh": "日期范围错误",
    "citation": "JAMA. 2026",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43165322/",
    "date": "2026-12-10",
@@ -903,6 +1658,7 @@
    "journal": "JAMA",
    "journal_abbr": "JAMA",
    "title_en": "Loberamisal and Functional Outcomes After Acute Ischemic Stroke.",
+   "title_zh": "Loberamisal与急性缺血性卒中后的功能结局",
    "citation": "JAMA. 2026",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43165201/",
    "date": "2026-12-10",
@@ -918,6 +1674,7 @@
    "journal": "JAMA",
    "journal_abbr": "JAMA",
    "title_en": "Breast Masses in Adult Men.",
+   "title_zh": "成年男性乳腺肿块",
    "citation": "JAMA. 2026",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43165196/",
    "date": "2026-12-10",
@@ -933,6 +1690,7 @@
    "journal": "JAMA",
    "journal_abbr": "JAMA",
    "title_en": "Psilocybin and the Gastrointestinal Tract.",
+   "title_zh": "裸盖菇素与胃肠道",
    "citation": "JAMA. 2026",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43165193/",
    "date": "2026-12-10",
@@ -948,6 +1706,7 @@
    "journal": "JAMA",
    "journal_abbr": "JAMA",
    "title_en": "Retail Prescription Drug Spending Concentration Among US Patients.",
+   "title_zh": "美国患者零售处方药支出的集中度",
    "citation": "JAMA. 2026",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43165188/",
    "date": "2026-12-10",
@@ -963,6 +1722,7 @@
    "journal": "JAMA",
    "journal_abbr": "JAMA",
    "title_en": "Psilocybin and the Gastrointestinal Tract-Reply.",
+   "title_zh": "裸盖菇素与胃肠道——回复",
    "citation": "JAMA. 2026",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43165168/",
    "date": "2026-12-10",
@@ -978,6 +1738,7 @@
    "journal": "JAMA",
    "journal_abbr": "JAMA",
    "title_en": "The Hospital Dietary.",
+   "title_zh": "医院饮食",
    "citation": "JAMA. 2026",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43165165/",
    "date": "2026-12-10",
@@ -992,6 +1753,7 @@
    "journal": "JAMA",
    "journal_abbr": "JAMA",
    "title_en": "Loberamisal and Functional Outcomes After Acute Ischemic Stroke-Reply.",
+   "title_zh": "Loberamisal与急性缺血性卒中后的功能结局——回复",
    "citation": "JAMA. 2026",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43165163/",
    "date": "2026-12-10",
@@ -1007,6 +1769,7 @@
    "journal": "JAMA",
    "journal_abbr": "JAMA",
    "title_en": "You Are My Sunshine.",
+   "title_zh": "你是我的阳光",
    "citation": "JAMA. 2026",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43165162/",
    "date": "2026-12-10",
@@ -1022,6 +1785,7 @@
    "journal": "JAMA",
    "journal_abbr": "JAMA",
    "title_en": "A Tobacco Regulatory Science Framework for Cannabis Research.",
+   "title_zh": "大麻研究的烟草监管科学框架",
    "citation": "JAMA. 2026",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43165161/",
    "date": "2026-12-10",
@@ -1150,6 +1914,7 @@
    "journal": "Cell",
    "journal_abbr": "Cell",
    "title_en": "Spatial evolution of a cachexia-promoting microenvironment in pancreatic cancer.",
+   "title_zh": "胰腺癌中促进恶病质微环境的空间演化",
    "citation": "Cell. 2026; 189(25): 8133-8151.e10",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42810340/",
    "date": "2026-12-10",
@@ -1166,6 +1931,7 @@
    "journal": "Cell",
    "journal_abbr": "Cell",
    "title_en": "Non-invasive control of gene editing in vivo by photoswitchable Cas12f and focused ultrasound.",
+   "title_zh": "光开关Cas12f与聚焦超声对体内基因编辑的非侵入性调控",
    "citation": "Cell. 2026; 189(25): 8269-8283.e5",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42805175/",
    "date": "2026-12-10",
@@ -1182,6 +1948,7 @@
    "journal": "Cell",
    "journal_abbr": "Cell",
    "title_en": "Projection-defined modules reveal mouse motor cortex architecture.",
+   "title_zh": "投射定义的模块揭示小鼠运动皮层架构",
    "citation": "Cell. 2026; 189(25): 8215-8231.e7",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42777707/",
    "date": "2026-12-10",
@@ -1197,6 +1964,7 @@
    "journal": "Cell",
    "journal_abbr": "Cell",
    "title_en": "Direct cell-to-cell transmission of retrotransposons.",
+   "title_zh": "逆转录转座子的直接细胞间传播",
    "citation": "Cell. 2026; 189(25): 8077-8094.e11",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42777706/",
    "date": "2026-12-10",
@@ -1212,6 +1980,7 @@
    "journal": "Cell",
    "journal_abbr": "Cell",
    "title_en": "mRNA-encoding CD19-targeting T cell engager for refractory immune thrombocytopenia.",
+   "title_zh": "编码CD19靶向T细胞衔接器的mRNA用于难治性免疫性血小板减少症",
    "citation": "Cell. 2026; 189(25): 8095-8111.e10",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42759514/",
    "date": "2026-12-10",
@@ -1227,6 +1996,7 @@
    "journal": "Cell",
    "journal_abbr": "Cell",
    "title_en": "3D chromatin remodeling during domestication defines novel targets for crop improvement.",
+   "title_zh": "驯化过程中的3D染色质重塑定义了作物改良的新靶点",
    "citation": "Cell. 2026; 189(25): 7974-7993.e10",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42748920/",
    "date": "2026-12-10",
@@ -1242,6 +2012,7 @@
    "journal": "Cell",
    "journal_abbr": "Cell",
    "title_en": "Gliomas phenocopy an inborn error of metabolism to drive neuronal activity and tumor growth.",
+   "title_zh": "胶质瘤拟表型模拟先天性代谢缺陷以驱动神经元活动和肿瘤生长",
    "citation": "Cell. 2026; 189(25): 8112-8132.e32",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42743926/",
    "date": "2026-12-10",
@@ -1258,6 +2029,7 @@
    "journal": "Cell",
    "journal_abbr": "Cell",
    "title_en": "Norway spruce spatiotemporal programs of conifer reproductive development.",
+   "title_zh": "挪威云杉针叶树生殖发育的时空程序",
    "citation": "Cell. 2026; 189(25): 8284-8304.e13",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42735688/",
    "date": "2026-12-10",
@@ -1273,6 +2045,7 @@
    "journal": "Cell",
    "journal_abbr": "Cell",
    "title_en": "Architecture of the serotonergic projectome in the mouse brain.",
+   "title_zh": "小鼠脑内5-羟色胺能投射组的架构",
    "citation": "Cell. 2026; 189(25): 8232-8249.e11",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42721962/",
    "date": "2026-12-10",

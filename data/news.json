@@ -1,8 +1,8 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-11T16:11:11+00:00",
+ "generated_at": "2026-12-12T15:28:12+00:00",
  "window_days": 180,
- "count": 1759,
+ "count": 1805,
  "journals": [
   {
    "abbr": "N Engl J Med",
@@ -12,22 +12,22 @@
   {
    "abbr": "Lancet",
    "name": "The Lancet",
-   "count": 237
+   "count": 257
   },
   {
    "abbr": "JAMA",
    "name": "JAMA",
-   "count": 438
+   "count": 452
   },
   {
    "abbr": "BMJ",
    "name": "BMJ",
-   "count": 350
+   "count": 358
   },
   {
    "abbr": "Nat Med",
    "name": "Nature Medicine",
-   "count": 176
+   "count": 180
   },
   {
    "abbr": "Cell",
@@ -42,11 +42,425 @@
  ],
  "failures": [],
  "stats": {
-  "translate_used": 0,
-  "cache_size": 1651,
+  "translate_used": 45,
+  "cache_size": 1733,
   "translate_fails": 5
  },
  "articles": [
+  {
+   "pmid": "43166515",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Department of Error.",
+   "title_zh": "勘误。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2026; 408(10572): 2524",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43166515/",
+   "date": "2026-12-12",
+   "authors": "",
+   "author_count": 0,
+   "doi": "10.1016/S0140-6736(26)02469-4",
+   "study_type": "",
+   "pubtypes": [
+    "Published Erratum"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43166514",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Department of Error.",
+   "title_zh": "勘误。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2026; 408(10572): 2524",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43166514/",
+   "date": "2026-12-12",
+   "authors": "",
+   "author_count": 0,
+   "doi": "10.1016/S0140-6736(26)02470-0",
+   "study_type": "",
+   "pubtypes": [
+    "Published Erratum"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43166513",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Department of Error.",
+   "title_zh": "勘误。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2026; 408(10572): 2524",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43166513/",
+   "date": "2026-12-12",
+   "authors": "",
+   "author_count": 0,
+   "doi": "10.1016/S0140-6736(26)02468-2",
+   "study_type": "",
+   "pubtypes": [
+    "Published Erratum"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43166512",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Department of Error.",
+   "title_zh": "勘误。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2026; 408(10572): 2524",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43166512/",
+   "date": "2026-12-12",
+   "authors": "",
+   "author_count": 0,
+   "doi": "10.1016/S0140-6736(26)02467-0",
+   "study_type": "",
+   "pubtypes": [
+    "Published Erratum"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43166511",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "The RATE trial: anticoagulation during ECMO - Authors' reply.",
+   "title_zh": "RATE试验：ECMO期间的抗凝治疗 - 作者的回复。",
+   "summary_en": "",
+   "summary_zh": "【通信】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2026; 408(10572): 2523-2524",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43166511/",
+   "date": "2026-12-12",
+   "authors": "van Minnen O, Lansink-Hartgring AO, van den Bergh WM, Dutch ECLS Study Group",
+   "author_count": 4,
+   "doi": "10.1016/S0140-6736(26)02289-0",
+   "study_type": "通信",
+   "pubtypes": [
+    "Letter"
+   ],
+   "mesh": [],
+   "departments": [
+    "血液"
+   ]
+  },
+  {
+   "pmid": "43166510",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "The RATE trial: anticoagulation during ECMO.",
+   "title_zh": "RATE 试验：ECMO 期间的抗凝治疗。",
+   "summary_en": "",
+   "summary_zh": "【通信】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2026; 408(10572): 2523",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43166510/",
+   "date": "2026-12-12",
+   "authors": "Téllez A, Díaz-Ricart M, Castro P, Bastida C",
+   "author_count": 4,
+   "doi": "10.1016/S0140-6736(26)01994-X",
+   "study_type": "通信",
+   "pubtypes": [
+    "Letter"
+   ],
+   "mesh": [],
+   "departments": [
+    "血液"
+   ]
+  },
+  {
+   "pmid": "43166509",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "The RATE trial: anticoagulation during ECMO.",
+   "title_zh": "RATE 试验：ECMO 期间的抗凝治疗。",
+   "summary_en": "",
+   "summary_zh": "【通信】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2026; 408(10572): 2522-2523",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43166509/",
+   "date": "2026-12-12",
+   "authors": "Erdoes G, Mazzeffi MA, Koster A, Frere C",
+   "author_count": 4,
+   "doi": "10.1016/S0140-6736(26)01993-8",
+   "study_type": "通信",
+   "pubtypes": [
+    "Letter"
+   ],
+   "mesh": [],
+   "departments": [
+    "血液"
+   ]
+  },
+  {
+   "pmid": "43166508",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "HIV as an overlooked modifier of sickle cell disease.",
+   "title_zh": "HIV作为镰状细胞病的一个被忽视的修饰因素。",
+   "summary_en": "",
+   "summary_zh": "【通信】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2026; 408(10572): 2521",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43166508/",
+   "date": "2026-12-12",
+   "authors": "Bibas M, Gagliardini R, Mazzotta V",
+   "author_count": 3,
+   "doi": "10.1016/S0140-6736(26)02120-3",
+   "study_type": "通信",
+   "pubtypes": [
+    "Letter"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43166507",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "HIV as an overlooked modifier of sickle cell disease - Authors' reply.",
+   "title_zh": "HIV作为镰状细胞病的一个被忽视的修饰因素——作者的回复。",
+   "summary_en": "",
+   "summary_zh": "【通信】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2026; 408(10572): 2521-2522",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43166507/",
+   "date": "2026-12-12",
+   "authors": "Colombatti R, Jastaniah W, Makani J, Donà D, Andemariam B",
+   "author_count": 5,
+   "doi": "10.1016/S0140-6736(26)02339-1",
+   "study_type": "通信",
+   "pubtypes": [
+    "Letter"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43166506",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Greece is getting its doctors back. Now what?",
+   "title_zh": "希腊正在召回其医生。接下来该怎么办？",
+   "summary_en": "",
+   "summary_zh": "【通信】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2026; 408(10572): 2520-2521",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43166506/",
+   "date": "2026-12-12",
+   "authors": "Moris D, Ktistakis NT, Drosatos K",
+   "author_count": 3,
+   "doi": "10.1016/S0140-6736(26)02371-8",
+   "study_type": "通信",
+   "pubtypes": [
+    "Letter"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43166505",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Drug-related deaths in Scotland: more urgency required.",
+   "title_zh": "苏格兰与毒品相关的死亡：需要采取更加紧急的措施。",
+   "summary_en": "",
+   "summary_zh": "【通信】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2026; 408(10572): 2519-2520",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43166505/",
+   "date": "2026-12-12",
+   "authors": "Matheson C, McAuley A, Buxton J, Hickman M",
+   "author_count": 4,
+   "doi": "10.1016/S0140-6736(26)02369-X",
+   "study_type": "通信",
+   "pubtypes": [
+    "Letter"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43166504",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "WHO Disability Health Equity Network: road to 2030 and beyond.",
+   "title_zh": "世卫组织残疾与健康公平网络：通往2030年及之后的道路。",
+   "summary_en": "",
+   "summary_zh": "【通信】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2026; 408(10572): 2519",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43166504/",
+   "date": "2026-12-12",
+   "authors": "Kamenov K, Gréaux M, Williamson C, Fones G",
+   "author_count": 4,
+   "doi": "10.1016/S0140-6736(26)02367-6",
+   "study_type": "通信",
+   "pubtypes": [
+    "Letter"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43166503",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Nathaniel Pierce.",
+   "title_zh": "内森尼尔·皮尔斯。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2026; 408(10572): 2518",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43166503/",
+   "date": "2026-12-12",
+   "authors": "Green A",
+   "author_count": 1,
+   "doi": "10.1016/S0140-6736(26)02465-7",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43166502",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Critical interculturality: an Indigenous Yanomami woman with fever in Brazil.",
+   "title_zh": "批判性跨文化性：巴西一位发烧的雅诺马米族原住民妇女。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2026; 408(10572): 2516-2517",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43166502/",
+   "date": "2026-12-12",
+   "authors": "Dumont É, Opoxina C, Moura M, Macedo VM, Holmes SM, Queiroz MM",
+   "author_count": 11,
+   "doi": "10.1016/S0140-6736(26)02464-5",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43166501",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Margaret Kruk: a health systems thinker.",
+   "title_zh": "Margaret Kruk：一位卫生系统思想家。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2026; 408(10572): 2513",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43166501/",
+   "date": "2026-12-12",
+   "authors": "McLellan F",
+   "author_count": 1,
+   "doi": "10.1016/S0140-6736(26)02462-1",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43166500",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Offline: How to defeat diabetes.",
+   "title_zh": "离线：如何战胜糖尿病。",
+   "summary_en": "",
+   "summary_zh": "【述评】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2026; 408(10572): 2508",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43166500/",
+   "date": "2026-12-12",
+   "authors": "Horton R",
+   "author_count": 1,
+   "doi": "10.1016/S0140-6736(26)02506-7",
+   "study_type": "述评",
+   "pubtypes": [
+    "Editorial"
+   ],
+   "mesh": [],
+   "departments": [
+    "内分泌/代谢"
+   ]
+  },
+  {
+   "pmid": "43166499",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Survodutide and the heart: cardiovascular safety established but MACE reduction unproven.",
+   "title_zh": "Survodutide与心脏：已确立心血管安全性，但尚未证实可降低MACE。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2026; 408(10572): 2498-2499",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43166499/",
+   "date": "2026-12-12",
+   "authors": "Carbone F, Montecucco F",
+   "author_count": 2,
+   "doi": "10.1016/S0140-6736(26)02309-3",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "循环器"
+   ]
+  },
+  {
+   "pmid": "43166498",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Health and science after the US midterm elections.",
+   "title_zh": "美国中期选举后的健康与科学。",
+   "summary_en": "",
+   "summary_zh": "【述评】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2026; 408(10572): 2497",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43166498/",
+   "date": "2026-12-12",
+   "authors": "The Lancet",
+   "author_count": 1,
+   "doi": "10.1016/S0140-6736(26)02505-5",
+   "study_type": "述评",
+   "pubtypes": [
+    "Editorial"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
   {
    "pmid": "43118979",
    "journal": "The Lancet",
@@ -285,6 +699,661 @@
    ],
    "departments": [
     "肿瘤"
+   ]
+  },
+  {
+   "pmid": "43173277",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Author Correction: Immune impacts of fire smoke exposure.",
+   "title_zh": "作者勘误：烟雾暴露的免疫影响。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Nat Med 刊载。原文未附结构化摘要。",
+   "citation": "Nat Med. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43173277/",
+   "date": "2026-12-11",
+   "authors": "Johnson MM, Kaushik A, Kline OA, Smith EM, Zhou X, Pat Y",
+   "author_count": 21,
+   "doi": "10.1038/s41591-026-04840-6",
+   "study_type": "",
+   "pubtypes": [
+    "Published Erratum"
+   ],
+   "mesh": [],
+   "departments": [
+    "免疫/风湿"
+   ]
+  },
+  {
+   "pmid": "43173276",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Accuracy and clinical utility of near-point-of-care blood tests for predicting incident tuberculosis in exposed contacts in high-burden settings.",
+   "title_zh": "在高负担环境中，近乎即时床边血液检测对预测接触者新发结核病的准确性和临床实用性。",
+   "summary_en": "Tuberculosis (TB) preventive treatment is a global priority. Identifying which exposed individuals are most likely to develop the disease remains challenging. Blood-based biomarkers could enable more targeted prevention, yet their predictive performance under programmatic conditions has been insufficiently established. Here we show the accuracy and clinical utility of three blood-based near-point-of-care tests among household contacts of people with bacteriologically confirmed tuberculosis in a prospective, multi-country cohort (ClinicalTrials.gov identifier: NCT04825327 ) observational study. Among 3,031 contacts without TB at enrollment, 66 developed incident TB during the 12-month follow-up. At the minimum World Health Organization (WHO) specificity threshold of 75% for prediction withi",
+   "summary_zh": "【研究论文】Nat Med 刊载。结论要点见下方原文摘要。",
+   "citation": "Nat Med. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43173276/",
+   "date": "2026-12-11",
+   "authors": "Abdulgader SM, Chiwaya AM, Nguenha D, Ssengooba W, Banuls M, Sserubiri J",
+   "author_count": 16,
+   "doi": "10.1038/s41591-026-04766-z",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "感染"
+   ]
+  },
+  {
+   "pmid": "43173275",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Delivering on the promise of cancer vaccines.",
+   "title_zh": "兑现癌症疫苗的承诺",
+   "summary_en": "",
+   "summary_zh": "【述评】Nat Med 刊载。原文未附结构化摘要。",
+   "citation": "Nat Med. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43173275/",
+   "date": "2026-12-11",
+   "authors": "",
+   "author_count": 0,
+   "doi": "10.1038/s41591-026-04827-3",
+   "study_type": "述评",
+   "pubtypes": [
+    "Editorial"
+   ],
+   "mesh": [],
+   "departments": [
+    "肿瘤",
+    "消化器",
+    "疫苗"
+   ]
+  },
+  {
+   "pmid": "43172767",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "\"But can I play on Saturday?\" Life as a doctor in elite football.",
+   "title_zh": "“但我周六能上场吗？” 精英足球队医生的生活。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101561",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43172767/",
+   "date": "2026-12-11",
+   "authors": "Coombes R",
+   "author_count": 1,
+   "doi": "10.1136/bmj-2026-101561",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43172740",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Flu admissions hit record levels: what's driving this year's surge?",
+   "title_zh": "流感住院人数创历史新高：是什么导致了今年的激增？",
+   "summary_en": "",
+   "summary_zh": "【研究论文】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101731",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43172740/",
+   "date": "2026-12-11",
+   "authors": "Furneaux R",
+   "author_count": 1,
+   "doi": "10.1136/bmj-2026-101731",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43172736",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Malaria cases and deaths rise as progress stalls, WHO warns.",
+   "title_zh": "世界卫生组织警告称，随着进展停滞，疟疾病例和死亡人数正在增加。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101732",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43172736/",
+   "date": "2026-12-11",
+   "authors": "Rimmer A",
+   "author_count": 1,
+   "doi": "10.1136/bmj-2026-101732",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43172735",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Nepal flood: survivors left without clean water amid fears over cholera outbreaks.",
+   "title_zh": "尼泊尔洪灾：幸存者面临饮用水短缺，同时担心霍乱爆发。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101580",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43172735/",
+   "date": "2026-12-11",
+   "authors": "Mahase E",
+   "author_count": 1,
+   "doi": "10.1136/bmj-2026-101580",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43172734",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Religion and spirituality revisited: keeping the faith in clinical medicine.",
+   "title_zh": "宗教与灵性再探：在临床医学中保持信仰。",
+   "summary_en": "",
+   "summary_zh": "【述评】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101645",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43172734/",
+   "date": "2026-12-11",
+   "authors": "Milstein G, Mir FA, Walsh A, Currier JM",
+   "author_count": 4,
+   "doi": "10.1136/bmj-2026-101645",
+   "study_type": "述评",
+   "pubtypes": [
+    "Editorial"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43172733",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "The importance of being an ENT surgeon.",
+   "title_zh": "成为耳鼻喉科医生的重要性。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101498",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43172733/",
+   "date": "2026-12-11",
+   "authors": "Speth MM, Onderková A, Saleh HA, Košec A",
+   "author_count": 4,
+   "doi": "10.1136/bmj-2026-101498",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43172732",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Bah, bureaucracy! The ghosts of NHS past and present.",
+   "title_zh": "唉，官僚主义！NHS过去和现在的幽灵。",
+   "summary_en": "",
+   "summary_zh": "【述评】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101422",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43172732/",
+   "date": "2026-12-11",
+   "authors": "Reynolds E, Morgan M",
+   "author_count": 2,
+   "doi": "10.1136/bmj-2026-101422",
+   "study_type": "述评",
+   "pubtypes": [
+    "Editorial"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43172731",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Palantir's NHS contract is set to triple in costs to £570m, auditor finds.",
+   "title_zh": "审计师发现，Palantir与英国国民保健服务局（NHS）的合同成本将增加两倍，达到5.7亿英镑。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101735",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43172731/",
+   "date": "2026-12-11",
+   "authors": "Furneaux R",
+   "author_count": 1,
+   "doi": "10.1136/bmj-2026-101735",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43172678",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Multiomic determinants of adjuvant abemaciclib benefit in HR+, HER2- early breast cancer in the monarchE trial.",
+   "title_zh": "在 monarchE 试验中，HR+、HER2- 早期乳腺癌辅助治疗阿贝西利获益的多组学决定因素。",
+   "summary_en": "Adjuvant CDK4/6 inhibitor therapy is the standard of care for HR+, HER2-, high-risk early breast cancer, yet biomarkers predictive of treatment response remain undefined. We performed exploratory multiomic analyses of tumours from patients in the global, open-label, randomised phase 3 monarchE trial of adjuvant endocrine therapy (ET) with or without abemaciclib (median follow-up: 6.3 years). The trial met its primary endpoint of invasive disease-free survival benefit (HR 0.73, 95% CI 0.66-0.82). Among the 5,637 intent-to-treat patients, histology was available for all, RNA-exome sequencing for 3,747 (66%), whole-exome sequencing for 2,660 (47%), and both whole-exome and RNA-exome sequencing data were available for 2,237 (40%) patients. Abemaciclib plus ET showed consistent invasive disease",
+   "summary_zh": "【研究论文】Nat Med 刊载。结论要点见下方原文摘要。",
+   "citation": "Nat Med. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43172678/",
+   "date": "2026-12-11",
+   "authors": "Turner N, Goetz MP, Liu D, Neven P, Desmedt C, Loi S",
+   "author_count": 21,
+   "doi": "10.1038/s41591-026-04841-5",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "肿瘤"
+   ]
+  },
+  {
+   "pmid": "43172233",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Etentamig versus standard available therapies in patients with relapsed or refractory multiple myeloma (CERVINO): interim analysis results from an open-label, randomised, phase 3 trial.",
+   "title_zh": "Etentamig与标准可用疗法在复发性或难治性多发性骨髓瘤患者中的对比（CERVINO）：一项开放标签、随机、III期试验的期中分析结果。",
+   "summary_en": "BACKGROUND: This study addresses the growing need for effective, tolerable, and accessible treatment options for patients with multiple myeloma, as front-line anti-CD38-based quadruplets make triple-class exposure or refractoriness common as early as first relapse. We aimed to evaluate etentamig versus standard available therapies in patients with relapsed or refractory multiple myeloma. METHODS: CERVINO was a multicentre, open-label, randomised, phase 3 trial that enrolled patients from 124 hospitals in 23 countries. Eligible patients aged 18 years or older with triple-class (proteasome inhibitor, immunomodulatory drug, and anti-CD38 monoclonal antibody) exposed relapsed or refractory multiple myeloma and two or more previous lines of therapy were randomly assigned (1:1) to etentamig 60 m",
+   "summary_zh": "【研究论文】Lancet 刊载。结论要点见下方原文摘要。",
+   "citation": "Lancet. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43172233/",
+   "date": "2026-12-11",
+   "authors": "Kumar S, Manteca MVM, Costa LJ, Midha S, Pianko MJ, Dimopoulos MA",
+   "author_count": 31,
+   "doi": "10.1016/S0140-6736(26)02365-2",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43172232",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Targeting BCMA with etentamig in multiple myeloma: balancing safety with efficacy.",
+   "title_zh": "在多发性骨髓瘤中用etentamig靶向BCMA：在安全性和有效性之间取得平衡。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43172232/",
+   "date": "2026-12-11",
+   "authors": "van de Donk NWCJ, Mohan M",
+   "author_count": 2,
+   "doi": "10.1016/S0140-6736(26)02445-1",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43171261",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "JAMA Editors' Summary Podcast: December 11, 2026.",
+   "title_zh": "《美国医学会杂志》编辑摘要播客：2026年12月11日。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026: e2620878",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43171261/",
+   "date": "2026-12-11",
+   "authors": "",
+   "author_count": 0,
+   "doi": "10.1001/jama.2026.20878",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43171103",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "WHO Issues First Guidelines for Type 1 Diabetes in Adults.",
+   "title_zh": "世卫组织发布首份成人1型糖尿病指南。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43171103/",
+   "date": "2026-12-11",
+   "authors": "Richmond S",
+   "author_count": 1,
+   "doi": "10.1001/jama.2026.24064",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "内分泌/代谢"
+   ]
+  },
+  {
+   "pmid": "43171089",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Research of the Year 2026.",
+   "title_zh": "2026年度研究。",
+   "summary_en": "",
+   "summary_zh": "【评论】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43171089/",
+   "date": "2026-12-11",
+   "authors": "Abbasi J, Anderer S, Rubin R, Schweitzer K",
+   "author_count": 4,
+   "doi": "10.1001/jama.2026.22545",
+   "study_type": "评论",
+   "pubtypes": [
+    "Journal Article",
+    "Comment"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43171087",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "FDA Grants Accelerated Approval to Squamous Cell Carcinoma Treatment.",
+   "title_zh": "FDA 批准加速审批鳞状细胞癌治疗药物。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43171087/",
+   "date": "2026-12-11",
+   "authors": "Richmond S",
+   "author_count": 1,
+   "doi": "10.1001/jama.2026.24062",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "肿瘤"
+   ]
+  },
+  {
+   "pmid": "43171084",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Surveillance Mammography May Not Reduce Advanced Second Cancers in Older Women.",
+   "title_zh": "监测性乳腺X线摄影可能不会降低老年女性晚期第二原发癌的发病率。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43171084/",
+   "date": "2026-12-11",
+   "authors": "Richmond S",
+   "author_count": 1,
+   "doi": "10.1001/jama.2026.24067",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "肿瘤"
+   ]
+  },
+  {
+   "pmid": "43171076",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Chronic Hand Eczema Affects Nearly 1 in 10 US Adults.",
+   "title_zh": "慢性手部湿疹影响着近十分之一的美国成年人。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43171076/",
+   "date": "2026-12-11",
+   "authors": "Richmond S",
+   "author_count": 1,
+   "doi": "10.1001/jama.2026.24063",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43171075",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "P-tau217 May Predict Future Cognitive Decline Risk.",
+   "title_zh": "P-tau217可能预测未来认知能力下降的风险。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43171075/",
+   "date": "2026-12-11",
+   "authors": "Richmond S",
+   "author_count": 1,
+   "doi": "10.1001/jama.2026.24065",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43171074",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Sodium Intake Declined in US Children and Adults.",
+   "title_zh": "美国儿童和成年人的钠摄入量有所下降。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43171074/",
+   "date": "2026-12-11",
+   "authors": "Richmond S",
+   "author_count": 1,
+   "doi": "10.1001/jama.2026.24066",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "儿科"
+   ]
+  },
+  {
+   "pmid": "43170721",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Intra-Arterial Cooled Saline During Endovascular Thrombectomy for Acute Ischemic Stroke: Research Summary.",
+   "title_zh": "急性缺血性卒中血管内取栓术中动脉内冷却盐水：研究综述。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026: e2624388",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43170721/",
+   "date": "2026-12-11",
+   "authors": "",
+   "author_count": 0,
+   "doi": "10.1001/jama.2026.24388",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "循环器",
+    "神经",
+    "血液"
+   ]
+  },
+  {
+   "pmid": "43170720",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Intra-Arterial Cooled Saline During Endovascular Thrombectomy for Acute Ischemic Stroke: A Randomized Clinical Trial.",
+   "title_zh": "急性缺血性卒中血管内取栓术期间的动脉内冷却盐水：一项随机临床试验。",
+   "summary_en": "IMPORTANCE: Endovascular thrombectomy (EVT) is standard treatment for eligible patients with large vessel occlusion stroke, but nearly half remain functionally dependent, and no adjunctive neuroprotective therapy is proven. Selective intra-arterial cooling may confer focal neuroprotection without systemic hypothermia. OBJECTIVE: To determine whether intra-arterial cooled saline during EVT improves 90-day functional outcomes in anterior circulation large vessel occlusion stroke. DESIGN, SETTING, AND PARTICIPANTS: Multicenter, randomized, open-label trial with blinded outcome assessment at 26 stroke centers in China. Adults aged 18 to 85 years with internal carotid artery or M1 middle cerebral artery occlusion within 24 hours of onset and a National Institutes of Health Stroke Scale score of",
+   "summary_zh": "【研究论文】JAMA 刊载。结论要点见下方原文摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43170720/",
+   "date": "2026-12-11",
+   "authors": "Huang ZX, Zhang X, Nogueira RG, Xu G, Hong Q, Huang X",
+   "author_count": 40,
+   "doi": "10.1001/jama.2026.23982",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "循环器",
+    "神经",
+    "血液"
+   ]
+  },
+  {
+   "pmid": "43170719",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Selective Intra-Arterial Cooling With Endovascular Thrombectomy for Acute Ischemic Stroke: The FOCUS Randomized Clinical Trial.",
+   "title_zh": "急性缺血性卒中患者行选择性动脉内降温联合血管内取栓术：FOCUS随机临床试验。",
+   "summary_en": "IMPORTANCE: Achieving functional independence after successful endovascular thrombectomy for acute ischemic stroke remains challenging for many patients, necessitating the testing of novel adjunctive strategies. OBJECTIVE: To determine the efficacy of adjunctive selective intra-arterial cold saline infusion (cooling therapy) during thrombectomy for anterior-circulation large vessel occlusion stroke. DESIGN, SETTING, AND PARTICIPANTS: A multicenter, randomized, controlled, assessor-blinded trial enrolled 258 patients across 12 comprehensive stroke centers in China (July 3, 2024, through November 7, 2025; 90-day follow-up ended February 8, 2026). Eligible participants were aged 18 to 80 years with occlusion of the intracranial internal carotid artery or M1 segment of the middle cerebral arte",
+   "summary_zh": "【研究论文】JAMA 刊载。结论要点见下方原文摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43170719/",
+   "date": "2026-12-11",
+   "authors": "Che R, Shi H, Nogueira RG, Li D, Li Z, Feng Y",
+   "author_count": 37,
+   "doi": "10.1001/jama.2026.23967",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "循环器",
+    "神经",
+    "血液"
+   ]
+  },
+  {
+   "pmid": "43170718",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Beyond Reperfusion-The Next Frontiers in Targeted Hypothermia After Thrombectomy.",
+   "title_zh": "超越再灌注——血栓切除术后靶向低温治疗的下一个前沿。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43170718/",
+   "date": "2026-12-11",
+   "authors": "Mistry EA",
+   "author_count": 1,
+   "doi": "10.1001/jama.2026.24585",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "血液"
+   ]
+  },
+  {
+   "pmid": "43170716",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Selective Intra-Arterial Cooling With Endovascular Thrombectomy for Acute Ischemic Stroke: Research Summary.",
+   "title_zh": "急性缺血性卒中患者行选择性动脉内降温联合血管内取栓术：研究综述。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026: e2624093",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43170716/",
+   "date": "2026-12-11",
+   "authors": "",
+   "author_count": 0,
+   "doi": "10.1001/jama.2026.24093",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "循环器",
+    "神经",
+    "血液"
+   ]
+  },
+  {
+   "pmid": "43170714",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Error in Table 5.",
+   "title_zh": "表5中的错误",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43170714/",
+   "date": "2026-12-11",
+   "authors": "",
+   "author_count": 0,
+   "doi": "10.1001/jama.2026.28066",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
    ]
   },
   {
@@ -8560,7 +9629,7 @@
    "title_en": "HPV Vaccine Initiation at 9 to 10 vs 11 to 12 Years of Age: A Cluster Randomized Clinical Trial.",
    "title_zh": "9-10岁与11-12岁开始接种人乳头瘤病毒疫苗：一项群集随机临床试验。",
    "summary_en": "IMPORTANCE: Human papillomavirus (HPV)-related cancers cause significant morbidity and mortality, yet the HPV vaccine is underused in the US. Vaccination is recommended routinely at 11 to 12 years of age but can be initiated at 9 years. Controversy exists about whether earlier initiation would increase completion of the 2-dose series before age 13 years. OBJECTIVE: To determine whether a policy to initiate the HPV vaccine series at 9 to 10 years of age vs 11 to 12 years results in earlier age at vaccine series completion. DESIGN, SETTING, AND PARTICIPANTS: A cluster randomized clinical trial was conducted between October 2021 and April 2026 at 31 pediatric practices in California and Colorado that included 62 246 patients. The last date of follow-up was April 29, 2026. INTERVENTIONS: Pedia",
-   "summary_zh": "【研究论文】JAMA 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
    "citation": "JAMA. 2026",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43123667/",
    "date": "2026-12-02",
@@ -8745,7 +9814,7 @@
    "title_en": "Comprehensive Sequencing vs Variant Set-Based Screening for Cystic Fibrosis Carrier Detection.",
    "title_zh": "囊性纤维化携带者筛查的全面测序与基于变异集的筛查对比。",
    "summary_en": "IMPORTANCE: Routine reproductive cystic fibrosis carrier screening does not include cystic fibrosis transmembrane conductance regulator (CFTR) full-gene sequencing with deletion/duplication analysis despite its potential to identify pathogenic or likely pathogenic (P/LP) variants missed by current variant set approaches. OBJECTIVE: To compare testing approaches using P/LP variants identified by comprehensive CFTR sequencing with 3 commonly used variant sets and determine the contribution of copy number variants to the overall P/LP variant burden. DESIGN, SETTING, AND PARTICIPANTS: A retrospective cohort study of samples submitted to a single national commercial laboratory for routine reproductive cystic fibrosis carrier screening using full CFTR gene sequencing with deletion/duplication an",
-   "summary_zh": "【研究论文】JAMA 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
    "citation": "JAMA. 2026",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43123572/",
    "date": "2026-12-02",
@@ -11909,7 +12978,7 @@
    "title_en": "Envudeucitinib in moderate-to-severe plaque psoriasis (ONWARD1 and ONWARD2): results from two replicate, multicentre, double-blinded, placebo-controlled and active comparator-controlled, phase 3 randomised controlled trials.",
    "title_zh": "Envudeucitinib治疗中重度斑块状银屑病（ONWARD1和ONWARD2）：两项重复、多中心、双盲、安慰剂对照和阳性对照药物对照的III期随机对照试验的结果。",
    "summary_en": "BACKGROUND: Safe and highly effective oral treatment options for patients with moderate-to-severe psoriasis are scarce. Here, we aimed to assess the efficacy and safety of envudeucitinib (ESK-001), an investigational next-generation, highly selective, oral, allosteric tyrosine kinase 2 inhibitor, in patients with moderate-to-severe plaque psoriasis. METHODS: ONWARD1 (NCT06586112) and ONWARD2 (NCT06588738) are completed, replicate, multicentre, randomised, double-blinded, placebo-controlled and active comparator-controlled, phase 3 trials that enrolled patients in 333 sites (eg, research and medical centres, private practices, and hospitals) across 19 countries. Adults with a diagnosis of plaque psoriasis for at least 6 months, body surface area of at least 10%, and Psoriasis Area Severity ",
-   "summary_zh": "【研究论文】Lancet 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Lancet 刊载。原文未附结构化摘要。",
    "citation": "Lancet. 2026",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43098154/",
    "date": "2026-11-26",
@@ -13158,7 +14227,7 @@
    "title_en": "Myocardial injury with non-obstructive coronary arteries: diagnostic pathways and stratified treatment.",
    "title_zh": "非阻塞性冠状动脉心肌损伤：诊断路径与分层治疗。",
    "summary_en": "Myocardial injury with non-obstructive coronary arteries (MINOCA), formerly known as myocardial infarction with non-obstructive coronary arteries, challenges the long-standing assumption that myocardial infarction is synonymous with obstructive coronary artery disease. Rather than a paradox, MINOCA reflects the limitations of angiography-centred paradigms and the complexity of contemporary cardiovascular pathophysiology. Consistent with this updated definition, this Review approaches MINOCA as a working diagnosis that encompasses diverse mechanisms, including plaque disruption, coronary vasomotor dysfunction, microvascular disease, and non-coronary conditions. We propose a pragmatic, mechanism-oriented framework for selecting and sequencing complementary investigations, highlighting how in",
-   "summary_zh": "【综述】Lancet 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【综述】Lancet 刊载。原文未附结构化摘要。",
    "citation": "Lancet. 2026",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43085372/",
    "date": "2026-11-25",
@@ -27074,9 +28143,9 @@
    "pmid": "43000112",
    "journal": "Nature Medicine",
    "journal_abbr": "Nat Med",
-   "title_en": "Effects of semaglutide on cardiac structure and function in heart failure with preserved ejection fraction and obesity: a pre-specified cardiac magnetic resonance substudy of the CAMEO-SEMA trial.",
+   "title_en": "Effects of semaglutide on cardiac structure and function in heart failure with preserved ejection fraction and obesity: a prespecified cardiac magnetic resonance substudy of the CAMEO-SEMA trial.",
    "title_zh": "Semaglutide对射血分数保留和肥胖心力衰竭患者心脏结构和功能的影响： CAMEO-SEMA试验的一项预先规定的心脏磁共振亚研究。",
-   "summary_en": "Glucagon-like peptide-1 receptor agonists improve symptoms in patients with obesity and heart failure with preserved ejection fraction (HFpEF). We recently demonstrated that semaglutide reduces exertional pulmonary artery wedge pressure (PAWP) in obesity-related HFpEF, but potential effects of semaglutide on cardiac structure and function that may underlie these hemodynamic improvements remain unclear. In this prespecified cardiovascular magnetic resonance (CMR) substudy of the randomized CAMEO-SEMA trial, 49 participants (33 semaglutide, 16 placebo, 28 female) underwent CMR at baseline and 52 weeks, within 1 day of invasive exercise hemodynamic assessment. The prespecified primary CMR endpoint was change in left atrial (LA) reservoir strain; other prespecified CMR endpoints included LV fi",
+   "summary_en": "Glucagon-like peptide-1 receptor agonists improve symptoms in patients with obesity and heart failure with preserved ejection fraction (HFpEF). We recently demonstrated that semaglutide reduces exertional pulmonary artery wedge pressure in obesity-related HFpEF, but potential effects of semaglutide on cardiac structure and function that may underlie these hemodynamic improvements remain unclear. In this prespecified cardiovascular magnetic resonance (CMR) substudy of the randomized CAMEO-SEMA trial, 49 participants (33 semaglutide, 16 placebo, 28 female) underwent CMR at baseline and 52 weeks, within 1 day of invasive exercise hemodynamic assessment. The prespecified primary CMR endpoint was change in left atrial (LA) reservoir strain; other prespecified CMR endpoints included left ventric",
    "summary_zh": "【研究论文】Nat Med 刊载。结论要点见下方原文摘要。",
    "citation": "Nat Med. 2026",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43000112/",
@@ -28548,12 +29617,12 @@
    "journal_abbr": "Nat Med",
    "title_en": "Digital readiness for cardiovascular care in high-burden US communities with cardiology workforce constraints.",
    "title_zh": "心脏病学人力受限的美国高负担社区心血管诊疗的数字准备度",
-   "summary_en": "Digital health may extend cardiovascular care in communities with limited specialist access, but its effectiveness depends on whether communities have the infrastructure, devices, affordability, and capacity needed to use digital services. We linked national data on cardiometabolic disease burden, cardiology workforce, and digital readiness across 82,999 US census tracts. Among high-burden tracts in counties with no cardiologist or declining per-capita cardiologist supply, 4,765 (18.0%) tracts representing 19.9 million residents had higher digital readiness and were thus classified as deployment-priority tracts, whereas 21,752 (82.0%) tracts representing 74.1 million residents had lower readiness and were investment-priority tracts. Investment-priority tracts were spread across the urban-r",
+   "summary_en": "Digital health may extend cardiovascular care in communities with limited specialist access, but its effectiveness depends on whether communities have the infrastructure, devices, affordability and capacity needed to use digital services. Here we linked national data on cardiometabolic disease burden, cardiology workforce and digital readiness across 82,999 US census tracts. Among high-burden tracts in counties with no cardiologist or declining per-capita cardiologist supply, 4,765 (18.0%) tracts representing 19.9 million residents had higher digital readiness and were thus classified as deployment-priority tracts, whereas 21,752 (82.0%) tracts representing 74.1 million residents had lower readiness and were investment-priority tracts. Investment-priority tracts were spread across the urba",
    "summary_zh": "【研究论文】Nat Med 刊载。结论要点见下方原文摘要。",
    "citation": "Nat Med. 2026",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42988365/",
    "date": "2026-11-05",
-   "authors": "Perera S, Dhingra LS, Batinica B, Pedroso A, Khera R",
+   "authors": "Perera S, Dhingra LS, Batinica B, Pedroso AF, Khera R",
    "author_count": 5,
    "doi": "10.1038/s41591-026-04800-0",
    "study_type": "研究论文",
@@ -32965,7 +34034,7 @@
    "title_en": "Global and regional reference curves for pain across the lifespan in 6.1 million individuals in 118 countries.",
    "title_zh": "118个国家610万个体全生命周期疼痛的全球和区域参考曲线。",
    "summary_en": "Pain is the leading cause of disability worldwide, yet no harmonized self-reported reference framework exists to characterize how its burden is distributed across the lifespan and world regions. In this study, we harmonized individual-level self-reported pain data from 6,125,459 participants across 902 population-based data sources in 118 countries to establish global reference trajectories of pain. We implemented these trajectories in an open-access benchmarking platform for positioning external datasets against global pain norms. Pain prevalence ranged from roughly 2% for facial pain to 40% for back pain, was consistently higher in women across all 11 anatomical sites (risk ratio range: 1.08-1.83) and increased most steeply before age 55 years. Contrary to existing estimates that general",
-   "summary_zh": "【研究论文】Nat Med 刊载。关键数据：95%。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Nat Med 刊载。原文未附结构化摘要。",
    "citation": "Nat Med. 2026; 32(11): 4298-4306",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42834228/",
    "date": "2026-11-01",
@@ -32999,7 +34068,7 @@
    "title_en": "Urine cell-free RNA for bladder cancer detection and treatment response prediction.",
    "title_zh": "尿液游离RNA用于膀胱癌检测和治疗反应预测。",
    "summary_en": "Urine biomarkers promise to improve noninvasive detection and molecular characterization of genitourinary malignancies. Here we describe urine random priming and affinity capture of cell-free RNA (cfRNA) fragments for enrichment analysis by sequencing (uRARE-seq), a liquid biopsy method for urine cfRNA profiling, and apply it to 683 urine samples from patients with cancer and controls. Urine cfRNA contained transcripts from genitourinary tissues and, in patients with prostate, kidney or bladder cancer, tumor-derived transcripts. uRARE-seq demonstrated 95% sensitivity at 90% specificity for detecting localized bladder cancer. The method outperformed urine tumor DNA analysis and was unaffected by the presence of field-effect mutations. Urine cfRNA analysis also sensitively detected minimal r",
-   "summary_zh": "【研究论文】Nat Med 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Nat Med 刊载。原文未附结构化摘要。",
    "citation": "Nat Med. 2026; 32(11): 4091-4102",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42827132/",
    "date": "2026-11-01",
@@ -33035,7 +34104,7 @@
    "title_en": "Five-year survival with neoadjuvant therapy in melanoma: updated pooled analysis from the International Neoadjuvant Melanoma Consortium (INMC).",
    "title_zh": "黑色素瘤新辅助治疗的五年生存：国际新辅助黑色素瘤联盟（INMC）更新的汇总分析",
    "summary_en": "Neoadjuvant immune checkpoint inhibitors (ICIs) are standard of care for resectable stage IIIB-D melanoma, but knowledge gaps remain regarding optimal treatment type, long-term survival, postsurgical management and clinical, histopathological or molecular subgroups. We analyzed 1,038 patients treated with neoadjuvant ICIs (n = 735), BRAF and MEK inhibitors (BRAF/MEKis; n = 119) or ICI plus any targeted therapy (ICI + TT; n = 184) from 26 international sites in both trial (755, 72.7%) and nontrial (283, 27.3%) settings. ICI regimens included anti-programmed cell death protein 1 (PD-1) alone (PD-1 alone; n = 242) and anti-PD-1 plus other immuno-oncology agent(s) (PD-1 + IO; n = 489). Outcomes included major pathological response (MPR), recurrence-free survival (RFS) and overall survival (OS)",
-   "summary_zh": "【研究论文】Nat Med 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Nat Med 刊载。原文未附结构化摘要。",
    "citation": "Nat Med. 2026; 32(11): 4136-4147",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42823486/",
    "date": "2026-11-01",
@@ -33069,7 +34138,7 @@
    "title_en": "Effects of semaglutide on kidney disease in type 2 diabetes: a randomized placebo-controlled trial.",
    "title_zh": "semaglutide对2型糖尿病肾脏疾病的影响：一项随机安慰剂对照试验",
    "summary_en": "The GLP-1 receptor agonist semaglutide preserves kidney function in people with type 2 diabetes and chronic kidney disease, but the underlying mechanisms are unclear. Here we report a 52-week randomized trial of subcutaneous semaglutide 1 mg once weekly versus placebo (n = 106 (n = 25 women, n = 81 men)) in participants with type 2 diabetes and chronic kidney disease. To identify kidney-specific mechanisms of action for semaglutide, we performed integrated multiparametric magnetic resonance imaging of the kidney and biopsy for histology (n = 33), alongside single-nucleus (n = 22) and spatial transcriptomics (n = 13) on paired samples with before- and after-treatment measurements. Coprimary magnetic resonance imaging outcomes (oxygenation by R2*, global perfusion and tissue inflammation by ",
-   "summary_zh": "【随机对照试验】Nat Med 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【随机对照试验】Nat Med 刊载。原文未附结构化摘要。",
    "citation": "Nat Med. 2026; 32(11): 4307-4318",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42823485/",
    "date": "2026-11-01",

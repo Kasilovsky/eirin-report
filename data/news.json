@@ -1,8 +1,8 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-12T15:28:12+00:00",
+ "generated_at": "2026-12-13T14:15:27+00:00",
  "window_days": 180,
- "count": 1805,
+ "count": 1817,
  "journals": [
   {
    "abbr": "N Engl J Med",
@@ -12,7 +12,7 @@
   {
    "abbr": "Lancet",
    "name": "The Lancet",
-   "count": 257
+   "count": 259
   },
   {
    "abbr": "JAMA",
@@ -27,7 +27,7 @@
   {
    "abbr": "Nat Med",
    "name": "Nature Medicine",
-   "count": 180
+   "count": 190
   },
   {
    "abbr": "Cell",
@@ -42,11 +42,103 @@
  ],
  "failures": [],
  "stats": {
-  "translate_used": 45,
-  "cache_size": 1733,
+  "translate_used": 16,
+  "cache_size": 1746,
   "translate_fails": 5
  },
  "articles": [
+  {
+   "pmid": "43180403",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Author Correction: GPT-4 assistance for improvement of physician performance on patient care tasks: a randomized controlled trial.",
+   "title_zh": "作者勘误：GPT-4 协助提升医生在患者护理任务中的表现：一项随机对照试验。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Nat Med 刊载。原文未附结构化摘要。",
+   "citation": "Nat Med. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43180403/",
+   "date": "2026-12-12",
+   "authors": "Goh E, Gallo RJ, Strong E, Weng Y, Kerman H, Freed JA",
+   "author_count": 18,
+   "doi": "10.1038/s41591-026-04848-y",
+   "study_type": "",
+   "pubtypes": [
+    "Published Erratum"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43180402",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Author Correction: Liver metastasis restrains immunotherapy efficacy via macrophage-mediated T cell elimination.",
+   "title_zh": "作者勘误：肝转移通过巨噬细胞介导的T细胞消除抑制免疫治疗的疗效。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Nat Med 刊载。原文未附结构化摘要。",
+   "citation": "Nat Med. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43180402/",
+   "date": "2026-12-12",
+   "authors": "Yu J, Green MD, Li S, Sun Y, Journey SN, Choi JE",
+   "author_count": 40,
+   "doi": "10.1038/s41591-026-04847-z",
+   "study_type": "",
+   "pubtypes": [
+    "Published Erratum"
+   ],
+   "mesh": [],
+   "departments": [
+    "消化器"
+   ]
+  },
+  {
+   "pmid": "43179929",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Iberdomide charts a novel path to approval in multiple myeloma.",
+   "title_zh": "Iberdomide 为多发性骨髓瘤的批准开辟了一条新途径。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43179929/",
+   "date": "2026-12-12",
+   "authors": "Kapoor P, Kumar S",
+   "author_count": 2,
+   "doi": "10.1016/S0140-6736(26)02535-3",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43179928",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Iberdomide, daratumumab, and dexamethasone versus daratumumab, bortezomib, and dexamethasone in relapsed or refractory multiple myeloma (EXCALIBER-RRMM): progression-free survival and updated minimal residual disease outcomes from an open-label, randomised, controlled, phase 3 trial.",
+   "title_zh": "伊贝多胺、达雷尤单抗和地塞米松对比达雷尤单抗、硼替佐米和地塞米松治疗复发性或难治性多发性骨髓瘤（EXCALIBER-RRMM）：一项开放标签、随机、对照、3期试验的无进展生存期和最新微小残留病变结果。",
+   "summary_en": "BACKGROUND: The EXCALIBER-RRMM trial was designed to compare the efficacy and safety of iberdomide, daratumumab, and dexamethasone with daratumumab, bortezomib, and dexamethasone in individuals with relapsed or refractory multiple myeloma. The first dual primary endpoint was met: iberdomide, daratumumab, and dexamethasone significantly improved the minimal residual disease (MRD)-negative complete response rate at any time versus daratumumab, bortezomib, and dexamethasone. Here we report the prespecified interim results for the second dual primary endpoint, progression-free survival, with updated MRD and safety data. METHODS: This ongoing, two-stage, open-label, randomised, controlled, phase 3 trial is being conducted at 211 sites in 31 countries across Asia, Europe, North and South America",
+   "summary_zh": "【研究论文】Lancet 刊载。结论要点见下方原文摘要。",
+   "citation": "Lancet. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43179928/",
+   "date": "2026-12-12",
+   "authors": "Dimopoulos MA, Gavriatopoulou M, Kim K, Min CK, Oriol A, Moreira CCC",
+   "author_count": 48,
+   "doi": "10.1016/S0140-6736(26)02411-6",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
   {
    "pmid": "43166515",
    "journal": "The Lancet",
@@ -725,54 +817,6 @@
    ]
   },
   {
-   "pmid": "43173276",
-   "journal": "Nature Medicine",
-   "journal_abbr": "Nat Med",
-   "title_en": "Accuracy and clinical utility of near-point-of-care blood tests for predicting incident tuberculosis in exposed contacts in high-burden settings.",
-   "title_zh": "在高负担环境中，近乎即时床边血液检测对预测接触者新发结核病的准确性和临床实用性。",
-   "summary_en": "Tuberculosis (TB) preventive treatment is a global priority. Identifying which exposed individuals are most likely to develop the disease remains challenging. Blood-based biomarkers could enable more targeted prevention, yet their predictive performance under programmatic conditions has been insufficiently established. Here we show the accuracy and clinical utility of three blood-based near-point-of-care tests among household contacts of people with bacteriologically confirmed tuberculosis in a prospective, multi-country cohort (ClinicalTrials.gov identifier: NCT04825327 ) observational study. Among 3,031 contacts without TB at enrollment, 66 developed incident TB during the 12-month follow-up. At the minimum World Health Organization (WHO) specificity threshold of 75% for prediction withi",
-   "summary_zh": "【研究论文】Nat Med 刊载。结论要点见下方原文摘要。",
-   "citation": "Nat Med. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43173276/",
-   "date": "2026-12-11",
-   "authors": "Abdulgader SM, Chiwaya AM, Nguenha D, Ssengooba W, Banuls M, Sserubiri J",
-   "author_count": 16,
-   "doi": "10.1038/s41591-026-04766-z",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "感染"
-   ]
-  },
-  {
-   "pmid": "43173275",
-   "journal": "Nature Medicine",
-   "journal_abbr": "Nat Med",
-   "title_en": "Delivering on the promise of cancer vaccines.",
-   "title_zh": "兑现癌症疫苗的承诺",
-   "summary_en": "",
-   "summary_zh": "【述评】Nat Med 刊载。原文未附结构化摘要。",
-   "citation": "Nat Med. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43173275/",
-   "date": "2026-12-11",
-   "authors": "",
-   "author_count": 0,
-   "doi": "10.1038/s41591-026-04827-3",
-   "study_type": "述评",
-   "pubtypes": [
-    "Editorial"
-   ],
-   "mesh": [],
-   "departments": [
-    "肿瘤",
-    "消化器",
-    "疫苗"
-   ]
-  },
-  {
    "pmid": "43172767",
    "journal": "BMJ",
    "journal_abbr": "BMJ",
@@ -1354,77 +1398,6 @@
    "mesh": [],
    "departments": [
     "综合"
-   ]
-  },
-  {
-   "pmid": "43167390",
-   "journal": "Nature Medicine",
-   "journal_abbr": "Nat Med",
-   "title_en": "IL-1β-neutralizing antibody canakinumab for lung precancer interception: phase 2 Can-Prevent-Lung trial interim results.",
-   "title_zh": "IL-1β中和抗体canakinumab用于肺癌前病变拦截：2期Can-Prevent-Lung试验中期结果",
-   "summary_en": "Although low-dose computed tomography screening reduces overall lung cancer-associated mortality, effective strategies for intercepting precancerous lung nodules before their progression into invasive disease remain lacking. To fill this gap, we performed multiomic profiling on a biobank of lung adenocarcinoma and its precursors. Profiling the local tissue microenvironment revealed that interleukin-1 (IL-1)-expressing phagocytes, predominantly alveolar macrophages, accumulate and signal to IL-1 receptor 1+ (IL-1R1+) nonimmune cells with protumorigenic roles in precancers. These findings motivated a single-arm phase 2 trial, evaluating IL-1 blockade using the IL-1β-neutralizing antibody canakinumab in patients with persistent or progressive lung nodules. The primary endpoint of the trial wa",
-   "summary_zh": "【研究论文】Nat Med 刊载。结论要点见下方原文摘要。",
-   "citation": "Nat Med. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43167390/",
-   "date": "2026-12-10",
-   "authors": "Hu X, Park MD, Montégut L, Zhu B, Li H, Salehjahromi M",
-   "author_count": 88,
-   "doi": "10.1038/s41591-026-04780-1",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "肿瘤",
-    "呼吸器"
-   ]
-  },
-  {
-   "pmid": "43167389",
-   "journal": "Nature Medicine",
-   "journal_abbr": "Nat Med",
-   "title_en": "Targeting inflammation to intercept lung precancers.",
-   "title_zh": "靶向炎症以拦截肺癌前病变",
-   "summary_en": "",
-   "summary_zh": "【研究论文】Nat Med 刊载。原文未附结构化摘要。",
-   "citation": "Nat Med. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43167389/",
-   "date": "2026-12-10",
-   "authors": "Zitvogel L, Boulate D, Kroemer G",
-   "author_count": 3,
-   "doi": "10.1038/s41591-026-04753-4",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "肿瘤",
-    "呼吸器"
-   ]
-  },
-  {
-   "pmid": "43167388",
-   "journal": "Nature Medicine",
-   "journal_abbr": "Nat Med",
-   "title_en": "Single-cell and spatial transcriptomic atlas of skin pathological niches.",
-   "title_zh": "皮肤病理微环境的单细胞与空间转录组图谱",
-   "summary_en": "Histopathological features are widely used for diagnostics in clinical practice. However, despite its widespread use, histopathology does not reveal the full cellular and molecular composition of known pathological niches. Here we generated a spatially resolved molecular atlas of approximately 3.7 million human skin cells to decode 26 skin niches in health and disease. Several disease-associated niches corresponded to known histopathological features, and we defined their cellular and molecular features, co-localizations and interactions. Additionally, we identify niches not recognized from standard histopathological analysis, including an immunologically active role for skin appendageal structures that potentially contribute to inflammatory memory and a resident memory T cell-rich niche i",
-   "summary_zh": "【研究论文】Nat Med 刊载。结论要点见下方原文摘要。",
-   "citation": "Nat Med. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43167388/",
-   "date": "2026-12-10",
-   "authors": "Steele L, Foster AR, Admane C, Roberts K, Birk S, Mazin PV",
-   "author_count": 43,
-   "doi": "10.1038/s41591-026-04738-3",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "皮肤"
    ]
   },
   {
@@ -3337,29 +3310,6 @@
    ],
    "departments": [
     "循环器"
-   ]
-  },
-  {
-   "pmid": "43161440",
-   "journal": "Nature Medicine",
-   "journal_abbr": "Nat Med",
-   "title_en": "A reasoning large language model for rare-disease diagnosis: a randomized AI physician-assistance trial.",
-   "title_zh": "用于罕见病诊断的推理型大型语言模型：一项随机的 AI 辅助医生试验。",
-   "summary_en": "Rare diseases affect millions of individuals worldwide, yet timely diagnosis remains a major public health challenge. Although large language models (LLMs) have shown promise for supporting rare-disease diagnosis, current models are constrained by insufficient clinical deployability, limited clinically grounded evidence and scarce training data. Here we present RaDaR (Rare Disease Navigator), an open-source reasoning LLM (32 billion parameters) for rare-disease diagnosis. RaDaR was trained on 49,170 publicly available free-text cases and 104,666 synthetic cases using reasoning distillation and direct preference optimization. RaDaR showed the strongest performance among evaluated open-source models, including 671-billion-parameter DeepSeek-R1, across public benchmarks and four external vali",
-   "summary_zh": "【研究论文】Nat Med 刊载。结论要点见下方原文摘要。",
-   "citation": "Nat Med. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43161440/",
-   "date": "2026-12-09",
-   "authors": "Chen H, Zhou S, Zhao Z, Hu S, Jin X, Ji H",
-   "author_count": 31,
-   "doi": "10.1038/s41591-026-04765-0",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
    ]
   },
   {
@@ -5543,76 +5493,6 @@
    ]
   },
   {
-   "pmid": "43149731",
-   "journal": "Nature Medicine",
-   "journal_abbr": "Nat Med",
-   "title_en": "The National Clinical Research Program: a new chapter for clinical research in Brazil.",
-   "title_zh": "国家临床研究计划：巴西临床研究的新篇章。",
-   "summary_en": "",
-   "summary_zh": "【通信】Nat Med 刊载。原文未附结构化摘要。",
-   "citation": "Nat Med. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43149731/",
-   "date": "2026-12-07",
-   "authors": "Padilha ARS, De Negri F, Freitas MS, Lupatini EO, Araújo de França GV",
-   "author_count": 5,
-   "doi": "10.1038/s41591-026-04788-7",
-   "study_type": "通信",
-   "pubtypes": [
-    "Letter"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
-   ]
-  },
-  {
-   "pmid": "43149730",
-   "journal": "Nature Medicine",
-   "journal_abbr": "Nat Med",
-   "title_en": "Acute infections and long-term conditions.",
-   "title_zh": "急性感染与长期疾病。",
-   "summary_en": "Acute infections and long-term conditions (LTCs) are traditionally managed as separate medical disciplines, despite bidirectional interactions that substantially influence morbidity, mortality and healthcare utilization. In this Perspective, we argue that acute infections and LTCs constitute a reciprocally reinforcing syndemic operating across the life course, and that a fundamental mismatch exists between how disease occurs and how research, policy, clinical guidelines and health systems are organized. We describe three principal biological pathways underpinning this interaction: (1) acute infections worsening outcomes in LTCs; (2) LTCs increasing susceptibility to and worsening the outcomes of infections; and (3) persistent or recurrent infections driving the development of LTCs. These p",
-   "summary_zh": "【综述】Nat Med 刊载。结论要点见下方原文摘要。",
-   "citation": "Nat Med. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43149730/",
-   "date": "2026-12-07",
-   "authors": "Hurst JR, Calderwood CJ, Loffreda G, Al Sharmah SN, Anza-Ramirez C, Bandurek I",
-   "author_count": 19,
-   "doi": "10.1038/s41591-026-04779-8",
-   "study_type": "综述",
-   "pubtypes": [
-    "Journal Article",
-    "Review"
-   ],
-   "mesh": [],
-   "departments": [
-    "感染"
-   ]
-  },
-  {
-   "pmid": "43149729",
-   "journal": "Nature Medicine",
-   "journal_abbr": "Nat Med",
-   "title_en": "Inner hair cell-targeted AAV gene therapy in DFNB9 congenital deafness: a single-arm trial.",
-   "title_zh": "针对DFNB9先天性耳聋的内毛细胞靶向AAV基因治疗：一项单组试验。",
-   "summary_en": "Recent clinical trials have established proof of concept for adeno-associated virus (AAV)-mediated OTOF gene replacement in DFNB9 patients. Although currently available AAV vectors have demonstrated substantial efficacy and safety, further improvements in inner hair cell (IHC) specificity and transduction efficiency have the potential to optimize clinical translation. We previously showed in a preclinical model that IHC-targeted, high-efficiency AAV-WM04 gene therapy exhibits robust IHC tropism and AAV-WM04-hOTOF restores auditory function at low doses. Here we conducted a single-arm, dose-escalation clinical trial to evaluate the safety and efficacy of the AAV-WM04 gene therapy administered via a low-dose (8 × 1010 and 2 × 1011 vector genomes per ear) and minimal-volume (10 µl) intracochl",
-   "summary_zh": "【研究论文】Nat Med 刊载。结论要点见下方原文摘要。",
-   "citation": "Nat Med. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43149729/",
-   "date": "2026-12-07",
-   "authors": "Chen Y, Cheng Z, Han K, Li Y, Chen J, Ma Y",
-   "author_count": 18,
-   "doi": "10.1038/s41591-026-04763-2",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "遗传/基因"
-   ]
-  },
-  {
    "pmid": "43149045",
    "journal": "BMJ",
    "journal_abbr": "BMJ",
@@ -6682,52 +6562,6 @@
    ]
   },
   {
-   "pmid": "43139894",
-   "journal": "Nature Medicine",
-   "journal_abbr": "Nat Med",
-   "title_en": "Post-CAR T enterocolitis and the risks of living drugs.",
-   "title_zh": "CAR T细胞治疗后肠炎和活体药物的风险。",
-   "summary_en": "",
-   "summary_zh": "【研究论文】Nat Med 刊载。原文未附结构化摘要。",
-   "citation": "Nat Med. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43139894/",
-   "date": "2026-12-04",
-   "authors": "Rasche L, Raab MS, Einsele H",
-   "author_count": 3,
-   "doi": "10.1038/s41591-026-04769-w",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
-   ]
-  },
-  {
-   "pmid": "43139893",
-   "journal": "Nature Medicine",
-   "journal_abbr": "Nat Med",
-   "title_en": "Don't leave public health leaders isolated and exposed.",
-   "title_zh": "不要让公共卫生领导者孤立无援、饱受攻击。",
-   "summary_en": "",
-   "summary_zh": "【研究论文】Nat Med 刊载。原文未附结构化摘要。",
-   "citation": "Nat Med. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43139893/",
-   "date": "2026-12-04",
-   "authors": "Ige O",
-   "author_count": 1,
-   "doi": "10.1038/s41591-026-04778-9",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "公共卫生"
-   ]
-  },
-  {
    "pmid": "43139513",
    "journal": "BMJ",
    "journal_abbr": "BMJ",
@@ -7231,121 +7065,6 @@
    "authors": "Richmond S",
    "author_count": 1,
    "doi": "10.1001/jama.2026.24059",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
-   ]
-  },
-  {
-   "pmid": "43132963",
-   "journal": "Nature Medicine",
-   "journal_abbr": "Nat Med",
-   "title_en": "Author Correction: Anti-LAG-3 with or without anti-PD-1 in recurrent glioblastoma: a phase 1 trial.",
-   "title_zh": "作者更正：抗LAG-3联合或不联合抗PD-1用于复发性胶质母细胞瘤：一项1期试验。",
-   "summary_en": "",
-   "summary_zh": "【研究论文】Nat Med 刊载。原文未附结构化摘要。",
-   "citation": "Nat Med. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43132963/",
-   "date": "2026-12-03",
-   "authors": "Lim M, Ye X, Piotrowski AF, Desai A, Ahluwalia MS, Walbert T",
-   "author_count": 29,
-   "doi": "10.1038/s41591-026-04815-7",
-   "study_type": "",
-   "pubtypes": [
-    "Published Erratum"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
-   ]
-  },
-  {
-   "pmid": "43132962",
-   "journal": "Nature Medicine",
-   "journal_abbr": "Nat Med",
-   "title_en": "Long-term dengue control in a hyperendemic setting following a city-wide Wolbachia deployment.",
-   "title_zh": "在全市范围内释放沃尔巴克氏菌后，在高度流行地区进行登革热的长期控制。",
-   "summary_en": "Effective, sustainable, scalable interventions are needed to address escalating global dengue outbreaks. Introduction of the insect bacterium Wolbachia (wMel strain) into field populations of Aedes aegypti mosquitoes through short-term releases of Wolbachia-infected Ae. aegypti has been shown to reduce dengue incidence, but evidence on long-term impact following city-wide deployment is limited. We conducted a prospective enhanced surveillance study in Yogyakarta, Indonesia (the first dengue-endemic city to achieve sustained city-wide Wolbachia establishment), beginning 2 years after release was completed in January 2021. Here we show a large and sustained reduction in dengue transmission and case incidence up to 7 years post-release, using routine dengue notifications data, clinic-based vi",
-   "summary_zh": "【研究论文】Nat Med 刊载。结论要点见下方原文摘要。",
-   "citation": "Nat Med. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43132962/",
-   "date": "2026-12-03",
-   "authors": "Indriani C, Supriyati E, Arguni E, Tanamas SK, Ansari MR, Dufault SM",
-   "author_count": 16,
-   "doi": "10.1038/s41591-026-04764-1",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
-   ]
-  },
-  {
-   "pmid": "43132961",
-   "journal": "Nature Medicine",
-   "journal_abbr": "Nat Med",
-   "title_en": "Wolbachia adds to the growing evidence for dengue control.",
-   "title_zh": "沃尔巴克氏菌为登革热防控提供了更多证据。",
-   "summary_en": "",
-   "summary_zh": "【研究论文】Nat Med 刊载。原文未附结构化摘要。",
-   "citation": "Nat Med. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43132961/",
-   "date": "2026-12-03",
-   "authors": "Brady OJ, Reiner RC",
-   "author_count": 2,
-   "doi": "10.1038/s41591-026-04767-y",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
-   ]
-  },
-  {
-   "pmid": "43132960",
-   "journal": "Nature Medicine",
-   "journal_abbr": "Nat Med",
-   "title_en": "Is medicine ready for agentic AI?",
-   "title_zh": "医学界是否已为自主型人工智能做好准备？",
-   "summary_en": "",
-   "summary_zh": "【研究论文】Nat Med 刊载。原文未附结构化摘要。",
-   "citation": "Nat Med. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43132960/",
-   "date": "2026-12-03",
-   "authors": "Adam D",
-   "author_count": 1,
-   "doi": "10.1038/s41591-026-04795-8",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
-   ]
-  },
-  {
-   "pmid": "43132959",
-   "journal": "Nature Medicine",
-   "journal_abbr": "Nat Med",
-   "title_en": "Notable advances 2026.",
-   "title_zh": "2026 年将取得显著进展。",
-   "summary_en": "",
-   "summary_zh": "【研究论文】Nat Med 刊载。原文未附结构化摘要。",
-   "citation": "Nat Med. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43132959/",
-   "date": "2026-12-03",
-   "authors": "O'Leary K",
-   "author_count": 1,
-   "doi": "10.1038/s41591-026-04790-z",
    "study_type": "研究论文",
    "pubtypes": [
     "Journal Article"
@@ -8785,99 +8504,6 @@
    ]
   },
   {
-   "pmid": "43126927",
-   "journal": "Nature Medicine",
-   "journal_abbr": "Nat Med",
-   "title_en": "Author Correction: 5-year outcomes of chemotherapy de-escalation in HER2-positive early breast cancer and exploratory circulating tumor DNA analyses from the randomized phase 2 PHERGain trial.",
-   "title_zh": "作者更正：HER2 阳性早期乳腺癌化疗降级的 5 年结局以及来自随机 2 期 PHERGain 试验的循环肿瘤 DNA 探索性分析。",
-   "summary_en": "",
-   "summary_zh": "【研究论文】Nat Med 刊载。原文未附结构化摘要。",
-   "citation": "Nat Med. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43126927/",
-   "date": "2026-12-02",
-   "authors": "Pérez-García JM, Cortés J, Ruiz-Borrego M, Stradella A, Bermejo B, Escrivá-de-Romaní S",
-   "author_count": 34,
-   "doi": "10.1038/s41591-026-04797-6",
-   "study_type": "",
-   "pubtypes": [
-    "Published Erratum"
-   ],
-   "mesh": [],
-   "departments": [
-    "肿瘤"
-   ]
-  },
-  {
-   "pmid": "43126926",
-   "journal": "Nature Medicine",
-   "journal_abbr": "Nat Med",
-   "title_en": "Cord-blood-derived natural killer cells plus cetuximab for ctDNA-positive molecular residual disease in colorectal cancer: a phase 1 trial.",
-   "title_zh": "脐带血来源的天然杀伤细胞联合西妥昔单抗用于结直肠癌ctDNA阳性分子残留病变：一项1期临床试验。",
-   "summary_en": "Colorectal cancer remains a major cause of cancer death. Relapse after therapy is driven by occult micrometastatic disease. Tumor-informed circulating tumor DNA (ctDNA) assays identify molecular residual disease before radiographic recurrence but no standard treatment exists for these patients. We conducted a phase Ib trial of cetuximab plus ex vivo preactivated and expanded cord blood natural killer (NK) cells in patients with ctDNA-positive, radiographically occult, microsatellite-stable colorectal cancer molecular residual disease. Cetuximab was used to target EGFR-expressing tumor cells and redirect nonengineered NK cell cytotoxicity through CD16-mediated antibody-dependent cellular cytotoxicity. Twenty-three patients were consented to screening between June 2022 and July 2024; 15 were",
-   "summary_zh": "【研究论文】Nat Med 刊载。结论要点见下方原文摘要。",
-   "citation": "Nat Med. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43126926/",
-   "date": "2026-12-02",
-   "authors": "Morelli MP, Basar R, Nunez Cortes AK, Shrestha R, Sun R, Xiao L",
-   "author_count": 44,
-   "doi": "10.1038/s41591-026-04727-6",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "肿瘤",
-    "消化器"
-   ]
-  },
-  {
-   "pmid": "43126925",
-   "journal": "Nature Medicine",
-   "journal_abbr": "Nat Med",
-   "title_en": "Guiding principles for health information integrity.",
-   "title_zh": "健康信息完整性的指导原则。",
-   "summary_en": "",
-   "summary_zh": "【通信】Nat Med 刊载。原文未附结构化摘要。",
-   "citation": "Nat Med. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43126925/",
-   "date": "2026-12-02",
-   "authors": "Ratzan SC, Ivic RK, Gostin LO, Kuzmanovic A, Batista C, Tunçalp Ö",
-   "author_count": 7,
-   "doi": "10.1038/s41591-026-04770-3",
-   "study_type": "通信",
-   "pubtypes": [
-    "Letter"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
-   ]
-  },
-  {
-   "pmid": "43126924",
-   "journal": "Nature Medicine",
-   "journal_abbr": "Nat Med",
-   "title_en": "Eleven clinical trials that will shape medicine in 2027.",
-   "title_zh": "11 项将在 2027 年塑造医学的临床试验。",
-   "summary_en": "",
-   "summary_zh": "【述评】Nat Med 刊载。原文未附结构化摘要。",
-   "citation": "Nat Med. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43126924/",
-   "date": "2026-12-02",
-   "authors": "May M",
-   "author_count": 1,
-   "doi": "10.1038/s41591-026-04791-y",
-   "study_type": "述评",
-   "pubtypes": [
-    "Editorial"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
-   ]
-  },
-  {
    "pmid": "43126569",
    "journal": "BMJ",
    "journal_abbr": "BMJ",
@@ -9878,6 +9504,472 @@
    ]
   },
   {
+   "pmid": "43173276",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Accuracy and clinical utility of near-point-of-care blood tests for predicting incident tuberculosis in exposed contacts in high-burden settings.",
+   "title_zh": "在高负担环境中，近乎即时床边血液检测对预测接触者新发结核病的准确性和临床实用性。",
+   "summary_en": "Tuberculosis (TB) preventive treatment is a global priority. Identifying which exposed individuals are most likely to develop the disease remains challenging. Blood-based biomarkers could enable more targeted prevention, yet their predictive performance under programmatic conditions has been insufficiently established. Here we show the accuracy and clinical utility of three blood-based near-point-of-care tests among household contacts of people with bacteriologically confirmed tuberculosis in a prospective, multi-country cohort (ClinicalTrials.gov identifier: NCT04825327 ) observational study. Among 3,031 contacts without TB at enrollment, 66 developed incident TB during the 12-month follow-up. At the minimum World Health Organization (WHO) specificity threshold of 75% for prediction withi",
+   "summary_zh": "【研究论文】Nat Med 刊载。结论要点见下方原文摘要。",
+   "citation": "Nat Med. 2026; 32(12): 4618-4625",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43173276/",
+   "date": "2026-12-01",
+   "authors": "Abdulgader SM, Chiwaya AM, Nguenha D, Ssengooba W, Banuls M, Sserubiri J",
+   "author_count": 16,
+   "doi": "10.1038/s41591-026-04766-z",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "感染"
+   ]
+  },
+  {
+   "pmid": "43173275",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Delivering on the promise of cancer vaccines.",
+   "title_zh": "兑现癌症疫苗的承诺",
+   "summary_en": "",
+   "summary_zh": "【述评】Nat Med 刊载。原文未附结构化摘要。",
+   "citation": "Nat Med. 2026; 32(12): 4359",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43173275/",
+   "date": "2026-12-01",
+   "authors": "",
+   "author_count": 0,
+   "doi": "10.1038/s41591-026-04827-3",
+   "study_type": "述评",
+   "pubtypes": [
+    "Editorial"
+   ],
+   "mesh": [],
+   "departments": [
+    "肿瘤",
+    "消化器",
+    "疫苗"
+   ]
+  },
+  {
+   "pmid": "43167390",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "IL-1β-neutralizing antibody canakinumab for lung precancer interception: phase 2 Can-Prevent-Lung trial interim results.",
+   "title_zh": "IL-1β中和抗体canakinumab用于肺癌前病变拦截：2期Can-Prevent-Lung试验中期结果",
+   "summary_en": "Although low-dose computed tomography screening reduces overall lung cancer-associated mortality, effective strategies for intercepting precancerous lung nodules before their progression into invasive disease remain lacking. To fill this gap, we performed multiomic profiling on a biobank of lung adenocarcinoma and its precursors. Profiling the local tissue microenvironment revealed that interleukin-1 (IL-1)-expressing phagocytes, predominantly alveolar macrophages, accumulate and signal to IL-1 receptor 1+ (IL-1R1+) nonimmune cells with protumorigenic roles in precancers. These findings motivated a single-arm phase 2 trial, evaluating IL-1 blockade using the IL-1β-neutralizing antibody canakinumab in patients with persistent or progressive lung nodules. The primary endpoint of the trial wa",
+   "summary_zh": "【研究论文】Nat Med 刊载。结论要点见下方原文摘要。",
+   "citation": "Nat Med. 2026; 32(12): 4526-4538",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43167390/",
+   "date": "2026-12-01",
+   "authors": "Hu X, Park MD, Montégut L, Zhu B, Li H, Salehjahromi M",
+   "author_count": 88,
+   "doi": "10.1038/s41591-026-04780-1",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "肿瘤",
+    "呼吸器"
+   ]
+  },
+  {
+   "pmid": "43167389",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Targeting inflammation to intercept lung precancers.",
+   "title_zh": "靶向炎症以拦截肺癌前病变",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Nat Med 刊载。原文未附结构化摘要。",
+   "citation": "Nat Med. 2026; 32(12): 4401-4403",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43167389/",
+   "date": "2026-12-01",
+   "authors": "Zitvogel L, Boulate D, Kroemer G",
+   "author_count": 3,
+   "doi": "10.1038/s41591-026-04753-4",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "肿瘤",
+    "呼吸器"
+   ]
+  },
+  {
+   "pmid": "43167388",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Single-cell and spatial transcriptomic atlas of skin pathological niches.",
+   "title_zh": "皮肤病理微环境的单细胞与空间转录组图谱",
+   "summary_en": "Histopathological features are widely used for diagnostics in clinical practice. However, despite its widespread use, histopathology does not reveal the full cellular and molecular composition of known pathological niches. Here we generated a spatially resolved molecular atlas of approximately 3.7 million human skin cells to decode 26 skin niches in health and disease. Several disease-associated niches corresponded to known histopathological features, and we defined their cellular and molecular features, co-localizations and interactions. Additionally, we identify niches not recognized from standard histopathological analysis, including an immunologically active role for skin appendageal structures that potentially contribute to inflammatory memory and a resident memory T cell-rich niche i",
+   "summary_zh": "【研究论文】Nat Med 刊载。结论要点见下方原文摘要。",
+   "citation": "Nat Med. 2026; 32(12): 4766-4779",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43167388/",
+   "date": "2026-12-01",
+   "authors": "Steele L, Foster AR, Admane C, Roberts K, Birk S, Mazin PV",
+   "author_count": 43,
+   "doi": "10.1038/s41591-026-04738-3",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "皮肤"
+   ]
+  },
+  {
+   "pmid": "43161440",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "A reasoning large language model for rare-disease diagnosis: a randomized AI physician-assistance trial.",
+   "title_zh": "用于罕见病诊断的推理型大型语言模型：一项随机的 AI 辅助医生试验。",
+   "summary_en": "Rare diseases affect millions of individuals worldwide, yet timely diagnosis remains a major public health challenge. Although large language models (LLMs) have shown promise for supporting rare-disease diagnosis, current models are constrained by insufficient clinical deployability, limited clinically grounded evidence and scarce training data. Here we present RaDaR (Rare Disease Navigator), an open-source reasoning LLM (32 billion parameters) for rare-disease diagnosis. RaDaR was trained on 49,170 publicly available free-text cases and 104,666 synthetic cases using reasoning distillation and direct preference optimization. RaDaR showed the strongest performance among evaluated open-source models, including 671-billion-parameter DeepSeek-R1, across public benchmarks and four external vali",
+   "summary_zh": "【研究论文】Nat Med 刊载。结论要点见下方原文摘要。",
+   "citation": "Nat Med. 2026; 32(12): 4736-4746",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43161440/",
+   "date": "2026-12-01",
+   "authors": "Chen H, Zhou S, Zhao Z, Hu S, Jin X, Ji H",
+   "author_count": 31,
+   "doi": "10.1038/s41591-026-04765-0",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43149731",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "The National Clinical Research Program: a new chapter for clinical research in Brazil.",
+   "title_zh": "国家临床研究计划：巴西临床研究的新篇章。",
+   "summary_en": "",
+   "summary_zh": "【通信】Nat Med 刊载。原文未附结构化摘要。",
+   "citation": "Nat Med. 2026; 32(12): 4377-4378",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43149731/",
+   "date": "2026-12-01",
+   "authors": "Padilha ARS, De Negri F, Freitas MS, Lupatini EO, Araújo de França GV",
+   "author_count": 5,
+   "doi": "10.1038/s41591-026-04788-7",
+   "study_type": "通信",
+   "pubtypes": [
+    "Letter"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43149730",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Acute infections and long-term conditions.",
+   "title_zh": "急性感染与长期疾病。",
+   "summary_en": "Acute infections and long-term conditions (LTCs) are traditionally managed as separate medical disciplines, despite bidirectional interactions that substantially influence morbidity, mortality and healthcare utilization. In this Perspective, we argue that acute infections and LTCs constitute a reciprocally reinforcing syndemic operating across the life course, and that a fundamental mismatch exists between how disease occurs and how research, policy, clinical guidelines and health systems are organized. We describe three principal biological pathways underpinning this interaction: (1) acute infections worsening outcomes in LTCs; (2) LTCs increasing susceptibility to and worsening the outcomes of infections; and (3) persistent or recurrent infections driving the development of LTCs. These p",
+   "summary_zh": "【综述】Nat Med 刊载。结论要点见下方原文摘要。",
+   "citation": "Nat Med. 2026; 32(12): 4429-4437",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43149730/",
+   "date": "2026-12-01",
+   "authors": "Hurst JR, Calderwood CJ, Loffreda G, Al Sharmah SN, Anza-Ramirez C, Bandurek I",
+   "author_count": 19,
+   "doi": "10.1038/s41591-026-04779-8",
+   "study_type": "综述",
+   "pubtypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "mesh": [],
+   "departments": [
+    "感染"
+   ]
+  },
+  {
+   "pmid": "43149729",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Inner hair cell-targeted AAV gene therapy in DFNB9 congenital deafness: a single-arm trial.",
+   "title_zh": "针对DFNB9先天性耳聋的内毛细胞靶向AAV基因治疗：一项单组试验。",
+   "summary_en": "Recent clinical trials have established proof of concept for adeno-associated virus (AAV)-mediated OTOF gene replacement in DFNB9 patients. Although currently available AAV vectors have demonstrated substantial efficacy and safety, further improvements in inner hair cell (IHC) specificity and transduction efficiency have the potential to optimize clinical translation. We previously showed in a preclinical model that IHC-targeted, high-efficiency AAV-WM04 gene therapy exhibits robust IHC tropism and AAV-WM04-hOTOF restores auditory function at low doses. Here we conducted a single-arm, dose-escalation clinical trial to evaluate the safety and efficacy of the AAV-WM04 gene therapy administered via a low-dose (8 × 1010 and 2 × 1011 vector genomes per ear) and minimal-volume (10 µl) intracochl",
+   "summary_zh": "【研究论文】Nat Med 刊载。结论要点见下方原文摘要。",
+   "citation": "Nat Med. 2026; 32(12): 4663-4671",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43149729/",
+   "date": "2026-12-01",
+   "authors": "Chen Y, Cheng Z, Han K, Li Y, Chen J, Ma Y",
+   "author_count": 18,
+   "doi": "10.1038/s41591-026-04763-2",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "遗传/基因"
+   ]
+  },
+  {
+   "pmid": "43139894",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Post-CAR T enterocolitis and the risks of living drugs.",
+   "title_zh": "CAR T细胞治疗后肠炎和活体药物的风险。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Nat Med 刊载。原文未附结构化摘要。",
+   "citation": "Nat Med. 2026; 32(12): 4396-4398",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43139894/",
+   "date": "2026-12-01",
+   "authors": "Rasche L, Raab MS, Einsele H",
+   "author_count": 3,
+   "doi": "10.1038/s41591-026-04769-w",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43139893",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Don't leave public health leaders isolated and exposed.",
+   "title_zh": "不要让公共卫生领导者孤立无援、饱受攻击。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Nat Med 刊载。原文未附结构化摘要。",
+   "citation": "Nat Med. 2026; 32(12): 4381",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43139893/",
+   "date": "2026-12-01",
+   "authors": "Ige O",
+   "author_count": 1,
+   "doi": "10.1038/s41591-026-04778-9",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "公共卫生"
+   ]
+  },
+  {
+   "pmid": "43132963",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Author Correction: Anti-LAG-3 with or without anti-PD-1 in recurrent glioblastoma: a phase 1 trial.",
+   "title_zh": "作者更正：抗LAG-3联合或不联合抗PD-1用于复发性胶质母细胞瘤：一项1期试验。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Nat Med 刊载。原文未附结构化摘要。",
+   "citation": "Nat Med. 2026; 32(12): 4781",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43132963/",
+   "date": "2026-12-01",
+   "authors": "Lim M, Ye X, Piotrowski AF, Desai A, Ahluwalia MS, Walbert T",
+   "author_count": 29,
+   "doi": "10.1038/s41591-026-04815-7",
+   "study_type": "",
+   "pubtypes": [
+    "Published Erratum"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43132962",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Long-term dengue control in a hyperendemic setting following a city-wide Wolbachia deployment.",
+   "title_zh": "在全市范围内释放沃尔巴克氏菌后，在高度流行地区进行登革热的长期控制。",
+   "summary_en": "Effective, sustainable, scalable interventions are needed to address escalating global dengue outbreaks. Introduction of the insect bacterium Wolbachia (wMel strain) into field populations of Aedes aegypti mosquitoes through short-term releases of Wolbachia-infected Ae. aegypti has been shown to reduce dengue incidence, but evidence on long-term impact following city-wide deployment is limited. We conducted a prospective enhanced surveillance study in Yogyakarta, Indonesia (the first dengue-endemic city to achieve sustained city-wide Wolbachia establishment), beginning 2 years after release was completed in January 2021. Here we show a large and sustained reduction in dengue transmission and case incidence up to 7 years post-release, using routine dengue notifications data, clinic-based vi",
+   "summary_zh": "【研究论文】Nat Med 刊载。结论要点见下方原文摘要。",
+   "citation": "Nat Med. 2026; 32(12): 4636-4645",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43132962/",
+   "date": "2026-12-01",
+   "authors": "Indriani C, Supriyati E, Arguni E, Tanamas SK, Ansari MR, Dufault SM",
+   "author_count": 16,
+   "doi": "10.1038/s41591-026-04764-1",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43132961",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Wolbachia adds to the growing evidence for dengue control.",
+   "title_zh": "沃尔巴克氏菌为登革热防控提供了更多证据。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Nat Med 刊载。原文未附结构化摘要。",
+   "citation": "Nat Med. 2026; 32(12): 4404-4405",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43132961/",
+   "date": "2026-12-01",
+   "authors": "Brady OJ, Reiner RC",
+   "author_count": 2,
+   "doi": "10.1038/s41591-026-04767-y",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43132960",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Is medicine ready for agentic AI?",
+   "title_zh": "医学界是否已为自主型人工智能做好准备？",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Nat Med 刊载。原文未附结构化摘要。",
+   "citation": "Nat Med. 2026; 32(12): 4368-4371",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43132960/",
+   "date": "2026-12-01",
+   "authors": "Adam D",
+   "author_count": 1,
+   "doi": "10.1038/s41591-026-04795-8",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43132959",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Notable advances 2026.",
+   "title_zh": "2026 年将取得显著进展。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Nat Med 刊载。原文未附结构化摘要。",
+   "citation": "Nat Med. 2026; 32(12): 4365-4367",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43132959/",
+   "date": "2026-12-01",
+   "authors": "O'Leary K",
+   "author_count": 1,
+   "doi": "10.1038/s41591-026-04790-z",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43126927",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Author Correction: 5-year outcomes of chemotherapy de-escalation in HER2-positive early breast cancer and exploratory circulating tumor DNA analyses from the randomized phase 2 PHERGain trial.",
+   "title_zh": "作者更正：HER2 阳性早期乳腺癌化疗降级的 5 年结局以及来自随机 2 期 PHERGain 试验的循环肿瘤 DNA 探索性分析。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Nat Med 刊载。原文未附结构化摘要。",
+   "citation": "Nat Med. 2026; 32(12): 4782",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43126927/",
+   "date": "2026-12-01",
+   "authors": "Pérez-García JM, Cortés J, Ruiz-Borrego M, Stradella A, Bermejo B, Escrivá-de-Romaní S",
+   "author_count": 34,
+   "doi": "10.1038/s41591-026-04797-6",
+   "study_type": "",
+   "pubtypes": [
+    "Published Erratum"
+   ],
+   "mesh": [],
+   "departments": [
+    "肿瘤"
+   ]
+  },
+  {
+   "pmid": "43126926",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Cord-blood-derived natural killer cells plus cetuximab for ctDNA-positive molecular residual disease in colorectal cancer: a phase 1 trial.",
+   "title_zh": "脐带血来源的天然杀伤细胞联合西妥昔单抗用于结直肠癌ctDNA阳性分子残留病变：一项1期临床试验。",
+   "summary_en": "Colorectal cancer remains a major cause of cancer death. Relapse after therapy is driven by occult micrometastatic disease. Tumor-informed circulating tumor DNA (ctDNA) assays identify molecular residual disease before radiographic recurrence but no standard treatment exists for these patients. We conducted a phase Ib trial of cetuximab plus ex vivo preactivated and expanded cord blood natural killer (NK) cells in patients with ctDNA-positive, radiographically occult, microsatellite-stable colorectal cancer molecular residual disease. Cetuximab was used to target EGFR-expressing tumor cells and redirect nonengineered NK cell cytotoxicity through CD16-mediated antibody-dependent cellular cytotoxicity. Twenty-three patients were consented to screening between June 2022 and July 2024; 15 were",
+   "summary_zh": "【研究论文】Nat Med 刊载。结论要点见下方原文摘要。",
+   "citation": "Nat Med. 2026; 32(12): 4597-4605",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43126926/",
+   "date": "2026-12-01",
+   "authors": "Morelli MP, Basar R, Nunez Cortes AK, Shrestha R, Sun R, Xiao L",
+   "author_count": 44,
+   "doi": "10.1038/s41591-026-04727-6",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "肿瘤",
+    "消化器"
+   ]
+  },
+  {
+   "pmid": "43126925",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Guiding principles for health information integrity.",
+   "title_zh": "健康信息完整性的指导原则。",
+   "summary_en": "",
+   "summary_zh": "【通信】Nat Med 刊载。原文未附结构化摘要。",
+   "citation": "Nat Med. 2026; 32(12): 4379-4380",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43126925/",
+   "date": "2026-12-01",
+   "authors": "Ratzan SC, Ivic RK, Gostin LO, Kuzmanovic A, Batista C, Tunçalp Ö",
+   "author_count": 7,
+   "doi": "10.1038/s41591-026-04770-3",
+   "study_type": "通信",
+   "pubtypes": [
+    "Letter"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43126924",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Eleven clinical trials that will shape medicine in 2027.",
+   "title_zh": "11 项将在 2027 年塑造医学的临床试验。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Nat Med 刊载。原文未附结构化摘要。",
+   "citation": "Nat Med. 2026; 32(12): 4360-4364",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43126924/",
+   "date": "2026-12-01",
+   "authors": "May M",
+   "author_count": 1,
+   "doi": "10.1038/s41591-026-04791-y",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
    "pmid": "43120098",
    "journal": "Nature Medicine",
    "journal_abbr": "Nat Med",
@@ -9885,7 +9977,7 @@
    "title_zh": "利用医疗保险理赔数据加强中低收入国家的癌症监测：中国的经验教训。",
    "summary_en": "",
    "summary_zh": "【研究论文】Nat Med 刊载。原文未附结构化摘要。",
-   "citation": "Nat Med. 2026",
+   "citation": "Nat Med. 2026; 32(12): 4393-4395",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43120098/",
    "date": "2026-12-01",
    "authors": "Tian H, Yuan D, He Z, Ke Y, Tang S",
@@ -10247,6 +10339,493 @@
    ]
   },
   {
+   "pmid": "43113748",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "New technologies for One Health surveillance.",
+   "title_zh": "用于“同一个健康”监测的新技术。",
+   "summary_en": "Climate change, environmental degradation, biodiversity loss, population growth and increasing mobility are accelerating the emergence and spread of vector-borne and zoonotic diseases, demanding more anticipatory One Health surveillance systems. Yet critical data gaps across environmental, animal and human domains-particularly for insect vectors and wildlife hosts-constrain surveillance at scale because these systems have evolved largely independently, resulting in fragmented, heterogeneous and poorly interoperable data. Here, we propose a framework for next-generation One Health surveillance that integrates emerging sensor technologies, artificial intelligence and predictive models to generate ecological intelligence for earlier detection of vector-borne and zoonotic disease risk. By comb",
+   "summary_zh": "【综述】Nat Med 刊载。结论要点见下方原文摘要。",
+   "citation": "Nat Med. 2026; 32(12): 4414-4428",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43113748/",
+   "date": "2026-12-01",
+   "authors": "Rocklöv J, Treskova M, Sikkema RS, Richter-Boix A, Koopmans M, Bartumeus F",
+   "author_count": 6,
+   "doi": "10.1038/s41591-026-04773-0",
+   "study_type": "综述",
+   "pubtypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43104079",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Wastewater sequencing enables scalable measles surveillance.",
+   "title_zh": "废水测序实现了可扩展的麻疹监测。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Nat Med 刊载。原文未附结构化摘要。",
+   "citation": "Nat Med. 2026; 32(12): 4408-4409",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43104079/",
+   "date": "2026-12-01",
+   "authors": "",
+   "author_count": 0,
+   "doi": "10.1038/s41591-026-04761-4",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43099185",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Performance of intracortical microelectrode arrays in people with implanted brain-computer interfaces over a 20-year period.",
+   "title_zh": "植入脑机接口者皮层内微电极阵列20年间的性能表现",
+   "summary_en": "The silicon microelectrode 'Utah' array has enabled people with paralysis to control computer cursors, operate prosthetic limbs and communicate using high-performance brain-computer interfaces. However, reports so far have typically been limited to one or two individuals, with no systematic assessment of array longevity, decoding accuracy and day-to-day stability. Here we present a comprehensive 20-year evaluation of neural data from the BrainGate clinical trials, spanning 2,289 recording sessions, 20 arrays and 14 participants. On average, arrays successfully recorded neural spiking waveforms on 35.6% of electrodes, with a modest 7 percentage point decline over the recording period (up to 7.3 years). Using a 'decoding signal-to-noise ratio' (dSNR) metric, we found that 11 of 14 arrays pro",
+   "summary_zh": "【研究论文】Nat Med 刊载。关键数据：70%。结论要点见下方原文摘要。",
+   "citation": "Nat Med. 2026; 32(12): 4672-4681",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43099185/",
+   "date": "2026-12-01",
+   "authors": "Hahn NV, Stein E, BrainGate Consortium, Donoghue JP, Simeral JD, Hochberg LR",
+   "author_count": 7,
+   "doi": "10.1038/s41591-026-04530-3",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "神经"
+   ]
+  },
+  {
+   "pmid": "43099184",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Integrated wastewater and clinical genomic surveillance for high-resolution tracking of measles virus evolution and transmission.",
+   "title_zh": "整合废水与临床基因组监测实现麻疹病毒演化和传播的高分辨率追踪",
+   "summary_en": "Measles outbreaks have surged globally, challenging surveillance and control efforts. In South Africa, the 2024-2025 measles outbreak led to nearly 4,000 reported cases, triggering a nationwide vaccination campaign. However, tracking measles virus (MeV; species Morbillivirus hominis) transmission and evolution remains difficult at scale, particularly in settings with limited access to care, diagnostic testing and sequencing capacity. Wastewater can enable population-scale virus surveillance, but low MeV concentrations limit detection sensitivity and sequencing quality. Here we show that overcoming these technical challenges enables integrated wastewater and clinical genomic surveillance that expands the coverage and resolution of MeV monitoring. We developed a virus concentration and whole",
+   "summary_zh": "【研究论文】Nat Med 刊载。结论要点见下方原文摘要。",
+   "citation": "Nat Med. 2026; 32(12): 4626-4635",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43099184/",
+   "date": "2026-12-01",
+   "authors": "Gwala S, Levy JI, Mabasa V, Subramoney K, Ndlovu NL, Kent C",
+   "author_count": 24,
+   "doi": "10.1038/s41591-026-04754-3",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "感染"
+   ]
+  },
+  {
+   "pmid": "43086467",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Author Correction: On-premise medical AI agents for reliable clinical decision-making.",
+   "title_zh": "作者勘误：用于可靠临床决策的本地部署医疗人工智能代理。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Nat Med 刊载。原文未附结构化摘要。",
+   "citation": "Nat Med. 2026; 32(12): 4780",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43086467/",
+   "date": "2026-12-01",
+   "authors": "Zhang L, Wölflein G, Ferber D, Liang J, Carrero ZI, Wu X",
+   "author_count": 14,
+   "doi": "10.1038/s41591-026-04822-8",
+   "study_type": "",
+   "pubtypes": [
+    "Published Erratum"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43086466",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Later-born generations have better memory and lose it more slowly.",
+   "title_zh": "后出生的几代人的记忆力更好，记忆力衰退的速度也更慢。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Nat Med 刊载。原文未附结构化摘要。",
+   "citation": "Nat Med. 2026; 32(12): 4410-4411",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43086466/",
+   "date": "2026-12-01",
+   "authors": "",
+   "author_count": 0,
+   "doi": "10.1038/s41591-026-04758-z",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43079096",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Publisher Correction: Generational gains in cognitive capacity and dementia incidence rates in Western countries.",
+   "title_zh": "出版商更正：西方国家认知能力与痴呆发病率的代际增长。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Nat Med 刊载。原文未附结构化摘要。",
+   "citation": "Nat Med. 2026; 32(12): 4787",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43079096/",
+   "date": "2026-12-01",
+   "authors": "Fjell AM, Grødem EOS, Lunansky G, Vidal-Piñeiro D, Rogeberg O, Walhovd KB",
+   "author_count": 6,
+   "doi": "10.1038/s41591-026-04824-6",
+   "study_type": "",
+   "pubtypes": [
+    "Published Erratum"
+   ],
+   "mesh": [],
+   "departments": [
+    "精神"
+   ]
+  },
+  {
+   "pmid": "43064783",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Reply to: Concerns about use of placebo control in clinical trials of Obinutuzumab β for aquaporin-4 antibody positive neuromyelitis optica spectrum disorder.",
+   "title_zh": "回复：对在奥比妥珠单抗β用于水通道蛋白-4抗体阳性视神经脊髓炎谱系疾病的临床试验中使用安慰剂对照的关切。",
+   "summary_en": "",
+   "summary_zh": "【通信】Nat Med 刊载。原文未附结构化摘要。",
+   "citation": "Nat Med. 2026; 32(12): 4440-4442",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43064783/",
+   "date": "2026-12-01",
+   "authors": "Huang D, Wu L, Li F, Chen J, Wei M",
+   "author_count": 5,
+   "doi": "10.1038/s41591-026-04782-z",
+   "study_type": "通信",
+   "pubtypes": [
+    "Letter"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43064782",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Concerns about use of placebo control in clinical trials of Obinutuzumab β for aquaporin-4 antibody positive neuromyelitis optica spectrum disorder.",
+   "title_zh": "对在水通道蛋白-4抗体阳性视神经脊髓炎谱系疾病的Obinutuzumab β临床试验中使用安慰剂对照的担忧。",
+   "summary_en": "",
+   "summary_zh": "【通信】Nat Med 刊载。原文未附结构化摘要。",
+   "citation": "Nat Med. 2026; 32(12): 4438-4439",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43064782/",
+   "date": "2026-12-01",
+   "authors": "Sotirchos ES, Saylor D",
+   "author_count": 2,
+   "doi": "10.1038/s41591-026-04781-0",
+   "study_type": "通信",
+   "pubtypes": [
+    "Letter"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43058223",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Author Correction: Prospective validation of imaging and serum diagnostic biomarkers of steatohepatitis and fibrosis in MASLD: the LITMUS Imaging Study.",
+   "title_zh": "作者更正：MASLD中脂肪性肝炎和纤维化影像学及血清诊断生物标志物的前瞻性验证：LITMUS Imaging Study",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Nat Med 刊载。原文未附结构化摘要。",
+   "citation": "Nat Med. 2026; 32(12): 4785",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43058223/",
+   "date": "2026-12-01",
+   "authors": "Pavlides M, Vali Y, Mózes FE, Wonders K, Akhtar S, Hockings PD",
+   "author_count": 40,
+   "doi": "10.1038/s41591-026-04803-x",
+   "study_type": "",
+   "pubtypes": [
+    "Published Erratum"
+   ],
+   "mesh": [],
+   "departments": [
+    "感染",
+    "消化器",
+    "老年医学"
+   ]
+  },
+  {
+   "pmid": "43058222",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Multicenter characterization of enterocolitis associated with BCMA-directed CAR T cell therapy.",
+   "title_zh": "BCMA靶向CAR T细胞治疗相关小肠结肠炎的多中心特征分析",
+   "summary_en": "Immune effector cell-associated enterocolitis (IEC-EC) is a delayed toxicity of ciltacabtagene autoleucel. The US Multiple Myeloma Immunotherapy Consortium retrospectively adjudicated 54 suspected cases from 8 institutions: 41 were IEC-EC (31 confirmed by anti-camelid variable heavy-chain immunohistochemistry, 10 probable). Through September 2025, cumulative incidence was 3.0% (39 of 1,308 ciltacabtagene autoleucel recipients; 95% CI 2.1-4.1%); 12-month competing-risk incidence was 3.0% (95% CI 2.1-4.1%). Median symptom onset was 75 days after infusion. Grade ≥3 diarrhea occurred in 85% (34 of 40 with diarrhea); 73% (30 of 41) required parenteral nutrition. Despite normal upper endoscopy in 41% (9 of 22), duodenal biopsies showed villous blunting, apoptotic bodies and a dense cytotoxic T c",
+   "summary_zh": "【研究论文】Nat Med 刊载。结论要点见下方原文摘要。",
+   "citation": "Nat Med. 2026; 32(12): 4470-4480",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43058222/",
+   "date": "2026-12-01",
+   "authors": "Mikkilineni L, Hamilton MP, Jensen A, Lim KJ, Galarza-Fortuna GM, Kumar AD",
+   "author_count": 41,
+   "doi": "10.1038/s41591-026-04783-y",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43058221",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Expansion and cytotoxicity of mucosal CAR+ T cells in enterocolitis associated with BCMA CAR-T cell therapy.",
+   "title_zh": "BCMA CAR-T细胞治疗相关小肠结肠炎中黏膜CAR+ T细胞的扩增与细胞毒性",
+   "summary_en": "Ciltacabtagene autoleucel (cilta-cel) is a B cell maturation-antigen-targeting chimeric antigen receptor (CAR) T cell product approved for relapsed/refractory multiple myeloma treatment. Previously reported cases of post-cilta-cel immune effector cell enterocolitis (IEC-EC) have been described as a severe diarrhea associated with clonal CAR T cell populations. Here we report nine cases of cilta-cel-associated IEC-EC with CAR T cell-positive (CAR+) infiltration in 158 cilta-cel-treated patients at MD Anderson Cancer Center (incidence of 5.1% at a 6-month landmark and 5.7% globally). Cilta-cel infiltration was the primary cause of IEC-EC, and all cases demonstrated monoclonal or oligoclonal T cell populations as measured by vector integration analysis, flow cytometry and T cell receptor sequ",
+   "summary_zh": "【研究论文】Nat Med 刊载。结论要点见下方原文摘要。",
+   "citation": "Nat Med. 2026; 32(12): 4456-4469",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43058221/",
+   "date": "2026-12-01",
+   "authors": "Sainz TP, Dong S, Mundhada A, Wang W, Pleitez HG, Villela C",
+   "author_count": 37,
+   "doi": "10.1038/s41591-026-04731-w",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43045795",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Generational gains in cognitive capacity and dementia incidence rates in Western countries.",
+   "title_zh": "西方国家认知能力的代际提升与痴呆发病率",
+   "summary_en": "The risk of developing dementia at any given age has fallen steadily in Europe and the United States over recent decades. A key unresolved question is whether recent generations reach older age with better cognitive capacity, experience slower cognitive decline, or both, as this has implications for when preventive interventions are likely to have the greatest impact. Analyzing ~783,000 episodic-memory assessments from ~219,000 individuals in five longitudinal studies followed for up to 30 years, we find that later-born generations benefit from a double dividend, with higher memory levels entering old age and slower decline thereafter. The combined advantage is large enough to plausibly account for the reported 13% per-decade decline in dementia incidence. Improvements are concentrated amo",
+   "summary_zh": "【研究论文】Nat Med 刊载。结论要点见下方原文摘要。",
+   "citation": "Nat Med. 2026; 32(12): 4655-4662",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43045795/",
+   "date": "2026-12-01",
+   "authors": "Fjell AM, Grødem EOS, Lunansky G, Vidal-Piñeiro D, Rogeberg O, Walhovd KB",
+   "author_count": 6,
+   "doi": "10.1038/s41591-026-04759-y",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "精神"
+   ]
+  },
+  {
+   "pmid": "43040107",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Addendum: A meta-analysis of GFR slope as a surrogate endpoint for kidney failure.",
+   "title_zh": "附录：以GFR斜率作为肾衰竭替代终点的荟萃分析。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Nat Med 刊载。原文未附结构化摘要。",
+   "citation": "Nat Med. 2026; 32(12): 4788-4789",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43040107/",
+   "date": "2026-12-01",
+   "authors": "Inker LA, Collier W, Greene T, Miao S, Chaudhari J, Appel GB",
+   "author_count": 27,
+   "doi": "10.1038/s41591-026-04798-5",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "肾脏/泌尿"
+   ]
+  },
+  {
+   "pmid": "43020902",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Gut and urogenital microbiomes influence menopausal hormone therapy outcomes.",
+   "title_zh": "肠道和泌尿生殖道微生物组影响绝经激素治疗的结果。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Nat Med 刊载。原文未附结构化摘要。",
+   "citation": "Nat Med. 2026; 32(12): 4412-4413",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43020902/",
+   "date": "2026-12-01",
+   "authors": "",
+   "author_count": 0,
+   "doi": "10.1038/s41591-026-04789-6",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43015401",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Lessons from recent investigator-initiated trials of gene-editing therapies in China.",
+   "title_zh": "从中国近期由研究者发起的基因编辑疗法试验中汲取的经验教训。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Nat Med 刊载。原文未附结构化摘要。",
+   "citation": "Nat Med. 2026; 32(12): 4386-4388",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43015401/",
+   "date": "2026-12-01",
+   "authors": "Du L, Kamenova K, Wang Z, Wang M, Li Y, Lei R",
+   "author_count": 7,
+   "doi": "10.1038/s41591-026-04768-x",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43015400",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Normalized membrane ratio of TROP2 as a predictor of clinical outcomes with datopotamab deruxtecan in non-small-cell lung cancer.",
+   "title_zh": "TROP2 的标准化膜比作为达伐单抗在非小细胞肺癌中临床结局的预测指标。",
+   "summary_en": "Datopotamab deruxtecan (Dato-DXd)-a trophoblast cell surface antigen 2 (TROP2)-directed antibody-drug conjugate-has demonstrated efficacy in patients with advanced nonsquamous non-small-cell lung cancer (NSCLC) ± actionable genomic alterations. However, TROP2 expression by pathologist assessment using conventional immunohistochemistry with visual scoring does not predict response to TROP2-directed antibody-drug conjugates in NSCLC. We developed TROP2 quantitative continuous scoring (QCS)-a fully supervised computational pathology approach that quantifies TROP2 expression in individual NSCLC cells and subcellular components from immunohistochemistry-stained slides. Using QCS to determine TROP2 expression at the tumor cell membrane and cytoplasm, normalized membrane ratio (NMR) was developed",
+   "summary_zh": "【研究论文】Nat Med 刊载。关键数据：95%、P = 0.0098。结论要点见下方原文摘要。",
+   "citation": "Nat Med. 2026; 32(12): 4505-4516",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43015400/",
+   "date": "2026-12-01",
+   "authors": "Garassino MC, Ahn MJ, Schick M, Kapil A, Paz-Ares L, Lisberg A",
+   "author_count": 25,
+   "doi": "10.1038/s41591-026-04716-9",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "肿瘤",
+    "呼吸器"
+   ]
+  },
+  {
+   "pmid": "43009644",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Author Correction: Innate lymphoid cells in the initiation, regulation and resolution of inflammation.",
+   "title_zh": "作者更正：固有淋巴细胞在炎症的起始、调节和消退中的作用。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Nat Med 刊载。原文未附结构化摘要。",
+   "citation": "Nat Med. 2026; 32(12): 4782",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43009644/",
+   "date": "2026-12-01",
+   "authors": "Sonnenberg GF, Artis D",
+   "author_count": 2,
+   "doi": "10.1038/s41591-026-04799-4",
+   "study_type": "",
+   "pubtypes": [
+    "Published Erratum"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43009643",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "A novel candidate biomarker for detecting premalignant and early ovarian cancer.",
+   "title_zh": "一种用于检测癌前病变和早期卵巢癌的新型候选生物标志物。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Nat Med 刊载。原文未附结构化摘要。",
+   "citation": "Nat Med. 2026; 32(12): 4399-4400",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43009643/",
+   "date": "2026-12-01",
+   "authors": "Monson KR, Zamarin D",
+   "author_count": 2,
+   "doi": "10.1038/s41591-026-04755-2",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "肿瘤"
+   ]
+  },
+  {
+   "pmid": "43009642",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Blood-based RNA biomarker for the early detection of ovarian cancer.",
+   "title_zh": "用于卵巢癌早期检测的血液RNA生物标志物。",
+   "summary_en": "Flower-Win/Lose signaling underlies a tumor-host fitness conflict in ovarian cancer, in which tumor-derived exosomal Tu-stroma reduces the fitness of surrounding host cells, favoring tumor expansion within host tissues. High-grade serous carcinoma (HGSC), the most prevalent histotype of epithelial ovarian cancer and leading cause of ovarian-cancer-related mortality, arises from serous tubal intraepithelial carcinoma (STIC), a noninvasive precursor typically identifiable only by histopathologic examination of excised fallopian tube tissue. Here we evaluated Tu-stroma, a tumor-associated long noncoding RNA enriched in serum extracellular vesicles (EVs), as a circulating biomarker in STIC and early-stage HGSC, representing the earliest histopathologically defined phases of disease. Tu-stroma ",
+   "summary_zh": "【研究论文】Nat Med 刊载。结论要点见下方原文摘要。",
+   "citation": "Nat Med. 2026; 32(12): 4491-4504",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43009642/",
+   "date": "2026-12-01",
+   "authors": "Wilhelm J, Kumar A, Vasiyani H, Mamidi N, Sun Z, Gogna A",
+   "author_count": 100,
+   "doi": "10.1038/s41591-026-04732-9",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "肿瘤"
+   ]
+  },
+  {
+   "pmid": "43003903",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "An ulcerative colitis taxonomy defined by individual patient-reported response trajectories.",
+   "title_zh": "一种由个体患者报告的缓解轨迹定义的溃疡性结肠炎分类法。",
+   "summary_en": "A barrier to precision medicine for ulcerative colitis (UC) is the inability to predict and mechanistically explain treatment responses. Using patient-reported outcomes (PROs) from a phase 3b comparative trial of 768 participants, we identified four distinct patient response-trajectory groups for vedolizumab (anti-integrin) and adalimumab (antitumor necrosis factor). Validation in a second phase 3 trial of 576 participants linked PRO-defined vedolizumab trajectories to long-term disease complications. Bulk, single cell, and spatial transcriptomics and proteomics identified vascular inflammation as associated with vedolizumab nonresponse through interactions between SPP1+ macrophages and endothelial cells. In two separate real-world cohorts of 4,981 and 3,854 patients with UC, concomitant u",
+   "summary_zh": "【研究论文】Nat Med 刊载。结论要点见下方原文摘要。",
+   "citation": "Nat Med. 2026; 32(12): 4606-4617",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43003903/",
+   "date": "2026-12-01",
+   "authors": "Schreiber S, Yajnik V, Wei C, Paraskevopoulou MD, Farahmand S, Cheng J",
+   "author_count": 23,
+   "doi": "10.1038/s41591-026-04741-8",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
    "pmid": "42993610",
    "journal": "JAMA",
    "journal_abbr": "JAMA",
@@ -10458,6 +11037,29 @@
    ]
   },
   {
+   "pmid": "42988934",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Opposing microbiome-mediated axes link modifiable lifestyles to health and chronic diseases.",
+   "title_zh": "对立的微生物组介导轴将可改变的生活方式与健康和慢性疾病联系起来。",
+   "summary_en": "Analyses disentangling the role of the gut microbiome in linking lifestyle factors to health outcomes remain limited. Here, using fecal shotgun metagenomics from 6,803 adults in the Japanese 4D cohort, we identified two opposing microbiome-mediated axes linking lifestyle to health and 15 diseases. A health-associated axis enriched in microbial metabolism of dietary components was linked to plant-based, soy and dairy intake. In contrast, a disease-associated axis, enriched in oral-derived bacteria and pathobionts, was linked to refined carbohydrates and sedentary behavior. Starter culture microorganisms used to ferment foods did not show statistically significant mediation of the observed health effects. Alcohol was associated with both health- and disease-oriented mediation patterns involv",
+   "summary_zh": "【研究论文】Nat Med 刊载。结论要点见下方原文摘要。",
+   "citation": "Nat Med. 2026; 32(12): 4682-4694",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42988934/",
+   "date": "2026-12-01",
+   "authors": "Nagata N, Wei R, Kaneko G, Nishijima S, Aoki R, Kojima Y",
+   "author_count": 21,
+   "doi": "10.1038/s41591-026-04744-5",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
    "pmid": "42986637",
    "journal": "JAMA",
    "journal_abbr": "JAMA",
@@ -10526,6 +11128,54 @@
    "departments": [
     "神经",
     "血液"
+   ]
+  },
+  {
+   "pmid": "42982997",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "A tumor transcriptomic atlas across eight decades of life reveals distinct features of early-onset colorectal cancer.",
+   "title_zh": "跨越人生八十年的肿瘤转录组图谱揭示早发性结直肠癌的独特特征",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Nat Med 刊载。原文未附结构化摘要。",
+   "citation": "Nat Med. 2026; 32(12): 4406-4407",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42982997/",
+   "date": "2026-12-01",
+   "authors": "",
+   "author_count": 0,
+   "doi": "10.1038/s41591-026-04771-2",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "肿瘤",
+    "消化器"
+   ]
+  },
+  {
+   "pmid": "42982996",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Perioperative ivonescimab with or without chemotherapy in resectable non-small cell lung cancer: a phase 2 trial.",
+   "title_zh": "围手术期ivonescimab联合或不联合化疗治疗可切除非小细胞肺癌：一项2期试验",
+   "summary_en": "Resectable non-small cell lung cancer (NSCLC) carries a high risk of postoperative recurrence, underscoring the need for effective perioperative therapies. This nonrandomized, noncomparative phase 2 trial evaluated neoadjuvant ivonescimab monotherapy (cohort 1) or in combination with chemotherapy (cohort 2), followed by surgery and adjuvant ivonescimab. In cohort 2, the major pathological response (MPR) rate was 70.1% (47/67; 95% confidence interval (CI) = 57.7-80.7); the lower bound of the 80% two-sided CI exceeded the historical control rate of 41% and the primary endpoint was met. The MPR rate in cohort 1 was 60.0% (6/10; 95% CI = 26.2-87.8). Among patients who achieved MPR, 83.3% (5/6) in cohort 1 and 97.9% (46/47) in cohort 2 had residual viable tumor (RVT) of ≤5%, respectively. Grade",
+   "summary_zh": "【研究论文】Nat Med 刊载。结论要点见下方原文摘要。",
+   "citation": "Nat Med. 2026; 32(12): 4517-4525",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42982996/",
+   "date": "2026-12-01",
+   "authors": "Zhao X, Zhang B, Li C, Zhang L, Wang M, Tian Z",
+   "author_count": 31,
+   "doi": "10.1038/s41591-026-04745-4",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "肿瘤",
+    "呼吸器"
    ]
   },
   {
@@ -10650,6 +11300,76 @@
    ]
   },
   {
+   "pmid": "42977760",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Publisher Correction: Molecular predictors of minimal residual disease in newly diagnosed multiple myeloma treated with quadruplet therapy.",
+   "title_zh": "出版商更正：接受四联疗法治疗的新诊断多发性骨髓瘤微小残留病的分子预测因素。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Nat Med 刊载。原文未附结构化摘要。",
+   "citation": "Nat Med. 2026; 32(12): 4787",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42977760/",
+   "date": "2026-12-01",
+   "authors": "Magrangeas F, Cherkaoui M, Bessonneau-Gaborit V, Derrien J, Chevalier C, Guérin-Charbonnel C",
+   "author_count": 23,
+   "doi": "10.1038/s41591-026-04792-x",
+   "study_type": "",
+   "pubtypes": [
+    "Published Erratum"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "42977759",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Author Correction: In vivo base editing gene therapy for heterozygous familial hypercholesterolemia: a phase 1 trial.",
+   "title_zh": "作者更正：针对杂合子家族性高胆固醇血症的体内碱基编辑基因治疗：一项1期试验。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Nat Med 刊载。原文未附结构化摘要。",
+   "citation": "Nat Med. 2026; 32(12): 4783",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42977759/",
+   "date": "2026-12-01",
+   "authors": "Wan P, Tang S, Lin D, Lu Y, Long M, Xiao L",
+   "author_count": 16,
+   "doi": "10.1038/s41591-026-04786-9",
+   "study_type": "",
+   "pubtypes": [
+    "Published Erratum"
+   ],
+   "mesh": [],
+   "departments": [
+    "内分泌/代谢",
+    "遗传/基因"
+   ]
+  },
+  {
+   "pmid": "42977757",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Heterogeneity of microbiome responses to menopausal hormone therapy among perimenopausal women.",
+   "title_zh": "围绝经期女性微生物组对绝经激素治疗反应的异质性。",
+   "summary_en": "Menopausal hormone therapy (MHT) alleviates climacteric symptoms, yet its microbiome-wide effects and efficacy determinants remain unclear. Here we show that oral estradiol/dydrogesterone, given for 6 months to 356 perimenopausal women, improved neuroendocrine, metabolic and symptom outcomes and induced site-specific microbial remodeling. Vaginocervical and urinary niches showed the most pronounced restructuring, with moderate oral and minimal gut changes. MHT increased vaginocervical Lactobacillus crispatus and reduced Gardnerella vaginalis. Higher baseline vaginocervical L. crispatus predicted greater postintervention vaginocervical and urinary colonization and superior Female Sexual Function Index improvement. Baseline vaginocervical community types determined differential outcomes: G. ",
+   "summary_zh": "【研究论文】Nat Med 刊载。结论要点见下方原文摘要。",
+   "citation": "Nat Med. 2026; 32(12): 4695-4707",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42977757/",
+   "date": "2026-12-01",
+   "authors": "Chen C, Hao L, Xie W, Tang R, Guo R, Zhang Z",
+   "author_count": 28,
+   "doi": "10.1038/s41591-026-04737-4",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
    "pmid": "42970298",
    "journal": "JAMA",
    "journal_abbr": "JAMA",
@@ -10696,6 +11416,53 @@
    ]
   },
   {
+   "pmid": "42957778",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "5-year outcomes of chemotherapy de-escalation in HER2-positive early breast cancer and exploratory circulating tumor DNA analyses from the randomized phase 2 PHERGain trial.",
+   "title_zh": "HER2阳性早期乳腺癌化疗降阶梯的5年结局及随机2期PHERGain试验的探索性循环肿瘤DNA分析",
+   "summary_en": "PHERGain was a randomized, non-comparative phase 2 trial evaluating a positron 18F-fluorodeoxyglucose-positron emission tomography (18F-FDG-PET)-guided, pathological complete response (pCR)-adapted strategy to omit chemotherapy in HER2-positive early breast cancer. Female patients with HER2-positive stages I-IIIA operable breast cancer (tumor size ≥ 1.5 cm) were randomized to receive chemotherapy plus trastuzumab and pertuzumab (HP; group A) or HP ± endocrine therapy (group B). In group B, treatment was adapted according to 18F-FDG-PET response after two cycles and pCR, with chemotherapy administered to nonresponders or patients without pCR. We previously reported that this de-escalation approach revealed a 3-year invasive disease-free survival (iDFS) of 94.3% (95% confidence interval (CI)",
+   "summary_zh": "【研究论文】Nat Med 刊载。结论要点见下方原文摘要。",
+   "citation": "Nat Med. 2026; 32(12): 4481-4490",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42957778/",
+   "date": "2026-12-01",
+   "authors": "Pérez-García JM, Cortés J, Ruiz-Borrego M, Stradella A, Bermejo B, Escrivá-de-Romaní S",
+   "author_count": 34,
+   "doi": "10.1038/s41591-026-04723-w",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "肿瘤"
+   ]
+  },
+  {
+   "pmid": "42957776",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Insights into early-onset colorectal cancer from a single-nucleus RNA-seq atlas of colorectal cancer across the age continuum.",
+   "title_zh": "从跨年龄连续谱结直肠癌单核RNA-seq图谱洞察早发性结直肠癌",
+   "summary_en": "The incidence of early-onset colorectal cancer (EO-CRC; diagnosed before age 50 years) is increasing worldwide. Although current data indicate that EO-CRC may be biologically distinct from average-onset CRC (AO-CRC; diagnosed at age ≥50 years), molecular differences remain poorly defined. To address this knowledge gap, we generated a single-nucleus RNA sequencing (snRNA-seq) atlas from 189 primary CRC tumors (54 EO-CRC, 135 AO-CRC) spanning eight decades of life, with at least 20 tumors in most age decades. Our analyses stratified tumors by microsatellite status and accounted for tumor sidedness, stage, patient sex and neoadjuvant treatment history, modeling age continuously or categorically (EO-CRC versus AO-CRC). Among microsatellite-stable (MSS) tumors, those from younger patients were ",
+   "summary_zh": "【研究论文】Nat Med 刊载。结论要点见下方原文摘要。",
+   "citation": "Nat Med. 2026; 32(12): 4585-4596",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42957776/",
+   "date": "2026-12-01",
+   "authors": "Porter CBM, Murphy SP, Cazaubiel J, Delorey TM, Amir-Zilberstein L, Ashenberg O",
+   "author_count": 23,
+   "doi": "10.1038/s41591-026-04721-y",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "肿瘤",
+    "消化器"
+   ]
+  },
+  {
    "pmid": "42954983",
    "journal": "JAMA",
    "journal_abbr": "JAMA",
@@ -10716,6 +11483,168 @@
    "mesh": [],
    "departments": [
     "综合"
+   ]
+  },
+  {
+   "pmid": "42951927",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Editorial Expression of Concern: MicroRNA-133 controls cardiac hypertrophy.",
+   "title_zh": "编辑关注声明：MicroRNA-133调控心脏肥大",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Nat Med 刊载。原文未附结构化摘要。",
+   "citation": "Nat Med. 2026; 32(12): 4790",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42951927/",
+   "date": "2026-12-01",
+   "authors": "Carè A, Catalucci D, Felicetti F, Bonci D, Addario A, Gallo P",
+   "author_count": 22,
+   "doi": "10.1038/s41591-026-04748-1",
+   "study_type": "",
+   "pubtypes": [
+    "Expression of Concern"
+   ],
+   "mesh": [],
+   "departments": [
+    "循环器"
+   ]
+  },
+  {
+   "pmid": "42946880",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Author Correction: Toripalimab or placebo plus chemotherapy as first-line treatment in advanced nasopharyngeal carcinoma: a multicenter randomized phase 3 trial.",
+   "title_zh": "作者更正：特瑞普利单抗或安慰剂联合化疗作为晚期鼻咽癌一线治疗：多中心随机3期试验",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Nat Med 刊载。原文未附结构化摘要。",
+   "citation": "Nat Med. 2026; 32(12): 4784",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42946880/",
+   "date": "2026-12-01",
+   "authors": "Mai HQ, Chen QY, Chen D, Hu C, Yang K, Wen J",
+   "author_count": 37,
+   "doi": "10.1038/s41591-026-04751-6",
+   "study_type": "",
+   "pubtypes": [
+    "Published Erratum"
+   ],
+   "mesh": [],
+   "departments": [
+    "肿瘤"
+   ]
+  },
+  {
+   "pmid": "42946878",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Persistent and compartmentalized T cell immunity in ALS.",
+   "title_zh": "ALS中持续且区室化的T细胞免疫",
+   "summary_en": "Amyotrophic lateral sclerosis is a fatal neurodegenerative disease increasingly linked to T cell responses, although the mechanisms driving T cell activation and disease progression remain unclear. Here we used single-cell RNA and T cell receptor sequencing, longitudinal immune profiling and imaging flow cytometry to identify long-lived intrathecal clonotypes and antigen-presenting cell-T cell complexes displaying features of immunological synapse formation, consistent with intrathecal antigen presentation. Higher frequencies of CD4+ effector, CD4+ regulatory and CD8+ T cells in cerebrospinal fluid (CSF) were associated with slower disease progression, whereas increased circulating CD4+ effector and regulatory T cells were associated with faster progression. T cell clonotypes shared betwee",
+   "summary_zh": "【研究论文】Nat Med 刊载。结论要点见下方原文摘要。",
+   "citation": "Nat Med. 2026; 32(12): 4646-4654",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42946878/",
+   "date": "2026-12-01",
+   "authors": "Chen Z, Mansikkaviita J, Seitz C, Yazdani S, Lehikoinen J, Deeba E",
+   "author_count": 14,
+   "doi": "10.1038/s41591-026-04728-5",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "精神"
+   ]
+  },
+  {
+   "pmid": "42934329",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Publisher Correction: Phenomic profiles and disease patterns of 1.9 million participants from Our Future Health.",
+   "title_zh": "出版商更正：Our Future Health中190万参与者的表型组特征与疾病模式",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Nat Med 刊载。原文未附结构化摘要。",
+   "citation": "Nat Med. 2026; 32(12): 4786",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42934329/",
+   "date": "2026-12-01",
+   "authors": "Straub VJ, Benonisdottir S, Bentivoglio GS, Wary N, Campbell R, Kong A",
+   "author_count": 7,
+   "doi": "10.1038/s41591-026-04774-z",
+   "study_type": "",
+   "pubtypes": [
+    "Published Erratum"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "42934328",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Author Correction: Liquid biopsy for early detection of pancreatic ductal adenocarcinoma.",
+   "title_zh": "作者更正：液体活检用于胰腺导管腺癌的早期检测",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Nat Med 刊载。原文未附结构化摘要。",
+   "citation": "Nat Med. 2026; 32(12): 4780",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42934328/",
+   "date": "2026-12-01",
+   "authors": "Xu C, Mannucci A, Han H, Munoz RM, Cridebring D, Darabi S",
+   "author_count": 33,
+   "doi": "10.1038/s41591-026-04775-y",
+   "study_type": "",
+   "pubtypes": [
+    "Published Erratum"
+   ],
+   "mesh": [],
+   "departments": [
+    "肿瘤",
+    "消化器"
+   ]
+  },
+  {
+   "pmid": "42919965",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "The human microbiome and chronic disease: ten strategic priorities for research and public health.",
+   "title_zh": "人类微生物组与慢性病：研究与公共卫生的十项战略优先事项",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Nat Med 刊载。原文未附结构化摘要。",
+   "citation": "Nat Med. 2026; 32(12): 4389-4392",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42919965/",
+   "date": "2026-12-01",
+   "authors": "Blaser MJ, Bushman FD, Dominguez-Bello MG, Elinav E, Khare S, Knight R",
+   "author_count": 13,
+   "doi": "10.1038/s41591-026-04730-x",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "公共卫生"
+   ]
+  },
+  {
+   "pmid": "42919964",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Determinants of response to CAR T cell therapy in a multicenter, multi-trial cohort analysis of patients with lymphoma.",
+   "title_zh": "淋巴瘤患者多中心多试验队列分析中CAR T细胞治疗应答的决定因素",
+   "summary_en": "In patients with non-Hodgkin lymphoma (NHL) treated with chimeric antigen receptor (CAR) T cell therapy, factors associated with efficacy overlap with prognostic biomarkers. Currently, there is no consensus on optimal product characteristics. We analyzed the phenotypic attributes of the anti-CD19 CAR T therapy axicabtagene ciloleucel (axi-cel) from 580 patients with NHL across multiple clinical trials with long-term follow-up (median, 41.9 months). A high proportion of naive-like (CCR7+CD45RA+) T cells was the most significant feature associated with prolonged progression-free survival (PFS; hazard ratio = 0.46, 95% confidence interval: 0.31-0.68, P = 9.8 × 10-5, high versus low naive-like T cell groups) without impacting safety. The relationship between naive-like T cells and efficacy was",
+   "summary_zh": "【研究论文】Nat Med 刊载。结论要点见下方原文摘要。",
+   "citation": "Nat Med. 2026; 32(12): 4562-4575",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42919964/",
+   "date": "2026-12-01",
+   "authors": "Budka J, Davis M, Cao S, Ding J, Margaitis J, Zhang W",
+   "author_count": 18,
+   "doi": "10.1038/s41591-026-04707-w",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "肿瘤"
    ]
   },
   {
@@ -10812,6 +11741,29 @@
    ]
   },
   {
+   "pmid": "42888247",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "EGFR-targeted antibody-toxin conjugate in recurrent glioma: a phase 1 trial.",
+   "title_zh": "EGFR靶向抗体-毒素偶联物治疗复发性胶质瘤：一项1期试验",
+   "summary_en": "D2C7-ATC is a recombinant antibody-toxin conjugate (ATC) targeting wild-type epidermal growth factor receptor (EGFR) and mutant EGFR variant III (EGFRvIII). We conducted a single-arm, single-site, open-label phase 1 trial evaluating a single infusion of D2C7-ATC via convection-enhanced delivery in the enhancing disease of 81 patients with biopsy-confirmed recurrent malignant glioma. The primary objective was to determine toxicity and the recommended phase 2 dose (RP2D) of D2C7-ATC. Secondary objectives included describing overall survival (OS) and assessing the association between EGFR expression and OS. The median overall survival (mOS) was 7.9 months among 72 patients with isocitrate dehydrogenase wild-type recurrent glioblastoma (IDHwt rGBM), including 35 patients in the dose-escalation",
+   "summary_zh": "【研究论文】Nat Med 刊载。结论要点见下方原文摘要。",
+   "citation": "Nat Med. 2026; 32(12): 4539-4551",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42888247/",
+   "date": "2026-12-01",
+   "authors": "Chandramohan V, Herndon JE, Barnwal A, Ayasoufi K, Yan W, Stevenson K",
+   "author_count": 22,
+   "doi": "10.1038/s41591-026-04715-w",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
    "pmid": "42879164",
    "journal": "JAMA",
    "journal_abbr": "JAMA",
@@ -10832,6 +11784,29 @@
    "mesh": [],
    "departments": [
     "耳鼻咽喉"
+   ]
+  },
+  {
+   "pmid": "42855584",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "AI-assisted scoping review of code sharing in clinical prediction model research.",
+   "title_zh": "人工智能辅助的范围综述：临床预测模型研究中的代码共享",
+   "summary_en": "Clinical prediction models are increasingly deployed to support diagnostic and prognostic decisions, making reproducibility essential for assessing their reliability and generalizability. Analytical code supports independent assessment of these processes, yet its availability in the literature remains limited. This scoping review quantifies current practices in sharing analytical code to inform the development of TRIPOD-Code, a reporting guideline for code availability and reproducibility. Here a large-language-model-assisted pipeline was developed to screen articles citing TRIPOD or TRIPOD+AI, extract repository links and assess retrieved repositories against 14 predefined reproducibility-related features. Among 3,967 articles, 482 (12.2%) included code-sharing statements. Sharing prevale",
+   "summary_zh": "【研究论文】Nat Med 刊载。结论要点见下方原文摘要。",
+   "citation": "Nat Med. 2026; 32(12): 4758-4765",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42855584/",
+   "date": "2026-12-01",
+   "authors": "Sounack T, Giancotti R, Gao CA, Barreñada L, Lee H, Lee HC",
+   "author_count": 11,
+   "doi": "10.1038/s41591-026-04691-1",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
    ]
   },
   {
@@ -10896,6 +11871,54 @@
    ]
   },
   {
+   "pmid": "42839102",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "MAGIC: an international network for evaluating generative artificial intelligence in global health.",
+   "title_zh": "MAGIC：评估生成式人工智能在全球卫生中应用的国际网络。",
+   "summary_en": "",
+   "summary_zh": "【通信】Nat Med 刊载。原文未附结构化摘要。",
+   "citation": "Nat Med. 2026; 32(12): 4374-4376",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42839102/",
+   "date": "2026-12-01",
+   "authors": "Yang R, Xuan W, Liu T, Bitterman DS, Collins GS, Adapa K",
+   "author_count": 66,
+   "doi": "10.1038/s41591-026-04706-x",
+   "study_type": "通信",
+   "pubtypes": [
+    "Letter"
+   ],
+   "mesh": [],
+   "departments": [
+    "公共卫生"
+   ]
+  },
+  {
+   "pmid": "42816596",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Intravenous hyaluronidase-expressing oncolytic adenovirus with chemotherapy in metastatic pancreatic cancer: a randomized phase 2b trial.",
+   "title_zh": "静脉注射表达透明质酸酶的溶瘤腺病毒联合化疗用于转移性胰腺癌：一项随机2b期试验。",
+   "summary_en": "Zabilugene almadenorepvec (VCN-01) is a hyaluronidase-expressing oncolytic adenovirus with a favorable safety profile and encouraging antitumor activity in patients with pancreatic ductal adenocarcinoma. This randomized phase 2b trial evaluated the efficacy and safety of two doses of intravenous VCN-01 with gemcitabine and nab-paclitaxel (GnP) versus GnP alone as first-line therapy in metastatic pancreatic ductal adenocarcinoma. The primary endpoints were overall survival (OS) in the intent-to-treat and full analysis set (FAS) populations, and safety and tolerability in the safety population. In the intent-to-treat population (VCN-01 + GnP, n = 53; GnP, n = 48), median OS in the VCN-01 + GnP versus GnP group was 10.6 versus 8.6 months (hazard ratio (HR) = 0.69 (95% confidence interval (CI)",
+   "summary_zh": "【研究论文】Nat Med 刊载。结论要点见下方原文摘要。",
+   "citation": "Nat Med. 2026; 32(12): 4552-4561",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42816596/",
+   "date": "2026-12-01",
+   "authors": "Garcia-Carbonero R, Pazo Cid R, Macarulla T, Laquente B, Nguyen A, Guillén-Ponce C",
+   "author_count": 25,
+   "doi": "10.1038/s41591-026-04705-y",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "肿瘤",
+    "感染",
+    "消化器"
+   ]
+  },
+  {
    "pmid": "42814434",
    "journal": "JAMA",
    "journal_abbr": "JAMA",
@@ -10916,6 +11939,167 @@
    "mesh": [],
    "departments": [
     "综合"
+   ]
+  },
+  {
+   "pmid": "42806143",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "When detecting Ebola is not enough: closing the response interval in DRC.",
+   "title_zh": "当检测到埃博拉病毒还不够时：缩短刚果民主共和国的响应间隔。",
+   "summary_en": "",
+   "summary_zh": "【通信】Nat Med 刊载。原文未附结构化摘要。",
+   "citation": "Nat Med. 2026; 32(12): 4372-4373",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42806143/",
+   "date": "2026-12-01",
+   "authors": "Kambale Kahingi J, Bebedi Nkamba B, Belanga Bola J, Mbokolo Bolima C, Ilonga Mpeti E, Mbanda Mpunza C",
+   "author_count": 16,
+   "doi": "10.1038/s41591-026-04698-8",
+   "study_type": "通信",
+   "pubtypes": [
+    "Letter"
+   ],
+   "mesh": [],
+   "departments": [
+    "感染"
+   ]
+  },
+  {
+   "pmid": "42791375",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Does expansion of clinical trial capacity improve healthcare access?",
+   "title_zh": "扩大临床试验能力是否能改善医疗保健的可及性？",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Nat Med 刊载。原文未附结构化摘要。",
+   "citation": "Nat Med. 2026; 32(12): 4382-4385",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42791375/",
+   "date": "2026-12-01",
+   "authors": "Liu Y, You Y, Li C, Ge C, Jiang Y, Liu S",
+   "author_count": 17,
+   "doi": "10.1038/s41591-026-04683-1",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "42786305",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Evorpacept plus trastuzumab, ramucirumab and paclitaxel in HER2-positive gastric cancer: a randomized phase 2 trial.",
+   "title_zh": "Evorpacept联合曲妥珠单抗、雷莫芦单抗和紫杉醇用于HER2阳性胃癌：一项随机2期试验。",
+   "summary_en": "Evorpacept blocks the CD47-signal regulatory protein α interaction, enhancing antibody-dependent cellular phagocytosis. In the phase 2 portion of ASPEN-06 (a multicenter, open-label, randomized phase 2/3 study), 127 patients with pretreated, human epidermal growth factor receptor 2 (HER2)-overexpressing, advanced gastric/gastroesophageal junction cancer were randomized to evorpacept plus trastuzumab, ramucirumab and paclitaxel (evo + TRP; n = 63; fresh HER2+ biopsy, n = 22) or TRP alone (n = 64; fresh HER2+ biopsy, n = 26). The primary end point was investigator-assessed objective response rate (ORR). The primary analysis of ORR was designed to evaluate an ORR exceeding the historical 30% benchmark (ramucirumab/paclitaxel) (80% power for intent to treat (ITT) and 50% power for the ITT subp",
+   "summary_zh": "【研究论文】Nat Med 刊载。结论要点见下方原文摘要。",
+   "citation": "Nat Med. 2026; 32(12): 4576-4584",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42786305/",
+   "date": "2026-12-01",
+   "authors": "Shitara K, Wainberg Z, Tabernero J, Van Cutsem E, Coutzac C, De La Fouchardière C",
+   "author_count": 17,
+   "doi": "10.1038/s41591-026-04700-3",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "肿瘤"
+   ]
+  },
+  {
+   "pmid": "42778764",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Persistence of mucosal CAR-T cells and inflammatory remodeling in enterocolitis associated with BCMA CAR-T cell therapy.",
+   "title_zh": "与BCMA CAR-T细胞治疗相关的肠炎中粘膜CAR-T细胞的持久性和炎症重塑。",
+   "summary_en": "B cell-targeted therapies are expanding across oncologic and autoimmune indications, yet their consequences for mucosal immunity remain incompletely examined. Here we define the pathophysiology of ciltacabtagene autoleucel chimeric antigen receptor (CAR)-T cell-induced enterocolitis (EC) (CAR-TEC)-a severe complication of B cell maturation antigen-targeted CAR-T cell therapy in multiple myeloma. Using single-cell transcriptomics, flow cytometry and tissue imaging of intestinal biopsies from patients with CAR-TEC (n = 10), CAR-T cell-treated controls without EC (n = 7) and healthy volunteers (n = 26), we identify profound depletion of mucosal B cells and plasma cells accompanied by expansion of highly cytotoxic CAR-T cells and inflammatory myeloid, stromal and glial cell remodeling to be as",
+   "summary_zh": "【研究论文】Nat Med 刊载。结论要点见下方原文摘要。",
+   "citation": "Nat Med. 2026; 32(12): 4443-4455",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42778764/",
+   "date": "2026-12-01",
+   "authors": "Kethidi N, Pothukuchi S, Aleman A, Charytonowicz D, Kuhn C, Wong T",
+   "author_count": 54,
+   "doi": "10.1038/s41591-026-04632-y",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "42742185",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "A clinically oriented foundation model for intraoperative pathology.",
+   "title_zh": "一种面向临床的手术中病理学基础模型。",
+   "summary_en": "Intraoperative pathology is pivotal to precision surgery, yet its clinical impact is constrained by diagnostic complexity and the limited availability of high-quality frozen section data. While computational pathology has made significant strides, the lack of large-scale, prospective validation has impeded its routine adoption in surgical workflows. Here we introduce CRISP, a clinically oriented foundation model developed on over 100,000 frozen sections from ten medical centers, specifically designed to provide clinically oriented robust intraoperative support for pathology (CRISP). CRISP was comprehensively evaluated on more than 15,000 intraoperative slides across nearly 100 retrospective diagnostic tasks, including benign-malignant discrimination, key intraoperative decision-making, pan",
+   "summary_zh": "【研究论文】Nat Med 刊载。结论要点见下方原文摘要。",
+   "citation": "Nat Med. 2026; 32(12): 4722-4735",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42742185/",
+   "date": "2026-12-01",
+   "authors": "Zhao Z, Zhou F, Li R, Chu B, Zhang X, Zheng X",
+   "author_count": 25,
+   "doi": "10.1038/s41591-026-04703-0",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "42742184",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Computable longitudinal patient journeys from structured and unstructured EHR data.",
+   "title_zh": "从结构化和非结构化EHR数据中计算出患者的纵向就医历程。",
+   "summary_en": "Most electronic health record (EHR) data reside in unstructured text, recorded in encounters between healthcare providers and patients. These encounters capture symptom narratives, adverse effects, treatment rationales, adherence challenges, family history and other nuances that are not coded or only partially reflected in structured fields such as diagnosis and procedures codes. Yet the majority of real-world evidence studies rely on structured data fields. Here we present a new approach that uses large, pretrained language models to accurately extract computable clinical data from unstructured EHR text. Physician adjudication confirmed high accuracy against a blinded expert reference standard, with high expert physician inter-reviewer agreement. The framework is disease-agnostic and scal",
+   "summary_zh": "【研究论文】Nat Med 刊载。结论要点见下方原文摘要。",
+   "citation": "Nat Med. 2026; 32(12): 4747-4757",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42742184/",
+   "date": "2026-12-01",
+   "authors": "Kim E, Foty R, Thakor AS, Skyler JS, Robinson LF, Park JD",
+   "author_count": 9,
+   "doi": "10.1038/s41591-026-04695-x",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "42742183",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Prediction of maternal and infant outcomes from longitudinal electronic health records with a mother-child AI agent.",
+   "title_zh": "利用母婴AI智能体从纵向电子健康记录预测母婴结局",
+   "summary_en": "Current predictive models for pregnancy and infant outcomes often focus on limited endpoints and rely on costly tests or imaging. Here we developed the Mother-Child Artificial Intelligence Agent (MoChiAgent)-a large-language-model-based clinical assistant that orchestrates several tools to integrate sequential electronic health record (EHR) data, including routine laboratory tests, for forecasting maternal and infant diseases. MoChiAgent's core predictive engine, MoChiFormer, was developed and evaluated internally using 4,401,599 longitudinal clinical visits and validated externally using independent maternal and infant cohorts consisting of 263,452 and 23,192 visits, respectively. MoChiFormer reconstructs missing laboratory values, reduces batch effects and learns EHR representations that",
+   "summary_zh": "【研究论文】Nat Med 刊载。结论要点见下方原文摘要。",
+   "citation": "Nat Med. 2026; 32(12): 4708-4721",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42742183/",
+   "date": "2026-12-01",
+   "authors": "Liu S, Zheng W, Kang J, Xu T, Chen S, Li G",
+   "author_count": 47,
+   "doi": "10.1038/s41591-026-04694-y",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "儿科"
    ]
   },
   {
@@ -11237,30 +12421,6 @@
    "study_type": "研究论文",
    "pubtypes": [
     "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
-   ]
-  },
-  {
-   "pmid": "43113748",
-   "journal": "Nature Medicine",
-   "journal_abbr": "Nat Med",
-   "title_en": "New technologies for One Health surveillance.",
-   "title_zh": "用于“同一个健康”监测的新技术。",
-   "summary_en": "Climate change, environmental degradation, biodiversity loss, population growth and increasing mobility are accelerating the emergence and spread of vector-borne and zoonotic diseases, demanding more anticipatory One Health surveillance systems. Yet critical data gaps across environmental, animal and human domains-particularly for insect vectors and wildlife hosts-constrain surveillance at scale because these systems have evolved largely independently, resulting in fragmented, heterogeneous and poorly interoperable data. Here, we propose a framework for next-generation One Health surveillance that integrates emerging sensor technologies, artificial intelligence and predictive models to generate ecological intelligence for earlier detection of vector-borne and zoonotic disease risk. By comb",
-   "summary_zh": "【综述】Nat Med 刊载。结论要点见下方原文摘要。",
-   "citation": "Nat Med. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43113748/",
-   "date": "2026-11-30",
-   "authors": "Rocklöv J, Treskova M, Sikkema RS, Richter-Boix A, Koopmans M, Bartumeus F",
-   "author_count": 6,
-   "doi": "10.1038/s41591-026-04773-0",
-   "study_type": "综述",
-   "pubtypes": [
-    "Journal Article",
-    "Review"
    ],
    "mesh": [],
    "departments": [
@@ -12463,29 +13623,6 @@
    ]
   },
   {
-   "pmid": "43104079",
-   "journal": "Nature Medicine",
-   "journal_abbr": "Nat Med",
-   "title_en": "Wastewater sequencing enables scalable measles surveillance.",
-   "title_zh": "废水测序实现了可扩展的麻疹监测。",
-   "summary_en": "",
-   "summary_zh": "【研究论文】Nat Med 刊载。原文未附结构化摘要。",
-   "citation": "Nat Med. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43104079/",
-   "date": "2026-11-27",
-   "authors": "",
-   "author_count": 0,
-   "doi": "10.1038/s41591-026-04761-4",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
-   ]
-  },
-  {
    "pmid": "43103766",
    "journal": "BMJ",
    "journal_abbr": "BMJ",
@@ -12717,52 +13854,6 @@
    ]
   },
   {
-   "pmid": "43099185",
-   "journal": "Nature Medicine",
-   "journal_abbr": "Nat Med",
-   "title_en": "Performance of intracortical microelectrode arrays in people with implanted brain-computer interfaces over a 20-year period.",
-   "title_zh": "植入脑机接口者皮层内微电极阵列20年间的性能表现",
-   "summary_en": "The silicon microelectrode 'Utah' array has enabled people with paralysis to control computer cursors, operate prosthetic limbs and communicate using high-performance brain-computer interfaces. However, reports so far have typically been limited to one or two individuals, with no systematic assessment of array longevity, decoding accuracy and day-to-day stability. Here we present a comprehensive 20-year evaluation of neural data from the BrainGate clinical trials, spanning 2,289 recording sessions, 20 arrays and 14 participants. On average, arrays successfully recorded neural spiking waveforms on 35.6% of electrodes, with a modest 7 percentage point decline over the recording period (up to 7.3 years). Using a 'decoding signal-to-noise ratio' (dSNR) metric, we found that 11 of 14 arrays pro",
-   "summary_zh": "【研究论文】Nat Med 刊载。关键数据：70%。结论要点见下方原文摘要。",
-   "citation": "Nat Med. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43099185/",
-   "date": "2026-11-26",
-   "authors": "Hahn NV, Stein E, BrainGate Consortium, Donoghue JP, Simeral JD, Hochberg LR",
-   "author_count": 7,
-   "doi": "10.1038/s41591-026-04530-3",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "神经"
-   ]
-  },
-  {
-   "pmid": "43099184",
-   "journal": "Nature Medicine",
-   "journal_abbr": "Nat Med",
-   "title_en": "Integrated wastewater and clinical genomic surveillance for high-resolution tracking of measles virus evolution and transmission.",
-   "title_zh": "整合废水与临床基因组监测实现麻疹病毒演化和传播的高分辨率追踪",
-   "summary_en": "Measles outbreaks have surged globally, challenging surveillance and control efforts. In South Africa, the 2024-2025 measles outbreak led to nearly 4,000 reported cases, triggering a nationwide vaccination campaign. However, tracking measles virus (MeV; species Morbillivirus hominis) transmission and evolution remains difficult at scale, particularly in settings with limited access to care, diagnostic testing and sequencing capacity. Wastewater can enable population-scale virus surveillance, but low MeV concentrations limit detection sensitivity and sequencing quality. Here we show that overcoming these technical challenges enables integrated wastewater and clinical genomic surveillance that expands the coverage and resolution of MeV monitoring. We developed a virus concentration and whole",
-   "summary_zh": "【研究论文】Nat Med 刊载。结论要点见下方原文摘要。",
-   "citation": "Nat Med. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43099184/",
-   "date": "2026-11-26",
-   "authors": "Gwala S, Levy JI, Mabasa V, Subramoney K, Ndlovu NL, Kent C",
-   "author_count": 24,
-   "doi": "10.1038/s41591-026-04754-3",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "感染"
-   ]
-  },
-  {
    "pmid": "43098670",
    "journal": "BMJ",
    "journal_abbr": "BMJ",
@@ -12954,7 +14045,7 @@
    "title_en": "Identifying which patients with metastatic hormone-sensitive prostate cancer benefit most from androgen receptor pathway inhibitors (STOPCAP): a systematic review and meta-analysis of individual participant data.",
    "title_zh": "确定哪些患有转移性激素敏感性前列腺癌的患者从雄激素受体通路抑制剂中获益最大（STOPCAP）：对个体参与者数据的系统综述和荟萃分析。",
    "summary_en": "BACKGROUND: Adding novel androgen receptor pathway inhibitors (ARPIs) to standard of care improves outcomes for patients with metastatic hormone-sensitive prostate cancer (mHSPC), but whether benefits are consistent across patient subgroups remains uncertain. We aimed to assess whether ARPI effects vary according to participant or tumour characteristics, or by docetaxel use. METHODS: In this systematic review and meta-analysis (STOPCAP), we sought individual participant data for completed trials adding ARPIs to standard of care. Intention-to-treat, two-stage, common-effect meta-analysis of hazard ratios (HRs) were adjusted for a common set of covariates and docetaxel use. Main effects were based on overall survival. Interaction effects were based on progression-free survival (PFS) to maxim",
-   "summary_zh": "【研究论文】Lancet 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Lancet 刊载。原文未附结构化摘要。",
    "citation": "Lancet. 2026",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43098155/",
    "date": "2026-11-26",
@@ -13718,52 +14809,6 @@
    ],
    "departments": [
     "循环器"
-   ]
-  },
-  {
-   "pmid": "43086467",
-   "journal": "Nature Medicine",
-   "journal_abbr": "Nat Med",
-   "title_en": "Author Correction: On-premise medical AI agents for reliable clinical decision-making.",
-   "title_zh": "作者勘误：用于可靠临床决策的本地部署医疗人工智能代理。",
-   "summary_en": "",
-   "summary_zh": "【研究论文】Nat Med 刊载。原文未附结构化摘要。",
-   "citation": "Nat Med. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43086467/",
-   "date": "2026-11-25",
-   "authors": "Zhang L, Wölflein G, Ferber D, Liang J, Carrero ZI, Wu X",
-   "author_count": 14,
-   "doi": "10.1038/s41591-026-04822-8",
-   "study_type": "",
-   "pubtypes": [
-    "Published Erratum"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
-   ]
-  },
-  {
-   "pmid": "43086466",
-   "journal": "Nature Medicine",
-   "journal_abbr": "Nat Med",
-   "title_en": "Later-born generations have better memory and lose it more slowly.",
-   "title_zh": "后出生的几代人的记忆力更好，记忆力衰退的速度也更慢。",
-   "summary_en": "",
-   "summary_zh": "【研究论文】Nat Med 刊载。原文未附结构化摘要。",
-   "citation": "Nat Med. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43086466/",
-   "date": "2026-11-25",
-   "authors": "",
-   "author_count": 0,
-   "doi": "10.1038/s41591-026-04758-z",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
    ]
   },
   {
@@ -15488,29 +16533,6 @@
     "感染",
     "免疫/风湿",
     "儿科"
-   ]
-  },
-  {
-   "pmid": "43079096",
-   "journal": "Nature Medicine",
-   "journal_abbr": "Nat Med",
-   "title_en": "Publisher Correction: Generational gains in cognitive capacity and dementia incidence rates in Western countries.",
-   "title_zh": "出版商更正：西方国家认知能力与痴呆发病率的代际增长。",
-   "summary_en": "",
-   "summary_zh": "【研究论文】Nat Med 刊载。原文未附结构化摘要。",
-   "citation": "Nat Med. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43079096/",
-   "date": "2026-11-24",
-   "authors": "Fjell AM, Grødem EOS, Lunansky G, Vidal-Piñeiro D, Rogeberg O, Walhovd KB",
-   "author_count": 6,
-   "doi": "10.1038/s41591-026-04824-6",
-   "study_type": "",
-   "pubtypes": [
-    "Published Erratum"
-   ],
-   "mesh": [],
-   "departments": [
-    "精神"
    ]
   },
   {
@@ -18120,52 +19142,6 @@
    ]
   },
   {
-   "pmid": "43064783",
-   "journal": "Nature Medicine",
-   "journal_abbr": "Nat Med",
-   "title_en": "Reply to: Concerns about use of placebo control in clinical trials of Obinutuzumab β for aquaporin-4 antibody positive neuromyelitis optica spectrum disorder.",
-   "title_zh": "回复：对在奥比妥珠单抗β用于水通道蛋白-4抗体阳性视神经脊髓炎谱系疾病的临床试验中使用安慰剂对照的关切。",
-   "summary_en": "",
-   "summary_zh": "【通信】Nat Med 刊载。原文未附结构化摘要。",
-   "citation": "Nat Med. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43064783/",
-   "date": "2026-11-20",
-   "authors": "Huang D, Wu L, Li F, Chen J, Wei M",
-   "author_count": 5,
-   "doi": "10.1038/s41591-026-04782-z",
-   "study_type": "通信",
-   "pubtypes": [
-    "Letter"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
-   ]
-  },
-  {
-   "pmid": "43064782",
-   "journal": "Nature Medicine",
-   "journal_abbr": "Nat Med",
-   "title_en": "Concerns about use of placebo control in clinical trials of Obinutuzumab β for aquaporin-4 antibody positive neuromyelitis optica spectrum disorder.",
-   "title_zh": "对在水通道蛋白-4抗体阳性视神经脊髓炎谱系疾病的Obinutuzumab β临床试验中使用安慰剂对照的担忧。",
-   "summary_en": "",
-   "summary_zh": "【通信】Nat Med 刊载。原文未附结构化摘要。",
-   "citation": "Nat Med. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43064782/",
-   "date": "2026-11-20",
-   "authors": "Sotirchos ES, Saylor D",
-   "author_count": 2,
-   "doi": "10.1038/s41591-026-04781-0",
-   "study_type": "通信",
-   "pubtypes": [
-    "Letter"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
-   ]
-  },
-  {
    "pmid": "43064415",
    "journal": "BMJ",
    "journal_abbr": "BMJ",
@@ -18602,77 +19578,6 @@
    "mesh": [],
    "departments": [
     "循环器"
-   ]
-  },
-  {
-   "pmid": "43058223",
-   "journal": "Nature Medicine",
-   "journal_abbr": "Nat Med",
-   "title_en": "Author Correction: Prospective validation of imaging and serum diagnostic biomarkers of steatohepatitis and fibrosis in MASLD: the LITMUS Imaging Study.",
-   "title_zh": "作者更正：MASLD中脂肪性肝炎和纤维化影像学及血清诊断生物标志物的前瞻性验证：LITMUS Imaging Study",
-   "summary_en": "",
-   "summary_zh": "【研究论文】Nat Med 刊载。原文未附结构化摘要。",
-   "citation": "Nat Med. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43058223/",
-   "date": "2026-11-19",
-   "authors": "Pavlides M, Vali Y, Mózes FE, Wonders K, Akhtar S, Hockings PD",
-   "author_count": 40,
-   "doi": "10.1038/s41591-026-04803-x",
-   "study_type": "",
-   "pubtypes": [
-    "Published Erratum"
-   ],
-   "mesh": [],
-   "departments": [
-    "感染",
-    "消化器",
-    "老年医学"
-   ]
-  },
-  {
-   "pmid": "43058222",
-   "journal": "Nature Medicine",
-   "journal_abbr": "Nat Med",
-   "title_en": "Multicenter characterization of enterocolitis associated with BCMA-directed CAR T cell therapy.",
-   "title_zh": "BCMA靶向CAR T细胞治疗相关小肠结肠炎的多中心特征分析",
-   "summary_en": "Immune effector cell-associated enterocolitis (IEC-EC) is a delayed toxicity of ciltacabtagene autoleucel. The US Multiple Myeloma Immunotherapy Consortium retrospectively adjudicated 54 suspected cases from 8 institutions: 41 were IEC-EC (31 confirmed by anti-camelid variable heavy-chain immunohistochemistry, 10 probable). Through September 2025, cumulative incidence was 3.0% (39 of 1,308 ciltacabtagene autoleucel recipients; 95% CI 2.1-4.1%); 12-month competing-risk incidence was 3.0% (95% CI 2.1-4.1%). Median symptom onset was 75 days after infusion. Grade ≥3 diarrhea occurred in 85% (34 of 40 with diarrhea); 73% (30 of 41) required parenteral nutrition. Despite normal upper endoscopy in 41% (9 of 22), duodenal biopsies showed villous blunting, apoptotic bodies and a dense cytotoxic T c",
-   "summary_zh": "【研究论文】Nat Med 刊载。结论要点见下方原文摘要。",
-   "citation": "Nat Med. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43058222/",
-   "date": "2026-11-19",
-   "authors": "Mikkilineni L, Hamilton MP, Jensen A, Lim KJ, Galarza-Fortuna GM, Kumar AD",
-   "author_count": 41,
-   "doi": "10.1038/s41591-026-04783-y",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
-   ]
-  },
-  {
-   "pmid": "43058221",
-   "journal": "Nature Medicine",
-   "journal_abbr": "Nat Med",
-   "title_en": "Expansion and cytotoxicity of mucosal CAR+ T cells in enterocolitis associated with BCMA CAR-T cell therapy.",
-   "title_zh": "BCMA CAR-T细胞治疗相关小肠结肠炎中黏膜CAR+ T细胞的扩增与细胞毒性",
-   "summary_en": "Ciltacabtagene autoleucel (cilta-cel) is a B cell maturation-antigen-targeting chimeric antigen receptor (CAR) T cell product approved for relapsed/refractory multiple myeloma treatment. Previously reported cases of post-cilta-cel immune effector cell enterocolitis (IEC-EC) have been described as a severe diarrhea associated with clonal CAR T cell populations. Here we report nine cases of cilta-cel-associated IEC-EC with CAR T cell-positive (CAR+) infiltration in 158 cilta-cel-treated patients at MD Anderson Cancer Center (incidence of 5.1% at a 6-month landmark and 5.7% globally). Cilta-cel infiltration was the primary cause of IEC-EC, and all cases demonstrated monoclonal or oligoclonal T cell populations as measured by vector integration analysis, flow cytometry and T cell receptor sequ",
-   "summary_zh": "【研究论文】Nat Med 刊载。结论要点见下方原文摘要。",
-   "citation": "Nat Med. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43058221/",
-   "date": "2026-11-19",
-   "authors": "Sainz TP, Dong S, Mundhada A, Wang W, Pleitez HG, Villela C",
-   "author_count": 37,
-   "doi": "10.1038/s41591-026-04731-w",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
    ]
   },
   {
@@ -20772,29 +21677,6 @@
    ]
   },
   {
-   "pmid": "43045795",
-   "journal": "Nature Medicine",
-   "journal_abbr": "Nat Med",
-   "title_en": "Generational gains in cognitive capacity and dementia incidence rates in Western countries.",
-   "title_zh": "西方国家认知能力的代际提升与痴呆发病率",
-   "summary_en": "The risk of developing dementia at any given age has fallen steadily in Europe and the United States over recent decades. A key unresolved question is whether recent generations reach older age with better cognitive capacity, experience slower cognitive decline, or both, as this has implications for when preventive interventions are likely to have the greatest impact. Analyzing ~783,000 episodic-memory assessments from ~219,000 individuals in five longitudinal studies followed for up to 30 years, we find that later-born generations benefit from a double dividend, with higher memory levels entering old age and slower decline thereafter. The combined advantage is large enough to plausibly account for the reported 13% per-decade decline in dementia incidence. Improvements are concentrated amo",
-   "summary_zh": "【研究论文】Nat Med 刊载。结论要点见下方原文摘要。",
-   "citation": "Nat Med. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43045795/",
-   "date": "2026-11-17",
-   "authors": "Fjell AM, Grødem EOS, Lunansky G, Vidal-Piñeiro D, Rogeberg O, Walhovd KB",
-   "author_count": 6,
-   "doi": "10.1038/s41591-026-04759-y",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "精神"
-   ]
-  },
-  {
    "pmid": "43045169",
    "journal": "BMJ",
    "journal_abbr": "BMJ",
@@ -22054,29 +22936,6 @@
    "mesh": [],
    "departments": [
     "循环器"
-   ]
-  },
-  {
-   "pmid": "43040107",
-   "journal": "Nature Medicine",
-   "journal_abbr": "Nat Med",
-   "title_en": "Addendum: A meta-analysis of GFR slope as a surrogate endpoint for kidney failure.",
-   "title_zh": "附录：以GFR斜率作为肾衰竭替代终点的荟萃分析。",
-   "summary_en": "",
-   "summary_zh": "【研究论文】Nat Med 刊载。原文未附结构化摘要。",
-   "citation": "Nat Med. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43040107/",
-   "date": "2026-11-16",
-   "authors": "Inker LA, Collier W, Greene T, Miao S, Chaudhari J, Appel GB",
-   "author_count": 27,
-   "doi": "10.1038/s41591-026-04798-5",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "肾脏/泌尿"
    ]
   },
   {
@@ -23680,29 +24539,6 @@
    "mesh": [],
    "departments": [
     "循环器"
-   ]
-  },
-  {
-   "pmid": "43020902",
-   "journal": "Nature Medicine",
-   "journal_abbr": "Nat Med",
-   "title_en": "Gut and urogenital microbiomes influence menopausal hormone therapy outcomes.",
-   "title_zh": "肠道和泌尿生殖道微生物组影响绝经激素治疗的结果。",
-   "summary_en": "",
-   "summary_zh": "【研究论文】Nat Med 刊载。原文未附结构化摘要。",
-   "citation": "Nat Med. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43020902/",
-   "date": "2026-11-13",
-   "authors": "",
-   "author_count": 0,
-   "doi": "10.1038/s41591-026-04789-6",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
    ]
   },
   {
@@ -25602,53 +26438,6 @@
    ]
   },
   {
-   "pmid": "43015401",
-   "journal": "Nature Medicine",
-   "journal_abbr": "Nat Med",
-   "title_en": "Lessons from recent investigator-initiated trials of gene-editing therapies in China.",
-   "title_zh": "从中国近期由研究者发起的基因编辑疗法试验中汲取的经验教训。",
-   "summary_en": "",
-   "summary_zh": "【研究论文】Nat Med 刊载。原文未附结构化摘要。",
-   "citation": "Nat Med. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43015401/",
-   "date": "2026-11-11",
-   "authors": "Du L, Kamenova K, Wang Z, Wang M, Li Y, Lei R",
-   "author_count": 7,
-   "doi": "10.1038/s41591-026-04768-x",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
-   ]
-  },
-  {
-   "pmid": "43015400",
-   "journal": "Nature Medicine",
-   "journal_abbr": "Nat Med",
-   "title_en": "Normalized membrane ratio of TROP2 as a predictor of clinical outcomes with datopotamab deruxtecan in non-small-cell lung cancer.",
-   "title_zh": "TROP2 的标准化膜比作为达伐单抗在非小细胞肺癌中临床结局的预测指标。",
-   "summary_en": "Datopotamab deruxtecan (Dato-DXd)-a trophoblast cell surface antigen 2 (TROP2)-directed antibody-drug conjugate-has demonstrated efficacy in patients with advanced nonsquamous non-small-cell lung cancer (NSCLC) ± actionable genomic alterations. However, TROP2 expression by pathologist assessment using conventional immunohistochemistry with visual scoring does not predict response to TROP2-directed antibody-drug conjugates in NSCLC. We developed TROP2 quantitative continuous scoring (QCS)-a fully supervised computational pathology approach that quantifies TROP2 expression in individual NSCLC cells and subcellular components from immunohistochemistry-stained slides. Using QCS to determine TROP2 expression at the tumor cell membrane and cytoplasm, normalized membrane ratio (NMR) was developed",
-   "summary_zh": "【研究论文】Nat Med 刊载。关键数据：95%、P = 0.0098。结论要点见下方原文摘要。",
-   "citation": "Nat Med. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43015400/",
-   "date": "2026-11-11",
-   "authors": "Garassino MC, Ahn MJ, Schick M, Kapil A, Paz-Ares L, Lisberg A",
-   "author_count": 25,
-   "doi": "10.1038/s41591-026-04716-9",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "肿瘤",
-    "呼吸器"
-   ]
-  },
-  {
    "pmid": "43014824",
    "journal": "BMJ",
    "journal_abbr": "BMJ",
@@ -26291,75 +27080,6 @@
    "mesh": [],
    "departments": [
     "综合"
-   ]
-  },
-  {
-   "pmid": "43009644",
-   "journal": "Nature Medicine",
-   "journal_abbr": "Nat Med",
-   "title_en": "Author Correction: Innate lymphoid cells in the initiation, regulation and resolution of inflammation.",
-   "title_zh": "作者更正：固有淋巴细胞在炎症的起始、调节和消退中的作用。",
-   "summary_en": "",
-   "summary_zh": "【研究论文】Nat Med 刊载。原文未附结构化摘要。",
-   "citation": "Nat Med. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43009644/",
-   "date": "2026-11-10",
-   "authors": "Sonnenberg GF, Artis D",
-   "author_count": 2,
-   "doi": "10.1038/s41591-026-04799-4",
-   "study_type": "",
-   "pubtypes": [
-    "Published Erratum"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
-   ]
-  },
-  {
-   "pmid": "43009643",
-   "journal": "Nature Medicine",
-   "journal_abbr": "Nat Med",
-   "title_en": "A novel candidate biomarker for detecting premalignant and early ovarian cancer.",
-   "title_zh": "一种用于检测癌前病变和早期卵巢癌的新型候选生物标志物。",
-   "summary_en": "",
-   "summary_zh": "【研究论文】Nat Med 刊载。原文未附结构化摘要。",
-   "citation": "Nat Med. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43009643/",
-   "date": "2026-11-10",
-   "authors": "Monson KR, Zamarin D",
-   "author_count": 2,
-   "doi": "10.1038/s41591-026-04755-2",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "肿瘤"
-   ]
-  },
-  {
-   "pmid": "43009642",
-   "journal": "Nature Medicine",
-   "journal_abbr": "Nat Med",
-   "title_en": "Blood-based RNA biomarker for the early detection of ovarian cancer.",
-   "title_zh": "用于卵巢癌早期检测的血液RNA生物标志物。",
-   "summary_en": "Flower-Win/Lose signaling underlies a tumor-host fitness conflict in ovarian cancer, in which tumor-derived exosomal Tu-stroma reduces the fitness of surrounding host cells, favoring tumor expansion within host tissues. High-grade serous carcinoma (HGSC), the most prevalent histotype of epithelial ovarian cancer and leading cause of ovarian-cancer-related mortality, arises from serous tubal intraepithelial carcinoma (STIC), a noninvasive precursor typically identifiable only by histopathologic examination of excised fallopian tube tissue. Here we evaluated Tu-stroma, a tumor-associated long noncoding RNA enriched in serum extracellular vesicles (EVs), as a circulating biomarker in STIC and early-stage HGSC, representing the earliest histopathologically defined phases of disease. Tu-stroma ",
-   "summary_zh": "【研究论文】Nat Med 刊载。结论要点见下方原文摘要。",
-   "citation": "Nat Med. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43009642/",
-   "date": "2026-11-10",
-   "authors": "Wilhelm J, Kumar A, Vasiyani H, Mamidi N, Sun Z, Gogna A",
-   "author_count": 100,
-   "doi": "10.1038/s41591-026-04732-9",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "肿瘤"
    ]
   },
   {
@@ -27691,29 +28411,6 @@
    "authors": "Linder KA, Malani PN",
    "author_count": 2,
    "doi": "10.1001/jama.2026.14866",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
-   ]
-  },
-  {
-   "pmid": "43003903",
-   "journal": "Nature Medicine",
-   "journal_abbr": "Nat Med",
-   "title_en": "An ulcerative colitis taxonomy defined by individual patient-reported response trajectories.",
-   "title_zh": "一种由个体患者报告的缓解轨迹定义的溃疡性结肠炎分类法。",
-   "summary_en": "A barrier to precision medicine for ulcerative colitis (UC) is the inability to predict and mechanistically explain treatment responses. Using patient-reported outcomes (PROs) from a phase 3b comparative trial of 768 participants, we identified four distinct patient response-trajectory groups for vedolizumab (anti-integrin) and adalimumab (antitumor necrosis factor). Validation in a second phase 3 trial of 576 participants linked PRO-defined vedolizumab trajectories to long-term disease complications. Bulk, single cell, and spatial transcriptomics and proteomics identified vascular inflammation as associated with vedolizumab nonresponse through interactions between SPP1+ macrophages and endothelial cells. In two separate real-world cohorts of 4,981 and 3,854 patients with UC, concomitant u",
-   "summary_zh": "【研究论文】Nat Med 刊载。结论要点见下方原文摘要。",
-   "citation": "Nat Med. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43003903/",
-   "date": "2026-11-09",
-   "authors": "Schreiber S, Yajnik V, Wei C, Paraskevopoulou MD, Farahmand S, Cheng J",
-   "author_count": 23,
-   "doi": "10.1038/s41591-026-04741-8",
    "study_type": "研究论文",
    "pubtypes": [
     "Journal Article"
@@ -29253,29 +29950,6 @@
    ]
   },
   {
-   "pmid": "42988934",
-   "journal": "Nature Medicine",
-   "journal_abbr": "Nat Med",
-   "title_en": "Opposing microbiome-mediated axes link modifiable lifestyles to health and chronic diseases.",
-   "title_zh": "对立的微生物组介导轴将可改变的生活方式与健康和慢性疾病联系起来。",
-   "summary_en": "Analyses disentangling the role of the gut microbiome in linking lifestyle factors to health outcomes remain limited. Here, using fecal shotgun metagenomics from 6,803 adults in the Japanese 4D cohort, we identified two opposing microbiome-mediated axes linking lifestyle to health and 15 diseases. A health-associated axis enriched in microbial metabolism of dietary components was linked to plant-based, soy and dairy intake. In contrast, a disease-associated axis, enriched in oral-derived bacteria and pathobionts, was linked to refined carbohydrates and sedentary behavior. Starter culture microorganisms used to ferment foods did not show statistically significant mediation of the observed health effects. Alcohol was associated with both health- and disease-oriented mediation patterns involv",
-   "summary_zh": "【研究论文】Nat Med 刊载。结论要点见下方原文摘要。",
-   "citation": "Nat Med. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42988934/",
-   "date": "2026-11-05",
-   "authors": "Nagata N, Wei R, Kaneko G, Nishijima S, Aoki R, Kojima Y",
-   "author_count": 21,
-   "doi": "10.1038/s41591-026-04744-5",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
-   ]
-  },
-  {
    "pmid": "42988422",
    "journal": "BMJ",
    "journal_abbr": "BMJ",
@@ -30355,54 +31029,6 @@
    ]
   },
   {
-   "pmid": "42982997",
-   "journal": "Nature Medicine",
-   "journal_abbr": "Nat Med",
-   "title_en": "A tumor transcriptomic atlas across eight decades of life reveals distinct features of early-onset colorectal cancer.",
-   "title_zh": "跨越人生八十年的肿瘤转录组图谱揭示早发性结直肠癌的独特特征",
-   "summary_en": "",
-   "summary_zh": "【研究论文】Nat Med 刊载。原文未附结构化摘要。",
-   "citation": "Nat Med. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42982997/",
-   "date": "2026-11-04",
-   "authors": "",
-   "author_count": 0,
-   "doi": "10.1038/s41591-026-04771-2",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "肿瘤",
-    "消化器"
-   ]
-  },
-  {
-   "pmid": "42982996",
-   "journal": "Nature Medicine",
-   "journal_abbr": "Nat Med",
-   "title_en": "Perioperative ivonescimab with or without chemotherapy in resectable non-small cell lung cancer: a phase 2 trial.",
-   "title_zh": "围手术期ivonescimab联合或不联合化疗治疗可切除非小细胞肺癌：一项2期试验",
-   "summary_en": "Resectable non-small cell lung cancer (NSCLC) carries a high risk of postoperative recurrence, underscoring the need for effective perioperative therapies. This nonrandomized, noncomparative phase 2 trial evaluated neoadjuvant ivonescimab monotherapy (cohort 1) or in combination with chemotherapy (cohort 2), followed by surgery and adjuvant ivonescimab. In cohort 2, the major pathological response (MPR) rate was 70.1% (47/67; 95% confidence interval (CI) = 57.7-80.7); the lower bound of the 80% two-sided CI exceeded the historical control rate of 41% and the primary endpoint was met. The MPR rate in cohort 1 was 60.0% (6/10; 95% CI = 26.2-87.8). Among patients who achieved MPR, 83.3% (5/6) in cohort 1 and 97.9% (46/47) in cohort 2 had residual viable tumor (RVT) of ≤5%, respectively. Grade",
-   "summary_zh": "【研究论文】Nat Med 刊载。结论要点见下方原文摘要。",
-   "citation": "Nat Med. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42982996/",
-   "date": "2026-11-04",
-   "authors": "Zhao X, Zhang B, Li C, Zhang L, Wang M, Tian Z",
-   "author_count": 31,
-   "doi": "10.1038/s41591-026-04745-4",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "肿瘤",
-    "呼吸器"
-   ]
-  },
-  {
    "pmid": "42982514",
    "journal": "BMJ",
    "journal_abbr": "BMJ",
@@ -31128,76 +31754,6 @@
    "authors": "Charlton BM, Hoatson T, Dragon CN, Hughes LD",
    "author_count": 4,
    "doi": "10.1001/jama.2026.19675",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
-   ]
-  },
-  {
-   "pmid": "42977760",
-   "journal": "Nature Medicine",
-   "journal_abbr": "Nat Med",
-   "title_en": "Publisher Correction: Molecular predictors of minimal residual disease in newly diagnosed multiple myeloma treated with quadruplet therapy.",
-   "title_zh": "出版商更正：接受四联疗法治疗的新诊断多发性骨髓瘤微小残留病的分子预测因素。",
-   "summary_en": "",
-   "summary_zh": "【研究论文】Nat Med 刊载。原文未附结构化摘要。",
-   "citation": "Nat Med. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42977760/",
-   "date": "2026-11-03",
-   "authors": "Magrangeas F, Cherkaoui M, Bessonneau-Gaborit V, Derrien J, Chevalier C, Guérin-Charbonnel C",
-   "author_count": 23,
-   "doi": "10.1038/s41591-026-04792-x",
-   "study_type": "",
-   "pubtypes": [
-    "Published Erratum"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
-   ]
-  },
-  {
-   "pmid": "42977759",
-   "journal": "Nature Medicine",
-   "journal_abbr": "Nat Med",
-   "title_en": "Author Correction: In vivo base editing gene therapy for heterozygous familial hypercholesterolemia: a phase 1 trial.",
-   "title_zh": "作者更正：针对杂合子家族性高胆固醇血症的体内碱基编辑基因治疗：一项1期试验。",
-   "summary_en": "",
-   "summary_zh": "【研究论文】Nat Med 刊载。原文未附结构化摘要。",
-   "citation": "Nat Med. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42977759/",
-   "date": "2026-11-03",
-   "authors": "Wan P, Tang S, Lin D, Lu Y, Long M, Xiao L",
-   "author_count": 16,
-   "doi": "10.1038/s41591-026-04786-9",
-   "study_type": "",
-   "pubtypes": [
-    "Published Erratum"
-   ],
-   "mesh": [],
-   "departments": [
-    "内分泌/代谢",
-    "遗传/基因"
-   ]
-  },
-  {
-   "pmid": "42977757",
-   "journal": "Nature Medicine",
-   "journal_abbr": "Nat Med",
-   "title_en": "Heterogeneity of microbiome responses to menopausal hormone therapy among perimenopausal women.",
-   "title_zh": "围绝经期女性微生物组对绝经激素治疗反应的异质性。",
-   "summary_en": "Menopausal hormone therapy (MHT) alleviates climacteric symptoms, yet its microbiome-wide effects and efficacy determinants remain unclear. Here we show that oral estradiol/dydrogesterone, given for 6 months to 356 perimenopausal women, improved neuroendocrine, metabolic and symptom outcomes and induced site-specific microbial remodeling. Vaginocervical and urinary niches showed the most pronounced restructuring, with moderate oral and minimal gut changes. MHT increased vaginocervical Lactobacillus crispatus and reduced Gardnerella vaginalis. Higher baseline vaginocervical L. crispatus predicted greater postintervention vaginocervical and urinary colonization and superior Female Sexual Function Index improvement. Baseline vaginocervical community types determined differential outcomes: G. ",
-   "summary_zh": "【研究论文】Nat Med 刊载。结论要点见下方原文摘要。",
-   "citation": "Nat Med. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42977757/",
-   "date": "2026-11-03",
-   "authors": "Chen C, Hao L, Xie W, Tang R, Guo R, Zhang Z",
-   "author_count": 28,
-   "doi": "10.1038/s41591-026-04737-4",
    "study_type": "研究论文",
    "pubtypes": [
     "Journal Article"
@@ -33430,7 +33986,7 @@
    "title_en": "Global and regional burden of measles and vaccine coverage among children under 5 years, 1990-2023: a Global Burden of Disease Study.",
    "title_zh": "1990-2023年全球及区域5岁以下儿童麻疹负担与疫苗覆盖率：全球疾病负担研究",
    "summary_en": "Measles remains a leading cause of vaccine-preventable burden among children, particularly in low-income settings. Despite decades of progress, there are indications of measles resurgence due to stagnation in vaccine coverage. Here, using the Global Burden of Diseases, Injuries and Risk Factors Study (GBD) 2023, we systematically assessed measles incidence, mortality, disability-adjusted life years (DALYs) and vaccine coverage (measles-containing vaccine 1 (MCV1) and measles-containing vaccine 2 (MCV2)) among children under 5 years of age across 204 countries and territories from 1990 to 2023. Between 1990 and 2019, global measles incidence and mortality declined by approximately 80% and 90%, respectively, but rebounded sharply after 2020, with 15.6 million cases and 118,000 deaths estimat",
-   "summary_zh": "【研究论文】Nat Med 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Nat Med 刊载。原文未附结构化摘要。",
    "citation": "Nat Med. 2026; 32(11): 4002-4020",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42907529/",
    "date": "2026-11-01",
@@ -33489,7 +34045,7 @@
    "title_en": "Global, regional and national burden of pertussis in 1990-2023: a Global Burden of Disease study.",
    "title_zh": "1990-2023年全球、区域及国家百日咳负担：全球疾病负担研究",
    "summary_en": "Despite long-standing immunization programs, pertussis remains a major cause of vaccine-preventable mortality, particularly among infants. Here we present a primary assessment of global pertussis incidence, mortality and disability-adjusted life years across 204 countries and territories from 1990 to 2023. We show that despite short-term pandemic-period fluctuations, the dominant global pattern from 1990 to 2023 was long-term decline: age-standardized mortality decreased by 61.2% and age-standardized incidence by 41.6%. Relative to the anomalously low pandemic-period estimates, incidence and mortality rebounded by 102.6% (95% uncertainty interval, 77.0-128.2%) and 66.1% (95% uncertainty interval, 2.4-174.5%), respectively, between 2020 and 2023. In 2023 alone, we estimated 18.9 million cas",
-   "summary_zh": "【研究论文】Nat Med 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Nat Med 刊载。原文未附结构化摘要。",
    "citation": "Nat Med. 2026; 32(11): 4021-4035",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42907527/",
    "date": "2026-11-01",
@@ -33547,7 +34103,7 @@
    "title_en": "Molecular predictors of minimal residual disease in newly diagnosed multiple myeloma treated with quadruplet therapy.",
    "title_zh": "接受四联疗法的新诊断多发性骨髓瘤微小残留病的分子预测因子",
    "summary_en": "Quadruplet therapy, combining anti-CD38 antibodies, immunomodulatory drugs, proteasome inhibitors and dexamethasone, is now the standard induction treatment for newly diagnosed multiple myeloma (NDMM). However, treatment response is heterogeneous and molecular predictors are needed to guide early therapeutic decisions. We performed integrated genomic, transcriptomic and epigenomic profiling of 423 tumor samples from patients with NDMM from the MIDAS cohort to characterize molecular heterogeneity and its association with measurable residual disease (MRD) after quadruplet induction with isatuximab, carfilzomib, lenalidomide and dexamethasone (Isa-KRd). Postinduction MRD-negativity rates varied significantly across gene expression subtypes, with HP1/HP3 and MS groups showing superior response",
-   "summary_zh": "【研究论文】Nat Med 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Nat Med 刊载。原文未附结构化摘要。",
    "citation": "Nat Med. 2026; 32(11): 4103-4116",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42897348/",
    "date": "2026-11-01",
@@ -33649,7 +34205,7 @@
    "title_en": "Real-world, digital-first delivery of GLP-1 receptor agonist therapy in women.",
    "title_zh": "女性中GLP-1受体激动剂治疗的数字化优先真实世界实施",
    "summary_en": "Glucagon-like peptide-1 receptor agonists (GLP-1RAs) have demonstrated substantial weight reduction and cardiometabolic benefit in randomized trials; however, prospective implementation evidence from digital care models and female sex community populations remains limited. Here we report outcomes from an observational study of 8,127 women initiating GLP-1RA therapy (99.8% tirzepatide) through a structured digital program incorporating mandatory biochemical monitoring, weekly video-supported follow-up and clinician-guided dose titration in the UK. Mean weight reduction was 16.1 kg (95% confidence interval 15.9 to 16.2; P < 0.001), representing 15.5% of baseline weight; 83.1% achieved ≥10% and 22.4% achieved ≥20% weight loss, with consistent responses across age, baseline weight and socioeco",
-   "summary_zh": "【观察性研究】Nat Med 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【观察性研究】Nat Med 刊载。原文未附结构化摘要。",
    "citation": "Nat Med. 2026; 32(11): 4319-4329",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42888249/",
    "date": "2026-11-01",
@@ -33731,7 +34287,7 @@
    "title_en": "Talazoparib plus enzalutamide in high-volume metastatic hormone-naive prostate cancer: a randomized phase 2 trial.",
    "title_zh": "Talazoparib联合enzalutamide治疗高瘤负荷转移性激素初治前列腺癌：一项随机2期试验",
    "summary_en": "Combining inhibition of poly(ADP-ribose) polymerase and androgen receptor (AR) pathway has demonstrated clinical activity in men with metastatic prostate cancer, although the extent of benefit in tumors lacking homologous recombination repair (HRR) gene alterations remains uncertain. We conducted a randomized phase 2 trial evaluating talazoparib plus enzalutamide versus enzalutamide alone in men with high-volume metastatic hormone-naive prostate cancer (mHNPC). Fifty-four patients starting androgen deprivation therapy received two cycles of enzalutamide lead-in before 1:2 randomization to enzalutamide (n = 17) or enzalutamide plus talazoparib (n = 37). The primary endpoint was met, with a 73% prostate-specific antigen (PSA) <0.2 ng ml-1 response rate at 12 months in the combination arm (95",
-   "summary_zh": "【随机对照试验】Nat Med 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【随机对照试验】Nat Med 刊载。原文未附结构化摘要。",
    "citation": "Nat Med. 2026; 32(11): 4079-4090",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42875559/",
    "date": "2026-11-01",
@@ -33767,7 +34323,7 @@
    "title_en": "Personalized neoantigen-targeting cancer vaccines in ovarian cancer: a phase 1 trial.",
    "title_zh": "个性化新抗原靶向癌症疫苗治疗卵巢癌：一项1期试验",
    "summary_en": "Personalized neoantigen-targeting cancer vaccines in the adjuvant setting are of increasing interest across malignancies. Here we report the results of a phase 1 clinical trial testing the feasibility and safety of personalized neoantigen-targeting cancer vaccines for high-grade epithelial ovarian cancer. 'NeoVax' consisted of pools of synthetic long peptides targeting patient-specific neoantigens admixed with the immunostimulant poly-ICLC, was combined with delayed administration of anti-PD-1 antibody, and was tested in ten patients (one newly diagnosed patient (Cohort A) and nine patients at first recurrence (Cohort B)) with platinum-sensitive ovarian cancer following standard-of-care platinum doublet chemotherapy. Nine of 12 evaluable Cohort B patients were vaccinated (75%, 90% CI 47-93",
-   "summary_zh": "【I 期临床试验】Nat Med 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【I 期临床试验】Nat Med 刊载。原文未附结构化摘要。",
    "citation": "Nat Med. 2026; 32(11): 4160-4171",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42875558/",
    "date": "2026-11-01",
@@ -33849,7 +34405,7 @@
    "title_en": "Human-artificial intelligence collaboration for comanaging epilepsy in real time.",
    "title_zh": "人机协作实时共同管理癫痫",
    "summary_en": "One-third of the world's 70 million people with epilepsy have seizures uncontrolled by medication, and implantable devices are a promising treatment. These devices can detect impending seizures, missed medication and impaired cognition, but, like most medical devices, they cannot share this information with patients in real time. This is a missed opportunity for devices to learn from clinical events and teach patients how their behaviors affect their health. Here we present a device platform that converses with patients to help them manage their epilepsy. The inpatient prototype links scalp and intracranial electroencephalography (EEG) to a secure, large language model-based artificial intelligence (AI) that communicates bidirectionally through a smartphone app. The AI processes biomarkers",
-   "summary_zh": "【研究论文】Nat Med 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Nat Med 刊载。原文未附结构化摘要。",
    "citation": "Nat Med. 2026; 32(11): 4280-4288",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42869994/",
    "date": "2026-11-01",
@@ -33882,7 +34438,7 @@
    "title_en": "A health-system-scale, episode-resolved multimodal atlas of cancer cachexia.",
    "title_zh": "健康系统规模、按发作解析的癌症恶病质多模态图谱",
    "summary_en": "Cancer cachexia is a wasting syndrome with outsized impact on morbidity and mortality, yet its drivers and systemic consequences remain poorly defined. In this study, we repurposed longitudinal clinicogenomic data from 52,236 patients with cancer profiled by MSK-IMPACT (2010-2024) at Memorial Sloan Kettering Cancer Center to define episode-resolved trajectories of consensus-defined cachectic weight loss and linked these events to outcomes, serology and tumor genotypes. Cachectic episodes clustered near periods of disease progression and were associated with inferior outcomes in nearly all cancer types. Across diverse malignancies, cachectic weight loss episodes exhibited a consistent serologic signature characterized by lower albumin and hemoglobin and higher levels of liver enzymes. Numer",
-   "summary_zh": "【研究论文】Nat Med 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Nat Med 刊载。原文未附结构化摘要。",
    "citation": "Nat Med. 2026; 32(11): 4148-4159",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42864412/",
    "date": "2026-11-01",
@@ -33962,7 +34518,7 @@
    "title_en": "Extended follow-up of in vivo BCMA CAR-T therapy in relapsed/refractory multiple myeloma.",
    "title_zh": "体内BCMA CAR-T疗法治疗复发/难治性多发性骨髓瘤的延长随访。",
    "summary_en": "Data on long-term outcomes of in vivo chimeric antigen receptor T cell (CAR‑T) therapy remain scarce. We previously reported preliminary safety and efficacy data of in vivo B-cell maturation antigen (BCMA) CAR‑T (ESO-T01), in four patients with relapsed/refractory multiple myeloma, without leukapheresis and lymphodepletion, with up to 3 months of follow-up. The primary endpoints included safety and tolerability, while the secondary endpoints comprised efficacy, pharmacokinetics and pharmacodynamics. All patients developed dual-phase cytokine release syndrome (grades 1-3) and hematotoxicities (grade ≥3). One patient developed grade 1 immune effector cell-associated neurotoxicity syndrome. The objective response rate reached 100% (two stringent complete response and two partial response). He",
-   "summary_zh": "【I 期临床试验】Nat Med 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【I 期临床试验】Nat Med 刊载。原文未附结构化摘要。",
    "citation": "Nat Med. 2026; 32(11): 4117-4126",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42839103/",
    "date": "2026-11-01",
@@ -33997,7 +34553,7 @@
    "title_en": "Oral small-molecule GLP-1RA safiglipron versus dapagliflozin in type 2 diabetes: a randomized, double-blind, active-comparator-controlled phase 3 trial.",
    "title_zh": "口服小分子GLP-1RA safiglipron对比达格列净治疗2型糖尿病：一项随机、双盲、活性对照3期试验。",
    "summary_en": "Safiglipron is an oral small-molecule glucagon-like peptide-1 (GLP-1) receptor agonist administered without fasting or dietary restrictions. We evaluated its efficacy and safety versus dapagliflozin in OUTSTAND-2, a phase 3, multicenter, randomized, double-blind, double-dummy, active-comparator-controlled trial conducted at 98 sites in China. We randomized 810 adults (mean hemoglobin A1C (HbA1c) 8.60%, median diabetes duration 5.0 years, 35.7% women) to safiglipron 30 mg (n = 202), safiglipron 60 mg (n = 203), safiglipron 90 mg (n = 203) or dapagliflozin 10 mg (n = 202) for 32 weeks, followed by a 20-week active-treatment extension. For the primary endpoint, treatment differences versus dapagliflozin in change from baseline in HbA1c at week 32 under the primary non-inferiority estimand wer",
-   "summary_zh": "【随机对照试验】Nat Med 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【随机对照试验】Nat Med 刊载。原文未附结构化摘要。",
    "citation": "Nat Med. 2026; 32(11): 4340-4349",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42834229/",
    "date": "2026-11-01",
@@ -35637,53 +36193,6 @@
    "mesh": [],
    "departments": [
     "综合"
-   ]
-  },
-  {
-   "pmid": "42957778",
-   "journal": "Nature Medicine",
-   "journal_abbr": "Nat Med",
-   "title_en": "5-year outcomes of chemotherapy de-escalation in HER2-positive early breast cancer and exploratory circulating tumor DNA analyses from the randomized phase 2 PHERGain trial.",
-   "title_zh": "HER2阳性早期乳腺癌化疗降阶梯的5年结局及随机2期PHERGain试验的探索性循环肿瘤DNA分析",
-   "summary_en": "PHERGain was a randomized, non-comparative phase 2 trial evaluating a positron 18F-fluorodeoxyglucose-positron emission tomography (18F-FDG-PET)-guided, pathological complete response (pCR)-adapted strategy to omit chemotherapy in HER2-positive early breast cancer. Female patients with HER2-positive stages I-IIIA operable breast cancer (tumor size ≥ 1.5 cm) were randomized to receive chemotherapy plus trastuzumab and pertuzumab (HP; group A) or HP ± endocrine therapy (group B). In group B, treatment was adapted according to 18F-FDG-PET response after two cycles and pCR, with chemotherapy administered to nonresponders or patients without pCR. We previously reported that this de-escalation approach revealed a 3-year invasive disease-free survival (iDFS) of 94.3% (95% confidence interval (CI)",
-   "summary_zh": "【研究论文】Nat Med 刊载。原文未附结构化摘要。",
-   "citation": "Nat Med. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42957778/",
-   "date": "2026-10-29",
-   "authors": "Pérez-García JM, Cortés J, Ruiz-Borrego M, Stradella A, Bermejo B, Escrivá-de-Romaní S",
-   "author_count": 34,
-   "doi": "10.1038/s41591-026-04723-w",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "肿瘤"
-   ]
-  },
-  {
-   "pmid": "42957776",
-   "journal": "Nature Medicine",
-   "journal_abbr": "Nat Med",
-   "title_en": "Insights into early-onset colorectal cancer from a single-nucleus RNA-seq atlas of colorectal cancer across the age continuum.",
-   "title_zh": "从跨年龄连续谱结直肠癌单核RNA-seq图谱洞察早发性结直肠癌",
-   "summary_en": "The incidence of early-onset colorectal cancer (EO-CRC; diagnosed before age 50 years) is increasing worldwide. Although current data indicate that EO-CRC may be biologically distinct from average-onset CRC (AO-CRC; diagnosed at age ≥50 years), molecular differences remain poorly defined. To address this knowledge gap, we generated a single-nucleus RNA sequencing (snRNA-seq) atlas from 189 primary CRC tumors (54 EO-CRC, 135 AO-CRC) spanning eight decades of life, with at least 20 tumors in most age decades. Our analyses stratified tumors by microsatellite status and accounted for tumor sidedness, stage, patient sex and neoadjuvant treatment history, modeling age continuously or categorically (EO-CRC versus AO-CRC). Among microsatellite-stable (MSS) tumors, those from younger patients were ",
-   "summary_zh": "【研究论文】Nat Med 刊载。原文未附结构化摘要。",
-   "citation": "Nat Med. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42957776/",
-   "date": "2026-10-29",
-   "authors": "Porter CBM, Murphy SP, Cazaubiel J, Delorey TM, Amir-Zilberstein L, Ashenberg O",
-   "author_count": 23,
-   "doi": "10.1038/s41591-026-04721-y",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "肿瘤",
-    "消化器"
    ]
   },
   {
@@ -37438,29 +37947,6 @@
    ]
   },
   {
-   "pmid": "42951927",
-   "journal": "Nature Medicine",
-   "journal_abbr": "Nat Med",
-   "title_en": "Editorial Expression of Concern: MicroRNA-133 controls cardiac hypertrophy.",
-   "title_zh": "编辑关注声明：MicroRNA-133调控心脏肥大",
-   "summary_en": "",
-   "summary_zh": "【研究论文】Nat Med 刊载。原文未附结构化摘要。",
-   "citation": "Nat Med. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42951927/",
-   "date": "2026-10-28",
-   "authors": "Carè A, Catalucci D, Felicetti F, Bonci D, Addario A, Gallo P",
-   "author_count": 22,
-   "doi": "10.1038/s41591-026-04748-1",
-   "study_type": "",
-   "pubtypes": [
-    "Expression of Concern"
-   ],
-   "mesh": [],
-   "departments": [
-    "循环器"
-   ]
-  },
-  {
    "pmid": "42951283",
    "journal": "BMJ",
    "journal_abbr": "BMJ",
@@ -38232,52 +38718,6 @@
    ]
   },
   {
-   "pmid": "42946880",
-   "journal": "Nature Medicine",
-   "journal_abbr": "Nat Med",
-   "title_en": "Author Correction: Toripalimab or placebo plus chemotherapy as first-line treatment in advanced nasopharyngeal carcinoma: a multicenter randomized phase 3 trial.",
-   "title_zh": "作者更正：特瑞普利单抗或安慰剂联合化疗作为晚期鼻咽癌一线治疗：多中心随机3期试验",
-   "summary_en": "",
-   "summary_zh": "【研究论文】Nat Med 刊载。原文未附结构化摘要。",
-   "citation": "Nat Med. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42946880/",
-   "date": "2026-10-27",
-   "authors": "Mai HQ, Chen QY, Chen D, Hu C, Yang K, Wen J",
-   "author_count": 37,
-   "doi": "10.1038/s41591-026-04751-6",
-   "study_type": "",
-   "pubtypes": [
-    "Published Erratum"
-   ],
-   "mesh": [],
-   "departments": [
-    "肿瘤"
-   ]
-  },
-  {
-   "pmid": "42946878",
-   "journal": "Nature Medicine",
-   "journal_abbr": "Nat Med",
-   "title_en": "Persistent and compartmentalized T cell immunity in ALS.",
-   "title_zh": "ALS中持续且区室化的T细胞免疫",
-   "summary_en": "Amyotrophic lateral sclerosis is a fatal neurodegenerative disease increasingly linked to T cell responses, although the mechanisms driving T cell activation and disease progression remain unclear. Here we used single-cell RNA and T cell receptor sequencing, longitudinal immune profiling and imaging flow cytometry to identify long-lived intrathecal clonotypes and antigen-presenting cell-T cell complexes displaying features of immunological synapse formation, consistent with intrathecal antigen presentation. Higher frequencies of CD4+ effector, CD4+ regulatory and CD8+ T cells in cerebrospinal fluid (CSF) were associated with slower disease progression, whereas increased circulating CD4+ effector and regulatory T cells were associated with faster progression. T cell clonotypes shared betwee",
-   "summary_zh": "【研究论文】Nat Med 刊载。原文未附结构化摘要。",
-   "citation": "Nat Med. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42946878/",
-   "date": "2026-10-27",
-   "authors": "Chen Z, Mansikkaviita J, Seitz C, Yazdani S, Lehikoinen J, Deeba E",
-   "author_count": 14,
-   "doi": "10.1038/s41591-026-04728-5",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "精神"
-   ]
-  },
-  {
    "pmid": "42946378",
    "journal": "BMJ",
    "journal_abbr": "BMJ",
@@ -38729,53 +39169,6 @@
    "mesh": [],
    "departments": [
     "儿科"
-   ]
-  },
-  {
-   "pmid": "42934329",
-   "journal": "Nature Medicine",
-   "journal_abbr": "Nat Med",
-   "title_en": "Publisher Correction: Phenomic profiles and disease patterns of 1.9 million participants from Our Future Health.",
-   "title_zh": "出版商更正：Our Future Health中190万参与者的表型组特征与疾病模式",
-   "summary_en": "",
-   "summary_zh": "【研究论文】Nat Med 刊载。原文未附结构化摘要。",
-   "citation": "Nat Med. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42934329/",
-   "date": "2026-10-26",
-   "authors": "Straub VJ, Benonisdottir S, Bentivoglio GS, Wary N, Campbell R, Kong A",
-   "author_count": 7,
-   "doi": "10.1038/s41591-026-04774-z",
-   "study_type": "",
-   "pubtypes": [
-    "Published Erratum"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
-   ]
-  },
-  {
-   "pmid": "42934328",
-   "journal": "Nature Medicine",
-   "journal_abbr": "Nat Med",
-   "title_en": "Author Correction: Liquid biopsy for early detection of pancreatic ductal adenocarcinoma.",
-   "title_zh": "作者更正：液体活检用于胰腺导管腺癌的早期检测",
-   "summary_en": "",
-   "summary_zh": "【研究论文】Nat Med 刊载。原文未附结构化摘要。",
-   "citation": "Nat Med. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42934328/",
-   "date": "2026-10-26",
-   "authors": "Xu C, Mannucci A, Han H, Munoz RM, Cridebring D, Darabi S",
-   "author_count": 33,
-   "doi": "10.1038/s41591-026-04775-y",
-   "study_type": "",
-   "pubtypes": [
-    "Published Erratum"
-   ],
-   "mesh": [],
-   "departments": [
-    "肿瘤",
-    "消化器"
    ]
   },
   {
@@ -39880,52 +40273,6 @@
     "肿瘤",
     "消化器",
     "疫苗"
-   ]
-  },
-  {
-   "pmid": "42919965",
-   "journal": "Nature Medicine",
-   "journal_abbr": "Nat Med",
-   "title_en": "The human microbiome and chronic disease: ten strategic priorities for research and public health.",
-   "title_zh": "人类微生物组与慢性病：研究与公共卫生的十项战略优先事项",
-   "summary_en": "",
-   "summary_zh": "【研究论文】Nat Med 刊载。原文未附结构化摘要。",
-   "citation": "Nat Med. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42919965/",
-   "date": "2026-10-23",
-   "authors": "Blaser MJ, Bushman FD, Dominguez-Bello MG, Elinav E, Khare S, Knight R",
-   "author_count": 13,
-   "doi": "10.1038/s41591-026-04730-x",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "公共卫生"
-   ]
-  },
-  {
-   "pmid": "42919964",
-   "journal": "Nature Medicine",
-   "journal_abbr": "Nat Med",
-   "title_en": "Determinants of response to CAR T cell therapy in a multicenter, multi-trial cohort analysis of patients with lymphoma.",
-   "title_zh": "淋巴瘤患者多中心多试验队列分析中CAR T细胞治疗应答的决定因素",
-   "summary_en": "In patients with non-Hodgkin lymphoma (NHL) treated with chimeric antigen receptor (CAR) T cell therapy, factors associated with efficacy overlap with prognostic biomarkers. Currently, there is no consensus on optimal product characteristics. We analyzed the phenotypic attributes of the anti-CD19 CAR T therapy axicabtagene ciloleucel (axi-cel) from 580 patients with NHL across multiple clinical trials with long-term follow-up (median, 41.9 months). A high proportion of naive-like (CCR7+CD45RA+) T cells was the most significant feature associated with prolonged progression-free survival (PFS; hazard ratio = 0.46, 95% confidence interval: 0.31-0.68, P = 9.8 × 10-5, high versus low naive-like T cell groups) without impacting safety. The relationship between naive-like T cells and efficacy was",
-   "summary_zh": "【研究论文】Nat Med 刊载。原文未附结构化摘要。",
-   "citation": "Nat Med. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42919964/",
-   "date": "2026-10-23",
-   "authors": "Budka J, Davis M, Cao S, Ding J, Margaitis J, Zhang W",
-   "author_count": 18,
-   "doi": "10.1038/s41591-026-04707-w",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "肿瘤"
    ]
   },
   {
@@ -41795,29 +42142,6 @@
    ]
   },
   {
-   "pmid": "42888247",
-   "journal": "Nature Medicine",
-   "journal_abbr": "Nat Med",
-   "title_en": "EGFR-targeted antibody-toxin conjugate in recurrent glioma: a phase 1 trial.",
-   "title_zh": "EGFR靶向抗体-毒素偶联物治疗复发性胶质瘤：一项1期试验",
-   "summary_en": "D2C7-ATC is a recombinant antibody-toxin conjugate (ATC) targeting wild-type epidermal growth factor receptor (EGFR) and mutant EGFR variant III (EGFRvIII). We conducted a single-arm, single-site, open-label phase 1 trial evaluating a single infusion of D2C7-ATC via convection-enhanced delivery in the enhancing disease of 81 patients with biopsy-confirmed recurrent malignant glioma. The primary objective was to determine toxicity and the recommended phase 2 dose (RP2D) of D2C7-ATC. Secondary objectives included describing overall survival (OS) and assessing the association between EGFR expression and OS. The median overall survival (mOS) was 7.9 months among 72 patients with isocitrate dehydrogenase wild-type recurrent glioblastoma (IDHwt rGBM), including 35 patients in the dose-escalation",
-   "summary_zh": "【研究论文】Nat Med 刊载。原文未附结构化摘要。",
-   "citation": "Nat Med. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42888247/",
-   "date": "2026-10-16",
-   "authors": "Chandramohan V, Herndon JE, Barnwal A, Ayasoufi K, Yan W, Stevenson K",
-   "author_count": 22,
-   "doi": "10.1038/s41591-026-04715-w",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
-   ]
-  },
-  {
    "pmid": "42881268",
    "journal": "Nature Medicine",
    "journal_abbr": "Nat Med",
@@ -43072,29 +43396,6 @@
    ]
   },
   {
-   "pmid": "42855584",
-   "journal": "Nature Medicine",
-   "journal_abbr": "Nat Med",
-   "title_en": "AI-assisted scoping review of code sharing in clinical prediction model research.",
-   "title_zh": "人工智能辅助的范围综述：临床预测模型研究中的代码共享",
-   "summary_en": "Clinical prediction models are increasingly deployed to support diagnostic and prognostic decisions, making reproducibility essential for assessing their reliability and generalizability. Analytical code supports independent assessment of these processes, yet its availability in the literature remains limited. This scoping review quantifies current practices in sharing analytical code to inform the development of TRIPOD-Code, a reporting guideline for code availability and reproducibility. Here a large-language-model-assisted pipeline was developed to screen articles citing TRIPOD or TRIPOD+AI, extract repository links and assess retrieved repositories against 14 predefined reproducibility-related features. Among 3,967 articles, 482 (12.2%) included code-sharing statements. Sharing prevale",
-   "summary_zh": "【研究论文】Nat Med 刊载。原文未附结构化摘要。",
-   "citation": "Nat Med. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42855584/",
-   "date": "2026-10-09",
-   "authors": "Sounack T, Giancotti R, Gao CA, Barreñada L, Lee H, Lee HC",
-   "author_count": 11,
-   "doi": "10.1038/s41591-026-04691-1",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
-   ]
-  },
-  {
    "pmid": "42842726",
    "journal": "Science Translational Medicine",
    "journal_abbr": "Sci Transl Med",
@@ -43384,29 +43685,6 @@
    ],
    "departments": [
     "妇产"
-   ]
-  },
-  {
-   "pmid": "42839102",
-   "journal": "Nature Medicine",
-   "journal_abbr": "Nat Med",
-   "title_en": "MAGIC: an international network for evaluating generative artificial intelligence in global health.",
-   "title_zh": "MAGIC：评估生成式人工智能在全球卫生中应用的国际网络。",
-   "summary_en": "",
-   "summary_zh": "【通信】Nat Med 刊载。原文未附结构化摘要。",
-   "citation": "Nat Med. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42839102/",
-   "date": "2026-10-06",
-   "authors": "Yang R, Xuan W, Liu T, Bitterman DS, Collins GS, Adapa K",
-   "author_count": 66,
-   "doi": "10.1038/s41591-026-04706-x",
-   "study_type": "通信",
-   "pubtypes": [
-    "Letter"
-   ],
-   "mesh": [],
-   "departments": [
-    "公共卫生"
    ]
   },
   {

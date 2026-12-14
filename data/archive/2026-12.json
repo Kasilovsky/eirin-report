@@ -1,8 +1,24 @@
 {
  "schema_version": 2,
  "month": "2026-12",
- "count": 498,
+ "count": 499,
  "articles": [
+  {
+   "pmid": "43181264",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Weekly dihydroartemisinin-piperaquine versus sulphonamide-based drugs for malaria chemoprevention in children with sickle cell anaemia in eastern Uganda (H-PRIME): a multicentre, open-label, factorial, randomised, phase 3 trial.",
+   "title_zh": "每周一次的二氢青蒿素-哌夸酮与磺胺类药物在乌干达东部患有镰状细胞性贫血的儿童中用于疟疾化学预防的比较（H-PRIME）：一项多中心、开放标签、析因、随机、3期试验。",
+   "citation": "Lancet. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43181264/",
+   "date": "2026-12-13",
+   "authors": "Williams TN, Amorut D, Ongodia P, Connon R, Okalebo CB, Abeso J",
+   "doi": "10.1016/S0140-6736(26)02410-4",
+   "study_type": "研究论文",
+   "departments": [
+    "儿科"
+   ]
+  },
   {
    "pmid": "43118979",
    "journal": "The Lancet",
@@ -8000,6 +8016,7 @@
    "journal": "Nature Medicine",
    "journal_abbr": "Nat Med",
    "title_en": "Prediction of maternal and infant outcomes from longitudinal electronic health records with a mother-child AI agent.",
+   "title_zh": "利用母婴AI智能体从纵向电子健康记录预测母婴结局",
    "citation": "Nat Med. 2026; 32(12): 4708-4721",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42742183/",
    "date": "2026-12-01",

@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "date": "2026-12-13",
- "generated_at": "2026-12-13T14:15:43+00:00",
+ "date": "2026-12-14",
+ "generated_at": "2026-12-14T15:23:34+00:00",
  "provider": "deepseek-chat",
  "degraded": false,
  "window_days": 3,
@@ -18,12 +18,12 @@
     "儿科",
     "疫苗"
    ],
-   "title_zh": "R21/Matrix-M疟疾疫苗季节性大规模接种在冈比亚和布基纳法索的随机对照试验",
-   "one_liner": "季节性大规模接种R21疫苗可降低两地疟疾感染率。",
-   "key_finding": "冈比亚感染 odds 降低70%（aOR 0·30 [95% CI 0·20-0·44]），布基纳法索降低25%（0·75 [0·58-0·98]）；疫苗安全耐受。",
-   "why_it_matters": "为疟疾流行区提供群体接种新策略：低传播区可加速消除，高传播区可减轻疾病负担。",
-   "clinical_note": "5月龄及以上人群，3剂5 μg（<15岁）或10 μg（≥15岁）；开放标签设计，随访限于单次横断面调查。",
-   "evidence": "开放标签整群随机对照试验，54个村庄，冈比亚与布基纳法索",
+   "title_zh": "冈比亚和布基纳法索季节性大规模接种 R21/Matrix-M 疟疾疫苗：开放标签、整群随机对照试验",
+   "one_liner": "季节性大规模接种 R21 疫苗可降低疟疾感染率",
+   "key_finding": "冈比亚疟疾感染比值降低 70%（aOR 0·30，95% CI 0·20-0·44），布基纳法索降低 25%（0·75，0·58-0·98）；疫苗安全耐受良好。",
+   "why_it_matters": "在季节性传播地区，全人群接种可作为疟疾控制的补充策略；低中度传播区有望加速消除，高传播区可减轻疾病负担。",
+   "clinical_note": "5 月龄及以上人群可接种，<15 岁 5 μg、≥15 岁 10 μg，共 3 剂；布基纳法索效果主要见于 5 岁以下儿童。",
+   "evidence": "整群随机对照试验，54 个村庄，冈比亚与布基纳法索",
    "tags": [
     "疟疾",
     "疫苗",
@@ -42,16 +42,16 @@
     "循环器",
     "内分泌/代谢"
    ],
-   "title_zh": "survodutide在心血管风险升高的肥胖成人中的心血管结局（SYNCHRONIZE-CVOT）：双盲随机安慰剂对照3期试验",
-   "one_liner": "survodutide心血管风险不劣于安慰剂，但胃肠道不良反应多见。",
-   "key_finding": "主要终点 survodutide 组3·7% vs 安慰剂4·1%（HR 0·89 [95% CI 0·67-1·18]），非劣效 p<0·0001；恶心48·0%/49·0% vs 12·1%。",
-   "why_it_matters": "为GLP-1/胰高血糖素双激动剂类药物的心血管安全性提供依据，但耐受性问题突出。",
-   "clinical_note": "BMI≥27且已有心血管病或≥2项肥胖并发症/危险因素者；因胃肠道事件停药率约19-21%。",
-   "evidence": "3期双盲随机安慰剂对照试验，5507人，34国524中心",
+   "title_zh": "survodutide 用于心血管风险升高的肥胖成人：SYNCHRONIZE-CVOT 双盲随机安慰剂对照 3 期试验",
+   "one_liner": "survodutide 心血管安全性不劣于安慰剂",
+   "key_finding": "主要终点 3·7% vs 4·1%（HR 0·89，95% CI 0·67-1·18；非劣效 p<0·0001）；恶心 48·0%/49·0% vs 12·1%，呕吐 31·7%/34·0% vs 4·8%。",
+   "why_it_matters": "为这一 GLP-1 与胰高血糖素受体双重激动剂的心血管安全性提供证据，但胃肠道不良反应导致约两成受试者停药。",
+   "clinical_note": "纳入 BMI≥27 且有心血管病或≥2 项肥胖并发症/危险因素者；中位随访 22·0 个月。",
+   "evidence": "3 期双盲随机对照，5530 人，34 国 524 中心",
    "tags": [
-    "内分泌",
     "心血管",
-    "肥胖"
+    "肥胖",
+    "内分泌"
    ],
    "confidence": "high"
   },
@@ -65,12 +65,12 @@
    "departments": [
     "肾脏/泌尿"
    ],
-   "title_zh": "英国老年肾衰竭伴衰弱或多种共病患者中准备响应式管理对比准备透析的3期随机试验（Prepare for Kidney Care）",
-   "one_liner": "老年肾衰竭患者中，保守管理与准备透析的QALYs无显著差异。",
-   "key_finding": "平均QALYs 1·354 vs 1·472，校正均差-0·147（95% CI -0·350至0·056），p=0·16；透析通路并发症在保守组更低（aIRR 0·41 [0·19-0·88]）。",
-   "why_it_matters": "为高龄、衰弱肾衰竭患者的治疗决策提供对照数据，两种路径在生活质量年上未见优劣。",
-   "clinical_note": "≥80岁或65-79岁伴衰弱/共病、eGFR<15者；开放标签、样本量有限（445人）。",
-   "evidence": "3期开放标签随机对照试验，445人，英国31个肾脏中心",
+   "title_zh": "英国老年肾衰竭伴衰弱或多病共存者：准备接受按需管理 vs 准备透析（Prepare for Kidney Care）3 期随机对照试验",
+   "one_liner": "两种准备方式在质量调整生存年上无优劣之分",
+   "key_finding": "平均 QALYs 1·354 vs 1·472，校正均差 -0·147（95% CI -0·350 至 0·056），p=0·16；透析通路并发症在按需管理组更少（aIRR 0·41，0·19-0·88）。",
+   "why_it_matters": "为高龄、衰弱或多病共存的肾衰竭患者选择保守管理还是透析提供了新的对照证据，支持共同决策。",
+   "clinical_note": "纳入 eGFR<15 mL/min per 1·73 m2 且≥80 岁，或 65-79 岁伴衰弱/多病共存者；平均随访 4·5 年。",
+   "evidence": "3 期开放标签随机对照，445 人，英国 31 个肾脏中心",
    "tags": [
     "肾脏病",
     "老年医学",
@@ -79,119 +79,25 @@
    "confidence": "high"
   },
   {
-   "pmid": "43118932",
-   "journal": "Cell",
-   "date": "2026-12-10",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43118932/",
-   "title_en": "Ultra-rare coding variants implicate 41 genes in educational attainment and broaden insight into psychiatric risk and genic constraint.",
-   "study_type": "Meta 分析",
+   "pmid": "43181264",
+   "journal": "Lancet",
+   "date": "2026-12-13",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43181264/",
+   "title_en": "Weekly dihydroartemisinin-piperaquine versus sulphonamide-based drugs for malaria chemoprevention in children with sickle cell anaemia in eastern Uganda (H-PRIME): a multicentre, open-label, factorial, randomised, phase 3 trial.",
+   "study_type": "研究论文",
    "departments": [
-    "精神",
-    "遗传/基因"
+    "儿科"
    ],
-   "title_zh": "超罕见编码变异提示41个基因与教育程度相关，并拓展对精神疾病风险与基因约束的认识",
-   "one_liner": "多祖先荟萃分析发现41个基因的超罕见变异影响教育程度。",
-   "key_finding": "722,803人中41个基因达Bonferroni显著、144个FDR<5%；41个中19个与已知NPD/NDD风险基因重叠，变异普遍降低教育程度。",
-   "why_it_matters": "揭示一类受进化约束、影响认知与精神疾病易感性的基因，区别于严重神经发育障碍的新发突变研究。",
-   "clinical_note": "基于生物样本库序列数据的关联分析，非因果推断；教育程度为多基因性状。",
-   "evidence": "多祖先序列数据荟萃分析，722,803人，多国生物样本库",
+   "title_zh": "乌干达东部镰状细胞贫血儿童：每周双氢青蒿素-哌喹 vs 磺胺类药物的疟疾化学预防（H-PRIME）3 期析因随机试验",
+   "one_liner": "每周双氢青蒿素-哌喹减少疟疾相关住院",
+   "key_finding": "疟疾相关住院 120 vs 260 例（每 100 儿童年 7 vs 16，RR 0·45，95% CI 0·34-0·60，p<0·0001）；全因住院 RR 0·69（0·57-0·83）。",
+   "why_it_matters": "在抗叶酸耐药上升的背景下，支持重新审视疟疾流行区镰状细胞贫血儿童的化学预防政策。",
+   "clinical_note": "1-10 岁确诊镰状细胞贫血儿童；心脏安全性亚组仅 200 人、单中心，QT 校正间期差异 +2 ms（-3 至 7）。",
+   "evidence": "3 期开放标签 2×2×2 析因随机，1795 人，乌干达东部",
    "tags": [
-    "遗传学",
-    "精神科",
-    "神经发育"
-   ],
-   "confidence": "medium"
-  },
-  {
-   "pmid": "43111415",
-   "journal": "N Engl J Med",
-   "date": "2026-12-10",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43111415/",
-   "title_en": "Giredestrant in the Treatment of ER-Positive, HER2-Negative Early Breast Cancer.",
-   "study_type": "随机对照试验",
-   "departments": [
-    "肿瘤"
-   ],
-   "title_zh": "Giredestrant 治疗 ER 阳性、HER2 阴性早期乳腺癌",
-   "one_liner": "新药 giredestrant 比标准内分泌治疗更能降低早期乳腺癌复发风险。",
-   "key_finding": "2084 例用 giredestrant、2086 例用标准治疗；中位随访 32.3 个月，复发或死亡 6.7% vs 9.4%，分层 HR 0.70（95% CI 0.57–0.87；P=0.001）。",
-   "why_it_matters": "为 ER 阳性早期乳腺癌术后辅助治疗提供了一个可能更有效的新口服选择，但总生存数据尚未成熟。",
-   "clinical_note": "入组为 I–III 期中高危、术后（必要时化疗后）患者；开放标签，总生存为首次 interim 分析。",
-   "evidence": "3 期多国开放标签随机试验，4170 例，预设 interim 分析",
-   "tags": [
-    "乳腺外科",
-    "肿瘤内科",
-    "内分泌治疗"
-   ],
-   "confidence": "high"
-  },
-  {
-   "pmid": "42929692",
-   "journal": "N Engl J Med",
-   "date": "2026-12-10",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42929692/",
-   "title_en": "Durvalumab, Tremelimumab, and Enfortumab Vedotin in Muscle-Invasive Bladder Cancer.",
-   "study_type": "随机对照试验",
-   "departments": [
-    "肿瘤",
-    "肾脏/泌尿"
-   ],
-   "title_zh": "Durvalumab、Tremelimumab 联合 Enfortumab Vedotin 治疗肌层浸润性膀胱癌",
-   "one_liner": "围手术期免疫联合方案比单纯手术显著延长膀胱癌患者的无事件生存。",
-   "key_finding": "24 个月无事件生存：durvalumab-enfortumab vedotin 63.5% vs 对照 45.1%（HR 0.51；95% CI 0.38–0.67；P<0.001）；24 个月总生存 78.4% vs 69.4%（HR 0.58；P=0.003）。",
-   "why_it_matters": "为不适合或拒绝顺铂化疗的肌层浸润性膀胱癌患者提供了新的围手术期治疗选择，但≥3 级不良事件明显增多。",
-   "clinical_note": "入组为不适合/拒绝顺铂者；三联组 24 个月无事件生存 60.1%（HR 0.61）；≥3 级不良事件 71.1%–79.5%。",
-   "evidence": "3 期开放标签随机试验，695 例，1:1:1 分组",
-   "tags": [
-    "泌尿外科",
-    "肿瘤内科",
-    "免疫治疗"
-   ],
-   "confidence": "high"
-  },
-  {
-   "pmid": "42911185",
-   "journal": "N Engl J Med",
-   "date": "2026-12-10",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42911185/",
-   "title_en": "Sibeprenlimab in IgA Nephropathy - Final Phase 3 Trial Analysis.",
-   "study_type": "随机对照试验",
-   "departments": [
-    "综合"
-   ],
-   "title_zh": "Sibeprenlimab 治疗 IgA 肾病——3 期试验最终分析",
-   "one_liner": "sibeprenlimab 使 IgA 肾病患者的肾功能下降速度明显放缓。",
-   "key_finding": "24 个月 eGFR 年化斜率 0.3 vs -4.2 ml/min/1.73 m²/年（组间差 4.5；95% CI 3.6–5.4；P<0.001）；复合肾脏终点事件 0.4% vs 11.2%（HR 0.029）。",
-   "why_it_matters": "提示靶向 APRIL 的抗体可能延缓 IgA 肾病患者肾功能恶化，减少肾衰竭风险。",
-   "clinical_note": "入组为成人 IgA 肾病患者，皮下 400 mg 每 4 周；严重不良事件 8.1% vs 12.7%，无死亡报告。",
-   "evidence": "3 期随机双盲试验，510 例，24 个月随访",
-   "tags": [
-    "肾内科",
-    "IgA 肾病",
-    "生物制剂"
-   ],
-   "confidence": "high"
-  },
-  {
-   "pmid": "42670987",
-   "journal": "N Engl J Med",
-   "date": "2026-12-10",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42670987/",
-   "title_en": "Timing of PCI in Patients Undergoing Transcatheter Aortic-Valve Implantation.",
-   "study_type": "随机对照试验",
-   "departments": [
-    "循环器"
-   ],
-   "title_zh": "TAVI 患者中 PCI 时机的选择",
-   "one_liner": "先做 TAVI 再做 PCI 不劣于先做 PCI 再做 TAVI。",
-   "key_finding": "1 年主要复合终点：TAVI 优先组 22.2% vs PCI 优先组 24.2%（风险差 -2.0 个百分点；95% CI -7.4 至 3.4；非劣效 P<0.001）。",
-   "why_it_matters": "为合并冠心病的重度主动脉瓣狭窄患者提供了治疗顺序上的灵活性，可先处理瓣膜。",
-   "clinical_note": "欧洲 48 中心，开放标签非劣效设计；严重不良事件 264 例 vs 273 例。",
-   "evidence": "国际开放标签随机非劣效试验，986 例，48 中心",
-   "tags": [
-    "心内科",
-    "结构性心脏病",
-    "冠脉介入"
+    "疟疾",
+    "血液病",
+    "儿科"
    ],
    "confidence": "high"
   },
@@ -208,12 +114,13 @@
    "title_zh": "Iberdomide 为多发性骨髓瘤获批开辟新路径",
    "one_liner": "摘要未给出结果",
    "key_finding": "摘要未给出结果",
-   "why_it_matters": "摘要未给出结果",
+   "why_it_matters": "摘要未提供研究内容，无法判断对临床或公众的意义。",
    "clinical_note": "",
-   "evidence": "摘要未提供研究设计与样本量",
+   "evidence": "摘要未提供研究设计信息",
    "tags": [
     "血液肿瘤",
-    "多发性骨髓瘤"
+    "多发性骨髓瘤",
+    "新药"
    ],
    "confidence": "low"
   },
@@ -227,11 +134,11 @@
    "departments": [
     "综合"
    ],
-   "title_zh": "EXCALIBER-RRMM：iberdomide、daratumumab 与 dexamethasone 对比 daratumumab、bortezomib 与 dexamethasone 治疗复发或难治性多发性骨髓瘤的无进展生存期及更新微小残留病结果（开放标签、随机对照、3 期试验）",
-   "one_liner": "三联方案显著延长复发难治骨髓瘤无进展生存期",
-   "key_finding": "中位 PFS 42.1 个月 vs 19.7 个月，HR 0.49（95% CI 0.39-0.61），p<0.0001；3/4 级不良事件 95% vs 76%",
-   "why_it_matters": "为复发或难治性多发性骨髓瘤提供新的无进展生存获益方案，但需权衡更高的血液学毒性负担",
-   "clinical_note": "入组为 1-2 线既往治疗的成人；iberdomide 组 3/4 级中性粒细胞减少达 82%",
+   "title_zh": "EXCALIBER-RRMM：Iberdomide、daratumumab 联合 dexamethasone 对比 daratumumab、bortezomib 联合 dexamethasone 治疗复发或难治性多发性骨髓瘤的无进展生存期与更新 MRD 结果",
+   "one_liner": "三药方案将中位无进展生存期延长至 42.1 个月",
+   "key_finding": "中位随访 23.0 个月，中位 PFS 42.1 个月 vs 19.7 个月，HR 0.49（95% CI 0.39-0.61），p<0.0001；3-4 级不良事件 95% vs 76%，中性粒细胞减少 82% vs 12%。",
+   "why_it_matters": "对复发或难治性骨髓瘤，该方案显著延缓疾病进展，但 3-4 级不良事件更常见，需权衡获益与毒性。",
+   "clinical_note": "纳入既往 1-2 线治疗的成人；开放标签设计，随访尚短，总生存数据未报告。",
    "evidence": "开放标签随机对照 3 期试验，800 例，31 国 211 中心",
    "tags": [
     "血液肿瘤",
@@ -239,6 +146,97 @@
     "3期试验"
    ],
    "confidence": "high"
+  },
+  {
+   "pmid": "43166503",
+   "journal": "Lancet",
+   "date": "2026-12-12",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43166503/",
+   "title_en": "Nathaniel Pierce.",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ],
+   "title_zh": "Nathaniel Pierce",
+   "one_liner": "摘要未给出结果",
+   "key_finding": "摘要未给出结果",
+   "why_it_matters": "摘要未提供研究内容，无法判断对临床或公众的意义。",
+   "clinical_note": "",
+   "evidence": "摘要未提供研究设计信息",
+   "tags": [
+    "人物",
+    "医学人文"
+   ],
+   "confidence": "low"
+  },
+  {
+   "pmid": "43166502",
+   "journal": "Lancet",
+   "date": "2026-12-12",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43166502/",
+   "title_en": "Critical interculturality: an Indigenous Yanomami woman with fever in Brazil.",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ],
+   "title_zh": "批判性跨文化性：巴西一名发热的 Yanomami 原住民女性",
+   "one_liner": "摘要未给出结果",
+   "key_finding": "摘要未给出结果",
+   "why_it_matters": "摘要未提供研究内容，无法判断对临床或公众的意义。",
+   "clinical_note": "",
+   "evidence": "摘要未提供研究设计信息",
+   "tags": [
+    "医学人文",
+    "原住民健康",
+    "跨文化医疗"
+   ],
+   "confidence": "low"
+  },
+  {
+   "pmid": "43166501",
+   "journal": "Lancet",
+   "date": "2026-12-12",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43166501/",
+   "title_en": "Margaret Kruk: a health systems thinker.",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ],
+   "title_zh": "Margaret Kruk：一位卫生系统思想家",
+   "one_liner": "摘要未给出结果",
+   "key_finding": "摘要未给出结果",
+   "why_it_matters": "摘要未给出结果，无法判断其临床或公共卫生意义。",
+   "clinical_note": "",
+   "evidence": "摘要未提供研究设计或样本量",
+   "tags": [
+    "卫生系统",
+    "全球健康",
+    "人物报道"
+   ],
+   "confidence": "low"
+  },
+  {
+   "pmid": "43166499",
+   "journal": "Lancet",
+   "date": "2026-12-12",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43166499/",
+   "title_en": "Survodutide and the heart: cardiovascular safety established but MACE reduction unproven.",
+   "study_type": "研究论文",
+   "departments": [
+    "循环器"
+   ],
+   "title_zh": "Survodutide 与心脏：心血管安全性已确立，但 MACE 降低尚未证实",
+   "one_liner": "Survodutide 心血管安全性已确立，但降低 MACE 未获证实",
+   "key_finding": "摘要未给出结果",
+   "why_it_matters": "提示该药心血管安全性有据，但能否减少心血管事件仍待验证。",
+   "clinical_note": "摘要未提供人群、剂量与随访数据，结论适用范围有限。",
+   "evidence": "摘要未提供研究设计或样本量",
+   "tags": [
+    "心血管",
+    "内分泌",
+    "药物安全性"
+   ],
+   "confidence": "low"
   }
  ]
 }

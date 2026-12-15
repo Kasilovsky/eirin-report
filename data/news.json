@@ -1,38 +1,38 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-14T15:23:19+00:00",
+ "generated_at": "2026-12-15T20:07:23+00:00",
  "window_days": 180,
- "count": 1818,
+ "count": 1856,
  "journals": [
   {
    "abbr": "N Engl J Med",
    "name": "New England Journal of Medicine",
-   "count": 238
+   "count": 250
   },
   {
    "abbr": "Lancet",
    "name": "The Lancet",
-   "count": 260
+   "count": 262
   },
   {
    "abbr": "JAMA",
    "name": "JAMA",
-   "count": 452
+   "count": 461
   },
   {
    "abbr": "BMJ",
    "name": "BMJ",
-   "count": 358
+   "count": 370
   },
   {
    "abbr": "Nat Med",
    "name": "Nature Medicine",
-   "count": 190
+   "count": 192
   },
   {
    "abbr": "Cell",
    "name": "Cell",
-   "count": 186
+   "count": 187
   },
   {
    "abbr": "Sci Transl Med",
@@ -42,11 +42,708 @@
  ],
  "failures": [],
  "stats": {
-  "translate_used": 6,
-  "cache_size": 1748,
+  "translate_used": 42,
+  "cache_size": 1784,
   "translate_fails": 5
  },
  "articles": [
+  {
+   "pmid": "43190641",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Bitopertin for Erythropoietic Protoporphyria and X-Linked Protoporphyria.",
+   "title_zh": "用于红细胞生成性原卟啉症和X连锁原卟啉症的比特培丁。",
+   "summary_en": "BACKGROUND: Erythropoietic protoporphyria and X-linked protoporphyria are rare genetic disorders of heme biosynthesis characterized by protoporphyrin IX accumulation, painful phototoxic reactions, and potential hepatobiliary disease; therapies that target the pathophysiologic mechanism of these disorders are needed. METHODS: In an international, multicenter, phase 3, double-blind, randomized, placebo-controlled trial, we assigned participants 12 years of age and older with erythropoietic protoporphyria or X-linked protoporphyria to receive 60 mg of bitopertin, a glycine transporter type 1 inhibitor, or placebo once daily for 24 weeks. The two primary efficacy end points were the total time in sunlight between 10 a.m. and 6 p.m. on days without pain from a phototoxic reaction during the las",
+   "summary_zh": "【研究论文】N Engl J Med 刊载。结论要点见下方原文摘要。",
+   "citation": "N Engl J Med. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43190641/",
+   "date": "2026-12-15",
+   "authors": "Yeung AK, Langendonk J, Aguilera P, Amster M, Anderson KE, Balwani M",
+   "author_count": 29,
+   "doi": "10.1056/NEJMoa2613896",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43190629",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Elranatamab for Relapsed or Refractory Multiple Myeloma after Anti-CD38 Therapy.",
+   "title_zh": "Elranatamab用于抗CD38治疗后的复发性或难治性多发性骨髓瘤。",
+   "summary_en": "BACKGROUND: Patients with relapsed or refractory multiple myeloma after anti-CD38 therapy need effective and convenient treatment options. METHODS: We conducted a phase 3 trial to evaluate elranatamab, a BCMA-CD3 bispecific antibody, in patients with relapsed or refractory multiple myeloma who had received one to four previous lines of therapy, including anti-CD38 therapy and lenalidomide. Patients were randomly assigned to receive elranatamab or the investigator's choice of combination therapy: elotuzumab-pomalidomide-dexamethasone, pomalidomide-bortezomib-dexamethasone, or carfilzomib-dexamethasone. Elranatamab dose intensity was reduced from a once-weekly dose in cycle 1 to once every 2 weeks in cycles 2 and 3 and then once every 4 weeks, regardless of disease response. The primary end ",
+   "summary_zh": "【研究论文】N Engl J Med 刊载。结论要点见下方原文摘要。",
+   "citation": "N Engl J Med. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43190629/",
+   "date": "2026-12-15",
+   "authors": "Landgren O, Mateos MV, Perrot A, Touzeau C, Dimopoulos MA, Quach H",
+   "author_count": 41,
+   "doi": "10.1056/NEJMoa2613294",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43187780",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Exagamglogene autotemcel CRISPR gene editing in transfusion-dependent β-thalassemia: final results of the phase 3 CLIMB THAL-111 trial.",
+   "title_zh": "输血依赖型β-地中海贫血的Exagamglogene autotemcel CRISPR基因编辑：3期CLIMB THAL-111试验的最终结果。",
+   "summary_en": "Exagamglogene autotemcel (exa-cel) is a one-time, non-viral cell therapy that reactivates fetal hemoglobin (HbF) production via ex vivo CRISPR-Cas9 gene-editing of autologous CD34+ hematopoietic stem and progenitor cells (HSPCs) at the erythroid-specific enhancer region of BCL11A. Here we report the final results from the 24-month, phase 3 CLIMB THAL-111 trial of exa-cel in patients with transfusion-dependent β-thalassemia (TDT). Patients who completed the trial enrolled into a 13-year extension (CLIMB-131). Fifty-six patients received exa-cel in CLIMB THAL-111, with a mean follow-up of 4.9 years (range, 2.5-7.4). Fifty-five patients (98.2%; 95% CI, 90.4-100.0) achieved the primary endpoint of transfusion independence, defined as maintaining a weighted-average hemoglobin of ≥9 g dl-1 witho",
+   "summary_zh": "【研究论文】Nat Med 刊载。结论要点见下方原文摘要。",
+   "citation": "Nat Med. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43187780/",
+   "date": "2026-12-15",
+   "authors": "Locatelli F, Meisel R, Lang P, De La Fuente J, Corbacioglu S, Li AM",
+   "author_count": 25,
+   "doi": "10.1038/s41591-026-04801-z",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "遗传/基因"
+   ]
+  },
+  {
+   "pmid": "43187779",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Exagamglogene autotemcel CRISPR gene editing in severe sickle cell disease: final results of the phase 3 CLIMB SCD-121 trial.",
+   "title_zh": "Exagamglogene autotemcel CRISPR基因编辑治疗重症镰状细胞病：3期CLIMB SCD-121试验的最终结果。",
+   "summary_en": "Exagamglogene autotemcel (exa-cel) is a one-time, nonviral cell therapy that reactivates fetal hemoglobin production via ex vivo CRISPR-Cas9 gene editing of autologous CD34+ hematopoietic stem and progenitor cells at the erythroid-specific enhancer region of BCL11A. Here we report final results from the 24-month, phase 3 CLIMB SCD-121 trial of exa-cel in patients with severe sickle cell disease (SCD). Patients who completed the trial enrolled into a 13-year extension study (CLIMB-131). Forty-six patients received exa-cel in CLIMB SCD-121; mean follow-up was 4.6 years (range 2.9-7.0). All patients (100.0%; 95% confidence interval 92.1-100.0%) achieved freedom from severe vaso-occlusive crises (VOCs) for ≥12 months (VF12; primary endpoint) and freedom from hospitalizations for severe VOCs ≥1",
+   "summary_zh": "【研究论文】Nat Med 刊载。结论要点见下方原文摘要。",
+   "citation": "Nat Med. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43187779/",
+   "date": "2026-12-15",
+   "authors": "Frangoul H, Sharma A, Bhatia M, Molinari L, Mapara MY, Dedeken L",
+   "author_count": 25,
+   "doi": "10.1038/s41591-026-04802-y",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "遗传/基因"
+   ]
+  },
+  {
+   "pmid": "43190627",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Leukemia-Restricted FOLR1 CAR T Cells for Acute Myeloid Leukemia.",
+   "title_zh": "用于急性髓性白血病的白血病特异性FOLR1 CAR T细胞。",
+   "summary_en": "",
+   "summary_zh": "【通信】N Engl J Med 刊载。原文未附结构化摘要。",
+   "citation": "N Engl J Med. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43190627/",
+   "date": "2026-12-14",
+   "authors": "Tarlock K, Summers C, Kirkey D, Ries RE, Pardo L, Le Q",
+   "author_count": 26,
+   "doi": "10.1056/NEJMc2612743",
+   "study_type": "通信",
+   "pubtypes": [
+    "Letter"
+   ],
+   "mesh": [],
+   "departments": [
+    "肿瘤"
+   ]
+  },
+  {
+   "pmid": "43187194",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Who will lead WHO? Seven questions for seven candidates.",
+   "title_zh": "谁将领导世卫组织？七位候选人，七个问题。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101724",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43187194/",
+   "date": "2026-12-14",
+   "authors": "Looi MK",
+   "author_count": 1,
+   "doi": "10.1136/bmj-2026-101724",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43187193",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Chilling effects of ice lolly consumption after anaesthesia (Icesthesia): cluster randomised, single blind trial.",
+   "title_zh": "麻醉后食用冰棍的寒战效应（Icesthesia）：整群随机单盲试验",
+   "summary_en": "ObjectiveTo determine whether offering ice lollies to patients in the postanaesthesia care unit shortens the time to discharge to the general ward.DesignCluster randomised, single blind (to primary outcome) trial with anonymised data collection.SettingA 25 bed postanaesthesia care unit of LMU University Hospital, Munich, Germany, between 28 July 2025 and 20 January 2026.Participants3220 patients from the age of 2 years, treated over 108 study days (55 randomised to ice lolly days, 53 to control days), after surgery.InterventionAvailability of a commercially available, orange flavoured ice lolly on intervention days, offered in addition to standard refreshments and care in the postanaesthesia care unit.Main outcome measuresThe primary outcome was time from admission to the postanaesthesia c",
+   "summary_zh": "【研究论文】BMJ 刊载。结论要点见下方原文摘要。",
+   "citation": "BMJ. 2026; 395: e101491",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43187193/",
+   "date": "2026-12-14",
+   "authors": "Laska A, Hashemnia M, Hornung R, Esser J, Brandes F, Berthold S",
+   "author_count": 9,
+   "doi": "10.1136/bmj-2026-101491",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43187192",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "For the joy of dance-and the health benefits it brings.",
+   "title_zh": "为了舞蹈的乐趣，以及它带来的健康益处。",
+   "summary_en": "",
+   "summary_zh": "【述评】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101429",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43187192/",
+   "date": "2026-12-14",
+   "authors": "Rippon A",
+   "author_count": 1,
+   "doi": "10.1136/bmj-2026-101429",
+   "study_type": "述评",
+   "pubtypes": [
+    "Editorial"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43187190",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Health systems need to recognise unavoidable mortality.",
+   "title_zh": "卫生系统需要认识到不可避免的死亡率。",
+   "summary_en": "",
+   "summary_zh": "【述评】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101734",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43187190/",
+   "date": "2026-12-14",
+   "authors": "Sallnow L, Bhadelia A, Knaul FM, Reddy S, Yamey G",
+   "author_count": 5,
+   "doi": "10.1136/bmj-2026-101734",
+   "study_type": "述评",
+   "pubtypes": [
+    "Editorial"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43187189",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Wacky health trends of 2026.",
+   "title_zh": "2026年的奇葩健康潮流。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101636",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43187189/",
+   "date": "2026-12-14",
+   "authors": "Fulchand S",
+   "author_count": 1,
+   "doi": "10.1136/bmj-2026-101636",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43187188",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Maternity care pioneer joins the women in medicine honoured on blue plaques.",
+   "title_zh": "产科护理先驱与医学界杰出女性一同被授予蓝牌荣誉。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101416",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43187188/",
+   "date": "2026-12-14",
+   "authors": "Mahase E",
+   "author_count": 1,
+   "doi": "10.1136/bmj-2026-101416",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43187186",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "I am an 18th century physician, and I cannot find the wound.",
+   "title_zh": "我是一名18世纪的医生，但我找不到伤口。",
+   "summary_en": "",
+   "summary_zh": "【述评】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101249",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43187186/",
+   "date": "2026-12-14",
+   "authors": "Tizes BR",
+   "author_count": 1,
+   "doi": "10.1136/bmj-2026-101249",
+   "study_type": "述评",
+   "pubtypes": [
+    "Editorial"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43187182",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Physician assistants: RCP and RCGP join rejection of draft protocol.",
+   "title_zh": "医师助理：皇家内科医师学会（RCP）和皇家全科医师学院（RCGP）联手反对协议草案。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101741",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43187182/",
+   "date": "2026-12-14",
+   "authors": "Furneaux R",
+   "author_count": 1,
+   "doi": "10.1136/bmj-2026-101741",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43187181",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Validity of the Spinal Tap curse among heavy metal drummers: retrospective cohort study.",
+   "title_zh": "重金属鼓手中的“Spinal Tap诅咒”的有效性：一项回顾性队列研究。",
+   "summary_en": "OBJECTIVE: To determine whether drummers die at a higher rate than other band members as the curse of the drummer in This Is Spinal Tap (1984) asserts. DESIGN: Retrospective cohort study. SETTING: Encyclopaedia Metallum, a collectively maintained archive recording the worldwide population of heavy metal bands, members, instrument roles, and deaths, 1950-2025. PARTICIPANTS: 614 340 full band members of 172 769 bands followed from first membership to death or censoring at the end of 2025 (13 131 586 person years; 7696 deaths). MAIN OUTCOME MEASURES: Mortality by instrument role expressed as rate ratios compared with guitarists (the most common instrument) derived from a joint Poisson regression of six instrument roles adjusted for gender, career time, calendar period, and entry cohort, with ",
+   "summary_zh": "【研究论文】BMJ 刊载。结论要点见下方原文摘要。",
+   "citation": "BMJ. 2026; 395: e101536",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43187181/",
+   "date": "2026-12-14",
+   "authors": "Pennington K, Schmallenbach L",
+   "author_count": 2,
+   "doi": "10.1136/bmj-2026-101536",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43187176",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "\"Sip til send\" approach to water before surgery is officially adopted by NHS England.",
+   "title_zh": "英格兰国民保健制度（NHS England）正式采用“术前饮水至送入手术室”的做法。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101743",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43187176/",
+   "date": "2026-12-14",
+   "authors": "Furneaux R",
+   "author_count": 1,
+   "doi": "10.1136/bmj-2026-101743",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "外科"
+   ]
+  },
+  {
+   "pmid": "43187175",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Over £9bn of covid fraud is yet to be recovered, MPs warn.",
+   "title_zh": "议员警告称，超过90亿英镑的新冠疫情欺诈款项仍有待追回。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101739",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43187175/",
+   "date": "2026-12-14",
+   "authors": "Iacobucci G",
+   "author_count": 1,
+   "doi": "10.1136/bmj-2026-101739",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "感染"
+   ]
+  },
+  {
+   "pmid": "43187149",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "CORRECTION: INSPECT-SR tool for assessing trustworthiness of randomised controlled trials.",
+   "title_zh": "更正：用于评估随机对照试验可信度的INSPECT-SR工具。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101727",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43187149/",
+   "date": "2026-12-14",
+   "authors": "",
+   "author_count": 0,
+   "doi": "10.1136/bmj-2026-101727",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article",
+    "Published Erratum"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43186684",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Reduced-dose intravenous thrombolysis for acute intermediate-risk pulmonary embolism (PEITHO-3): an international, randomised, double-blind, placebo-controlled trial.",
+   "title_zh": "中等风险急性肺栓塞的减量静脉溶栓治疗（PEITHO-3）：一项国际性、随机、双盲、安慰剂对照试验。",
+   "summary_en": "BACKGROUND: The benefit of thrombolytic therapy for patients with intermediate-risk pulmonary embolism remains uncertain. We investigated the efficacy and safety of reduced-dose intravenous thrombolysis compared with anticoagulation alone. METHODS: PEITHO-3 was an academic, randomised, placebo-controlled, double-blind, adaptive-design trial conducted in 58 hospitals across ten countries (France, Germany, Italy, Spain, Poland, Switzerland, Slovenia, Austria, Canada, and the Netherlands). Patients aged 18 years and older with intermediate-risk pulmonary embolism (right-to-left ventricular diameter ratio [RV:LV] >1·0 by either CT pulmonary angiography or echocardiography plus elevated troponin) and at least one clinical severity criterion (systolic blood pressure <110 mm Hg; respiratory rate ",
+   "summary_zh": "【研究论文】Lancet 刊载。结论要点见下方原文摘要。",
+   "citation": "Lancet. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43186684/",
+   "date": "2026-12-14",
+   "authors": "Sanchez O, Pereira H, Meneveau N, Thiele H, Schmidt J, Hobohm L",
+   "author_count": 52,
+   "doi": "10.1016/S0140-6736(26)02412-8",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "呼吸器",
+    "血液"
+   ]
+  },
+  {
+   "pmid": "43186683",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Protecting children with sickle cell anaemia from malaria.",
+   "title_zh": "保护患有镰状细胞性贫血的儿童免受疟疾侵害。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43186683/",
+   "date": "2026-12-14",
+   "authors": "Colombatti R, Reggiani G",
+   "author_count": 2,
+   "doi": "10.1016/S0140-6736(26)02536-5",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "儿科"
+   ]
+  },
+  {
+   "pmid": "43186661",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "A common missense variant in the ketone body receptor HCAR2 is a prevalent contributor to human metabolic dysfunction.",
+   "title_zh": "酮体受体HCAR2中的一种常见错义变异是导致人类代谢功能障碍的常见因素。",
+   "summary_en": "The receptors for lactate, β-hydroxybutyrate, and octanoate are encoded by highly homologous genes co-located in a region where genetic variants have been associated with lipid levels and body fat distribution. We refined this signal to a common (∼17%) coding variant (p.R311C) in the adipocyte-enriched Hydroxycarboxylic Acid Receptor 2 (HCAR2), which reduces its cell surface expression and dysregulates adipocyte gene expression and lipolytic function in adipose tissue explants from mice carrying the homologous mutation. In European population studies, carriage of HCAR2 p.R311C is associated with an increased waist-to-hip ratio and multiple features of the metabolic syndrome. Mice carrying the homologous mutation are insulin resistant with increased liver fat. In conclusion, a common varian",
+   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "citation": "Cell. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43186661/",
+   "date": "2026-12-14",
+   "authors": "Yesian AR, Lam BYH, Wilson RB, Kim HI, Day FR, Williamson A",
+   "author_count": 39,
+   "doi": "10.1016/j.cell.2026.11.026",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "内分泌/代谢"
+   ]
+  },
+  {
+   "pmid": "43186221",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Expression of Concern: Chan L, et al, Clinical, Biomarker, and Research Tests Among US Government Personnel and Their Family Members Involved in Anomalous Health Incidents, and Pierpaoli C, et al, Neuroimaging Findings in US Government Personnel and Their Family Members Involved in Anomalous Health Incidents.",
+   "title_zh": "关切声明：Chan L等人，《涉及异常健康事件的美国政府人员及其家属的临床、生物标志物和研究检测》，以及Pierpaoli C等人，《涉及异常健康事件的美国政府人员及其家属的神经影像学发现》。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43186221/",
+   "date": "2026-12-14",
+   "authors": "Bibbins-Domingo K",
+   "author_count": 1,
+   "doi": "10.1001/jama.2026.28688",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article",
+    "Expression of Concern"
+   ],
+   "mesh": [],
+   "departments": [
+    "老年医学"
+   ]
+  },
+  {
+   "pmid": "43185814",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Iron Deficiency Prevalence and the Research Opportunities Ahead.",
+   "title_zh": "缺铁性贫血的患病率及未来的研究机会。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43185814/",
+   "date": "2026-12-14",
+   "authors": "Goshua G, Lieu T, Brubaker L",
+   "author_count": 3,
+   "doi": "10.1001/jama.2026.27173",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43185810",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Error in Results.",
+   "title_zh": "结果中的错误。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43185810/",
+   "date": "2026-12-14",
+   "authors": "",
+   "author_count": 0,
+   "doi": "10.1001/jama.2026.28221",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article",
+    "Published Erratum"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43185807",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Incorrect Data in Tables, Figure, and Supplement.",
+   "title_zh": "表格、图表和补充材料中的数据不正确。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43185807/",
+   "date": "2026-12-14",
+   "authors": "",
+   "author_count": 0,
+   "doi": "10.1001/jama.2026.26967",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article",
+    "Published Erratum"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43185806",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Iron Deficiency and Related Anemia in Females Under 2026 American Society of Hematology Guidelines.",
+   "title_zh": "根据2026年美国血液学会指南，女性的缺铁和相关性贫血。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43185806/",
+   "date": "2026-12-14",
+   "authors": "Abohashem S, Achebe MM",
+   "author_count": 2,
+   "doi": "10.1001/jama.2026.26764",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "血液"
+   ]
+  },
+  {
+   "pmid": "43185218",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Mepivacaine Instillation vs Placebo for Pain During IUD Placement.",
+   "title_zh": "在宫内节育器（IUD）置入过程中，美哌卡因滴注与安慰剂对疼痛的缓解效果对比。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43185218/",
+   "date": "2026-12-14",
+   "authors": "Yang G, Bing H, Chu Q",
+   "author_count": 3,
+   "doi": "10.1001/jama.2026.25603",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43185215",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Bacille Calmette-Guérin (BCG) Strain and Priming for Treatment of Bladder Cancer: A Randomized Clinical Trial.",
+   "title_zh": "卡介苗 (BCG) 菌株和膀胱癌治疗的诱导：一项随机临床试验。",
+   "summary_en": "IMPORTANCE: Intravesical TICE (bacille Calmette-Guérin [BCG] live) is the standard treatment for patients with high-grade (HG) non-muscle-invasive bladder cancer (NMIBC) in the US. Disease recurrence after BCG live treatment of NMIBC has been exacerbated by drug shortages. Alternative BCG strains could mitigate deficiencies. Priming the immune system with intradermal BCG could enhance intravesical BCG efficacy. OBJECTIVE: To test coprimary hypotheses that Tokyo strain BCG is noninferior to BCG live and that adding intradermal priming to intravesical Tokyo strain BCG is superior to intravesical Tokyo strain BCG alone. DESIGN, SETTING, AND PARTICIPANTS: Phase 3, open-label, randomized clinical trial conducted at 70 sites in the US for 1000 patients with BCG-naive HG NMIBC and negative purifi",
+   "summary_zh": "【研究论文】JAMA 刊载。结论要点见下方原文摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43185215/",
+   "date": "2026-12-14",
+   "authors": "Svatek RS, Tangen C, Meeks JJ, Gilbert SM, Lotan Y, Tyson M",
+   "author_count": 21,
+   "doi": "10.1001/jama.2026.23329",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "肿瘤",
+    "肾脏/泌尿"
+   ]
+  },
+  {
+   "pmid": "43185205",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Bacille Calmette-Guérin (BCG) Strain and Priming for Treatment of Bladder Cancer: Research Summary.",
+   "title_zh": "卡介苗（BCG）菌株和膀胱癌治疗的诱导：研究综述。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026: e2623642",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43185205/",
+   "date": "2026-12-14",
+   "authors": "",
+   "author_count": 0,
+   "doi": "10.1001/jama.2026.23642",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "肿瘤",
+    "肾脏/泌尿"
+   ]
+  },
+  {
+   "pmid": "43185199",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Mepivacaine Instillation vs Placebo for Pain During IUD Placement-Reply.",
+   "title_zh": "宫内节育器放置过程中的疼痛：美哌卡因滴注与安慰剂的对比——回复。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43185199/",
+   "date": "2026-12-14",
+   "authors": "Elgemark K, Envall N, Kopp Kallner H",
+   "author_count": 3,
+   "doi": "10.1001/jama.2026.25606",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43183190",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Ivosidenib and Intensive Chemotherapy in IDH1-Mutant Acute Myeloid Leukemia.",
+   "title_zh": "Ivosidenib和强化化疗用于IDH1突变急性髓性白血病。",
+   "summary_en": "BACKGROUND: The feasibility of adding ivosidenib, an isocitrate dehydrogenase 1 (IDH1) inhibitor, to intensive chemotherapy was shown previously in patients with newly diagnosed IDH1-mutant acute myeloid leukemia (AML). METHODS: In this phase 3, double-blind, placebo-controlled trial, we enrolled patients with newly diagnosed IDH1-mutant AML or myelodysplastic syndrome (MDS) with excess blasts 2 who were eligible for intensive chemotherapy. Patients were randomly assigned in a 1:1 ratio to receive oral ivosidenib (500 mg once daily) or placebo alongside induction chemotherapy, followed by consolidation therapy and then single-agent maintenance therapy (with ivosidenib or placebo). Consolidation therapy consisted of chemotherapy (alongside ivosidenib or placebo) or hematopoietic-cell transp",
+   "summary_zh": "【研究论文】N Engl J Med 刊载。结论要点见下方原文摘要。",
+   "citation": "N Engl J Med. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43183190/",
+   "date": "2026-12-13",
+   "authors": "Wouters BJ, Döhner H, Gradowska PL, Récher C, Marlton P, Peterlin P",
+   "author_count": 56,
+   "doi": "10.1056/NEJMoa2612594",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "肿瘤"
+   ]
+  },
   {
    "pmid": "43181264",
    "journal": "The Lancet",
@@ -68,6 +765,191 @@
    "mesh": [],
    "departments": [
     "儿科"
+   ]
+  },
+  {
+   "pmid": "43183201",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Long-Term Red-Cell Exchange in High-Risk Adults with Sickle Cell Disease.",
+   "title_zh": "高危镰状细胞病成年患者的长期红细胞置换。",
+   "summary_en": "BACKGROUND: Adults with sickle cell disease and pulmonary hypertension or chronic kidney disease are at increased risk for hospitalization, organ dysfunction, and death. METHODS: We randomly assigned adults with sickle cell disease who were at high risk for death to receive monthly red-cell exchange transfusion plus standard care or standard care alone for 13 months. The primary outcome was the annualized rate of emergency clinical visits (i.e., nonelective visits to a hospital, emergency department, or infusion center) related to sickle cell disease or death. Secondary outcomes included the Desirability of Outcome Ranking (DOOR) score, which ranges from 1 (no emergency clinical visits or death) to 6 (death). RESULTS: A total of 173 patients underwent randomization. During the period from ",
+   "summary_zh": "【研究论文】N Engl J Med 刊载。结论要点见下方原文摘要。",
+   "citation": "N Engl J Med. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43183201/",
+   "date": "2026-12-12",
+   "authors": "Gladwin MT, Brooks MM, Campbell-Lee S, Bertolet M, Novelli EM, Villanueva F",
+   "author_count": 65,
+   "doi": "10.1056/NEJMoa2606549",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43183195",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Zanubrutinib and Rituximab for Previously Untreated Mantle-Cell Lymphoma.",
+   "title_zh": "扎努布替尼联合利妥昔单抗用于既往未治疗的套细胞淋巴瘤。",
+   "summary_en": "BACKGROUND: Mantle-cell lymphoma is currently unlikely to be cured with available treatments, and the disease affects older adults, who face substantial risks from standard chemoimmunotherapy. Zanubrutinib is a covalent Bruton's tyrosine kinase inhibitor with an established efficacy and safety profile in mantle-cell lymphoma. METHODS: In this phase 3 trial, we randomly assigned patients with previously untreated mantle-cell lymphoma who were 70 years of age or older, or 60 to 69 years of age and considered to be unsuitable candidates for autologous stem-cell transplantation, to receive zanubrutinib plus rituximab followed by zanubrutinib monotherapy (zanubrutinib group) or bendamustine plus rituximab followed by observation (bendamustine group). The primary end point was progression-free s",
+   "summary_zh": "【研究论文】N Engl J Med 刊载。结论要点见下方原文摘要。",
+   "citation": "N Engl J Med. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43183195/",
+   "date": "2026-12-12",
+   "authors": "Smith SD, Tam CS, Huang H, Jain P, Le Gouill S, Ladetto M",
+   "author_count": 27,
+   "doi": "10.1056/NEJMoa2610754",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "肿瘤"
+   ]
+  },
+  {
+   "pmid": "43183191",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Metoclopramide-Induced Parkinsonism.",
+   "title_zh": "甲氧氯普胺诱发的帕金森综合征。",
+   "summary_en": "",
+   "summary_zh": "【病例报告】N Engl J Med 刊载。原文未附结构化摘要。",
+   "citation": "N Engl J Med. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43183191/",
+   "date": "2026-12-12",
+   "authors": "Khoo A",
+   "author_count": 1,
+   "doi": "10.1056/NEJMicm2607939",
+   "study_type": "病例报告",
+   "pubtypes": [
+    "Case Reports",
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43183183",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "What Attention Denies.",
+   "title_zh": "注意力所否认的东西。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】N Engl J Med 刊载。原文未附结构化摘要。",
+   "citation": "N Engl J Med. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43183183/",
+   "date": "2026-12-12",
+   "authors": "Earnest M",
+   "author_count": 1,
+   "doi": "10.1056/NEJMp2607683",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43183173",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "MASLD at a Crossroads - Rethinking the Boundaries of Specialty Care.",
+   "title_zh": "MASLD 处于十字路口——重新思考专科护理的界限。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】N Engl J Med 刊载。原文未附结构化摘要。",
+   "citation": "N Engl J Med. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43183173/",
+   "date": "2026-12-12",
+   "authors": "Baffy G, Dranoff JA",
+   "author_count": 2,
+   "doi": "10.1056/NEJMp2612437",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43183165",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Anitocabtagene Autoleucel in Patients with Relapsed or Refractory Multiple Myeloma.",
+   "title_zh": "阿尼妥卡泰和自体细胞在复发性或难治性多发性骨髓瘤患者中的应用。",
+   "summary_en": "BACKGROUND: Anitocabtagene autoleucel (anito-cel) is an autologous B-cell maturation antigen-targeting chimeric antigen receptor (CAR) T-cell therapy with a d-domain binder that may optimize T-cell signaling and reduce toxic effects. In a phase 1 study, anito-cel showed promising efficacy and safety results in patients with heavily pretreated relapsed or refractory multiple myeloma. METHODS: We conducted a phase 2, open-label, single-group study involving patients with relapsed or refractory multiple myeloma who had received at least three previous lines of therapy (with disease that was refractory to their last therapy). A single infusion of anito-cel was administered at a target dose of 115×106 (±10×106) CAR+ T cells (the recommended phase 2 dose). The primary end point was overall respo",
+   "summary_zh": "【研究论文】N Engl J Med 刊载。结论要点见下方原文摘要。",
+   "citation": "N Engl J Med. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43183165/",
+   "date": "2026-12-12",
+   "authors": "Freeman CL, Patel K, Kaur G, Anderson LD, Maziarz RT, Jakubowiak A",
+   "author_count": 29,
+   "doi": "10.1056/NEJMoa2610130",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43183159",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Accelerating Early-Phase Clinical Trials - Lessons from Australia for U.S. Regulatory Reform.",
+   "title_zh": "加速早期临床试验——澳大利亚为美国监管改革提供的经验教训。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】N Engl J Med 刊载。原文未附结构化摘要。",
+   "citation": "N Engl J Med. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43183159/",
+   "date": "2026-12-12",
+   "authors": "Cliff ERS, Dickinson MJ, Borio LL, Kesselheim AS",
+   "author_count": 4,
+   "doi": "10.1056/NEJMp2608888",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43183158",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Medicaid Work Requirements - A Catch-22 for Patients with Cancer.",
+   "title_zh": "医疗补助工作要求——癌症患者的“双重困境”。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】N Engl J Med 刊载。原文未附结构化摘要。",
+   "citation": "N Engl J Med. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43183158/",
+   "date": "2026-12-12",
+   "authors": "Santos PMG, Sommers BD",
+   "author_count": 2,
+   "doi": "10.1056/NEJMp2613982",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "肿瘤"
    ]
   },
   {
@@ -20476,7 +21358,7 @@
    "title_en": "Acute Respiratory Distress Syndrome.",
    "title_zh": "急性呼吸窘迫综合征",
    "summary_en": "Acute respiratory distress syndrome (ARDS) is a common cause of acute hypoxemic respiratory failure in patients with pneumonia, sepsis, aspiration of gastric contents, severe trauma, or other inciting triggers. Although the definition of the syndrome has evolved over the past several decades, the core elements (acute onset, hypoxemia, and bilateral radiographic opacities) remain consistent. Critical components of management include identification and treatment of the underlying cause of ARDS as well as avoidance of ventilator-induced lung injury and volume overload. Ongoing areas of controversy include the best strategy for supporting nonintubated patients, personalization of positive end-expiratory pressure, the role of innovative ventilatory strategies, and the use of glucocorticoids. Ne",
-   "summary_zh": "【综述】N Engl J Med 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【综述】N Engl J Med 刊载。原文未附结构化摘要。",
    "citation": "N Engl J Med. 2026; 395(20): 2027-2042",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43050661/",
    "date": "2026-11-19",
@@ -33301,7 +34183,7 @@
    "title_en": "Subsistence transition preceded population turnover in the eastern Colombian Andes.",
    "title_zh": "哥伦比亚安第斯山脉东部生计方式转变先于人口更替",
    "summary_en": "The Altiplano Cundiboyacense in the eastern Colombian Andes preserves one of the Americas' most continuous archaeological sequences, recording cultural and demographic change. We generated genome-wide data from 212 individuals spanning over 7,000 years, including early-middle and middle Holocene hunter-gatherers, initial late Holocene groups with mixed economies and the earliest isotopic evidence of maize consumption, and increasingly sedentary Herrera and Muisca populations. Individuals predating the Herrera Period form a lineage that persisted for five millennia, structured by drift in small groups without external gene flow. Two individuals dating ∼2,800 years before present (BP) retain autochthonous ancestry while showing isotopic signatures consistent with maize consumption, decouplin",
-   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Cell 刊载。原文未附结构化摘要。",
    "citation": "Cell. 2026",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42971205/",
    "date": "2026-11-02",

@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "date": "2026-12-14",
- "generated_at": "2026-12-14T15:23:34+00:00",
+ "date": "2026-12-15",
+ "generated_at": "2026-12-15T20:07:38+00:00",
  "provider": "deepseek-chat",
  "degraded": false,
  "window_days": 3,
@@ -18,14 +18,14 @@
     "儿科",
     "疫苗"
    ],
-   "title_zh": "冈比亚和布基纳法索季节性大规模接种 R21/Matrix-M 疟疾疫苗：开放标签、整群随机对照试验",
-   "one_liner": "季节性大规模接种 R21 疫苗可降低疟疾感染率",
-   "key_finding": "冈比亚疟疾感染比值降低 70%（aOR 0·30，95% CI 0·20-0·44），布基纳法索降低 25%（0·75，0·58-0·98）；疫苗安全耐受良好。",
-   "why_it_matters": "在季节性传播地区，全人群接种可作为疟疾控制的补充策略；低中度传播区有望加速消除，高传播区可减轻疾病负担。",
-   "clinical_note": "5 月龄及以上人群可接种，<15 岁 5 μg、≥15 岁 10 μg，共 3 剂；布基纳法索效果主要见于 5 岁以下儿童。",
-   "evidence": "整群随机对照试验，54 个村庄，冈比亚与布基纳法索",
+   "title_zh": "冈比亚与布基纳法索R21/Matrix-M疟疾疫苗季节性大规模接种：开放标签、整群随机对照试验",
+   "one_liner": "R21季节性大规模接种可降低疟疾感染率，两地效果差异明显",
+   "key_finding": "冈比亚疟疾感染比值降低70%（aOR 0·30，95% CI 0·20-0·44），布基纳法索降低25%（0·75，95% CI 0·58-0·98）；疫苗安全耐受良好。",
+   "why_it_matters": "在低至中度传播地区，该策略可能加速消除疟疾；在高传播地区可进一步减轻疾病负担。",
+   "clinical_note": "接种对象为≥5月龄居民，三剂次5 μg（<15岁）或10 μg（≥15岁）；布基纳法索效果主要见于<5岁儿童。",
+   "evidence": "开放标签整群随机对照试验，54个村庄，冈比亚与布基纳法索",
    "tags": [
-    "疟疾",
+    "传染病",
     "疫苗",
     "公共卫生"
    ],
@@ -42,16 +42,16 @@
     "循环器",
     "内分泌/代谢"
    ],
-   "title_zh": "survodutide 用于心血管风险升高的肥胖成人：SYNCHRONIZE-CVOT 双盲随机安慰剂对照 3 期试验",
-   "one_liner": "survodutide 心血管安全性不劣于安慰剂",
-   "key_finding": "主要终点 3·7% vs 4·1%（HR 0·89，95% CI 0·67-1·18；非劣效 p<0·0001）；恶心 48·0%/49·0% vs 12·1%，呕吐 31·7%/34·0% vs 4·8%。",
-   "why_it_matters": "为这一 GLP-1 与胰高血糖素受体双重激动剂的心血管安全性提供证据，但胃肠道不良反应导致约两成受试者停药。",
-   "clinical_note": "纳入 BMI≥27 且有心血管病或≥2 项肥胖并发症/危险因素者；中位随访 22·0 个月。",
-   "evidence": "3 期双盲随机对照，5530 人，34 国 524 中心",
+   "title_zh": "survodutide用于肥胖且心血管风险升高成人的心血管结局（SYNCHRONIZE-CVOT）：双盲、随机、安慰剂对照3期试验",
+   "one_liner": "survodutide心血管安全性不劣于安慰剂，但胃肠道不良反应更常见",
+   "key_finding": "主要终点：survodutide组136/3671（3·7%）vs安慰剂76/1836（4·1%），HR 0·89（95% CI 0·67-1·18），非劣效p<0·0001。",
+   "why_it_matters": "为GLP-1/胰高血糖素双受体激动剂的心血管安全性提供证据，但需权衡胃肠道耐受性。",
+   "clinical_note": "恶心48·0%-49·0% vs 12·1%，呕吐31·7%-34·0% vs 4·8%；因胃肠道事件停药19·3%-20·8% vs 1·9%。",
+   "evidence": "3期双盲随机安慰剂对照，5530例，34国524中心",
    "tags": [
+    "内分泌",
     "心血管",
-    "肥胖",
-    "内分泌"
+    "肥胖"
    ],
    "confidence": "high"
   },
@@ -65,12 +65,12 @@
    "departments": [
     "肾脏/泌尿"
    ],
-   "title_zh": "英国老年肾衰竭伴衰弱或多病共存者：准备接受按需管理 vs 准备透析（Prepare for Kidney Care）3 期随机对照试验",
-   "one_liner": "两种准备方式在质量调整生存年上无优劣之分",
-   "key_finding": "平均 QALYs 1·354 vs 1·472，校正均差 -0·147（95% CI -0·350 至 0·056），p=0·16；透析通路并发症在按需管理组更少（aIRR 0·41，0·19-0·88）。",
-   "why_it_matters": "为高龄、衰弱或多病共存的肾衰竭患者选择保守管理还是透析提供了新的对照证据，支持共同决策。",
-   "clinical_note": "纳入 eGFR<15 mL/min per 1·73 m2 且≥80 岁，或 65-79 岁伴衰弱/多病共存者；平均随访 4·5 年。",
-   "evidence": "3 期开放标签随机对照，445 人，英国 31 个肾脏中心",
+   "title_zh": "英国老年肾衰竭合并衰弱或多病共存者：准备响应性管理 vs 准备肾脏透析（Prepare for Kidney Care）3期随机对照试验",
+   "one_liner": "两种策略在质量调整生命年上无显著差异",
+   "key_finding": "平均随访4·5年，QALYs：响应性管理组1·354 vs 透析组1·472，校正均差-0·147（95% CI -0·350至0·056），p=0·16。",
+   "why_it_matters": "为老年肾衰竭患者的保守管理与透析决策提供直接比较证据，两者QALYs相当。",
+   "clinical_note": "纳入≥80岁或65-79岁伴衰弱/多病共存者；响应性管理组透析通路并发症显著更少（IRR 0·41）。",
+   "evidence": "3期开放标签随机对照试验，445例，英国31个肾脏中心",
    "tags": [
     "肾脏病",
     "老年医学",
@@ -79,162 +79,161 @@
    "confidence": "high"
   },
   {
-   "pmid": "43181264",
-   "journal": "Lancet",
-   "date": "2026-12-13",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43181264/",
-   "title_en": "Weekly dihydroartemisinin-piperaquine versus sulphonamide-based drugs for malaria chemoprevention in children with sickle cell anaemia in eastern Uganda (H-PRIME): a multicentre, open-label, factorial, randomised, phase 3 trial.",
+   "pmid": "43190641",
+   "journal": "N Engl J Med",
+   "date": "2026-12-15",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43190641/",
+   "title_en": "Bitopertin for Erythropoietic Protoporphyria and X-Linked Protoporphyria.",
    "study_type": "研究论文",
    "departments": [
-    "儿科"
+    "综合"
    ],
-   "title_zh": "乌干达东部镰状细胞贫血儿童：每周双氢青蒿素-哌喹 vs 磺胺类药物的疟疾化学预防（H-PRIME）3 期析因随机试验",
-   "one_liner": "每周双氢青蒿素-哌喹减少疟疾相关住院",
-   "key_finding": "疟疾相关住院 120 vs 260 例（每 100 儿童年 7 vs 16，RR 0·45，95% CI 0·34-0·60，p<0·0001）；全因住院 RR 0·69（0·57-0·83）。",
-   "why_it_matters": "在抗叶酸耐药上升的背景下，支持重新审视疟疾流行区镰状细胞贫血儿童的化学预防政策。",
-   "clinical_note": "1-10 岁确诊镰状细胞贫血儿童；心脏安全性亚组仅 200 人、单中心，QT 校正间期差异 +2 ms（-3 至 7）。",
-   "evidence": "3 期开放标签 2×2×2 析因随机，1795 人，乌干达东部",
+   "title_zh": "bitopertin治疗红细胞生成性原卟啉病与X连锁原卟啉病",
+   "one_liner": "bitopertin提高患者日光耐受时间并降低原卟啉IX水平",
+   "key_finding": "无痛日光暴露时间41·1 vs 28·9小时（组间差12·2小时，95% CI 5·0-19·5，P=0·001）；原卟啉IX降幅组间差-41·4个百分点（95% CI -49·5至-33·3）。",
+   "why_it_matters": "针对疾病机制的靶向治疗可改善这类罕见病患者的日光耐受性，不良反应以轻度头晕为主。",
+   "clinical_note": "纳入≥12岁患者，60 mg每日一次共24周；最常见不良事件为头晕，78%轻度、22%中度。",
+   "evidence": "3期双盲随机安慰剂对照，183例，国际多中心",
    "tags": [
-    "疟疾",
+    "罕见病",
+    "血液",
+    "皮肤病"
+   ],
+   "confidence": "high"
+  },
+  {
+   "pmid": "43190629",
+   "journal": "N Engl J Med",
+   "date": "2026-12-15",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43190629/",
+   "title_en": "Elranatamab for Relapsed or Refractory Multiple Myeloma after Anti-CD38 Therapy.",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ],
+   "title_zh": "Elranatamab 用于抗 CD38 治疗后复发或难治性多发性骨髓瘤",
+   "one_liner": "BCMA-CD3 双抗 elranatamab 显著延长无进展生存期",
+   "key_finding": "中位随访 9.6 个月，12 个月 PFS 为 74.1% vs 48.3%（P<0.001）；完全缓解或更好 42.6% vs 7.7%，MRD 阴性 26.6% vs 1.2%。",
+   "why_it_matters": "为已用过抗 CD38 治疗和 lenalidomide 的患者提供了疗效更优的选择，但需警惕感染风险。",
+   "clinical_note": "3 期试验第二次期中分析，总生存数据尚不成熟；3/4 级感染 26.7% vs 18.1%。",
+   "evidence": "3 期随机试验，523 例，国际多中心",
+   "tags": [
+    "血液肿瘤",
+    "多发性骨髓瘤",
+    "双特异性抗体"
+   ],
+   "confidence": "high"
+  },
+  {
+   "pmid": "43187780",
+   "journal": "Nat Med",
+   "date": "2026-12-15",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43187780/",
+   "title_en": "Exagamglogene autotemcel CRISPR gene editing in transfusion-dependent β-thalassemia: final results of the phase 3 CLIMB THAL-111 trial.",
+   "study_type": "研究论文",
+   "departments": [
+    "遗传/基因"
+   ],
+   "title_zh": "Exagamglogene autotemcel（exa-cel）CRISPR 基因编辑治疗输血依赖型 β 地中海贫血：3 期 CLIMB THAL-111 最终结果",
+   "one_liner": "一次性基因编辑使 98.2% 患者摆脱输血依赖",
+   "key_finding": "56 例中 55 例（98.2%；95% CI 90.4-100.0）达到输血独立；80.4% 已停用铁去除治疗 ≥6 个月；平均随访 4.9 年。",
+   "why_it_matters": "为输血依赖型 β 地中海贫血提供了可能的一次性治疗选择，但需承受清髓预处理相关毒性。",
+   "clinical_note": "安全性符合 busulfan 清髓预处理和自体造血干细胞移植；89.3% 出现 ≥3 级不良事件。",
+   "evidence": "3 期单臂试验，56 例，平均随访 4.9 年",
+   "tags": [
     "血液病",
-    "儿科"
+    "基因编辑",
+    "地中海贫血"
    ],
    "confidence": "high"
   },
   {
-   "pmid": "43179929",
-   "journal": "Lancet",
-   "date": "2026-12-12",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43179929/",
-   "title_en": "Iberdomide charts a novel path to approval in multiple myeloma.",
+   "pmid": "43187779",
+   "journal": "Nat Med",
+   "date": "2026-12-15",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43187779/",
+   "title_en": "Exagamglogene autotemcel CRISPR gene editing in severe sickle cell disease: final results of the phase 3 CLIMB SCD-121 trial.",
    "study_type": "研究论文",
    "departments": [
-    "综合"
+    "遗传/基因"
    ],
-   "title_zh": "Iberdomide 为多发性骨髓瘤获批开辟新路径",
-   "one_liner": "摘要未给出结果",
-   "key_finding": "摘要未给出结果",
-   "why_it_matters": "摘要未提供研究内容，无法判断对临床或公众的意义。",
-   "clinical_note": "",
-   "evidence": "摘要未提供研究设计信息",
+   "title_zh": "Exagamglogene autotemcel（exa-cel）CRISPR 基因编辑治疗重型镰状细胞病：3 期 CLIMB SCD-121 最终结果",
+   "one_liner": "全部患者 12 个月以上无严重血管闭塞危象",
+   "key_finding": "46 例全部（100.0%；95% CI 92.1-100.0）达到 VF12；平均无 VOC 时长 3.9 年；18% 在达标后仍发生 VOC，4 例住院。",
+   "why_it_matters": "一次性基因编辑可显著减少严重血管闭塞危象和住院，并改善溶血指标与生活质量。",
+   "clinical_note": "全部患者出现 ≥3 级不良事件，最常见为发热性中性粒细胞减少和口腔炎；安全性符合清髓预处理。",
+   "evidence": "3 期单臂试验，46 例，平均随访 4.6 年",
    "tags": [
-    "血液肿瘤",
-    "多发性骨髓瘤",
-    "新药"
-   ],
-   "confidence": "low"
-  },
-  {
-   "pmid": "43179928",
-   "journal": "Lancet",
-   "date": "2026-12-12",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43179928/",
-   "title_en": "Iberdomide, daratumumab, and dexamethasone versus daratumumab, bortezomib, and dexamethasone in relapsed or refractory multiple myeloma (EXCALIBER-RRMM): progression-free survival and updated minimal residual disease outcomes from an open-label, randomised, controlled, phase 3 trial.",
-   "study_type": "研究论文",
-   "departments": [
-    "综合"
-   ],
-   "title_zh": "EXCALIBER-RRMM：Iberdomide、daratumumab 联合 dexamethasone 对比 daratumumab、bortezomib 联合 dexamethasone 治疗复发或难治性多发性骨髓瘤的无进展生存期与更新 MRD 结果",
-   "one_liner": "三药方案将中位无进展生存期延长至 42.1 个月",
-   "key_finding": "中位随访 23.0 个月，中位 PFS 42.1 个月 vs 19.7 个月，HR 0.49（95% CI 0.39-0.61），p<0.0001；3-4 级不良事件 95% vs 76%，中性粒细胞减少 82% vs 12%。",
-   "why_it_matters": "对复发或难治性骨髓瘤，该方案显著延缓疾病进展，但 3-4 级不良事件更常见，需权衡获益与毒性。",
-   "clinical_note": "纳入既往 1-2 线治疗的成人；开放标签设计，随访尚短，总生存数据未报告。",
-   "evidence": "开放标签随机对照 3 期试验，800 例，31 国 211 中心",
-   "tags": [
-    "血液肿瘤",
-    "多发性骨髓瘤",
-    "3期试验"
+    "血液病",
+    "基因编辑",
+    "镰状细胞病"
    ],
    "confidence": "high"
   },
   {
-   "pmid": "43166503",
-   "journal": "Lancet",
-   "date": "2026-12-12",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43166503/",
-   "title_en": "Nathaniel Pierce.",
+   "pmid": "43187194",
+   "journal": "BMJ",
+   "date": "2026-12-14",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43187194/",
+   "title_en": "Who will lead WHO? Seven questions for seven candidates.",
    "study_type": "研究论文",
    "departments": [
     "综合"
    ],
-   "title_zh": "Nathaniel Pierce",
+   "title_zh": "谁将领导 WHO？七位候选人的七个问题",
    "one_liner": "摘要未给出结果",
    "key_finding": "摘要未给出结果",
-   "why_it_matters": "摘要未提供研究内容，无法判断对临床或公众的意义。",
-   "clinical_note": "",
-   "evidence": "摘要未提供研究设计信息",
-   "tags": [
-    "人物",
-    "医学人文"
-   ],
-   "confidence": "low"
-  },
-  {
-   "pmid": "43166502",
-   "journal": "Lancet",
-   "date": "2026-12-12",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43166502/",
-   "title_en": "Critical interculturality: an Indigenous Yanomami woman with fever in Brazil.",
-   "study_type": "研究论文",
-   "departments": [
-    "综合"
-   ],
-   "title_zh": "批判性跨文化性：巴西一名发热的 Yanomami 原住民女性",
-   "one_liner": "摘要未给出结果",
-   "key_finding": "摘要未给出结果",
-   "why_it_matters": "摘要未提供研究内容，无法判断对临床或公众的意义。",
-   "clinical_note": "",
-   "evidence": "摘要未提供研究设计信息",
-   "tags": [
-    "医学人文",
-    "原住民健康",
-    "跨文化医疗"
-   ],
-   "confidence": "low"
-  },
-  {
-   "pmid": "43166501",
-   "journal": "Lancet",
-   "date": "2026-12-12",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43166501/",
-   "title_en": "Margaret Kruk: a health systems thinker.",
-   "study_type": "研究论文",
-   "departments": [
-    "综合"
-   ],
-   "title_zh": "Margaret Kruk：一位卫生系统思想家",
-   "one_liner": "摘要未给出结果",
-   "key_finding": "摘要未给出结果",
-   "why_it_matters": "摘要未给出结果，无法判断其临床或公共卫生意义。",
+   "why_it_matters": "摘要未给出结果",
    "clinical_note": "",
    "evidence": "摘要未提供研究设计或样本量",
    "tags": [
-    "卫生系统",
-    "全球健康",
-    "人物报道"
+    "公共卫生",
+    "WHO"
    ],
    "confidence": "low"
   },
   {
-   "pmid": "43166499",
-   "journal": "Lancet",
-   "date": "2026-12-12",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43166499/",
-   "title_en": "Survodutide and the heart: cardiovascular safety established but MACE reduction unproven.",
+   "pmid": "43187193",
+   "journal": "BMJ",
+   "date": "2026-12-14",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43187193/",
+   "title_en": "Chilling effects of ice lolly consumption after anaesthesia (Icesthesia): cluster randomised, single blind trial.",
    "study_type": "研究论文",
    "departments": [
-    "循环器"
+    "综合"
    ],
-   "title_zh": "Survodutide 与心脏：心血管安全性已确立，但 MACE 降低尚未证实",
-   "one_liner": "Survodutide 心血管安全性已确立，但降低 MACE 未获证实",
+   "title_zh": "麻醉后吃冰棍的“降温效应”（Icesthesia）：整群随机、单盲试验",
+   "one_liner": "麻醉恢复室提供冰棍并未加快患者转出恢复室。",
+   "key_finding": "转出决策时间无差异：冰棍日中位92分钟（IQR 65-129）vs 对照日90分钟（67-123），校正均值差1.4分钟（95% CI -4.4至7.3），P=0.63。",
+   "why_it_matters": "冰棍不能缩短麻醉恢复室停留时间；探索性分析中冰棍日止吐药使用较少，但需进一步验证。",
+   "clinical_note": "单中心、整群随机、对主要结局单盲；止吐药差异为探索性结果，无法区分生理或心理效应。",
+   "evidence": "整群随机单盲试验，3220例，德国慕尼黑LMU大学医院，108个研究日",
+   "tags": [
+    "麻醉科",
+    "术后恢复",
+    "随机对照试验"
+   ],
+   "confidence": "high"
+  },
+  {
+   "pmid": "43187189",
+   "journal": "BMJ",
+   "date": "2026-12-14",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43187189/",
+   "title_en": "Wacky health trends of 2026.",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ],
+   "title_zh": "2026年那些古怪的健康潮流",
+   "one_liner": "摘要未给出结果。",
    "key_finding": "摘要未给出结果",
-   "why_it_matters": "提示该药心血管安全性有据，但能否减少心血管事件仍待验证。",
-   "clinical_note": "摘要未提供人群、剂量与随访数据，结论适用范围有限。",
+   "why_it_matters": "摘要未给出结果",
+   "clinical_note": "",
    "evidence": "摘要未提供研究设计或样本量",
    "tags": [
-    "心血管",
-    "内分泌",
-    "药物安全性"
+    "公共卫生",
+    "健康传播"
    ],
    "confidence": "low"
   }

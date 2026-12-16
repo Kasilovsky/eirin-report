@@ -1,8 +1,8 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-15T20:07:23+00:00",
+ "generated_at": "2026-12-16T12:10:00+00:00",
  "window_days": 180,
- "count": 1856,
+ "count": 1883,
  "journals": [
   {
    "abbr": "N Engl J Med",
@@ -12,17 +12,17 @@
   {
    "abbr": "Lancet",
    "name": "The Lancet",
-   "count": 262
+   "count": 266
   },
   {
    "abbr": "JAMA",
    "name": "JAMA",
-   "count": 461
+   "count": 473
   },
   {
    "abbr": "BMJ",
    "name": "BMJ",
-   "count": 370
+   "count": 381
   },
   {
    "abbr": "Nat Med",
@@ -42,11 +42,427 @@
  ],
  "failures": [],
  "stats": {
-  "translate_used": 42,
-  "cache_size": 1784,
+  "translate_used": 32,
+  "cache_size": 1807,
   "translate_fails": 5
  },
  "articles": [
+  {
+   "pmid": "43193173",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Video game health potions: a cure-all that would never receive regulatory approval.",
+   "title_zh": "电子游戏中的生命药水：一种永远不会获得监管部门批准的万能药。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101385",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43193173/",
+   "date": "2026-12-15",
+   "authors": "Díez-Vidal A",
+   "author_count": 1,
+   "doi": "10.1136/bmj-2026-101385",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43193172",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Global health as the UK's proof of concept for G20 cooperation.",
+   "title_zh": "全球卫生是英国在G20合作中的概念验证。",
+   "summary_en": "",
+   "summary_zh": "【述评】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101729",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43193172/",
+   "date": "2026-12-15",
+   "authors": "Cooper B, Ahmed Z, Simms B",
+   "author_count": 3,
+   "doi": "10.1136/bmj-2026-101729",
+   "study_type": "述评",
+   "pubtypes": [
+    "Editorial"
+   ],
+   "mesh": [],
+   "departments": [
+    "公共卫生"
+   ]
+  },
+  {
+   "pmid": "43193171",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "UK G20 presidency: shift funding for health systems to the World Bank.",
+   "title_zh": "英国G20主席国：将卫生系统的资金转移至世界银行。",
+   "summary_en": "",
+   "summary_zh": "【述评】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101704",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43193171/",
+   "date": "2026-12-15",
+   "authors": "Baker P, Manthalu G",
+   "author_count": 2,
+   "doi": "10.1136/bmj-2026-101704",
+   "study_type": "述评",
+   "pubtypes": [
+    "Editorial"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43193168",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Doctor substitution and ACPs: \"Significant\" patient safety risks highlighted in new BMA dossier.",
+   "title_zh": "医生替班和ACP：英国医学会（BMA）新档案中强调了“重大”患者安全风险。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101750",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43193168/",
+   "date": "2026-12-15",
+   "authors": "Iacobucci G",
+   "author_count": 1,
+   "doi": "10.1136/bmj-2026-101750",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43193166",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "\"Complete overhaul\" of adult social care system in England is needed, Casey report finds.",
+   "title_zh": "凯西报告指出，英格兰的成人社会护理体系需要“彻底改革”。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101755",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43193166/",
+   "date": "2026-12-15",
+   "authors": "Furneaux R",
+   "author_count": 1,
+   "doi": "10.1136/bmj-2026-101755",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43193164",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Neighbourhood health reforms won't succeed without transformation funding.",
+   "title_zh": "如果没有转型资金，社区卫生改革就不会成功。",
+   "summary_en": "",
+   "summary_zh": "【述评】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101747",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43193164/",
+   "date": "2026-12-15",
+   "authors": "Hodgson S",
+   "author_count": 1,
+   "doi": "10.1136/bmj-2026-101747",
+   "study_type": "述评",
+   "pubtypes": [
+    "Editorial"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43193163",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Formula milk: UK ministers must tackle high prices to help struggling families, say campaigners.",
+   "title_zh": "配方奶粉：活动人士表示，英国政府部长必须解决价格高企的问题，以帮助陷入困境的家庭。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101753",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43193163/",
+   "date": "2026-12-15",
+   "authors": "Iacobucci G",
+   "author_count": 1,
+   "doi": "10.1136/bmj-2026-101753",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43193160",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "CORRECTION: Chilling effects of ice lolly consumption after anaesthesia (Icesthesia): cluster randomised, single blind trial.",
+   "title_zh": "更正：麻醉后食用冰棍的寒战效应（Icesthesia）：整群随机单盲试验",
+   "summary_en": "",
+   "summary_zh": "【研究论文】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101752",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43193160/",
+   "date": "2026-12-15",
+   "authors": "",
+   "author_count": 0,
+   "doi": "10.1136/bmj-2026-101752",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article",
+    "Published Erratum"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43193134",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Interpreting industry responses to public health policy: the scream test.",
+   "title_zh": "解读行业对公共卫生政策的反应：尖叫测试。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101640",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43193134/",
+   "date": "2026-12-15",
+   "authors": "Mackay J, Benzian H",
+   "author_count": 2,
+   "doi": "10.1136/bmj-2026-101640",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "公共卫生"
+   ]
+  },
+  {
+   "pmid": "43193133",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "UK G20 presidency: addressing health crises beyond humanitarian relief.",
+   "title_zh": "英国G20主席国：在人道主义援助之外应对健康危机。",
+   "summary_en": "",
+   "summary_zh": "【述评】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101742",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43193133/",
+   "date": "2026-12-15",
+   "authors": "Hassanien N, Barter D",
+   "author_count": 2,
+   "doi": "10.1136/bmj-2026-101742",
+   "study_type": "述评",
+   "pubtypes": [
+    "Editorial"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43193132",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "GMC data leak: sorry is the easiest word.",
+   "title_zh": "通用汽车数据泄露：道歉是最容易说出口的话。",
+   "summary_en": "",
+   "summary_zh": "【述评】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101751",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43193132/",
+   "date": "2026-12-15",
+   "authors": "Nicholl D",
+   "author_count": 1,
+   "doi": "10.1136/bmj-2026-101751",
+   "study_type": "述评",
+   "pubtypes": [
+    "Editorial"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43192598",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Mosunetuzumab plus lenalidomide in relapsed or refractory follicular lymphoma.",
+   "title_zh": "莫舒尼木单抗联合来那度胺用于复发性或难治性滤泡性淋巴瘤。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43192598/",
+   "date": "2026-12-15",
+   "authors": "Baggio D, Hawkes EA",
+   "author_count": 2,
+   "doi": "10.1016/S0140-6736(26)02461-X",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "肿瘤"
+   ]
+  },
+  {
+   "pmid": "43192597",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Mosunetuzumab plus lenalidomide versus rituximab plus lenalidomide for relapsed or refractory follicular lymphoma (CELESTIMO): primary results of a global, open-label, randomised, phase 3 trial.",
+   "title_zh": "莫索尼单抗联合来那度胺与利妥昔单抗联合来那度胺治疗复发性或难治性滤泡性淋巴瘤（CELESTIMO）：一项全球性、开放标签、随机、III期试验的主要结果。",
+   "summary_en": "BACKGROUND: Relapses, diminishing remission durations, and resistance to treatment are frequent after first-line therapy for follicular lymphoma. Rituximab plus lenalidomide is the standard of care for patients with previously treated disease; however, whether outcomes are improved when replacing the anti-CD20 agent rituximab with the CD20 × CD3 bispecific antibody mosunetuzumab in this combination is unknown. We aimed to evaluate the efficacy and safety of mosunetuzumab plus lenalidomide versus rituximab plus lenalidomide in patients with relapsed or refractory follicular lymphoma. METHODS: The open-label, randomised, phase 3 CELESTIMO trial was conducted in 110 academic and community medical centres in 15 countries and territories across five regions. Eligible patients were aged 18 years",
+   "summary_zh": "【研究论文】Lancet 刊载。结论要点见下方原文摘要。",
+   "citation": "Lancet. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43192597/",
+   "date": "2026-12-15",
+   "authors": "Morschhauser F, Scholz CW, Bishton MJ, Giri P, Yoon SS, Fukuhara S",
+   "author_count": 23,
+   "doi": "10.1016/S0140-6736(26)02364-0",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "肿瘤"
+   ]
+  },
+  {
+   "pmid": "43192596",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Tacabrutideg, a novel Bruton tyrosine kinase degrader, in B-cell malignancies (CaDAnCe-101): phase 1 results from an ongoing, international, multicentre, open-label, phase 1/2 trial.",
+   "title_zh": "新型布鲁顿酪氨酸激酶降解剂塔卡布替德在B细胞恶性肿瘤中的应用（CaDAnCe-101）：一项正在进行的国际多中心开放标签1/2期试验的1期结果。",
+   "summary_en": "BACKGROUND: Bruton tyrosine kinase (BTK) is a key mediator of signalling pathways involved in the pathogenesis of many B-cell malignancies. Unmet needs remain in treated patients after disease progression. Tacabrutideg is a potential first-in-class BTK degrader that targets both wild-type and mutant BTK through the proteasome pathway. We aimed to investigate the safety and efficacy of escalating tacabrutideg doses in patients with relapsed or refractory chronic lymphocytic leukaemia (CLL) or small lymphocytic lymphoma (SLL), Waldenström macroglobulinaemia (WM), follicular lymphoma (FL), marginal zone lymphoma (MZL), diffuse large B-cell lymphoma (DLBCL), mantle cell lymphoma (MCL), and Richter transformation. METHODS: CaDAnCe-101 is an ongoing, open-label, multicentre, international, phase",
+   "summary_zh": "【研究论文】Lancet 刊载。结论要点见下方原文摘要。",
+   "citation": "Lancet. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43192596/",
+   "date": "2026-12-15",
+   "authors": "Thompson MC, Frustaci AM, Ahn IE, Parrondo RD, Allan JN, Ghia P",
+   "author_count": 26,
+   "doi": "10.1016/S0140-6736(26)02292-0",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43192595",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Targeting Bruton tyrosine kinase in B-cell lymphoma: time to degrade.",
+   "title_zh": "靶向B细胞淋巴瘤中的布鲁顿酪氨酸激酶：是时候降解了。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43192595/",
+   "date": "2026-12-15",
+   "authors": "Lionel AC, Strati P",
+   "author_count": 2,
+   "doi": "10.1016/S0140-6736(26)02400-1",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "肿瘤"
+   ]
+  },
+  {
+   "pmid": "43190687",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "M&M.",
+   "title_zh": "M&M。",
+   "summary_en": "",
+   "summary_zh": "【评论】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026; 336(23): 2200",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43190687/",
+   "date": "2026-12-15",
+   "authors": "Nahum R",
+   "author_count": 1,
+   "doi": "10.1001/jama.2026.16776",
+   "study_type": "评论",
+   "pubtypes": [
+    "Journal Article",
+    "Comment"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43190686",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Call for Papers on the Future of Obesity.",
+   "title_zh": "关于肥胖症未来的征文。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026; 336(23): 2141",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43190686/",
+   "date": "2026-12-15",
+   "authors": "Wexler D, Bibbins-Domingo K",
+   "author_count": 2,
+   "doi": "10.1001/jama.2026.26288",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "内分泌/代谢"
+   ]
+  },
+  {
+   "pmid": "43190685",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Poetry, and Medicine's Hidden Curriculum.",
+   "title_zh": "诗歌与医学的隐性课程。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026; 336(23): 2200",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43190685/",
+   "date": "2026-12-15",
+   "authors": "Campo R",
+   "author_count": 1,
+   "doi": "10.1001/jama.2026.16779",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
   {
    "pmid": "43190641",
    "journal": "New England Journal of Medicine",
@@ -137,6 +553,817 @@
    "mesh": [],
    "departments": [
     "遗传/基因"
+   ]
+  },
+  {
+   "pmid": "43062988",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "JAMA Editors' Summary Podcast: November 20, 2026.",
+   "title_zh": "JAMA编辑摘要播客：2026年11月20日",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026; 336(23): e2516137",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43062988/",
+   "date": "2026-12-15",
+   "authors": "",
+   "author_count": 0,
+   "doi": "10.1001/jama.2025.16137",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43062826",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Lp(a) Lowering, a GLP-1 Drug for Sleep Apnea, Stopping Statins in Older Age, and More From AHA 2026.",
+   "title_zh": "降低Lp(a)、GLP-1药物治疗睡眠呼吸暂停、老年停用他汀等——来自AHA 2026的更多内容",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026; 336(23): 2125-2127",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43062826/",
+   "date": "2026-12-15",
+   "authors": "Abbasi J",
+   "author_count": 1,
+   "doi": "10.1001/jama.2026.22534",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43056124",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Global Burden of Disease Assessment of Elevated LDL-C.",
+   "title_zh": "高LDL-C的全球疾病负担评估。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026; 336(23): 2197-2198",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43056124/",
+   "date": "2026-12-15",
+   "authors": "Tan JS, Fu Z, Hua L",
+   "author_count": 3,
+   "doi": "10.1001/jama.2026.21732",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43056112",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Some Anniversaries of 1926.",
+   "title_zh": "1926年的几个周年纪念日。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026; 336(23): 2201",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43056112/",
+   "date": "2026-12-15",
+   "authors": "",
+   "author_count": 0,
+   "doi": "10.1001/jama.2025.16138",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43056100",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Global Burden of Disease Assessment of Elevated LDL-C-Reply.",
+   "title_zh": "高LDL-C的全球疾病负担评估——答复。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026; 336(23): 2198-2199",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43056100/",
+   "date": "2026-12-15",
+   "authors": "Razo C, Roth G",
+   "author_count": 2,
+   "doi": "10.1001/jama.2026.21735",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43056077",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Like Self-Driving Cars, Who or What Do We Actually Want Driving Health Care?: A Conversation With Wilko Schulz-Mahlendorf.",
+   "title_zh": "就像自动驾驶汽车一样，我们实际上希望由谁或由什么来“驾驶”医疗保健？：与Wilko Schulz-Mahlendorf的对话。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026; 336(23): e2616050",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43056077/",
+   "date": "2026-12-15",
+   "authors": "Hswen Y",
+   "author_count": 1,
+   "doi": "10.1001/jama.2026.16050",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article",
+    "Video-Audio Media"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43050218",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Terminating Trials Early-Reply.",
+   "title_zh": "提前终止试验——回复。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026; 336(23): 2197",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43050218/",
+   "date": "2026-12-15",
+   "authors": "Huang AJ, Lewis RJ",
+   "author_count": 2,
+   "doi": "10.1001/jama.2026.21646",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43050205",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Terminating Trials Early.",
+   "title_zh": "提前终止试验",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026; 336(23): 2196-2197",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43050205/",
+   "date": "2026-12-15",
+   "authors": "Dal-Ré R, Bierer BE, Caplan AL",
+   "author_count": 3,
+   "doi": "10.1001/jama.2026.21648",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43050186",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Vaccines: The Best of Times, the Worst of Times: A Healthy Dialogue With Paul Offit.",
+   "title_zh": "疫苗：最好的时代，最坏的时代：与Paul Offit的健康对话。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026; 336(23): e2624032",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43050186/",
+   "date": "2026-12-15",
+   "authors": "Angus DC, O'Connor MB",
+   "author_count": 2,
+   "doi": "10.1001/jama.2026.24032",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article",
+    "Video-Audio Media"
+   ],
+   "mesh": [],
+   "departments": [
+    "疫苗"
+   ]
+  },
+  {
+   "pmid": "43042892",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Toward a Healthier Future Through Obesity Prevention and Care: The JAMA Summit Report on Obesity.",
+   "title_zh": "通过预防和治疗肥胖迈向更健康的未来：《JAMA》肥胖症峰会报告。",
+   "summary_en": "IMPORTANCE: Obesity is one of the most difficult challenges of the modern era, affecting more than 1 billion people worldwide. Nearly half of US adults and 1 in 5 US children meet the medical definition of having obesity, with major consequences for cardiometabolic, kidney, hepatic, pulmonary, musculoskeletal, reproductive, oncologic, and mental health. Obesity also carries social and economic harms through stigma, discrimination, and bias. OBSERVATIONS: Drivers of the obesity epidemic include changes in food production and consumption accompanied by social, economic, and technological shifts that reduce food preparation, disrupt sleep, and decrease physical activity. The burden of these changes is not equally distributed, with higher obesity prevalence among socioeconomically disadvantage",
+   "summary_zh": "【评论】JAMA 刊载。结论要点见下方原文摘要。",
+   "citation": "JAMA. 2026; 336(23): 2175-2185",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43042892/",
+   "date": "2026-12-15",
+   "authors": "Cappola AR, Angus DC, Ahima RS, Aronne LJ, Bibbins-Domingo K, Dawson L",
+   "author_count": 54,
+   "doi": "10.1001/jama.2026.19759",
+   "study_type": "评论",
+   "pubtypes": [
+    "Journal Article",
+    "Comment"
+   ],
+   "mesh": [],
+   "departments": [
+    "内分泌/代谢"
+   ]
+  },
+  {
+   "pmid": "43037993",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Alcohol Consumption During Pregnancy-Reply.",
+   "title_zh": "美国孕期饮酒——回复",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026; 336(23): 2195-2196",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43037993/",
+   "date": "2026-12-15",
+   "authors": "Bruzelius E, Bandoli G, Martins S",
+   "author_count": 3,
+   "doi": "10.1001/jama.2026.19738",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "妇产"
+   ]
+  },
+  {
+   "pmid": "43037973",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Glucagon-Like Peptide-1 Utilization Following Withdrawal of Medicaid Coverage for Weight Loss.",
+   "title_zh": "在停止Medicaid减肥保险后使用胰高血糖素样肽-1。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026; 336(23): 2189-2192",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43037973/",
+   "date": "2026-12-15",
+   "authors": "Shuey B, Wharam JF, Luo J, Nguyen E, Anderson TS",
+   "author_count": 5,
+   "doi": "10.1001/jama.2026.22008",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43037962",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Alcohol Consumption During Pregnancy.",
+   "title_zh": "美国孕期饮酒",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026; 336(23): 2195",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43037962/",
+   "date": "2026-12-15",
+   "authors": "Fan D, Lin D, Rao J",
+   "author_count": 3,
+   "doi": "10.1001/jama.2026.19735",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "妇产"
+   ]
+  },
+  {
+   "pmid": "43024345",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "FDA Approves First Generic Hormone Therapy Patch for Women.",
+   "title_zh": "FDA批准首款用于女性的仿制激素疗法贴片。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026; 336(23): 2128",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43024345/",
+   "date": "2026-12-15",
+   "authors": "Richmond S",
+   "author_count": 1,
+   "doi": "10.1001/jama.2026.20051",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43024343",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "CDC Report Highlights Growing Threat From Drug-Resistant Germs.",
+   "title_zh": "美国疾控中心报告强调耐药细菌的威胁日益加剧。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026; 336(23): 2128",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43024343/",
+   "date": "2026-12-15",
+   "authors": "Richmond S",
+   "author_count": 1,
+   "doi": "10.1001/jama.2026.20050",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43024341",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "FDA Approves Novel Treatment for Chronic Hepatitis B.",
+   "title_zh": "FDA批准了一种新型慢性乙型肝炎治疗药物。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026; 336(23): 2128",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43024341/",
+   "date": "2026-12-15",
+   "authors": "Richmond S",
+   "author_count": 1,
+   "doi": "10.1001/jama.2026.20049",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "感染",
+    "消化器"
+   ]
+  },
+  {
+   "pmid": "43024259",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "ACOG Releases Guidance on GLP-1 Use in Pregnancy and Lactation.",
+   "title_zh": "美国妇产科医师学会（ACOG）发布了关于在妊娠和哺乳期使用GLP-1的指南。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026; 336(23): 2128",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43024259/",
+   "date": "2026-12-15",
+   "authors": "Richmond S",
+   "author_count": 1,
+   "doi": "10.1001/jama.2026.22659",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "妇产"
+   ]
+  },
+  {
+   "pmid": "43024255",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Study Finds Nearly 75% of Deceased Former NFL Players Had CTE.",
+   "title_zh": "研究发现，近75%的已故前NFL球员患有CTE。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026; 336(23): 2129",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43024255/",
+   "date": "2026-12-15",
+   "authors": "Richmond S",
+   "author_count": 1,
+   "doi": "10.1001/jama.2026.22660",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43024253",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Nicotine Vaping Linked to Reduced Vascular Function in Young Adults.",
+   "title_zh": "尼古丁电子烟与年轻成年人血管功能下降相关。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026; 336(23): 2129",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43024253/",
+   "date": "2026-12-15",
+   "authors": "Richmond S",
+   "author_count": 1,
+   "doi": "10.1001/jama.2026.22661",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "循环器"
+   ]
+  },
+  {
+   "pmid": "43024245",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "In an Effort to Reduce Hypertension, Salt Substitutes Come to the Table.",
+   "title_zh": "为了降低高血压，食盐替代品登上了餐桌。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026; 336(23): 2123-2124",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43024245/",
+   "date": "2026-12-15",
+   "authors": "Rodgers L",
+   "author_count": 1,
+   "doi": "10.1001/jama.2026.23873",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "循环器"
+   ]
+  },
+  {
+   "pmid": "43018955",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Too Tall.",
+   "title_zh": "太高了。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026; 336(23): 2135-2136",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43018955/",
+   "date": "2026-12-15",
+   "authors": "Bohler F",
+   "author_count": 1,
+   "doi": "10.1001/jama.2026.22625",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "42970301",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Regression Discontinuity Approaches to Evaluate Threshold-Guided Interventions in Observational Studies.",
+   "title_zh": "观察性研究中评估阈值指导干预的回归断点方法",
+   "summary_en": "",
+   "summary_zh": "【评论】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026; 336(23): 2185-2186",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42970301/",
+   "date": "2026-12-15",
+   "authors": "Cattaneo MD, Titiunik R",
+   "author_count": 2,
+   "doi": "10.1001/jama.2026.22316",
+   "study_type": "评论",
+   "pubtypes": [
+    "Journal Article",
+    "Comment"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "42970281",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Causal Language for Studies Using Regression Discontinuity Approaches.",
+   "title_zh": "使用回归断点方法研究的因果语言",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026; 336(23): 2142-2143",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42970281/",
+   "date": "2026-12-15",
+   "authors": "Dahabreh IJ, Lewis RJ",
+   "author_count": 2,
+   "doi": "10.1001/jama.2026.22318",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "42949752",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Why Epidemic Responses Need Operational Field Ethics.",
+   "title_zh": "为什么流行病应对需要操作性现场伦理。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026; 336(23): 2133-2134",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42949752/",
+   "date": "2026-12-15",
+   "authors": "Tonen-Wolyec S, Mulopo FM, Batina-Agasa S, Bélec L",
+   "author_count": 4,
+   "doi": "10.1001/jama.2026.19114",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "42949742",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Left Bundle-Branch Area Pacing vs Right Ventricular Pacing for Atrioventricular Block and Preserved Left Ventricular Function: The LEAP-Block Randomized Clinical Trial.",
+   "title_zh": "左束支区域起搏与右心室起搏治疗房室传导阻滞且左心室功能保留：LEAP-Block随机临床试验。",
+   "summary_en": "IMPORTANCE: For patients with atrioventricular block requiring high-burden ventricular pacing, the optimal pacing strategy to reduce heart failure (HF) and all-cause mortality remains uncertain. Robust comparative evidence on the clinical outcomes of left bundle-branch area pacing (LBBAP) vs right ventricular pacing (RVP) in this population is needed. OBJECTIVE: To compare 24-month clinical outcomes of LBBAP vs RVP in patients with atrioventricular block and preserved left ventricular ejection fraction (LVEF; ≥50%). DESIGN, SETTING, AND PARTICIPANTS: The LEAP-Block study was a prospective, multicenter, randomized, controlled, superiority trial conducted across 14 Chinese hospitals from January 2021 to August 2025, with last follow-up on June 3, 2025. Of 551 patients with LVEF 50% or greate",
+   "summary_zh": "【研究论文】JAMA 刊载。结论要点见下方原文摘要。",
+   "citation": "JAMA. 2026; 336(23): 2154-2163",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42949742/",
+   "date": "2026-12-15",
+   "authors": "Li X, Wang H, Zhang W, You L, Qiu C, Jia F",
+   "author_count": 30,
+   "doi": "10.1001/jama.2026.18146",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "42949704",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Left Bundle-Branch Area Pacing vs Right Ventricular Pacing for Atrioventricular Block and Preserved Left Ventricular Function: Research Summary.",
+   "title_zh": "左束支区域起搏与右心室起搏治疗房室传导阻滞且左心室功能保留：研究摘要",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026; 336(23): e2619090",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42949704/",
+   "date": "2026-12-15",
+   "authors": "",
+   "author_count": 0,
+   "doi": "10.1001/jama.2026.19090",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "42932180",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Changes in Service Use Following the Introduction of AI-Enabled Prior Authorization in Medicare.",
+   "title_zh": "在Medicare中引入基于人工智能的事先授权后，服务使用情况的变化。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026; 336(23): 2192-2194",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42932180/",
+   "date": "2026-12-15",
+   "authors": "Neprash HT, Barnett ML",
+   "author_count": 2,
+   "doi": "10.1001/jama.2026.21230",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "42931766",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Peptides, FDA's Pharmacy Compounding Advisory Committee, and the Future of FDA Drug Approval.",
+   "title_zh": "肽、FDA 药品配方咨询委员会和 FDA 药品审批的未来。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026; 336(23): 2131-2132",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42931766/",
+   "date": "2026-12-15",
+   "authors": "Samantaroy S, Xu I, Lurie P",
+   "author_count": 3,
+   "doi": "10.1001/jama.2026.19125",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "42895716",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "A Common CD36 Variant and the Genetic Landscape of Dilated Cardiomyopathy in Individuals of African Ancestry.",
+   "title_zh": "一种常见的CD36变异以及非洲裔个体中扩张型心肌病的遗传图谱。",
+   "summary_en": "IMPORTANCE: Dilated cardiomyopathy (DCM) is a major cause of heart failure that disproportionately affects individuals of predominantly African ancestry, among whom familial clustering of disease is more pronounced relative to those of predominantly European ancestry. Truncating variants in TTN, which encodes the sarcomeric protein titin, are the most common established monogenic cause of DCM. A common CD36 nonsense variant enriched among individuals of African ancestry has also been shown to account for a substantial burden of DCM. OBJECTIVE: To compare the contribution of a CD36 nonsense variant to DCM risk with that of truncating variants in TTN and pathogenic or likely pathogenic variants in other established genes for DCM. DESIGN, SETTING, AND PARTICIPANTS: Multicohort genetic associa",
+   "summary_zh": "【研究论文】JAMA 刊载。结论要点见下方原文摘要。",
+   "citation": "JAMA. 2026; 336(23): 2164-2174",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42895716/",
+   "date": "2026-12-15",
+   "authors": "Challa SP, Biddinger KJ, Abramowitz SA, Zheng A, Mead JO, Judy RL",
+   "author_count": 24,
+   "doi": "10.1001/jama.2026.18449",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "遗传/基因"
+   ]
+  },
+  {
+   "pmid": "42873533",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "What Is an Autopsy?",
+   "title_zh": "什么是尸检？",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026; 336(23): 2204",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42873533/",
+   "date": "2026-12-15",
+   "authors": "Walter KL",
+   "author_count": 1,
+   "doi": "10.1001/jama.2026.19248",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "42873511",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Autopsy in the US.",
+   "title_zh": "美国的尸检",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026; 336(23): 2187-2188",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42873511/",
+   "date": "2026-12-15",
+   "authors": "Devinsky O, Pinckard JK, Tseng ZH",
+   "author_count": 3,
+   "doi": "10.1001/jama.2026.14180",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "42872958",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Isoflurane-Based Inhaled Sedation in Mechanically Ventilated Adults With Acute Hypoxemic Respiratory Failure: The SAVE-ICU Randomized Clinical Trial.",
+   "title_zh": "对患有急性低氧血症性呼吸衰竭并接受机械通气的成年患者实施基于异氟烷的吸入性镇静：SAVE-ICU随机临床试验。",
+   "summary_en": "IMPORTANCE: Rigorous evidence for inhaled sedation using isoflurane in mechanically ventilated patients with acute hypoxemic respiratory failure (AHRF) is limited. OBJECTIVE: To evaluate whether an inhaled sedation strategy lowers hospital mortality compared with usual care intravenous sedation strategy in mechanically ventilated adults with AHRF. DESIGN, SETTING, AND PARTICIPANTS: Pragmatic, effectiveness, open-label, superiority, randomized clinical trial in 14 intensive care units (ICUs) in Canada. Adults (≥18 years) receiving sedation for less than 72 hours and receiving mechanical ventilation for AHRF from non-COVID respiratory failure (ratio of partial pressure of arterial oxygen [Pao2] to fraction of inspired oxygen [Fio2] <300 mm Hg) or COVID-19 were enrolled between September 2020",
+   "summary_zh": "【评论】JAMA 刊载。结论要点见下方原文摘要。",
+   "citation": "JAMA. 2026; 336(23): 2144-2153",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42872958/",
+   "date": "2026-12-15",
+   "authors": "Jerath A, Slessarev M, Martin C, D'Aragon F, Carrier FM, Senaratne J",
+   "author_count": 20,
+   "doi": "10.1001/jama.2026.18471",
+   "study_type": "评论",
+   "pubtypes": [
+    "Journal Article",
+    "Comment"
+   ],
+   "mesh": [],
+   "departments": [
+    "呼吸器"
+   ]
+  },
+  {
+   "pmid": "42872938",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Inhaled Sedation in Acute Respiratory Failure: Air Cleared?",
+   "title_zh": "急性呼吸衰竭中的吸入性镇静：气道通畅了吗？",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026; 336(23): 2137-2139",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42872938/",
+   "date": "2026-12-15",
+   "authors": "Jabaudon M",
+   "author_count": 1,
+   "doi": "10.1001/jama.2026.21702",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "呼吸器"
+   ]
+  },
+  {
+   "pmid": "42872923",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Inhaled Sedation Strategy for Acute Hypoxemic Respiratory Failure: New Evidence for Debate.",
+   "title_zh": "急性低氧血症性呼吸衰竭的吸入性镇静策略：引发争论的新证据。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026; 336(23): 2140",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42872923/",
+   "date": "2026-12-15",
+   "authors": "McEvoy NL, Seymour CW",
+   "author_count": 2,
+   "doi": "10.1001/jama.2026.21349",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "呼吸器"
+   ]
+  },
+  {
+   "pmid": "42872910",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Isoflurane-Based Inhaled Sedation in Mechanically Ventilated Adults With Acute Hypoxemic Respiratory Failure: Research Summary.",
+   "title_zh": "机械通气成人急性低氧血症性呼吸衰竭患者的异氟烷吸入镇静：研究综述。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026; 336(23): e2618609",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42872910/",
+   "date": "2026-12-15",
+   "authors": "",
+   "author_count": 0,
+   "doi": "10.1001/jama.2026.18609",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "呼吸器"
    ]
   },
   {
@@ -1988,9 +3215,9 @@
    "authors": "",
    "author_count": 0,
    "doi": "10.1001/jama.2026.20878",
-   "study_type": "研究论文",
+   "study_type": "",
    "pubtypes": [
-    "Journal Article"
+    "Webcast"
    ],
    "mesh": [],
    "departments": [
@@ -2036,7 +3263,7 @@
    "doi": "10.1001/jama.2026.22545",
    "study_type": "评论",
    "pubtypes": [
-    "Journal Article",
+    "News",
     "Comment"
    ],
    "mesh": [],
@@ -5390,9 +6617,9 @@
    "authors": "",
    "author_count": 0,
    "doi": "10.1001/jama.2025.16129",
-   "study_type": "研究论文",
+   "study_type": "",
    "pubtypes": [
-    "Journal Article"
+    "Webcast"
    ],
    "mesh": [],
    "departments": [
@@ -5908,7 +7135,7 @@
    "title_en": "Nonreceipt of Newborn Vitamin K and Risk of Bleeding.",
    "title_zh": "新生儿未接受维生素K与出血风险",
    "summary_en": "IMPORTANCE: Refusal of newborn prophylactic vitamin K has been increasing in the US, placing more infants at risk for vitamin K deficiency bleeding. OBJECTIVE: To describe US trends in nonreceipt of newborn vitamin K and infant bleeding, and to compare risks of bleeding and mortality with concurrent bleeding among infants who did and did not receive newborn intramuscular (IM) vitamin K. DESIGN, SETTING, AND PARTICIPANTS: This retrospective cohort study included infants born at 35 to 43 weeks' gestation between January 1, 2017, and December 31, 2025, at hospitals and health systems from 50 states contributing to the Epic Cosmos dataset. EXPOSURE: Nonreceipt of newborn IM vitamin K. MAIN OUTCOMES AND MEASURES: The primary outcome was bleeding within the first 6 months of life based on Intern",
-   "summary_zh": "【研究论文】JAMA 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
    "citation": "JAMA. 2026; 336(22): 2078-2085",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42986716/",
    "date": "2026-12-08",
@@ -6151,7 +7378,7 @@
    "title_en": "Single Intranasal Administration of the Psychedelic Mebufotenin for Treatment-Resistant Depression: A Randomized Clinical Trial.",
    "title_zh": "单次鼻内给药迷幻药Mebufotenin治疗难治性抑郁症：一项随机临床试验。",
    "summary_en": "IMPORTANCE: Psychedelics represent a potential breakthrough for treatment-resistant depression; however, the prolonged in-clinic monitoring required for compounds such as psilocybin and lysergic acid diethylamide is a logistical hurdle to widespread use. Intranasal mebufotenin (5-methoxy-N,N-dimethyltryptamine), a 5-hydroxytryptamine 1A (5-HT1A) and 5-HT2A agonist associated with brief psychedelic experiences, may address this limitation. OBJECTIVE: To evaluate the safety, efficacy, and time to discharge readiness following a single dose of intranasal mebufotenin benzoate in adults with treatment-resistant depression. DESIGN, SETTING, AND PARTICIPANTS: Phase 2b, randomized, double-blind trial with an 8-week blinded follow-up conducted between September 2023 and April 2025 at 38 sites in Au",
-   "summary_zh": "【随机对照试验】JAMA 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【随机对照试验】JAMA 刊载。原文未附结构化摘要。",
    "citation": "JAMA. 2026; 336(22): 2065-2077",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42931733/",
    "date": "2026-12-08",
@@ -6280,7 +7507,7 @@
    "title_en": "Low-Voltage Ablation in Persistent Atrial Fibrillation: The IDEAL-AF Randomized Clinical Trial.",
    "title_zh": "持续性心房颤动的低电压消融：IDEAL-AF随机临床试验。",
    "summary_en": "IMPORTANCE: Pulmonary vein isolation remains the foundational ablation approach for atrial fibrillation (AF), yet outcomes in persistent AF remain suboptimal. Targeting low-voltage zones identified by electroanatomical mapping offers a promising strategy for enhancing ablation success. OBJECTIVE: To determine whether adjunctive individualized low-voltage zone ablation improves arrhythmia outcomes and health-related quality of life beyond pulmonary vein isolation alone in patients with persistent AF and significant low-voltage zones. DESIGN, SETTING, AND PARTICIPANTS: Multicenter randomized clinical trial with 12 months of follow-up conducted at 5 Swedish ablation centers between May 18, 2020, and April 9, 2026. Of 936 adult patients undergoing first-time ablation and voltage mapping for pe",
-   "summary_zh": "【随机对照试验】JAMA 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【随机对照试验】JAMA 刊载。原文未附结构化摘要。",
    "citation": "JAMA. 2026; 336(22): 2046-2054",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42669133/",
    "date": "2026-12-08",
@@ -6342,7 +7569,7 @@
    "title_en": "Pulmonary Vein Isolation Using Pulsed Field Ablation With vs Without Posterior Wall Isolation in Patients With Symptomatic Persistent Atrial Fibrillation: The PIFPAF-PFA Randomized Clinical Trial.",
    "title_zh": "对有症状的持续性心房颤动患者采用脉冲电场消融术进行肺静脉隔离，对比有无后壁隔离：PIFPAF-PFA随机临床试验。",
    "summary_en": "IMPORTANCE: Pulmonary vein isolation (PVI) is less effective in persistent than in paroxysmal atrial fibrillation (AF). OBJECTIVE: To determine whether adding posterior left atrial wall isolation (PWI) to pulsed field ablation (PFA)-based PVI reduces atrial tachyarrhythmia in patients with persistent AF. DESIGN, SETTING, AND PARTICIPANTS: This investigator-initiated, multicenter, randomized superiority trial with blinded end-point adjudication was conducted at 6 centers in Switzerland. Patients with symptomatic, persistent AF were enrolled from November 2023 to February 2025, with 1-year follow-up completed February 2026. INTERVENTION: Patients were randomized 1:1 to PFA-based PVI with PWI vs PFA-based PVI alone. All patients received an implantable cardiac monitor (ICM) after ablation. MA",
-   "summary_zh": "【随机对照试验】JAMA 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【随机对照试验】JAMA 刊载。原文未附结构化摘要。",
    "citation": "JAMA. 2026; 336(22): 2055-2064",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42667231/",
    "date": "2026-12-08",
@@ -6776,7 +8003,7 @@
    "title_en": "Attention-Deficit/Hyperactivity Disorder: A Review.",
    "title_zh": "注意力缺陷/多动障碍：综述。",
    "summary_en": "IMPORTANCE: Attention-deficit/hyperactivity disorder (ADHD) is defined by persistent and impairing inattention and/or hyperactivity-impulsivity. ADHD prevalence worldwide is 7.6% among children aged 3 to 12 years, 5.6% among adolescents aged 12 to 18 years, 5.1% among adults aged 25 to 29 years, and 0.8% by age 60 years. OBSERVATIONS: ADHD has 3 presentations: predominantly inattentive, predominantly hyperactive-impulsive, or combined. Diagnosis requires several ADHD symptoms before age 12 years that impair social, academic, and/or occupational activities; are inconsistent with developmental level; and occur in 2 or more settings (eg, home and school). Guidelines require interviewing a caregiver (for children/adolescents) or patient (for adolescents/adults) to assess 18 core symptoms, age ",
-   "summary_zh": "【研究论文】JAMA 刊载。关键数据：7.6%、5.6%、5.1%。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
    "citation": "JAMA. 2026",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43147548/",
    "date": "2026-12-07",
@@ -14389,7 +15616,7 @@
    "title_en": "Long-term outcomes after percutaneous coronary intervention with drug-eluting stents versus coronary artery bypass grafting for left main coronary artery disease: a prospective analysis of the multicentre IRIS-MAIN registry.",
    "title_zh": "药物洗脱支架经皮冠状动脉介入治疗与冠状动脉旁路移植术治疗左主干冠状动脉疾病的长期结局：多中心IRIS-MAIN注册研究的前瞻性分析。",
    "summary_en": "BACKGROUND: Percutaneous coronary intervention (PCI) with drug-eluting stents has been widely used to treat patients with left main coronary artery disease; however, long-term comparative outcomes versus coronary artery bypass grafting (CABG) in real-world populations remain poorly characterised. We aimed to compare long-term all-cause mortality after PCI or CABG in Asian patients with unprotected left main coronary artery disease. METHODS: We analysed prospectively collected data from the multicentre IRIS-MAIN registry, conducted at 46 hospitals in South Korea, India, Japan, Indonesia, and Malaysia. The registry enrolled adults aged 18 years or older with unprotected left main coronary artery disease (defined as a stenosis diameter of ≥50% as visually estimated on angiography), who had be",
-   "summary_zh": "【观察性研究】Lancet 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【观察性研究】Lancet 刊载。原文未附结构化摘要。",
    "citation": "Lancet. 2026; 408(10570): 2311-2323",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42976899/",
    "date": "2026-11-28",
@@ -14426,7 +15653,7 @@
    "title_en": "Izalontamab brengitecan for HR+/HER2- breast cancer in China (PANKU-Breast01): a randomised, phase 3 trial.",
    "title_zh": "Izalontamab brengitecan治疗中国HR+/HER2-乳腺癌（PANKU-Breast01）：一项随机、3期试验。",
    "summary_en": "BACKGROUND: Patients with heavily pretreated hormone receptor-positive and human epidermal growth factor receptor 2-negative (HR+/HER2-) breast cancer have few treatment options. Izalontamab brengitecan (iza-bren) is a first-in-class, epidermal growth factor receptor and HER3 bispecific antibody-drug conjugate that contains a potent topoisomerase I inhibitor payload (Ed-04). The aim of PANKU-Breast01 was to compare the efficacy and safety of iza-bren versus chemotherapy in patients with pretreated HR+/HER2- breast cancer. METHODS: In this randomised, phase 3, open-label, multicentre study in 72 hospitals in China, patients with HR+/HER2- breast cancer who had disease progression after endocrine therapy, cyclin-dependent kinase (CDK) 4/6 inhibitors, and one or two lines of chemotherapy were",
-   "summary_zh": "【随机对照试验】Lancet 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【随机对照试验】Lancet 刊载。原文未附结构化摘要。",
    "citation": "Lancet. 2026; 408(10570): 2299-2310",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42933459/",
    "date": "2026-11-28",
@@ -20278,29 +21505,6 @@
    ]
   },
   {
-   "pmid": "43062988",
-   "journal": "JAMA",
-   "journal_abbr": "JAMA",
-   "title_en": "JAMA Editors' Summary Podcast: November 20, 2026.",
-   "title_zh": "JAMA编辑摘要播客：2026年11月20日",
-   "summary_en": "",
-   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
-   "citation": "JAMA. 2026: e2516137",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43062988/",
-   "date": "2026-11-20",
-   "authors": "",
-   "author_count": 0,
-   "doi": "10.1001/jama.2025.16137",
-   "study_type": "",
-   "pubtypes": [
-    "Webcast"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
-   ]
-  },
-  {
    "pmid": "43062844",
    "journal": "JAMA",
    "journal_abbr": "JAMA",
@@ -20384,29 +21588,6 @@
    "authors": "Richmond S",
    "author_count": 1,
    "doi": "10.1001/jama.2026.24053",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
-   ]
-  },
-  {
-   "pmid": "43062826",
-   "journal": "JAMA",
-   "journal_abbr": "JAMA",
-   "title_en": "Lp(a) Lowering, a GLP-1 Drug for Sleep Apnea, Stopping Statins in Older Age, and More From AHA 2026.",
-   "title_zh": "降低Lp(a)、GLP-1药物治疗睡眠呼吸暂停、老年停用他汀等——来自AHA 2026的更多内容",
-   "summary_en": "",
-   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
-   "citation": "JAMA. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43062826/",
-   "date": "2026-11-20",
-   "authors": "Abbasi J",
-   "author_count": 1,
-   "doi": "10.1001/jama.2026.22534",
    "study_type": "研究论文",
    "pubtypes": [
     "Journal Article"
@@ -20900,52 +22081,6 @@
    ]
   },
   {
-   "pmid": "43056124",
-   "journal": "JAMA",
-   "journal_abbr": "JAMA",
-   "title_en": "Global Burden of Disease Assessment of Elevated LDL-C.",
-   "title_zh": "高LDL-C的全球疾病负担评估。",
-   "summary_en": "",
-   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
-   "citation": "JAMA. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43056124/",
-   "date": "2026-11-19",
-   "authors": "Tan JS, Fu Z, Hua L",
-   "author_count": 3,
-   "doi": "10.1001/jama.2026.21732",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
-   ]
-  },
-  {
-   "pmid": "43056112",
-   "journal": "JAMA",
-   "journal_abbr": "JAMA",
-   "title_en": "Some Anniversaries of 1926.",
-   "title_zh": "1926年的几个周年纪念日。",
-   "summary_en": "",
-   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
-   "citation": "JAMA. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43056112/",
-   "date": "2026-11-19",
-   "authors": "",
-   "author_count": 0,
-   "doi": "10.1001/jama.2025.16138",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
-   ]
-  },
-  {
    "pmid": "43056111",
    "journal": "JAMA",
    "journal_abbr": "JAMA",
@@ -20968,29 +22103,6 @@
     "神经",
     "肿瘤",
     "儿科"
-   ]
-  },
-  {
-   "pmid": "43056100",
-   "journal": "JAMA",
-   "journal_abbr": "JAMA",
-   "title_en": "Global Burden of Disease Assessment of Elevated LDL-C-Reply.",
-   "title_zh": "高LDL-C的全球疾病负担评估——答复。",
-   "summary_en": "",
-   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
-   "citation": "JAMA. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43056100/",
-   "date": "2026-11-19",
-   "authors": "Razo C, Roth G",
-   "author_count": 2,
-   "doi": "10.1001/jama.2026.21735",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
    ]
   },
   {
@@ -21033,30 +22145,6 @@
    "study_type": "研究论文",
    "pubtypes": [
     "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
-   ]
-  },
-  {
-   "pmid": "43056077",
-   "journal": "JAMA",
-   "journal_abbr": "JAMA",
-   "title_en": "Like Self-Driving Cars, Who or What Do We Actually Want Driving Health Care?: A Conversation With Wilko Schulz-Mahlendorf.",
-   "title_zh": "就像自动驾驶汽车一样，我们实际上希望由谁或由什么来“驾驶”医疗保健？：与Wilko Schulz-Mahlendorf的对话。",
-   "summary_en": "",
-   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
-   "citation": "JAMA. 2026: e2616050",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43056077/",
-   "date": "2026-11-19",
-   "authors": "Hswen Y",
-   "author_count": 1,
-   "doi": "10.1001/jama.2026.16050",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article",
-    "Video-Audio Media"
    ],
    "mesh": [],
    "departments": [
@@ -22466,29 +23554,6 @@
    ]
   },
   {
-   "pmid": "43050218",
-   "journal": "JAMA",
-   "journal_abbr": "JAMA",
-   "title_en": "Terminating Trials Early-Reply.",
-   "title_zh": "提前终止试验——回复。",
-   "summary_en": "",
-   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
-   "citation": "JAMA. 2026: e2621646",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43050218/",
-   "date": "2026-11-18",
-   "authors": "Huang AJ, Lewis RJ",
-   "author_count": 2,
-   "doi": "10.1001/jama.2026.21646",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
-   ]
-  },
-  {
    "pmid": "43050211",
    "journal": "JAMA",
    "journal_abbr": "JAMA",
@@ -22532,53 +23597,6 @@
    "mesh": [],
    "departments": [
     "神经"
-   ]
-  },
-  {
-   "pmid": "43050205",
-   "journal": "JAMA",
-   "journal_abbr": "JAMA",
-   "title_en": "Terminating Trials Early.",
-   "title_zh": "提前终止试验",
-   "summary_en": "",
-   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
-   "citation": "JAMA. 2026: e2621648",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43050205/",
-   "date": "2026-11-18",
-   "authors": "Dal-Ré R, Bierer BE, Caplan AL",
-   "author_count": 3,
-   "doi": "10.1001/jama.2026.21648",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
-   ]
-  },
-  {
-   "pmid": "43050186",
-   "journal": "JAMA",
-   "journal_abbr": "JAMA",
-   "title_en": "Vaccines: The Best of Times, the Worst of Times: A Healthy Dialogue With Paul Offit.",
-   "title_zh": "疫苗：最好的时代，最坏的时代：与Paul Offit的健康对话。",
-   "summary_en": "",
-   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
-   "citation": "JAMA. 2026: e2624032",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43050186/",
-   "date": "2026-11-18",
-   "authors": "Angus DC, O'Connor MB",
-   "author_count": 2,
-   "doi": "10.1001/jama.2026.24032",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article",
-    "Video-Audio Media"
-   ],
-   "mesh": [],
-   "departments": [
-    "疫苗"
    ]
   },
   {
@@ -22901,29 +23919,6 @@
    "mesh": [],
    "departments": [
     "综合"
-   ]
-  },
-  {
-   "pmid": "43042892",
-   "journal": "JAMA",
-   "journal_abbr": "JAMA",
-   "title_en": "Toward a Healthier Future Through Obesity Prevention and Care: The JAMA Summit Report on Obesity.",
-   "title_zh": "通过预防和治疗肥胖迈向更健康的未来：《JAMA》肥胖症峰会报告。",
-   "summary_en": "IMPORTANCE: Obesity is one of the most difficult challenges of the modern era, affecting more than 1 billion people worldwide. Nearly half of US adults and 1 in 5 US children meet the medical definition of having obesity, with major consequences for cardiometabolic, kidney, hepatic, pulmonary, musculoskeletal, reproductive, oncologic, and mental health. Obesity also carries social and economic harms through stigma, discrimination, and bias. OBSERVATIONS: Drivers of the obesity epidemic include changes in food production and consumption accompanied by social, economic, and technological shifts that reduce food preparation, disrupt sleep, and decrease physical activity. The burden of these changes is not equally distributed, with higher obesity prevalence among socioeconomically disadvantage",
-   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
-   "citation": "JAMA. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43042892/",
-   "date": "2026-11-17",
-   "authors": "Cappola AR, Angus DC, Ahima RS, Aronne LJ, Bibbins-Domingo K, Dawson L",
-   "author_count": 54,
-   "doi": "10.1001/jama.2026.19759",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "内分泌/代谢"
    ]
   },
   {
@@ -24034,7 +25029,7 @@
    "journal_abbr": "Nat Med",
    "title_en": "An open agentic AI co-scientist for clinical and biomedical discovery.",
    "title_zh": "一位用于临床和生物医学发现的开放式自主人工智能合作科学家。",
-   "summary_en": "Biomedical research is constrained by the time and domain expertise required to analyze increasingly large and complex datasets. Here we present OpenScientist, an open-source agentic AI co-scientist designed to address this gap by investigating scientist-defined queries and generating verifiable, data-grounded analyses. OpenScientist was evaluated by domain experts across five biomedical case studies, completing analyses in minutes that otherwise would take months of human time and expertise. It accurately quantified Alzheimer's blood biomarker performance, generated a plasma proteomic survival model that predicted survival in a hidden-evaluation cohort, proposed a reproducible mechanism linking tau pathology to altered lysosomal acidification, generated multiple myeloma hypotheses validat",
+   "summary_en": "Biomedical research is constrained by the time and domain expertise required to analyze increasingly large and complex datasets. Here we present OpenScientist, an open-source agentic AI co-scientist designed to address this gap by investigating scientist-defined queries and generating verifiable, data-grounded analyses. OpenScientist was evaluated by domain experts across five biomedical case studies, completing analyses in minutes that otherwise would take months of human time and expertise. It accurately quantified Alzheimer blood biomarker performance, generated a plasma proteomic survival model that predicted survival in a hidden evaluation cohort, proposed a reproducible mechanism linking tau pathology to altered lysosomal acidification, generated multiple myeloma hypotheses validated",
    "summary_zh": "【研究论文】Nat Med 刊载。结论要点见下方原文摘要。",
    "citation": "Nat Med. 2026",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43039361/",
@@ -24075,29 +25070,6 @@
    ]
   },
   {
-   "pmid": "43037993",
-   "journal": "JAMA",
-   "journal_abbr": "JAMA",
-   "title_en": "Alcohol Consumption During Pregnancy in the US-Reply.",
-   "title_zh": "美国孕期饮酒——回复",
-   "summary_en": "",
-   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
-   "citation": "JAMA. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43037993/",
-   "date": "2026-11-16",
-   "authors": "Bruzelius E, Bandoli G, Martins S",
-   "author_count": 3,
-   "doi": "10.1001/jama.2026.19738",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "妇产"
-   ]
-  },
-  {
    "pmid": "43037978",
    "journal": "JAMA",
    "journal_abbr": "JAMA",
@@ -24118,52 +25090,6 @@
    "mesh": [],
    "departments": [
     "外科"
-   ]
-  },
-  {
-   "pmid": "43037973",
-   "journal": "JAMA",
-   "journal_abbr": "JAMA",
-   "title_en": "Glucagon-Like Peptide-1 Utilization Following Withdrawal of Medicaid Coverage for Weight Loss.",
-   "title_zh": "在停止Medicaid减肥保险后使用胰高血糖素样肽-1。",
-   "summary_en": "",
-   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
-   "citation": "JAMA. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43037973/",
-   "date": "2026-11-16",
-   "authors": "Shuey B, Wharam JF, Luo J, Nguyen E, Anderson TS",
-   "author_count": 5,
-   "doi": "10.1001/jama.2026.22008",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
-   ]
-  },
-  {
-   "pmid": "43037962",
-   "journal": "JAMA",
-   "journal_abbr": "JAMA",
-   "title_en": "Alcohol Consumption During Pregnancy in the US.",
-   "title_zh": "美国孕期饮酒",
-   "summary_en": "",
-   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
-   "citation": "JAMA. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43037962/",
-   "date": "2026-11-16",
-   "authors": "Fan D, Lin D, Rao J",
-   "author_count": 3,
-   "doi": "10.1001/jama.2026.19735",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "妇产"
    ]
   },
   {
@@ -25285,168 +26211,6 @@
    ]
   },
   {
-   "pmid": "43024345",
-   "journal": "JAMA",
-   "journal_abbr": "JAMA",
-   "title_en": "FDA Approves First Generic Hormone Therapy Patch for Women.",
-   "title_zh": "FDA批准首款用于女性的仿制激素疗法贴片。",
-   "summary_en": "",
-   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
-   "citation": "JAMA. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43024345/",
-   "date": "2026-11-13",
-   "authors": "Richmond S",
-   "author_count": 1,
-   "doi": "10.1001/jama.2026.20051",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
-   ]
-  },
-  {
-   "pmid": "43024343",
-   "journal": "JAMA",
-   "journal_abbr": "JAMA",
-   "title_en": "CDC Report Highlights Growing Threat From Drug-Resistant Germs.",
-   "title_zh": "美国疾控中心报告强调耐药细菌的威胁日益加剧。",
-   "summary_en": "",
-   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
-   "citation": "JAMA. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43024343/",
-   "date": "2026-11-13",
-   "authors": "Richmond S",
-   "author_count": 1,
-   "doi": "10.1001/jama.2026.20050",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
-   ]
-  },
-  {
-   "pmid": "43024341",
-   "journal": "JAMA",
-   "journal_abbr": "JAMA",
-   "title_en": "FDA Approves Novel Treatment for Chronic Hepatitis B.",
-   "title_zh": "FDA批准了一种新型慢性乙型肝炎治疗药物。",
-   "summary_en": "",
-   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
-   "citation": "JAMA. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43024341/",
-   "date": "2026-11-13",
-   "authors": "Richmond S",
-   "author_count": 1,
-   "doi": "10.1001/jama.2026.20049",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "感染",
-    "消化器"
-   ]
-  },
-  {
-   "pmid": "43024259",
-   "journal": "JAMA",
-   "journal_abbr": "JAMA",
-   "title_en": "ACOG Releases Guidance on GLP-1 Use in Pregnancy and Lactation.",
-   "title_zh": "美国妇产科医师学会（ACOG）发布了关于在妊娠和哺乳期使用GLP-1的指南。",
-   "summary_en": "",
-   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
-   "citation": "JAMA. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43024259/",
-   "date": "2026-11-13",
-   "authors": "Richmond S",
-   "author_count": 1,
-   "doi": "10.1001/jama.2026.22659",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "妇产"
-   ]
-  },
-  {
-   "pmid": "43024255",
-   "journal": "JAMA",
-   "journal_abbr": "JAMA",
-   "title_en": "Study Finds Nearly 75% of Deceased Former NFL Players Had CTE.",
-   "title_zh": "研究发现，近75%的已故前NFL球员患有CTE。",
-   "summary_en": "",
-   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
-   "citation": "JAMA. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43024255/",
-   "date": "2026-11-13",
-   "authors": "Richmond S",
-   "author_count": 1,
-   "doi": "10.1001/jama.2026.22660",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
-   ]
-  },
-  {
-   "pmid": "43024253",
-   "journal": "JAMA",
-   "journal_abbr": "JAMA",
-   "title_en": "Nicotine Vaping Linked to Reduced Vascular Function in Young Adults.",
-   "title_zh": "尼古丁电子烟与年轻成年人血管功能下降相关。",
-   "summary_en": "",
-   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
-   "citation": "JAMA. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43024253/",
-   "date": "2026-11-13",
-   "authors": "Richmond S",
-   "author_count": 1,
-   "doi": "10.1001/jama.2026.22661",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "循环器"
-   ]
-  },
-  {
-   "pmid": "43024245",
-   "journal": "JAMA",
-   "journal_abbr": "JAMA",
-   "title_en": "In an Effort to Reduce Hypertension, Salt Substitutes Come to the Table.",
-   "title_zh": "为了降低高血压，食盐替代品登上了餐桌。",
-   "summary_en": "",
-   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
-   "citation": "JAMA. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43024245/",
-   "date": "2026-11-13",
-   "authors": "Rodgers L",
-   "author_count": 1,
-   "doi": "10.1001/jama.2026.23873",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "循环器"
-   ]
-  },
-  {
    "pmid": "43020520",
    "journal": "BMJ",
    "journal_abbr": "BMJ",
@@ -26526,29 +27290,6 @@
    "mesh": [],
    "departments": [
     "肿瘤"
-   ]
-  },
-  {
-   "pmid": "43018955",
-   "journal": "JAMA",
-   "journal_abbr": "JAMA",
-   "title_en": "Too Tall.",
-   "title_zh": "太高了。",
-   "summary_en": "",
-   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
-   "citation": "JAMA. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43018955/",
-   "date": "2026-11-12",
-   "authors": "Bohler F",
-   "author_count": 1,
-   "doi": "10.1001/jama.2026.22625",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
    ]
   },
   {
@@ -34384,52 +35125,6 @@
    ]
   },
   {
-   "pmid": "42970301",
-   "journal": "JAMA",
-   "journal_abbr": "JAMA",
-   "title_en": "Regression Discontinuity Approaches to Evaluate Threshold-Guided Interventions in Observational Studies.",
-   "title_zh": "观察性研究中评估阈值指导干预的回归断点方法",
-   "summary_en": "",
-   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
-   "citation": "JAMA. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42970301/",
-   "date": "2026-11-02",
-   "authors": "Cattaneo MD, Titiunik R",
-   "author_count": 2,
-   "doi": "10.1001/jama.2026.22316",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
-   ]
-  },
-  {
-   "pmid": "42970281",
-   "journal": "JAMA",
-   "journal_abbr": "JAMA",
-   "title_en": "Causal Language for Studies Using Regression Discontinuity Approaches.",
-   "title_zh": "使用回归断点方法研究的因果语言",
-   "summary_en": "",
-   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
-   "citation": "JAMA. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42970281/",
-   "date": "2026-11-02",
-   "authors": "Dahabreh IJ, Lewis RJ",
-   "author_count": 2,
-   "doi": "10.1001/jama.2026.22318",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
-   ]
-  },
-  {
    "pmid": "42970278",
    "journal": "JAMA",
    "journal_abbr": "JAMA",
@@ -39508,52 +40203,6 @@
    ]
   },
   {
-   "pmid": "42949752",
-   "journal": "JAMA",
-   "journal_abbr": "JAMA",
-   "title_en": "Why Epidemic Responses Need Operational Field Ethics.",
-   "title_zh": "为什么流行病应对需要操作性现场伦理。",
-   "summary_en": "",
-   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
-   "citation": "JAMA. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42949752/",
-   "date": "2026-10-28",
-   "authors": "Tonen-Wolyec S, Mulopo FM, Batina-Agasa S, Bélec L",
-   "author_count": 4,
-   "doi": "10.1001/jama.2026.19114",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
-   ]
-  },
-  {
-   "pmid": "42949742",
-   "journal": "JAMA",
-   "journal_abbr": "JAMA",
-   "title_en": "Left Bundle-Branch Area Pacing vs Right Ventricular Pacing for Atrioventricular Block and Preserved Left Ventricular Function: The LEAP-Block Randomized Clinical Trial.",
-   "title_zh": "左束支区域起搏与右心室起搏治疗房室传导阻滞且左心室功能保留：LEAP-Block随机临床试验。",
-   "summary_en": "IMPORTANCE: For patients with atrioventricular block requiring high-burden ventricular pacing, the optimal pacing strategy to reduce heart failure (HF) and all-cause mortality remains uncertain. Robust comparative evidence on the clinical outcomes of left bundle-branch area pacing (LBBAP) vs right ventricular pacing (RVP) in this population is needed. OBJECTIVE: To compare 24-month clinical outcomes of LBBAP vs RVP in patients with atrioventricular block and preserved left ventricular ejection fraction (LVEF; ≥50%). DESIGN, SETTING, AND PARTICIPANTS: The LEAP-Block study was a prospective, multicenter, randomized, controlled, superiority trial conducted across 14 Chinese hospitals from January 2021 to August 2025, with last follow-up on June 3, 2025. Of 551 patients with LVEF 50% or greate",
-   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
-   "citation": "JAMA. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42949742/",
-   "date": "2026-10-28",
-   "authors": "Li X, Wang H, Zhang W, You L, Qiu C, Jia F",
-   "author_count": 30,
-   "doi": "10.1001/jama.2026.18146",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
-   ]
-  },
-  {
    "pmid": "42949730",
    "journal": "JAMA",
    "journal_abbr": "JAMA",
@@ -39567,29 +40216,6 @@
    "authors": "Fan J, Alexander JT",
    "author_count": 2,
    "doi": "10.1001/jama.2026.16552",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
-   ]
-  },
-  {
-   "pmid": "42949704",
-   "journal": "JAMA",
-   "journal_abbr": "JAMA",
-   "title_en": "Left Bundle-Branch Area Pacing vs Right Ventricular Pacing for Atrioventricular Block and Preserved Left Ventricular Function: Research Summary.",
-   "title_zh": "左束支区域起搏与右心室起搏治疗房室传导阻滞且左心室功能保留：研究摘要",
-   "summary_en": "",
-   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
-   "citation": "JAMA. 2026: e2619090",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42949704/",
-   "date": "2026-10-28",
-   "authors": "",
-   "author_count": 0,
-   "doi": "10.1001/jama.2026.19090",
    "study_type": "研究论文",
    "pubtypes": [
     "Journal Article"

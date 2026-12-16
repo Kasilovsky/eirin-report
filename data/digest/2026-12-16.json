@@ -1,0 +1,241 @@
+{
+ "schema_version": 1,
+ "date": "2026-12-16",
+ "generated_at": "2026-12-16T12:10:15+00:00",
+ "provider": "deepseek-chat",
+ "degraded": false,
+ "window_days": 3,
+ "count": 10,
+ "items": [
+  {
+   "pmid": "43193173",
+   "journal": "BMJ",
+   "date": "2026-12-15",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43193173/",
+   "title_en": "Video game health potions: a cure-all that would never receive regulatory approval.",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ],
+   "title_zh": "电子游戏中的「治疗药水」：一种永远无法获得监管批准的万能药",
+   "one_liner": "摘要未给出结果，无法判断其结论。",
+   "key_finding": "摘要未给出结果",
+   "why_it_matters": "摘要未提供内容，无法评估其对临床或公众的意义。",
+   "clinical_note": "",
+   "evidence": "摘要未提供研究设计、样本量或地点",
+   "tags": [
+    "公共卫生",
+    "监管",
+    "数字健康"
+   ],
+   "confidence": "low"
+  },
+  {
+   "pmid": "43193168",
+   "journal": "BMJ",
+   "date": "2026-12-15",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43193168/",
+   "title_en": "Doctor substitution and ACPs: \"Significant\" patient safety risks highlighted in new BMA dossier.",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ],
+   "title_zh": "医生替代与 ACPs：BMA 新档案指出「重大」患者安全风险",
+   "one_liner": "摘要未给出结果，无法判断其结论。",
+   "key_finding": "摘要未给出结果",
+   "why_it_matters": "摘要未提供内容，无法评估其对临床或公众的意义。",
+   "clinical_note": "",
+   "evidence": "摘要未提供研究设计、样本量或地点",
+   "tags": [
+    "医疗政策",
+    "患者安全",
+    "卫生人力"
+   ],
+   "confidence": "low"
+  },
+  {
+   "pmid": "43193166",
+   "journal": "BMJ",
+   "date": "2026-12-15",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43193166/",
+   "title_en": "\"Complete overhaul\" of adult social care system in England is needed, Casey report finds.",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ],
+   "title_zh": "Casey 报告：英格兰成人社会照护体系需要「彻底改革」",
+   "one_liner": "摘要未给出结果，无法判断其结论。",
+   "key_finding": "摘要未给出结果",
+   "why_it_matters": "摘要未提供内容，无法评估其对临床或公众的意义。",
+   "clinical_note": "",
+   "evidence": "摘要未提供研究设计、样本量或地点",
+   "tags": [
+    "社会照护",
+    "卫生政策",
+    "老年医学"
+   ],
+   "confidence": "low"
+  },
+  {
+   "pmid": "43193163",
+   "journal": "BMJ",
+   "date": "2026-12-15",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43193163/",
+   "title_en": "Formula milk: UK ministers must tackle high prices to help struggling families, say campaigners.",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ],
+   "title_zh": "配方奶：活动人士称英国部长必须解决高价问题以帮助困难家庭",
+   "one_liner": "摘要未给出结果，无法判断其结论。",
+   "key_finding": "摘要未给出结果",
+   "why_it_matters": "摘要未提供内容，无法评估其对临床或公众的意义。",
+   "clinical_note": "",
+   "evidence": "摘要未提供研究设计、样本量或地点",
+   "tags": [
+    "儿科",
+    "营养",
+    "公共卫生"
+   ],
+   "confidence": "low"
+  },
+  {
+   "pmid": "43193134",
+   "journal": "BMJ",
+   "date": "2026-12-15",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43193134/",
+   "title_en": "Interpreting industry responses to public health policy: the scream test.",
+   "study_type": "研究论文",
+   "departments": [
+    "公共卫生"
+   ],
+   "title_zh": "解读产业界对公共卫生政策的回应：尖叫测试",
+   "one_liner": "摘要未给出结果，无法概括结论",
+   "key_finding": "摘要未给出结果",
+   "why_it_matters": "摘要未提供研究内容与数据，无法评估其对公共卫生政策解读的意义",
+   "clinical_note": "",
+   "evidence": "摘要未提供研究设计、样本量或地点信息",
+   "tags": [
+    "公共卫生",
+    "卫生政策",
+    "研究方法"
+   ],
+   "confidence": "low"
+  },
+  {
+   "pmid": "43192598",
+   "journal": "Lancet",
+   "date": "2026-12-15",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43192598/",
+   "title_en": "Mosunetuzumab plus lenalidomide in relapsed or refractory follicular lymphoma.",
+   "study_type": "研究论文",
+   "departments": [
+    "肿瘤"
+   ],
+   "title_zh": "Mosunetuzumab 联合 lenalidomide 治疗复发或难治性滤泡性淋巴瘤",
+   "one_liner": "摘要未给出结果，无法概括结论",
+   "key_finding": "摘要未给出结果",
+   "why_it_matters": "摘要未提供数据，无法判断该联合方案对复发或难治性滤泡性淋巴瘤的疗效与安全性",
+   "clinical_note": "",
+   "evidence": "摘要未提供研究设计、样本量或地点信息",
+   "tags": [
+    "血液肿瘤",
+    "滤泡性淋巴瘤",
+    "药物治疗"
+   ],
+   "confidence": "low"
+  },
+  {
+   "pmid": "43192597",
+   "journal": "Lancet",
+   "date": "2026-12-15",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43192597/",
+   "title_en": "Mosunetuzumab plus lenalidomide versus rituximab plus lenalidomide for relapsed or refractory follicular lymphoma (CELESTIMO): primary results of a global, open-label, randomised, phase 3 trial.",
+   "study_type": "研究论文",
+   "departments": [
+    "肿瘤"
+   ],
+   "title_zh": "Mosunetuzumab 联合 lenalidomide 对比 rituximab 联合 lenalidomide 治疗复发或难治性滤泡性淋巴瘤（CELESTIMO）：全球开放标签随机 3 期试验主要结果",
+   "one_liner": "换用 mosunetuzumab 后无进展生存期更长，但 3 级及以上不良事件更多",
+   "key_finding": "PFS 风险比 0·70（95% CI 0·51-0·96），p=0·027；mosunetuzumab 组中位 PFS 未达到，rituximab 组 41·1 个月；36 个月 PFS 率 64·0% 对 54·7%",
+   "why_it_matters": "为复发或难治性滤泡性淋巴瘤二线及以后治疗提供了替换抗 CD20 抗体的新选择，但需权衡更高的 3 级及以上不良事件（78% 对 65%）",
+   "clinical_note": "入组为既往至少一线治疗后复发或难治的成人；开放标签设计，随访中位 42·9 个月，为预设期中分析",
+   "evidence": "开放标签随机 3 期试验，404 例，15 个国家/地区 110 个中心",
+   "tags": [
+    "血液肿瘤",
+    "滤泡性淋巴瘤",
+    "3期试验"
+   ],
+   "confidence": "high"
+  },
+  {
+   "pmid": "43192596",
+   "journal": "Lancet",
+   "date": "2026-12-15",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43192596/",
+   "title_en": "Tacabrutideg, a novel Bruton tyrosine kinase degrader, in B-cell malignancies (CaDAnCe-101): phase 1 results from an ongoing, international, multicentre, open-label, phase 1/2 trial.",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ],
+   "title_zh": "新型 BTK 降解剂 tacabrutideg 治疗 B 细胞恶性肿瘤（CaDAnCe-101）：正在进行的国际多中心开放标签 1/2 期试验的 1 期结果",
+   "one_liner": "在重度经治 B 细胞恶性肿瘤中显示初步疗效且可耐受",
+   "key_finding": "CLL/SLL 客观缓解率 85%（95% CI 74-93），WM 81%（67-92）；15 个月缓解持续时间分别为 67% 和 72%；≥200 mg 时 BTK 完全降解；未达最大耐受剂量",
+   "why_it_matters": "提示靶向蛋白降解这一新机制可能克服激酶抑制剂耐药，支持后续临床评估",
+   "clinical_note": "入组为既往至少两线治疗后复发或难治（Richter 转化≥1 线）；1 期剂量递增，样本量有限",
+   "evidence": "开放标签国际多中心 1/2 期试验，228 例，16 国 140 个中心",
+   "tags": [
+    "血液肿瘤",
+    "BTK降解剂",
+    "1期试验"
+   ],
+   "confidence": "high"
+  },
+  {
+   "pmid": "43192595",
+   "journal": "Lancet",
+   "date": "2026-12-15",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43192595/",
+   "title_en": "Targeting Bruton tyrosine kinase in B-cell lymphoma: time to degrade.",
+   "study_type": "研究论文",
+   "departments": [
+    "肿瘤"
+   ],
+   "title_zh": "在B细胞淋巴瘤中靶向Bruton tyrosine kinase：是时候降解它了",
+   "one_liner": "摘要未给出结果，仅提示BTK降解策略值得关注",
+   "key_finding": "摘要未给出结果",
+   "why_it_matters": "摘要未给出结果，无法判断对临床或公众的具体意义",
+   "clinical_note": "",
+   "evidence": "摘要未提供研究设计、样本量或地点",
+   "tags": [
+    "血液肿瘤",
+    "B细胞淋巴瘤",
+    "靶向治疗"
+   ],
+   "confidence": "low"
+  },
+  {
+   "pmid": "43190686",
+   "journal": "JAMA",
+   "date": "2026-12-15",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43190686/",
+   "title_en": "Call for Papers on the Future of Obesity.",
+   "study_type": "研究论文",
+   "departments": [
+    "内分泌/代谢"
+   ],
+   "title_zh": "JAMA征稿：肥胖的未来",
+   "one_liner": "JAMA发布肥胖主题征稿，摘要未给出研究结果",
+   "key_finding": "摘要未给出结果",
+   "why_it_matters": "摘要未给出结果，无法判断对临床或公众的具体意义",
+   "clinical_note": "",
+   "evidence": "征稿启事，非研究论文，无样本量",
+   "tags": [
+    "肥胖",
+    "内分泌代谢",
+    "期刊征稿"
+   ],
+   "confidence": "low"
+  }
+ ]
+}

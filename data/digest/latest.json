@@ -1,239 +1,239 @@
 {
  "schema_version": 1,
- "date": "2026-12-15",
- "generated_at": "2026-12-15T20:07:38+00:00",
+ "date": "2026-12-16",
+ "generated_at": "2026-12-16T12:10:15+00:00",
  "provider": "deepseek-chat",
  "degraded": false,
  "window_days": 3,
  "count": 10,
  "items": [
   {
-   "pmid": "43057277",
-   "journal": "Lancet",
-   "date": "2026-12-12",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43057277/",
-   "title_en": "Seasonal mass vaccination with R21/Matrix-M against malaria in The Gambia and Burkina Faso: an open-label, cluster-randomised, controlled trial.",
-   "study_type": "随机对照试验",
-   "departments": [
-    "儿科",
-    "疫苗"
-   ],
-   "title_zh": "冈比亚与布基纳法索R21/Matrix-M疟疾疫苗季节性大规模接种：开放标签、整群随机对照试验",
-   "one_liner": "R21季节性大规模接种可降低疟疾感染率，两地效果差异明显",
-   "key_finding": "冈比亚疟疾感染比值降低70%（aOR 0·30，95% CI 0·20-0·44），布基纳法索降低25%（0·75，95% CI 0·58-0·98）；疫苗安全耐受良好。",
-   "why_it_matters": "在低至中度传播地区，该策略可能加速消除疟疾；在高传播地区可进一步减轻疾病负担。",
-   "clinical_note": "接种对象为≥5月龄居民，三剂次5 μg（<15岁）或10 μg（≥15岁）；布基纳法索效果主要见于<5岁儿童。",
-   "evidence": "开放标签整群随机对照试验，54个村庄，冈比亚与布基纳法索",
-   "tags": [
-    "传染病",
-    "疫苗",
-    "公共卫生"
-   ],
-   "confidence": "high"
-  },
-  {
-   "pmid": "43003106",
-   "journal": "Lancet",
-   "date": "2026-12-12",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43003106/",
-   "title_en": "Cardiovascular outcomes with survodutide in adults with obesity at increased cardiovascular risk (SYNCHRONIZE-CVOT): a double-blind, randomised, placebo-controlled, phase 3 trial.",
-   "study_type": "随机对照试验",
-   "departments": [
-    "循环器",
-    "内分泌/代谢"
-   ],
-   "title_zh": "survodutide用于肥胖且心血管风险升高成人的心血管结局（SYNCHRONIZE-CVOT）：双盲、随机、安慰剂对照3期试验",
-   "one_liner": "survodutide心血管安全性不劣于安慰剂，但胃肠道不良反应更常见",
-   "key_finding": "主要终点：survodutide组136/3671（3·7%）vs安慰剂76/1836（4·1%），HR 0·89（95% CI 0·67-1·18），非劣效p<0·0001。",
-   "why_it_matters": "为GLP-1/胰高血糖素双受体激动剂的心血管安全性提供证据，但需权衡胃肠道耐受性。",
-   "clinical_note": "恶心48·0%-49·0% vs 12·1%，呕吐31·7%-34·0% vs 4·8%；因胃肠道事件停药19·3%-20·8% vs 1·9%。",
-   "evidence": "3期双盲随机安慰剂对照，5530例，34国524中心",
-   "tags": [
-    "内分泌",
-    "心血管",
-    "肥胖"
-   ],
-   "confidence": "high"
-  },
-  {
-   "pmid": "42982076",
-   "journal": "Lancet",
-   "date": "2026-12-12",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42982076/",
-   "title_en": "Preparing for responsive management versus renal dialysis in older people living with kidney failure and frailty or multimorbidity in the UK (Prepare for Kidney Care): a two-arm, superiority, parallel-group, open-label, pragmatic, phase 3, individually randomised controlled trial.",
-   "study_type": "随机对照试验",
-   "departments": [
-    "肾脏/泌尿"
-   ],
-   "title_zh": "英国老年肾衰竭合并衰弱或多病共存者：准备响应性管理 vs 准备肾脏透析（Prepare for Kidney Care）3期随机对照试验",
-   "one_liner": "两种策略在质量调整生命年上无显著差异",
-   "key_finding": "平均随访4·5年，QALYs：响应性管理组1·354 vs 透析组1·472，校正均差-0·147（95% CI -0·350至0·056），p=0·16。",
-   "why_it_matters": "为老年肾衰竭患者的保守管理与透析决策提供直接比较证据，两者QALYs相当。",
-   "clinical_note": "纳入≥80岁或65-79岁伴衰弱/多病共存者；响应性管理组透析通路并发症显著更少（IRR 0·41）。",
-   "evidence": "3期开放标签随机对照试验，445例，英国31个肾脏中心",
-   "tags": [
-    "肾脏病",
-    "老年医学",
-    "姑息治疗"
-   ],
-   "confidence": "high"
-  },
-  {
-   "pmid": "43190641",
-   "journal": "N Engl J Med",
-   "date": "2026-12-15",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43190641/",
-   "title_en": "Bitopertin for Erythropoietic Protoporphyria and X-Linked Protoporphyria.",
-   "study_type": "研究论文",
-   "departments": [
-    "综合"
-   ],
-   "title_zh": "bitopertin治疗红细胞生成性原卟啉病与X连锁原卟啉病",
-   "one_liner": "bitopertin提高患者日光耐受时间并降低原卟啉IX水平",
-   "key_finding": "无痛日光暴露时间41·1 vs 28·9小时（组间差12·2小时，95% CI 5·0-19·5，P=0·001）；原卟啉IX降幅组间差-41·4个百分点（95% CI -49·5至-33·3）。",
-   "why_it_matters": "针对疾病机制的靶向治疗可改善这类罕见病患者的日光耐受性，不良反应以轻度头晕为主。",
-   "clinical_note": "纳入≥12岁患者，60 mg每日一次共24周；最常见不良事件为头晕，78%轻度、22%中度。",
-   "evidence": "3期双盲随机安慰剂对照，183例，国际多中心",
-   "tags": [
-    "罕见病",
-    "血液",
-    "皮肤病"
-   ],
-   "confidence": "high"
-  },
-  {
-   "pmid": "43190629",
-   "journal": "N Engl J Med",
-   "date": "2026-12-15",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43190629/",
-   "title_en": "Elranatamab for Relapsed or Refractory Multiple Myeloma after Anti-CD38 Therapy.",
-   "study_type": "研究论文",
-   "departments": [
-    "综合"
-   ],
-   "title_zh": "Elranatamab 用于抗 CD38 治疗后复发或难治性多发性骨髓瘤",
-   "one_liner": "BCMA-CD3 双抗 elranatamab 显著延长无进展生存期",
-   "key_finding": "中位随访 9.6 个月，12 个月 PFS 为 74.1% vs 48.3%（P<0.001）；完全缓解或更好 42.6% vs 7.7%，MRD 阴性 26.6% vs 1.2%。",
-   "why_it_matters": "为已用过抗 CD38 治疗和 lenalidomide 的患者提供了疗效更优的选择，但需警惕感染风险。",
-   "clinical_note": "3 期试验第二次期中分析，总生存数据尚不成熟；3/4 级感染 26.7% vs 18.1%。",
-   "evidence": "3 期随机试验，523 例，国际多中心",
-   "tags": [
-    "血液肿瘤",
-    "多发性骨髓瘤",
-    "双特异性抗体"
-   ],
-   "confidence": "high"
-  },
-  {
-   "pmid": "43187780",
-   "journal": "Nat Med",
-   "date": "2026-12-15",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43187780/",
-   "title_en": "Exagamglogene autotemcel CRISPR gene editing in transfusion-dependent β-thalassemia: final results of the phase 3 CLIMB THAL-111 trial.",
-   "study_type": "研究论文",
-   "departments": [
-    "遗传/基因"
-   ],
-   "title_zh": "Exagamglogene autotemcel（exa-cel）CRISPR 基因编辑治疗输血依赖型 β 地中海贫血：3 期 CLIMB THAL-111 最终结果",
-   "one_liner": "一次性基因编辑使 98.2% 患者摆脱输血依赖",
-   "key_finding": "56 例中 55 例（98.2%；95% CI 90.4-100.0）达到输血独立；80.4% 已停用铁去除治疗 ≥6 个月；平均随访 4.9 年。",
-   "why_it_matters": "为输血依赖型 β 地中海贫血提供了可能的一次性治疗选择，但需承受清髓预处理相关毒性。",
-   "clinical_note": "安全性符合 busulfan 清髓预处理和自体造血干细胞移植；89.3% 出现 ≥3 级不良事件。",
-   "evidence": "3 期单臂试验，56 例，平均随访 4.9 年",
-   "tags": [
-    "血液病",
-    "基因编辑",
-    "地中海贫血"
-   ],
-   "confidence": "high"
-  },
-  {
-   "pmid": "43187779",
-   "journal": "Nat Med",
-   "date": "2026-12-15",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43187779/",
-   "title_en": "Exagamglogene autotemcel CRISPR gene editing in severe sickle cell disease: final results of the phase 3 CLIMB SCD-121 trial.",
-   "study_type": "研究论文",
-   "departments": [
-    "遗传/基因"
-   ],
-   "title_zh": "Exagamglogene autotemcel（exa-cel）CRISPR 基因编辑治疗重型镰状细胞病：3 期 CLIMB SCD-121 最终结果",
-   "one_liner": "全部患者 12 个月以上无严重血管闭塞危象",
-   "key_finding": "46 例全部（100.0%；95% CI 92.1-100.0）达到 VF12；平均无 VOC 时长 3.9 年；18% 在达标后仍发生 VOC，4 例住院。",
-   "why_it_matters": "一次性基因编辑可显著减少严重血管闭塞危象和住院，并改善溶血指标与生活质量。",
-   "clinical_note": "全部患者出现 ≥3 级不良事件，最常见为发热性中性粒细胞减少和口腔炎；安全性符合清髓预处理。",
-   "evidence": "3 期单臂试验，46 例，平均随访 4.6 年",
-   "tags": [
-    "血液病",
-    "基因编辑",
-    "镰状细胞病"
-   ],
-   "confidence": "high"
-  },
-  {
-   "pmid": "43187194",
+   "pmid": "43193173",
    "journal": "BMJ",
-   "date": "2026-12-14",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43187194/",
-   "title_en": "Who will lead WHO? Seven questions for seven candidates.",
+   "date": "2026-12-15",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43193173/",
+   "title_en": "Video game health potions: a cure-all that would never receive regulatory approval.",
    "study_type": "研究论文",
    "departments": [
     "综合"
    ],
-   "title_zh": "谁将领导 WHO？七位候选人的七个问题",
-   "one_liner": "摘要未给出结果",
+   "title_zh": "电子游戏中的「治疗药水」：一种永远无法获得监管批准的万能药",
+   "one_liner": "摘要未给出结果，无法判断其结论。",
    "key_finding": "摘要未给出结果",
-   "why_it_matters": "摘要未给出结果",
+   "why_it_matters": "摘要未提供内容，无法评估其对临床或公众的意义。",
    "clinical_note": "",
-   "evidence": "摘要未提供研究设计或样本量",
+   "evidence": "摘要未提供研究设计、样本量或地点",
    "tags": [
     "公共卫生",
-    "WHO"
+    "监管",
+    "数字健康"
    ],
    "confidence": "low"
   },
   {
-   "pmid": "43187193",
+   "pmid": "43193168",
    "journal": "BMJ",
-   "date": "2026-12-14",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43187193/",
-   "title_en": "Chilling effects of ice lolly consumption after anaesthesia (Icesthesia): cluster randomised, single blind trial.",
+   "date": "2026-12-15",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43193168/",
+   "title_en": "Doctor substitution and ACPs: \"Significant\" patient safety risks highlighted in new BMA dossier.",
    "study_type": "研究论文",
    "departments": [
     "综合"
    ],
-   "title_zh": "麻醉后吃冰棍的“降温效应”（Icesthesia）：整群随机、单盲试验",
-   "one_liner": "麻醉恢复室提供冰棍并未加快患者转出恢复室。",
-   "key_finding": "转出决策时间无差异：冰棍日中位92分钟（IQR 65-129）vs 对照日90分钟（67-123），校正均值差1.4分钟（95% CI -4.4至7.3），P=0.63。",
-   "why_it_matters": "冰棍不能缩短麻醉恢复室停留时间；探索性分析中冰棍日止吐药使用较少，但需进一步验证。",
-   "clinical_note": "单中心、整群随机、对主要结局单盲；止吐药差异为探索性结果，无法区分生理或心理效应。",
-   "evidence": "整群随机单盲试验，3220例，德国慕尼黑LMU大学医院，108个研究日",
+   "title_zh": "医生替代与 ACPs：BMA 新档案指出「重大」患者安全风险",
+   "one_liner": "摘要未给出结果，无法判断其结论。",
+   "key_finding": "摘要未给出结果",
+   "why_it_matters": "摘要未提供内容，无法评估其对临床或公众的意义。",
+   "clinical_note": "",
+   "evidence": "摘要未提供研究设计、样本量或地点",
    "tags": [
-    "麻醉科",
-    "术后恢复",
-    "随机对照试验"
+    "医疗政策",
+    "患者安全",
+    "卫生人力"
+   ],
+   "confidence": "low"
+  },
+  {
+   "pmid": "43193166",
+   "journal": "BMJ",
+   "date": "2026-12-15",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43193166/",
+   "title_en": "\"Complete overhaul\" of adult social care system in England is needed, Casey report finds.",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ],
+   "title_zh": "Casey 报告：英格兰成人社会照护体系需要「彻底改革」",
+   "one_liner": "摘要未给出结果，无法判断其结论。",
+   "key_finding": "摘要未给出结果",
+   "why_it_matters": "摘要未提供内容，无法评估其对临床或公众的意义。",
+   "clinical_note": "",
+   "evidence": "摘要未提供研究设计、样本量或地点",
+   "tags": [
+    "社会照护",
+    "卫生政策",
+    "老年医学"
+   ],
+   "confidence": "low"
+  },
+  {
+   "pmid": "43193163",
+   "journal": "BMJ",
+   "date": "2026-12-15",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43193163/",
+   "title_en": "Formula milk: UK ministers must tackle high prices to help struggling families, say campaigners.",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ],
+   "title_zh": "配方奶：活动人士称英国部长必须解决高价问题以帮助困难家庭",
+   "one_liner": "摘要未给出结果，无法判断其结论。",
+   "key_finding": "摘要未给出结果",
+   "why_it_matters": "摘要未提供内容，无法评估其对临床或公众的意义。",
+   "clinical_note": "",
+   "evidence": "摘要未提供研究设计、样本量或地点",
+   "tags": [
+    "儿科",
+    "营养",
+    "公共卫生"
+   ],
+   "confidence": "low"
+  },
+  {
+   "pmid": "43193134",
+   "journal": "BMJ",
+   "date": "2026-12-15",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43193134/",
+   "title_en": "Interpreting industry responses to public health policy: the scream test.",
+   "study_type": "研究论文",
+   "departments": [
+    "公共卫生"
+   ],
+   "title_zh": "解读产业界对公共卫生政策的回应：尖叫测试",
+   "one_liner": "摘要未给出结果，无法概括结论",
+   "key_finding": "摘要未给出结果",
+   "why_it_matters": "摘要未提供研究内容与数据，无法评估其对公共卫生政策解读的意义",
+   "clinical_note": "",
+   "evidence": "摘要未提供研究设计、样本量或地点信息",
+   "tags": [
+    "公共卫生",
+    "卫生政策",
+    "研究方法"
+   ],
+   "confidence": "low"
+  },
+  {
+   "pmid": "43192598",
+   "journal": "Lancet",
+   "date": "2026-12-15",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43192598/",
+   "title_en": "Mosunetuzumab plus lenalidomide in relapsed or refractory follicular lymphoma.",
+   "study_type": "研究论文",
+   "departments": [
+    "肿瘤"
+   ],
+   "title_zh": "Mosunetuzumab 联合 lenalidomide 治疗复发或难治性滤泡性淋巴瘤",
+   "one_liner": "摘要未给出结果，无法概括结论",
+   "key_finding": "摘要未给出结果",
+   "why_it_matters": "摘要未提供数据，无法判断该联合方案对复发或难治性滤泡性淋巴瘤的疗效与安全性",
+   "clinical_note": "",
+   "evidence": "摘要未提供研究设计、样本量或地点信息",
+   "tags": [
+    "血液肿瘤",
+    "滤泡性淋巴瘤",
+    "药物治疗"
+   ],
+   "confidence": "low"
+  },
+  {
+   "pmid": "43192597",
+   "journal": "Lancet",
+   "date": "2026-12-15",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43192597/",
+   "title_en": "Mosunetuzumab plus lenalidomide versus rituximab plus lenalidomide for relapsed or refractory follicular lymphoma (CELESTIMO): primary results of a global, open-label, randomised, phase 3 trial.",
+   "study_type": "研究论文",
+   "departments": [
+    "肿瘤"
+   ],
+   "title_zh": "Mosunetuzumab 联合 lenalidomide 对比 rituximab 联合 lenalidomide 治疗复发或难治性滤泡性淋巴瘤（CELESTIMO）：全球开放标签随机 3 期试验主要结果",
+   "one_liner": "换用 mosunetuzumab 后无进展生存期更长，但 3 级及以上不良事件更多",
+   "key_finding": "PFS 风险比 0·70（95% CI 0·51-0·96），p=0·027；mosunetuzumab 组中位 PFS 未达到，rituximab 组 41·1 个月；36 个月 PFS 率 64·0% 对 54·7%",
+   "why_it_matters": "为复发或难治性滤泡性淋巴瘤二线及以后治疗提供了替换抗 CD20 抗体的新选择，但需权衡更高的 3 级及以上不良事件（78% 对 65%）",
+   "clinical_note": "入组为既往至少一线治疗后复发或难治的成人；开放标签设计，随访中位 42·9 个月，为预设期中分析",
+   "evidence": "开放标签随机 3 期试验，404 例，15 个国家/地区 110 个中心",
+   "tags": [
+    "血液肿瘤",
+    "滤泡性淋巴瘤",
+    "3期试验"
    ],
    "confidence": "high"
   },
   {
-   "pmid": "43187189",
-   "journal": "BMJ",
-   "date": "2026-12-14",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43187189/",
-   "title_en": "Wacky health trends of 2026.",
+   "pmid": "43192596",
+   "journal": "Lancet",
+   "date": "2026-12-15",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43192596/",
+   "title_en": "Tacabrutideg, a novel Bruton tyrosine kinase degrader, in B-cell malignancies (CaDAnCe-101): phase 1 results from an ongoing, international, multicentre, open-label, phase 1/2 trial.",
    "study_type": "研究论文",
    "departments": [
     "综合"
    ],
-   "title_zh": "2026年那些古怪的健康潮流",
-   "one_liner": "摘要未给出结果。",
-   "key_finding": "摘要未给出结果",
-   "why_it_matters": "摘要未给出结果",
-   "clinical_note": "",
-   "evidence": "摘要未提供研究设计或样本量",
+   "title_zh": "新型 BTK 降解剂 tacabrutideg 治疗 B 细胞恶性肿瘤（CaDAnCe-101）：正在进行的国际多中心开放标签 1/2 期试验的 1 期结果",
+   "one_liner": "在重度经治 B 细胞恶性肿瘤中显示初步疗效且可耐受",
+   "key_finding": "CLL/SLL 客观缓解率 85%（95% CI 74-93），WM 81%（67-92）；15 个月缓解持续时间分别为 67% 和 72%；≥200 mg 时 BTK 完全降解；未达最大耐受剂量",
+   "why_it_matters": "提示靶向蛋白降解这一新机制可能克服激酶抑制剂耐药，支持后续临床评估",
+   "clinical_note": "入组为既往至少两线治疗后复发或难治（Richter 转化≥1 线）；1 期剂量递增，样本量有限",
+   "evidence": "开放标签国际多中心 1/2 期试验，228 例，16 国 140 个中心",
    "tags": [
-    "公共卫生",
-    "健康传播"
+    "血液肿瘤",
+    "BTK降解剂",
+    "1期试验"
+   ],
+   "confidence": "high"
+  },
+  {
+   "pmid": "43192595",
+   "journal": "Lancet",
+   "date": "2026-12-15",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43192595/",
+   "title_en": "Targeting Bruton tyrosine kinase in B-cell lymphoma: time to degrade.",
+   "study_type": "研究论文",
+   "departments": [
+    "肿瘤"
+   ],
+   "title_zh": "在B细胞淋巴瘤中靶向Bruton tyrosine kinase：是时候降解它了",
+   "one_liner": "摘要未给出结果，仅提示BTK降解策略值得关注",
+   "key_finding": "摘要未给出结果",
+   "why_it_matters": "摘要未给出结果，无法判断对临床或公众的具体意义",
+   "clinical_note": "",
+   "evidence": "摘要未提供研究设计、样本量或地点",
+   "tags": [
+    "血液肿瘤",
+    "B细胞淋巴瘤",
+    "靶向治疗"
+   ],
+   "confidence": "low"
+  },
+  {
+   "pmid": "43190686",
+   "journal": "JAMA",
+   "date": "2026-12-15",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43190686/",
+   "title_en": "Call for Papers on the Future of Obesity.",
+   "study_type": "研究论文",
+   "departments": [
+    "内分泌/代谢"
+   ],
+   "title_zh": "JAMA征稿：肥胖的未来",
+   "one_liner": "JAMA发布肥胖主题征稿，摘要未给出研究结果",
+   "key_finding": "摘要未给出结果",
+   "why_it_matters": "摘要未给出结果，无法判断对临床或公众的具体意义",
+   "clinical_note": "",
+   "evidence": "征稿启事，非研究论文，无样本量",
+   "tags": [
+    "肥胖",
+    "内分泌代谢",
+    "期刊征稿"
    ],
    "confidence": "low"
   }

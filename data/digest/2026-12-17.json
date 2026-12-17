@@ -1,0 +1,238 @@
+{
+ "schema_version": 1,
+ "date": "2026-12-17",
+ "generated_at": "2026-12-17T06:59:37+00:00",
+ "provider": "deepseek-chat",
+ "degraded": false,
+ "window_days": 3,
+ "count": 10,
+ "items": [
+  {
+   "pmid": "43198043",
+   "journal": "N Engl J Med",
+   "date": "2026-12-17",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43198043/",
+   "title_en": "Polyendocrine Metabolic Ovarian Syndrome.",
+   "study_type": "综述",
+   "departments": [
+    "内分泌/代谢"
+   ],
+   "title_zh": "多内分泌代谢性卵巢综合征（PMOS）：从PCOS到新命名",
+   "one_liner": "PMOS（原PCOS）影响全球10%至15%女性，尚无专属疗法。",
+   "key_finding": "该病影响全球10%至15%女性，诊断依据高雄激素血症、排卵障碍、卵泡停滞或AMH水平；确诊后建议筛查代谢风险、睡眠呼吸暂停、抑郁、焦虑和进食障碍。",
+   "why_it_matters": "更名强调内分泌与代谢驱动，提示诊疗需同时关注生殖、心血管代谢、心理和皮肤表现，而非只看卵巢。",
+   "clinical_note": "目前无专门获批的PMOS疗法，许多通用疗法的证据仍有限。",
+   "evidence": "综述，无样本量，全球范围",
+   "tags": [
+    "内分泌科",
+    "妇科",
+    "代谢"
+   ],
+   "confidence": "high"
+  },
+  {
+   "pmid": "43198042",
+   "journal": "N Engl J Med",
+   "date": "2026-12-17",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43198042/",
+   "title_en": "Sevabertinib and Acquired Resistance in HER2-Mutant Non-Small-Cell Lung Cancer.",
+   "study_type": "研究论文",
+   "departments": [
+    "肿瘤",
+    "呼吸器"
+   ],
+   "title_zh": "Sevabertinib治疗HER2突变非小细胞肺癌及获得性耐药",
+   "one_liner": "Sevabertinib在初治HER2突变NSCLC中75%缓解，腹泻最常见。",
+   "key_finding": "初治队列F（73例）客观缓解率75%（95% CI 64至85），中位缓解持续15.1个月，中位PFS 13.5个月；脑转移队列G（31例）颅内缓解率26%。",
+   "why_it_matters": "为HER2突变晚期NSCLC提供口服靶向选择，并揭示HER2 T862A等耐药机制，提示后续治疗方向。",
+   "clinical_note": "1-2期开放标签多队列研究，样本量小，需更大规模验证。",
+   "evidence": "1-2期开放标签多队列，104例，NCT05099172",
+   "tags": [
+    "肿瘤科",
+    "肺癌",
+    "靶向治疗"
+   ],
+   "confidence": "high"
+  },
+  {
+   "pmid": "43183183",
+   "journal": "N Engl J Med",
+   "date": "2026-12-17",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43183183/",
+   "title_en": "What Attention Denies.",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ],
+   "title_zh": "注意力所否认之物",
+   "one_liner": "摘要未给出结果。",
+   "key_finding": "摘要未给出结果",
+   "why_it_matters": "摘要为空，无法判断研究内容与临床意义。",
+   "clinical_note": "",
+   "evidence": "摘要未提供",
+   "tags": [
+    "未分类"
+   ],
+   "confidence": "low"
+  },
+  {
+   "pmid": "43183173",
+   "journal": "N Engl J Med",
+   "date": "2026-12-17",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43183173/",
+   "title_en": "MASLD at a Crossroads - Rethinking the Boundaries of Specialty Care.",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ],
+   "title_zh": "MASLD处于十字路口：重新思考专科诊疗的边界",
+   "one_liner": "摘要未给出结果。",
+   "key_finding": "摘要未给出结果",
+   "why_it_matters": "摘要为空，无法判断研究内容与临床意义。",
+   "clinical_note": "",
+   "evidence": "摘要未提供",
+   "tags": [
+    "肝病科",
+    "代谢"
+   ],
+   "confidence": "low"
+  },
+  {
+   "pmid": "43183159",
+   "journal": "N Engl J Med",
+   "date": "2026-12-17",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43183159/",
+   "title_en": "Accelerating Early-Phase Clinical Trials - Lessons from Australia for U.S. Regulatory Reform.",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ],
+   "title_zh": "加速早期临床试验——澳大利亚经验对美国监管改革的启示",
+   "one_liner": "摘要未给出结果",
+   "key_finding": "摘要未给出结果",
+   "why_it_matters": "摘要未给出结果，无法判断其对监管改革或患者可及性的意义。",
+   "clinical_note": "",
+   "evidence": "摘要未提供研究设计及样本量",
+   "tags": [
+    "临床试验",
+    "监管政策",
+    "药物研发"
+   ],
+   "confidence": "low"
+  },
+  {
+   "pmid": "43183158",
+   "journal": "N Engl J Med",
+   "date": "2026-12-17",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43183158/",
+   "title_en": "Medicaid Work Requirements - A Catch-22 for Patients with Cancer.",
+   "study_type": "研究论文",
+   "departments": [
+    "肿瘤"
+   ],
+   "title_zh": "Medicaid 工作要求——癌症患者的两难困境",
+   "one_liner": "摘要未给出结果",
+   "key_finding": "摘要未给出结果",
+   "why_it_matters": "摘要未给出结果，无法评估工作要求对癌症患者医保覆盖的影响。",
+   "clinical_note": "",
+   "evidence": "摘要未提供研究设计及样本量",
+   "tags": [
+    "肿瘤",
+    "医保政策",
+    "公共卫生"
+   ],
+   "confidence": "low"
+  },
+  {
+   "pmid": "43013837",
+   "journal": "N Engl J Med",
+   "date": "2026-12-17",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43013837/",
+   "title_en": "Intismeran Autogene plus Pembrolizumab for Resected Stage IIB to IV Melanoma.",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ],
+   "title_zh": "Intismeran Autogene 联合 Pembrolizumab 治疗已切除 IIB 至 IV 期黑色素瘤",
+   "one_liner": "个体化新抗原疗法联合免疫治疗可降低黑色素瘤复发风险",
+   "key_finding": "24 个月无复发生存率 82.2% vs 70.0%（P<0.001）；6 个月后 HR 0.42（95% CI 0.30–0.58）；远处转移无生存率 88.5% vs 80.2%。",
+   "why_it_matters": "为完全切除的高危皮肤黑色素瘤术后辅助治疗提供了新的联合方案，但需注意 6 个月前未见获益。",
+   "clinical_note": "3 级及以上不良事件 23.6% vs 20.3%；intismeran 组 8 例（1.1%）因不良事件死亡，其中 5 例发生在给药前。",
+   "evidence": "3 期双盲随机试验，1137 例，中位随访 24.6 个月",
+   "tags": [
+    "肿瘤",
+    "黑色素瘤",
+    "免疫治疗"
+   ],
+   "confidence": "high"
+  },
+  {
+   "pmid": "42911181",
+   "journal": "N Engl J Med",
+   "date": "2026-12-17",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42911181/",
+   "title_en": "Atacicept in IgA Nephropathy - Phase 3 Trial Final Efficacy Analysis.",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ],
+   "title_zh": "Atacicept 治疗 IgA 肾病——3 期试验最终疗效分析",
+   "one_liner": "Atacicept 可延缓 IgA 肾病患者的肾功能下降",
+   "key_finding": "52 周 eGFR 变化 -0.11 vs -5.69 ml/min/1.73 m²（差值 5.58，P<0.001）；104 周年化斜率 -0.60 vs -5.60；复合肾脏进展 5.1% vs 17.8%（HR 0.24）。",
+   "why_it_matters": "为 IgA 肾病提供了可稳定肾功能的靶向治疗证据，复合肾脏进展风险显著降低。",
+   "clinical_note": "纳入活检确诊的成人 IgA 肾病患者；严重不良事件 7.0% vs 15.4%，安慰剂组 1 例死亡。",
+   "evidence": "3 期随机试验 ORIGIN 3，428 例接受治疗，随访至 104 周",
+   "tags": [
+    "肾脏病",
+    "IgA 肾病",
+    "临床试验"
+   ],
+   "confidence": "high"
+  },
+  {
+   "pmid": "42663312",
+   "journal": "N Engl J Med",
+   "date": "2026-12-17",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42663312/",
+   "title_en": "Aficamten for Symptomatic Nonobstructive Hypertrophic Cardiomyopathy.",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ],
+   "title_zh": "Aficamten 治疗有症状的非梗阻性肥厚型心肌病",
+   "one_liner": "Aficamten 改善非梗阻性 HCM 患者的运动能力和健康状况",
+   "key_finding": "36 周时 KCCQ-CSS 变化 11.4 分 vs 8.4 分（差值 3.0，95% CI 0.5–5.5，P=0.02）；峰值摄氧量变化 0.64 vs -0.03 ml/kg/min（差值 0.67，95% CI 0.22–1.11，P=0.003）。",
+   "why_it_matters": "非梗阻性 HCM 此前无已证实的药物治疗，该药在症状和运动耐量上均优于安慰剂，但需监测左室射血分数。",
+   "clinical_note": "LVEF 降至 50% 以下者 10.5% vs 0.8%，可逆；严重不良事件 20.2% vs 14.7%。",
+   "evidence": "3 期双盲随机试验，517 例，多国",
+   "tags": [
+    "心血管",
+    "肥厚型心肌病",
+    "临床试验"
+   ],
+   "confidence": "high"
+  },
+  {
+   "pmid": "43198999",
+   "journal": "BMJ",
+   "date": "2026-12-16",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43198999/",
+   "title_en": "Shall I ask AI to compare thee to … thy fellow medical journals and a daemon?",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ],
+   "title_zh": "我该让 AI 把你比作……你的同行医学期刊和守护进程吗？",
+   "one_liner": "摘要未给出结果",
+   "key_finding": "摘要未给出结果",
+   "why_it_matters": "摘要未给出结果",
+   "clinical_note": "",
+   "evidence": "摘要未提供研究设计",
+   "tags": [
+    "医学出版",
+    "人工智能"
+   ],
+   "confidence": "low"
+  }
+ ]
+}

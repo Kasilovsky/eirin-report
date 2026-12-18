@@ -1,8 +1,8 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-17T06:59:21+00:00",
+ "generated_at": "2026-12-18T06:21:54+00:00",
  "window_days": 180,
- "count": 1940,
+ "count": 1962,
  "journals": [
   {
    "abbr": "N Engl J Med",
@@ -12,17 +12,17 @@
   {
    "abbr": "Lancet",
    "name": "The Lancet",
-   "count": 272
+   "count": 276
   },
   {
    "abbr": "JAMA",
    "name": "JAMA",
-   "count": 483
+   "count": 492
   },
   {
    "abbr": "BMJ",
    "name": "BMJ",
-   "count": 395
+   "count": 404
   },
   {
    "abbr": "Nat Med",
@@ -42,11 +42,681 @@
  ],
  "failures": [],
  "stats": {
-  "translate_used": 58,
-  "cache_size": 1861,
+  "translate_used": 26,
+  "cache_size": 1879,
   "translate_fails": 5
  },
  "articles": [
+  {
+   "pmid": "43160238",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Ending violence against women: focusing on early intervention and prevention with boys and men.",
+   "title_zh": "消除暴力侵害妇女行为：重点关注对男孩和男子的早期干预和预防。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2027; 408(10573): 2590-2593",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43160238/",
+   "date": "2027-12-19",
+   "authors": "Flood M, Dembele L, Hegarty K",
+   "author_count": 3,
+   "doi": "10.1016/S0140-6736(26)02405-0",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43112881",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Efficacy and safety of amlitelimab, a non-depleting anti-OX40 ligand antibody, as monotherapy in moderate-to-severe atopic dermatitis: results from the COAST-1 and COAST-2 randomised phase 3 trials.",
+   "title_zh": "非消耗性抗OX40配体抗体amlitelimab作为单药治疗中重度特应性皮炎的疗效和安全性：COAST-1和COAST-2随机3期试验的结果。",
+   "summary_en": "BACKGROUND: Amlitelimab (SAR445229) is a fully human, non-depleting, anti-OX40 ligand (OX40L) monoclonal antibody that blocks OX40L during the inflammatory prequel, which is upstream of T-cell expansion and inflammatory cytokine production in atopic dermatitis. COAST-1 and COAST-2 were pivotal phase 3, replicate trials evaluating the efficacy and safety of amlitelimab monotherapy in moderate-to-severe atopic dermatitis. METHODS: COAST-1 and COAST-2 were 24-week, randomised, double-blind, placebo-controlled phase 3 trials conducted at 127 and 139 centres (hospitals and outpatient clinics) across 15 and 16 countries, respectively. Eligible participants were aged 12 years or older with a confirmed atopic dermatitis diagnosis (per American Academy of Dermatology Consensus Criteria) for at leas",
+   "summary_zh": "【研究论文】Lancet 刊载。结论要点见下方原文摘要。",
+   "citation": "Lancet. 2027; 408(10573): 2642-2657",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43112881/",
+   "date": "2027-12-19",
+   "authors": "Gold LS, Hong HC, Simpson E, Mendes-Bastos P, Magnolo N, Reguiai Z",
+   "author_count": 19,
+   "doi": "10.1016/S0140-6736(26)01499-6",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43112879",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "OX40-OX40 ligand axis in atopic dermatitis: a compelling pathway still seeking its place.",
+   "title_zh": "特应性皮炎中的 OX40-OX40 配体轴：一条仍在寻找其位置的有说服力的通路。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2027; 408(10573): 2582-2583",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43112879/",
+   "date": "2027-12-19",
+   "authors": "Napolitano M, Patruno C",
+   "author_count": 2,
+   "doi": "10.1016/S0140-6736(26)01711-3",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43044617",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Natural ligand-based CAR T-cell therapy targeting BCMA and TACI for relapsed or refractory multiple myeloma (TriPRIL): a non-randomised, phase 1, first-in-human trial.",
+   "title_zh": "靶向 BCMA 和 TACI 的基于天然配体的 CAR T 细胞疗法用于治疗复发性或难治性多发性骨髓瘤（TriPRIL）：一项非随机、1 期、首次人体试验。",
+   "summary_en": "BACKGROUND: Functional loss of B-cell maturation antigen (BCMA) is a recognised mechanism of relapse after BCMA-directed chimeric antigen receptor (CAR) T-cell therapy in patients with relapsed or refractory multiple myeloma. Targeting multiple tumour antigens simultaneously with a single CAR has the potential to mitigate antigen escape and prolong disease responses. Transmembrane activator and CAML interactor (TACI) and BCMA are both highly expressed on most myeloma cells and bind to the same natural ligand-a proliferation-inducing ligand (APRIL). We designed TriPRIL, a CAR that uses an engineered trimeric form of APRIL, to target both BCMA and TACI. We aimed to establish the safety, tolerability, preliminary efficacy, and recommended phase 2 dose of autologous TriPRIL CAR T cells. METHOD",
+   "summary_zh": "【研究论文】Lancet 刊载。结论要点见下方原文摘要。",
+   "citation": "Lancet. 2027; 408(10573): 2675-2689",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43044617/",
+   "date": "2027-12-19",
+   "authors": "Puliafito BR, Graham CE, Raje NS, Yee AJ, Cirstea DD, Branagan AR",
+   "author_count": 16,
+   "doi": "10.1016/S0140-6736(26)01806-4",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43044616",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "APRIL-based CAR T-cell targeting of BCMA and TACI in multiple myeloma.",
+   "title_zh": "靶向多发性骨髓瘤中BCMA和TACI的APRIL介导的CAR T细胞。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2027; 408(10573): 2586-2588",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43044616/",
+   "date": "2027-12-19",
+   "authors": "Gyau BB, Freeman CL",
+   "author_count": 2,
+   "doi": "10.1016/S0140-6736(26)02157-4",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43014326",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Trevogrumab (anti-GDF8) with or without garetosmab (anti-activin A) for prevention of muscle loss during semaglutide-induced weight reduction in people with obesity (COURAGE): a two-part, phase 2, double-blind, placebo-controlled, randomised trial.",
+   "title_zh": "特沃格鲁单抗（抗GDF8）联合或不联合加雷托司单抗（抗激活素A）用于预防肥胖人群在司美格鲁肽诱导的体重减轻过程中发生的肌肉流失（COURAGE）：一项两部分、2期、双盲、安慰剂对照、随机试验。",
+   "summary_en": "BACKGROUND: Rapid weight loss, as induced by GLP-1 receptor agonists, is accompanied by pronounced muscle loss. GDF8 (myostatin) and activin A (ActA), acting via ActRIIA/B receptors, are negative regulators of muscle mass. The aim of this study was to evaluate the effect of antibodies blocking GDF8 (trevogrumab) and ActA (garetosmab) on semaglutide-induced weight and muscle loss. METHODS: COURAGE is a two-part, phase 2, double-blind, placebo-controlled, randomised trial. This multicentre (60 sites), US-based trial enrolled participants aged 18-80 years with obesity (BMI ≥30 kg/m2). In part A, participants were treated for 26 weeks with semaglutide (titrated to 2·4 mg subcutaneously weekly) in addition to a randomly assigned (1:1:1:1) concomitant treatment: placebo, trevogrumab 200 mg, trev",
+   "summary_zh": "【研究论文】Lancet 刊载。结论要点见下方原文摘要。",
+   "citation": "Lancet. 2027; 408(10573): 2658-2674",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43014326/",
+   "date": "2027-12-19",
+   "authors": "Mosenzon O, Rosenstock J, Raya JG, Grimsby JS, Calle RA, Cannon K",
+   "author_count": 16,
+   "doi": "10.1016/S0140-6736(26)01953-7",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "内分泌/代谢"
+   ]
+  },
+  {
+   "pmid": "42982077",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Retinoblastoma.",
+   "title_zh": "视网膜母细胞瘤。",
+   "summary_en": "Retinoblastoma, the most common primary intraocular malignancy of childhood, represents a substantial global health equity concern, exemplifying profound disparities in global burden and outcome despite being a largely curable cancer. Retinoblastoma is thought to arise from cone photoreceptor precursor cells of the developing retina, mainly driven by biallelic inactivation of the RB1 tumour suppressor gene. Fewer than 2% of cases have no detectable RB1 pathogenic variant; approximately half of these cases instead show high-level amplification of the MYCN oncogene. Diagnosis and monitoring currently rely on clinical examination and multimodal imaging. Emerging molecular diagnostic approaches such as aqueous humour liquid biopsy hold promise for minimally invasive tumour characterisation and",
+   "summary_zh": "【综述】Lancet 刊载。结论要点见下方原文摘要。",
+   "citation": "Lancet. 2027; 408(10573): 2701-2720",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42982077/",
+   "date": "2027-12-19",
+   "authors": "Toumasis PN, Chantada GL, Corson TW, de Graaf P, Gerrish A, Kaliki S",
+   "author_count": 10,
+   "doi": "10.1016/S0140-6736(26)01382-6",
+   "study_type": "综述",
+   "pubtypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "42785338",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Faecal microbiota transplantation in irritable bowel syndrome (REFIT2): a randomised, double-blind, placebo-controlled, phase 3 trial.",
+   "title_zh": "粪菌移植治疗肠易激综合征（REFIT2）：一项随机、双盲、安慰剂对照的III期试验。",
+   "summary_en": "BACKGROUND: Gut microbiota composition might have a role in the pathogenesis of irritable bowel syndrome (IBS), and faecal microbiota transplantation has been proposed as a means of restoring healthy gut microbiota for individuals with this condition. We aimed to investigate the efficacy and safety of faecal microbiota transplantation in patients with IBS. METHODS: In this parallel-group, randomised, double-blind, placebo-controlled, phase 3 trial, conducted at five hospitals in Norway, we enrolled men and women aged 18-65 years with moderate-to-severe IBS. IBS diagnosis was defined by the Rome IV criteria and an IBS-Severity Scoring System (IBS-SSS) score of 175 points or higher. A colonoscopy within 5 years before study enrolment was required for all participants aged 50 years or older t",
+   "summary_zh": "【研究论文】Lancet 刊载。结论要点见下方原文摘要。",
+   "citation": "Lancet. 2027; 408(10573): 2690-2700",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42785338/",
+   "date": "2027-12-19",
+   "authors": "Johnsen PH, Juul FE, Hoff DAL, Hillestad ER, Holme Ø, Skjevling LK",
+   "author_count": 23,
+   "doi": "10.1016/S0140-6736(26)01424-8",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "移植"
+   ]
+  },
+  {
+   "pmid": "42785337",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Healthy donor faecal microbiota transplantation in irritable bowel syndrome: interpreting negative findings.",
+   "title_zh": "健康供体粪便微生物群移植治疗肠易激综合征：对阴性结果的解读。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2027; 408(10573): 2588-2590",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42785337/",
+   "date": "2027-12-19",
+   "authors": "Liu J, Shin A",
+   "author_count": 2,
+   "doi": "10.1016/S0140-6736(26)01815-5",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "移植"
+   ]
+  },
+  {
+   "pmid": "43205935",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Partha Kar: The physician assistant protocol was rejected-now the colleges must take ownership.",
+   "title_zh": "Partha Kar：医师助理方案被否决了，现在各医学院必须承担起责任。",
+   "summary_en": "",
+   "summary_zh": "【述评】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101770",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43205935/",
+   "date": "2026-12-17",
+   "authors": "Kar P",
+   "author_count": 1,
+   "doi": "10.1136/bmj-2026-101770",
+   "study_type": "述评",
+   "pubtypes": [
+    "Editorial"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43205934",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "On silence.",
+   "title_zh": "",
+   "summary_en": "",
+   "summary_zh": "【述评】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101557",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43205934/",
+   "date": "2026-12-17",
+   "authors": "Heath I, Louhiala P",
+   "author_count": 2,
+   "doi": "10.1136/bmj-2026-101557",
+   "study_type": "述评",
+   "pubtypes": [
+    "Editorial"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43205933",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Ageing in space: getting younger and older at the same time, a paradox of biology and physics in orbit.",
+   "title_zh": "太空中的衰老：在轨道上同时变年轻和变老，这是生物学和物理学的悖论。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101662",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43205933/",
+   "date": "2026-12-17",
+   "authors": "Waisberg E, Guarnieri JW",
+   "author_count": 2,
+   "doi": "10.1136/bmj-2026-101662",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43205932",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "A festive editor's choice.",
+   "title_zh": "节日季编辑精选。",
+   "summary_en": "",
+   "summary_zh": "【述评】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101615",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43205932/",
+   "date": "2026-12-17",
+   "authors": "Dobson J, Cook S",
+   "author_count": 2,
+   "doi": "10.1136/bmj-2026-101615",
+   "study_type": "述评",
+   "pubtypes": [
+    "Editorial"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43205931",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Measuring biological age in clinical practice.",
+   "title_zh": "在临床实践中测量生物年龄。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101669",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43205931/",
+   "date": "2026-12-17",
+   "authors": "Bischof E, He C, Wang W, Chong YS, Kennedy BK",
+   "author_count": 5,
+   "doi": "10.1136/bmj-2026-101669",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43205929",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "The government's maternity plan misdiagnoses systemic problems: what is needed is a statutory public inquiry.",
+   "title_zh": "政府的生育计划对系统性问题作出了错误的诊断：真正需要的是一项法定公共调查。",
+   "summary_en": "",
+   "summary_zh": "【述评】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101765",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43205929/",
+   "date": "2026-12-17",
+   "authors": "Pantelic M",
+   "author_count": 1,
+   "doi": "10.1136/bmj-2026-101765",
+   "study_type": "述评",
+   "pubtypes": [
+    "Editorial"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43205928",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Flu levels are \"way above\" normal as hospitals brace for \"second spike after Christmas\".",
+   "title_zh": "流感水平“远高于”正常水平，医院正为“圣诞节后的第二波高峰”做好准备。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101776",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43205928/",
+   "date": "2026-12-17",
+   "authors": "Mahase E",
+   "author_count": 1,
+   "doi": "10.1136/bmj-2026-101776",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43205927",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Growing health: gardening in mainstream healthcare.",
+   "title_zh": "健康成长：园艺疗法进入主流医疗保健领域。",
+   "summary_en": "",
+   "summary_zh": "【述评】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101574",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43205927/",
+   "date": "2026-12-17",
+   "authors": "Griffiths A, Sachs A",
+   "author_count": 2,
+   "doi": "10.1136/bmj-2026-101574",
+   "study_type": "述评",
+   "pubtypes": [
+    "Editorial"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43205926",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Tamiflu does not improve survival in patients critically ill with flu, study finds.",
+   "title_zh": "研究发现，达菲并不能提高重症流感患者的存活率。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101774",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43205926/",
+   "date": "2026-12-17",
+   "authors": "Mahase E",
+   "author_count": 1,
+   "doi": "10.1136/bmj-2026-101774",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43205432",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Limitations of using large, publicly available databases for studying delirium.",
+   "title_zh": "使用大型公开数据库研究谵妄的局限性",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43205432/",
+   "date": "2026-12-17",
+   "authors": "Vasunilashorn SM, Hsu YH, Inouye SK, Marcantonio ER",
+   "author_count": 4,
+   "doi": "10.1016/S0140-6736(26)02341-X",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43205431",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Palestinian Israeli medics increasingly report discrimination.",
+   "title_zh": "巴勒斯坦裔以色列医护人员越来越多地报告遭遇歧视。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43205431/",
+   "date": "2026-12-17",
+   "authors": "Devi S",
+   "author_count": 1,
+   "doi": "10.1016/S0140-6736(26)02594-8",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43203499",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "The Inflation Reduction Act's Part D Cost-Sharing Changes and Oral Anticancer Drug Utilization.",
+   "title_zh": "《通胀削减法案》D 部分的费用分摊变化和口服抗癌药物使用情况。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43203499/",
+   "date": "2026-12-17",
+   "authors": "Lin JK, Li P, Lei X, Desai SM, Ladage VP, Doshi JA",
+   "author_count": 6,
+   "doi": "10.1001/jama.2026.25944",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "肿瘤"
+   ]
+  },
+  {
+   "pmid": "43203494",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Cardiovascular Magnetic Resonance to Guide Defibrillator Implantation for LVEF.",
+   "title_zh": "心血管磁共振引导除颤器植入用于LVEF。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43203494/",
+   "date": "2026-12-17",
+   "authors": "Muser D, Frankel DS, Marchlinski FE",
+   "author_count": 3,
+   "doi": "10.1001/jama.2026.26077",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "循环器"
+   ]
+  },
+  {
+   "pmid": "43203490",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "What Internet Surveys Can Tell Us About Health, Trust, and the Verification Gap: A Conversation With Katherine Ognyanova.",
+   "title_zh": "互联网调查能向我们揭示哪些有关健康、信任和验证鸿沟的信息：与Katherine Ognyanova的对话。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026: e2624620",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43203490/",
+   "date": "2026-12-17",
+   "authors": "Perlis R",
+   "author_count": 1,
+   "doi": "10.1001/jama.2026.24620",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article",
+    "Video-Audio Media"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43203489",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Policy Forcing Immigrants to Choose Health Care or a Green Card.",
+   "title_zh": "迫使移民选择医疗保险或绿卡的政策。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43203489/",
+   "date": "2026-12-17",
+   "authors": "Choi K, Gany F",
+   "author_count": 2,
+   "doi": "10.1001/jama.2026.26036",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43203467",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Cardiovascular Magnetic Resonance to Guide Defibrillator Implantation for LVEF.",
+   "title_zh": "心血管磁共振引导除颤器植入用于LVEF。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43203467/",
+   "date": "2026-12-17",
+   "authors": "Gräni C",
+   "author_count": 1,
+   "doi": "10.1001/jama.2026.26080",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "循环器"
+   ]
+  },
+  {
+   "pmid": "43203465",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Evolution of Medicine.",
+   "title_zh": "医学的演变",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43203465/",
+   "date": "2026-12-17",
+   "authors": "",
+   "author_count": 0,
+   "doi": "10.1001/jama.2026.20879",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43203464",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "What Is Hypertrophic Cardiomyopathy?",
+   "title_zh": "什么是肥厚型心肌病？",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43203464/",
+   "date": "2026-12-17",
+   "authors": "Walter KL",
+   "author_count": 1,
+   "doi": "10.1001/jama.2026.24162",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43203451",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Errors in Figure 3.",
+   "title_zh": "图3中的错误",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43203451/",
+   "date": "2026-12-17",
+   "authors": "",
+   "author_count": 0,
+   "doi": "10.1001/jama.2026.27598",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article",
+    "Published Erratum"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43203448",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Cardiovascular Magnetic Resonance to Guide Defibrillator Implantation for LVEF-Reply.",
+   "title_zh": "心血管磁共振引导除颤器植入用于LVEF-回复。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43203448/",
+   "date": "2026-12-17",
+   "authors": "Selvanayagam JB, Ganesan A, Hillis GS",
+   "author_count": 3,
+   "doi": "10.1001/jama.2026.26083",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "循环器"
+   ]
+  },
   {
    "pmid": "43198060",
    "journal": "New England Journal of Medicine",
@@ -2598,16 +3268,16 @@
    "title_en": "Causal Language for Studies Using Regression Discontinuity Approaches.",
    "title_zh": "使用回归断点方法研究的因果语言",
    "summary_en": "",
-   "summary_zh": "【评论】JAMA 刊载。原文未附结构化摘要。",
+   "summary_zh": "【述评】JAMA 刊载。原文未附结构化摘要。",
    "citation": "JAMA. 2026; 336(23): 2142-2143",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42970281/",
    "date": "2026-12-15",
    "authors": "Dahabreh IJ, Lewis RJ",
    "author_count": 2,
    "doi": "10.1001/jama.2026.22318",
-   "study_type": "评论",
+   "study_type": "述评",
    "pubtypes": [
-    "Journal Article",
+    "Editorial",
     "Comment"
    ],
    "mesh": [],
@@ -2829,16 +3499,16 @@
    "title_en": "Inhaled Sedation in Acute Respiratory Failure: Air Cleared?",
    "title_zh": "急性呼吸衰竭中的吸入性镇静：气道通畅了吗？",
    "summary_en": "",
-   "summary_zh": "【评论】JAMA 刊载。原文未附结构化摘要。",
+   "summary_zh": "【述评】JAMA 刊载。原文未附结构化摘要。",
    "citation": "JAMA. 2026; 336(23): 2137-2139",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42872938/",
    "date": "2026-12-15",
    "authors": "Jabaudon M",
    "author_count": 1,
    "doi": "10.1001/jama.2026.21702",
-   "study_type": "评论",
+   "study_type": "述评",
    "pubtypes": [
-    "Journal Article",
+    "Editorial",
     "Comment"
    ],
    "mesh": [],
@@ -2853,16 +3523,16 @@
    "title_en": "Inhaled Sedation Strategy for Acute Hypoxemic Respiratory Failure: New Evidence for Debate.",
    "title_zh": "急性低氧血症性呼吸衰竭的吸入性镇静策略：引发争论的新证据。",
    "summary_en": "",
-   "summary_zh": "【评论】JAMA 刊载。原文未附结构化摘要。",
+   "summary_zh": "【述评】JAMA 刊载。原文未附结构化摘要。",
    "citation": "JAMA. 2026; 336(23): 2140",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42872923/",
    "date": "2026-12-15",
    "authors": "McEvoy NL, Seymour CW",
    "author_count": 2,
    "doi": "10.1001/jama.2026.21349",
-   "study_type": "评论",
+   "study_type": "述评",
    "pubtypes": [
-    "Journal Article",
+    "Editorial",
     "Comment"
    ],
    "mesh": [],
@@ -2946,20 +3616,33 @@
    "title_en": "Chilling effects of ice lolly consumption after anaesthesia (Icesthesia): cluster randomised, single blind trial.",
    "title_zh": "麻醉后食用冰棍的寒战效应（Icesthesia）：整群随机单盲试验",
    "summary_en": "ObjectiveTo determine whether offering ice lollies to patients in the postanaesthesia care unit shortens the time to discharge to the general ward.DesignCluster randomised, single blind (to primary outcome) trial with anonymised data collection.SettingA 25 bed postanaesthesia care unit of LMU University Hospital, Munich, Germany, between 28 July 2025 and 20 January 2026.Participants3220 patients from the age of 2 years, treated over 108 study days (55 randomised to ice lolly days, 53 to control days), after surgery.InterventionAvailability of a commercially available, orange flavoured ice lolly on intervention days, offered in addition to standard refreshments and care in the postanaesthesia care unit.Main outcome measuresThe primary outcome was time from admission to the postanaesthesia c",
-   "summary_zh": "【研究论文】BMJ 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【随机对照试验】BMJ 刊载。结论要点见下方原文摘要。",
    "citation": "BMJ. 2026; 395: e101491",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43187193/",
    "date": "2026-12-14",
    "authors": "Laska A, Hashemnia M, Hornung R, Esser J, Brandes F, Berthold S",
    "author_count": 9,
    "doi": "10.1136/bmj-2026-101491",
-   "study_type": "研究论文",
+   "study_type": "随机对照试验",
    "pubtypes": [
-    "Journal Article"
+    "Journal Article",
+    "Randomized Controlled Trial"
    ],
-   "mesh": [],
+   "mesh": [
+    "Humans",
+    "Single-Blind Method",
+    "Female",
+    "Postoperative Nausea and Vomiting",
+    "Male",
+    "Anesthesia Recovery Period",
+    "Postoperative Pain",
+    "Ice",
+    "Middle Aged",
+    "Germany"
+   ],
    "departments": [
-    "综合"
+    "外科",
+    "麻醉/重症"
    ]
   },
   {
@@ -3116,9 +3799,19 @@
    "doi": "10.1136/bmj-2026-101536",
    "study_type": "研究论文",
    "pubtypes": [
-    "Journal Article"
+    "Journal Article",
+    "Validation Study"
    ],
-   "mesh": [],
+   "mesh": [
+    "Humans",
+    "Retrospective Studies",
+    "Male",
+    "Metals, Heavy",
+    "Female",
+    "Music",
+    "Occupational Diseases",
+    "Occupational Exposure"
+   ],
    "departments": [
     "综合"
    ]
@@ -7114,29 +7807,6 @@
    ]
   },
   {
-   "pmid": "43160238",
-   "journal": "The Lancet",
-   "journal_abbr": "Lancet",
-   "title_en": "Ending violence against women: focusing on early intervention and prevention with boys and men.",
-   "title_zh": "消除暴力侵害妇女行为：重点关注对男孩和男子的早期干预和预防。",
-   "summary_en": "",
-   "summary_zh": "【研究论文】Lancet 刊载。原文未附结构化摘要。",
-   "citation": "Lancet. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43160238/",
-   "date": "2026-12-09",
-   "authors": "Flood M, Dembele L, Hegarty K",
-   "author_count": 3,
-   "doi": "10.1016/S0140-6736(26)02405-0",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
-   ]
-  },
-  {
    "pmid": "43160237",
    "journal": "The Lancet",
    "journal_abbr": "Lancet",
@@ -10716,7 +11386,7 @@
    "title_en": "Integrated, seamless digital care to support patients is still a long way off.",
    "title_zh": "要实现支持患者的集成、无缝的数字化护理，还有很长的路要走。",
    "summary_en": "Digital technology for patients with multimorbidity could help provide consistent information to inform care—but only if data are detailed, complete, and correct, write Ceinwen Giles and Clare Dawson",
-   "summary_zh": "【述评】BMJ 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【述评】BMJ 刊载。原文未附结构化摘要。",
    "citation": "BMJ. 2026; 395: e101318",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43132504/",
    "date": "2026-12-03",
@@ -10786,7 +11456,7 @@
    "title_en": "Prioritise evidence, equity, and burden in digital health for multimorbidity.",
    "title_zh": "在多重疾病的数字健康领域，优先考虑证据、公平性和负担。",
    "summary_en": "Human professionals and non-digital care will still be needed",
-   "summary_zh": "【述评】BMJ 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【述评】BMJ 刊载。原文未附结构化摘要。",
    "citation": "BMJ. 2026; 395: e101461",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43132500/",
    "date": "2026-12-03",
@@ -10855,7 +11525,7 @@
    "title_en": "Consider equity throughout research on digital support for multimorbidity.",
    "title_zh": "在对多重疾病的数字支持进行研究时，始终考虑公平性。",
    "summary_en": "Digital technology holds promise for tackling the increasing challenge of multimorbidity, but only if equity and coproduction are central to research efforts, say Frances S Mair, Hilary Garrett, and Avan A Sayer",
-   "summary_zh": "【研究论文】BMJ 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】BMJ 刊载。原文未附结构化摘要。",
    "citation": "BMJ. 2026; 395: e100968",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43132497/",
    "date": "2026-12-03",
@@ -10901,7 +11571,7 @@
    "title_en": "Rethinking trial design to evaluate digital interventions for multimorbidity.",
    "title_zh": "重新思考试验设计，以评估针对多重病症的数字干预措施。",
    "summary_en": "Traditional randomised controlled trials to assess effectiveness are poorly suited to dynamic, adaptive, and rapidly evolving digital interventions and the heterogeneity of people with multimorbidity, write Laura J Gray and colleagues, proposing alternative study designs",
-   "summary_zh": "【研究论文】BMJ 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】BMJ 刊载。原文未附结构化摘要。",
    "citation": "BMJ. 2026; 395: e101405",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43132491/",
    "date": "2026-12-03",
@@ -13053,18 +13723,31 @@
    "title_en": "Accuracy and clinical utility of near-point-of-care blood tests for predicting incident tuberculosis in exposed contacts in high-burden settings.",
    "title_zh": "在高负担环境中，近乎即时床边血液检测对预测接触者新发结核病的准确性和临床实用性。",
    "summary_en": "Tuberculosis (TB) preventive treatment is a global priority. Identifying which exposed individuals are most likely to develop the disease remains challenging. Blood-based biomarkers could enable more targeted prevention, yet their predictive performance under programmatic conditions has been insufficiently established. Here we show the accuracy and clinical utility of three blood-based near-point-of-care tests among household contacts of people with bacteriologically confirmed tuberculosis in a prospective, multi-country cohort (ClinicalTrials.gov identifier: NCT04825327 ) observational study. Among 3,031 contacts without TB at enrollment, 66 developed incident TB during the 12-month follow-up. At the minimum World Health Organization (WHO) specificity threshold of 75% for prediction withi",
-   "summary_zh": "【研究论文】Nat Med 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【观察性研究】Nat Med 刊载。结论要点见下方原文摘要。",
    "citation": "Nat Med. 2026; 32(12): 4618-4625",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43173276/",
    "date": "2026-12-01",
    "authors": "Abdulgader SM, Chiwaya AM, Nguenha D, Ssengooba W, Banuls M, Sserubiri J",
    "author_count": 16,
    "doi": "10.1038/s41591-026-04766-z",
-   "study_type": "研究论文",
+   "study_type": "观察性研究",
    "pubtypes": [
-    "Journal Article"
+    "Journal Article",
+    "Observational Study",
+    "Multicenter Study"
    ],
-   "mesh": [],
+   "mesh": [
+    "Humans",
+    "Tuberculosis",
+    "Biomarkers",
+    "Female",
+    "Prospective Studies",
+    "C-Reactive Protein",
+    "Male",
+    "Adult",
+    "Sensitivity and Specificity",
+    "Point-of-Care Systems"
+   ],
    "departments": [
     "感染"
    ]
@@ -13101,18 +13784,30 @@
    "title_en": "IL-1β-neutralizing antibody canakinumab for lung precancer interception: phase 2 Can-Prevent-Lung trial interim results.",
    "title_zh": "IL-1β中和抗体canakinumab用于肺癌前病变拦截：2期Can-Prevent-Lung试验中期结果",
    "summary_en": "Although low-dose computed tomography screening reduces overall lung cancer-associated mortality, effective strategies for intercepting precancerous lung nodules before their progression into invasive disease remain lacking. To fill this gap, we performed multiomic profiling on a biobank of lung adenocarcinoma and its precursors. Profiling the local tissue microenvironment revealed that interleukin-1 (IL-1)-expressing phagocytes, predominantly alveolar macrophages, accumulate and signal to IL-1 receptor 1+ (IL-1R1+) nonimmune cells with protumorigenic roles in precancers. These findings motivated a single-arm phase 2 trial, evaluating IL-1 blockade using the IL-1β-neutralizing antibody canakinumab in patients with persistent or progressive lung nodules. The primary endpoint of the trial wa",
-   "summary_zh": "【研究论文】Nat Med 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【II 期临床试验】Nat Med 刊载。结论要点见下方原文摘要。",
    "citation": "Nat Med. 2026; 32(12): 4526-4538",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43167390/",
    "date": "2026-12-01",
    "authors": "Hu X, Park MD, Montégut L, Zhu B, Li H, Salehjahromi M",
    "author_count": 88,
    "doi": "10.1038/s41591-026-04780-1",
-   "study_type": "研究论文",
+   "study_type": "II 期临床试验",
    "pubtypes": [
-    "Journal Article"
+    "Journal Article",
+    "Clinical Trial, Phase II"
    ],
-   "mesh": [],
+   "mesh": [
+    "Humans",
+    "Antibodies, Monoclonal, Humanized",
+    "Interleukin-1beta",
+    "Female",
+    "Male",
+    "Lung Neoplasms",
+    "Middle Aged",
+    "Aged",
+    "Antibodies, Neutralizing",
+    "Precancerous Conditions"
+   ],
    "departments": [
     "肿瘤",
     "呼吸器"
@@ -13160,7 +13855,15 @@
    "pubtypes": [
     "Journal Article"
    ],
-   "mesh": [],
+   "mesh": [
+    "Humans",
+    "Skin",
+    "Spatial Transcriptomics",
+    "Transcriptome",
+    "Single-Cell Analysis",
+    "Sebaceous Glands",
+    "Sweat Glands"
+   ],
    "departments": [
     "皮肤"
    ]
@@ -13183,7 +13886,14 @@
    "pubtypes": [
     "Journal Article"
    ],
-   "mesh": [],
+   "mesh": [
+    "Large Language Models",
+    "Humans",
+    "Rare Diseases",
+    "Retrospective Studies",
+    "Artificial Intelligence",
+    "Physicians"
+   ],
    "departments": [
     "综合"
    ]
@@ -13230,7 +13940,12 @@
     "Journal Article",
     "Review"
    ],
-   "mesh": [],
+   "mesh": [
+    "Humans",
+    "Acute Disease",
+    "Infections",
+    "Chronic Disease"
+   ],
    "departments": [
     "感染"
    ]
@@ -13242,19 +13957,33 @@
    "title_en": "Inner hair cell-targeted AAV gene therapy in DFNB9 congenital deafness: a single-arm trial.",
    "title_zh": "针对DFNB9先天性耳聋的内毛细胞靶向AAV基因治疗：一项单组试验。",
    "summary_en": "Recent clinical trials have established proof of concept for adeno-associated virus (AAV)-mediated OTOF gene replacement in DFNB9 patients. Although currently available AAV vectors have demonstrated substantial efficacy and safety, further improvements in inner hair cell (IHC) specificity and transduction efficiency have the potential to optimize clinical translation. We previously showed in a preclinical model that IHC-targeted, high-efficiency AAV-WM04 gene therapy exhibits robust IHC tropism and AAV-WM04-hOTOF restores auditory function at low doses. Here we conducted a single-arm, dose-escalation clinical trial to evaluate the safety and efficacy of the AAV-WM04 gene therapy administered via a low-dose (8 × 1010 and 2 × 1011 vector genomes per ear) and minimal-volume (10 µl) intracochl",
-   "summary_zh": "【研究论文】Nat Med 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【临床试验】Nat Med 刊载。结论要点见下方原文摘要。",
    "citation": "Nat Med. 2026; 32(12): 4663-4671",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43149729/",
    "date": "2026-12-01",
    "authors": "Chen Y, Cheng Z, Han K, Li Y, Chen J, Ma Y",
    "author_count": 18,
    "doi": "10.1038/s41591-026-04763-2",
-   "study_type": "研究论文",
+   "study_type": "临床试验",
    "pubtypes": [
-    "Journal Article"
+    "Journal Article",
+    "Clinical Trial"
    ],
-   "mesh": [],
+   "mesh": [
+    "Humans",
+    "Dependovirus",
+    "Genetic Therapy",
+    "Female",
+    "Hair Cells, Auditory, Inner",
+    "Genetic Vectors",
+    "Adolescent",
+    "Child",
+    "Male",
+    "Adult"
+   ],
    "departments": [
+    "感染",
+    "儿科",
     "遗传/基因"
    ]
   },
@@ -13345,9 +14074,21 @@
    "pubtypes": [
     "Journal Article"
    ],
-   "mesh": [],
+   "mesh": [
+    "Wolbachia",
+    "Dengue",
+    "Animals",
+    "Aedes",
+    "Indonesia",
+    "Humans",
+    "Incidence",
+    "Seroepidemiologic Studies",
+    "Dengue Virus",
+    "Pest Control, Biological"
+   ],
    "departments": [
-    "综合"
+    "感染",
+    "公共卫生"
    ]
   },
   {
@@ -13449,18 +14190,30 @@
    "title_en": "Cord-blood-derived natural killer cells plus cetuximab for ctDNA-positive molecular residual disease in colorectal cancer: a phase 1 trial.",
    "title_zh": "脐带血来源的天然杀伤细胞联合西妥昔单抗用于结直肠癌ctDNA阳性分子残留病变：一项1期临床试验。",
    "summary_en": "Colorectal cancer remains a major cause of cancer death. Relapse after therapy is driven by occult micrometastatic disease. Tumor-informed circulating tumor DNA (ctDNA) assays identify molecular residual disease before radiographic recurrence but no standard treatment exists for these patients. We conducted a phase Ib trial of cetuximab plus ex vivo preactivated and expanded cord blood natural killer (NK) cells in patients with ctDNA-positive, radiographically occult, microsatellite-stable colorectal cancer molecular residual disease. Cetuximab was used to target EGFR-expressing tumor cells and redirect nonengineered NK cell cytotoxicity through CD16-mediated antibody-dependent cellular cytotoxicity. Twenty-three patients were consented to screening between June 2022 and July 2024; 15 were",
-   "summary_zh": "【研究论文】Nat Med 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【I 期临床试验】Nat Med 刊载。结论要点见下方原文摘要。",
    "citation": "Nat Med. 2026; 32(12): 4597-4605",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43126926/",
    "date": "2026-12-01",
    "authors": "Morelli MP, Basar R, Nunez Cortes AK, Shrestha R, Sun R, Xiao L",
    "author_count": 44,
    "doi": "10.1038/s41591-026-04727-6",
-   "study_type": "研究论文",
+   "study_type": "I 期临床试验",
    "pubtypes": [
-    "Journal Article"
+    "Journal Article",
+    "Clinical Trial, Phase I"
    ],
-   "mesh": [],
+   "mesh": [
+    "Humans",
+    "Killer Cells, Natural",
+    "Cetuximab",
+    "Colorectal Neoplasms",
+    "Female",
+    "Male",
+    "Aged",
+    "Middle Aged",
+    "Neoplasm, Residual",
+    "Circulating Tumor DNA"
+   ],
    "departments": [
     "肿瘤",
     "消化器"
@@ -13900,7 +14653,17 @@
     "Journal Article",
     "Review"
    ],
-   "mesh": [],
+   "mesh": [
+    "Humans",
+    "Animals",
+    "Zoonoses",
+    "One Health",
+    "Disease Outbreaks",
+    "Climate Change",
+    "Artificial Intelligence",
+    "Vector Borne Diseases",
+    "Population Surveillance"
+   ],
    "departments": [
     "综合"
    ]
@@ -13946,7 +14709,17 @@
    "pubtypes": [
     "Journal Article"
    ],
-   "mesh": [],
+   "mesh": [
+    "Brain-Computer Interfaces",
+    "Microelectrodes",
+    "Humans",
+    "Electrodes, Implanted",
+    "Female",
+    "Signal-To-Noise Ratio",
+    "Animals",
+    "Male",
+    "Adult"
+   ],
    "departments": [
     "神经"
    ]
@@ -13969,9 +14742,21 @@
    "pubtypes": [
     "Journal Article"
    ],
-   "mesh": [],
+   "mesh": [
+    "Measles",
+    "Measles virus",
+    "Wastewater",
+    "Humans",
+    "Phylogeny",
+    "Genome, Viral",
+    "South Africa",
+    "Disease Outbreaks",
+    "Whole Genome Sequencing",
+    "Genotype"
+   ],
    "departments": [
-    "感染"
+    "感染",
+    "遗传/基因"
    ]
   },
   {
@@ -14130,9 +14915,19 @@
    "doi": "10.1038/s41591-026-04783-y",
    "study_type": "研究论文",
    "pubtypes": [
-    "Journal Article"
+    "Journal Article",
+    "Multicenter Study"
    ],
-   "mesh": [],
+   "mesh": [
+    "Humans",
+    "Enterocolitis",
+    "Female",
+    "Male",
+    "Immunotherapy, Adoptive",
+    "Middle Aged",
+    "Retrospective Studies",
+    "Aged"
+   ],
    "departments": [
     "综合"
    ]
@@ -14155,7 +14950,18 @@
    "pubtypes": [
     "Journal Article"
    ],
-   "mesh": [],
+   "mesh": [
+    "Humans",
+    "Enterocolitis",
+    "Female",
+    "Immunotherapy, Adoptive",
+    "T-Lymphocytes",
+    "Male",
+    "Receptors, Chimeric Antigen",
+    "B-Cell Maturation Antigen",
+    "Multiple Myeloma",
+    "Middle Aged"
+   ],
    "departments": [
     "综合"
    ]
@@ -14178,7 +14984,18 @@
    "pubtypes": [
     "Journal Article"
    ],
-   "mesh": [],
+   "mesh": [
+    "Humans",
+    "Dementia",
+    "Incidence",
+    "Cognition",
+    "Europe",
+    "Female",
+    "Aged",
+    "Male",
+    "United States",
+    "Longitudinal Studies"
+   ],
    "departments": [
     "精神"
    ]
@@ -14270,7 +15087,18 @@
    "pubtypes": [
     "Journal Article"
    ],
-   "mesh": [],
+   "mesh": [
+    "Humans",
+    "Carcinoma, Non-Small-Cell Lung",
+    "Cell Adhesion Molecules",
+    "Antigens, Neoplasm",
+    "Lung Neoplasms",
+    "Female",
+    "Biomarkers, Tumor",
+    "Cell Membrane",
+    "Immunoconjugates",
+    "Male"
+   ],
    "departments": [
     "肿瘤",
     "呼吸器"
@@ -14340,7 +15168,18 @@
    "pubtypes": [
     "Journal Article"
    ],
-   "mesh": [],
+   "mesh": [
+    "Female",
+    "Humans",
+    "Ovarian Neoplasms",
+    "Biomarkers, Tumor",
+    "Early Detection of Cancer",
+    "Middle Aged",
+    "Extracellular Vesicles",
+    "Cystadenocarcinoma, Serous",
+    "RNA, Long Noncoding",
+    "Aged"
+   ],
    "departments": [
     "肿瘤"
    ]
@@ -14352,18 +15191,30 @@
    "title_en": "An ulcerative colitis taxonomy defined by individual patient-reported response trajectories.",
    "title_zh": "一种由个体患者报告的缓解轨迹定义的溃疡性结肠炎分类法。",
    "summary_en": "A barrier to precision medicine for ulcerative colitis (UC) is the inability to predict and mechanistically explain treatment responses. Using patient-reported outcomes (PROs) from a phase 3b comparative trial of 768 participants, we identified four distinct patient response-trajectory groups for vedolizumab (anti-integrin) and adalimumab (antitumor necrosis factor). Validation in a second phase 3 trial of 576 participants linked PRO-defined vedolizumab trajectories to long-term disease complications. Bulk, single cell, and spatial transcriptomics and proteomics identified vascular inflammation as associated with vedolizumab nonresponse through interactions between SPP1+ macrophages and endothelial cells. In two separate real-world cohorts of 4,981 and 3,854 patients with UC, concomitant u",
-   "summary_zh": "【研究论文】Nat Med 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【III 期临床试验】Nat Med 刊载。结论要点见下方原文摘要。",
    "citation": "Nat Med. 2026; 32(12): 4606-4617",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43003903/",
    "date": "2026-12-01",
    "authors": "Schreiber S, Yajnik V, Wei C, Paraskevopoulou MD, Farahmand S, Cheng J",
    "author_count": 23,
    "doi": "10.1038/s41591-026-04741-8",
-   "study_type": "研究论文",
+   "study_type": "III 期临床试验",
    "pubtypes": [
-    "Journal Article"
+    "Journal Article",
+    "Clinical Trial, Phase III"
    ],
-   "mesh": [],
+   "mesh": [
+    "Humans",
+    "Antibodies, Monoclonal, Humanized",
+    "Colitis, Ulcerative",
+    "Patient Reported Outcome Measures",
+    "Adalimumab",
+    "Female",
+    "Male",
+    "Precision Medicine",
+    "Adult",
+    "Treatment Outcome"
+   ],
    "departments": [
     "综合"
    ]
@@ -14597,9 +15448,20 @@
    "pubtypes": [
     "Journal Article"
    ],
-   "mesh": [],
+   "mesh": [
+    "Humans",
+    "Life Style",
+    "Chronic Disease",
+    "Feces",
+    "Gastrointestinal Microbiome",
+    "Female",
+    "Male",
+    "Adult",
+    "Metagenomics",
+    "Middle Aged"
+   ],
    "departments": [
-    "综合"
+    "消化器"
    ]
   },
   {
@@ -14704,18 +15566,30 @@
    "title_en": "Perioperative ivonescimab with or without chemotherapy in resectable non-small cell lung cancer: a phase 2 trial.",
    "title_zh": "围手术期ivonescimab联合或不联合化疗治疗可切除非小细胞肺癌：一项2期试验",
    "summary_en": "Resectable non-small cell lung cancer (NSCLC) carries a high risk of postoperative recurrence, underscoring the need for effective perioperative therapies. This nonrandomized, noncomparative phase 2 trial evaluated neoadjuvant ivonescimab monotherapy (cohort 1) or in combination with chemotherapy (cohort 2), followed by surgery and adjuvant ivonescimab. In cohort 2, the major pathological response (MPR) rate was 70.1% (47/67; 95% confidence interval (CI) = 57.7-80.7); the lower bound of the 80% two-sided CI exceeded the historical control rate of 41% and the primary endpoint was met. The MPR rate in cohort 1 was 60.0% (6/10; 95% CI = 26.2-87.8). Among patients who achieved MPR, 83.3% (5/6) in cohort 1 and 97.9% (46/47) in cohort 2 had residual viable tumor (RVT) of ≤5%, respectively. Grade",
-   "summary_zh": "【研究论文】Nat Med 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【II 期临床试验】Nat Med 刊载。结论要点见下方原文摘要。",
    "citation": "Nat Med. 2026; 32(12): 4517-4525",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42982996/",
    "date": "2026-12-01",
    "authors": "Zhao X, Zhang B, Li C, Zhang L, Wang M, Tian Z",
    "author_count": 31,
    "doi": "10.1038/s41591-026-04745-4",
-   "study_type": "研究论文",
+   "study_type": "II 期临床试验",
    "pubtypes": [
-    "Journal Article"
+    "Journal Article",
+    "Clinical Trial, Phase II"
    ],
-   "mesh": [],
+   "mesh": [
+    "Humans",
+    "Carcinoma, Non-Small-Cell Lung",
+    "Female",
+    "Lung Neoplasms",
+    "Male",
+    "Aged",
+    "Middle Aged",
+    "Antineoplastic Combined Chemotherapy Protocols",
+    "Neoadjuvant Therapy",
+    "Antibodies, Monoclonal, Humanized"
+   ],
    "departments": [
     "肿瘤",
     "呼吸器"
@@ -14907,7 +15781,18 @@
    "pubtypes": [
     "Journal Article"
    ],
-   "mesh": [],
+   "mesh": [
+    "Female",
+    "Humans",
+    "Perimenopause",
+    "Microbiota",
+    "Middle Aged",
+    "Estradiol",
+    "Vagina",
+    "Menopause",
+    "Gardnerella vaginalis",
+    "Hormone Replacement Therapy"
+   ],
    "departments": [
     "综合"
    ]
@@ -14965,18 +15850,31 @@
    "title_en": "5-year outcomes of chemotherapy de-escalation in HER2-positive early breast cancer and exploratory circulating tumor DNA analyses from the randomized phase 2 PHERGain trial.",
    "title_zh": "HER2阳性早期乳腺癌化疗降阶梯的5年结局及随机2期PHERGain试验的探索性循环肿瘤DNA分析",
    "summary_en": "PHERGain was a randomized, non-comparative phase 2 trial evaluating a positron 18F-fluorodeoxyglucose-positron emission tomography (18F-FDG-PET)-guided, pathological complete response (pCR)-adapted strategy to omit chemotherapy in HER2-positive early breast cancer. Female patients with HER2-positive stages I-IIIA operable breast cancer (tumor size ≥ 1.5 cm) were randomized to receive chemotherapy plus trastuzumab and pertuzumab (HP; group A) or HP ± endocrine therapy (group B). In group B, treatment was adapted according to 18F-FDG-PET response after two cycles and pCR, with chemotherapy administered to nonresponders or patients without pCR. We previously reported that this de-escalation approach revealed a 3-year invasive disease-free survival (iDFS) of 94.3% (95% confidence interval (CI)",
-   "summary_zh": "【研究论文】Nat Med 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【随机对照试验】Nat Med 刊载。结论要点见下方原文摘要。",
    "citation": "Nat Med. 2026; 32(12): 4481-4490",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42957778/",
    "date": "2026-12-01",
    "authors": "Pérez-García JM, Cortés J, Ruiz-Borrego M, Stradella A, Bermejo B, Escrivá-de-Romaní S",
    "author_count": 34,
    "doi": "10.1038/s41591-026-04723-w",
-   "study_type": "研究论文",
+   "study_type": "随机对照试验",
    "pubtypes": [
-    "Journal Article"
+    "Journal Article",
+    "Clinical Trial, Phase II",
+    "Randomized Controlled Trial"
    ],
-   "mesh": [],
+   "mesh": [
+    "Humans",
+    "Female",
+    "Breast Neoplasms",
+    "Erb-b2 Receptor Tyrosine Kinases",
+    "Trastuzumab",
+    "Antibodies, Monoclonal, Humanized",
+    "Positron-Emission Tomography",
+    "Fluorodeoxyglucose F18",
+    "Circulating Tumor DNA",
+    "Pathologic Complete Response"
+   ],
    "departments": [
     "肿瘤"
    ]
@@ -14999,7 +15897,18 @@
    "pubtypes": [
     "Journal Article"
    ],
-   "mesh": [],
+   "mesh": [
+    "Humans",
+    "Colorectal Neoplasms",
+    "Male",
+    "Female",
+    "Middle Aged",
+    "Age of Onset",
+    "RNA-Seq",
+    "Aged",
+    "Gene Expression Regulation, Neoplastic",
+    "Cell Nucleus"
+   ],
    "departments": [
     "肿瘤",
     "消化器"
@@ -15092,7 +16001,18 @@
    "pubtypes": [
     "Journal Article"
    ],
-   "mesh": [],
+   "mesh": [
+    "Amyotrophic Lateral Sclerosis",
+    "Humans",
+    "Disease Progression",
+    "Female",
+    "Male",
+    "CD4-Positive T-Lymphocytes",
+    "CD8-Positive T-Lymphocytes",
+    "Lymphocyte Activation",
+    "Receptors, Antigen, T-Cell",
+    "Middle Aged"
+   ],
    "departments": [
     "精神"
    ]
@@ -15183,9 +16103,21 @@
    "doi": "10.1038/s41591-026-04707-w",
    "study_type": "研究论文",
    "pubtypes": [
-    "Journal Article"
+    "Journal Article",
+    "Multicenter Study"
    ],
-   "mesh": [],
+   "mesh": [
+    "Humans",
+    "Female",
+    "Immunotherapy, Adoptive",
+    "Male",
+    "Middle Aged",
+    "Lymphoma, Non-Hodgkin",
+    "T-Cell Exhaustion",
+    "Tumor Microenvironment",
+    "Adult",
+    "Aged"
+   ],
    "departments": [
     "肿瘤"
    ]
@@ -15290,20 +16222,32 @@
    "title_en": "EGFR-targeted antibody-toxin conjugate in recurrent glioma: a phase 1 trial.",
    "title_zh": "EGFR靶向抗体-毒素偶联物治疗复发性胶质瘤：一项1期试验",
    "summary_en": "D2C7-ATC is a recombinant antibody-toxin conjugate (ATC) targeting wild-type epidermal growth factor receptor (EGFR) and mutant EGFR variant III (EGFRvIII). We conducted a single-arm, single-site, open-label phase 1 trial evaluating a single infusion of D2C7-ATC via convection-enhanced delivery in the enhancing disease of 81 patients with biopsy-confirmed recurrent malignant glioma. The primary objective was to determine toxicity and the recommended phase 2 dose (RP2D) of D2C7-ATC. Secondary objectives included describing overall survival (OS) and assessing the association between EGFR expression and OS. The median overall survival (mOS) was 7.9 months among 72 patients with isocitrate dehydrogenase wild-type recurrent glioblastoma (IDHwt rGBM), including 35 patients in the dose-escalation",
-   "summary_zh": "【研究论文】Nat Med 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【I 期临床试验】Nat Med 刊载。结论要点见下方原文摘要。",
    "citation": "Nat Med. 2026; 32(12): 4539-4551",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42888247/",
    "date": "2026-12-01",
    "authors": "Chandramohan V, Herndon JE, Barnwal A, Ayasoufi K, Yan W, Stevenson K",
    "author_count": 22,
    "doi": "10.1038/s41591-026-04715-w",
-   "study_type": "研究论文",
+   "study_type": "I 期临床试验",
    "pubtypes": [
-    "Journal Article"
+    "Journal Article",
+    "Clinical Trial, Phase I"
    ],
-   "mesh": [],
+   "mesh": [
+    "Humans",
+    "Female",
+    "ErbB Receptors",
+    "Aged",
+    "Male",
+    "Glioma",
+    "Middle Aged",
+    "Immunoconjugates",
+    "Neoplasm Recurrence, Local",
+    "Adult"
+   ],
    "departments": [
-    "综合"
+    "肿瘤"
    ]
   },
   {
@@ -15345,9 +16289,16 @@
    "doi": "10.1038/s41591-026-04691-1",
    "study_type": "研究论文",
    "pubtypes": [
+    "Scoping Review",
     "Journal Article"
    ],
-   "mesh": [],
+   "mesh": [
+    "Humans",
+    "Reproducibility of Results",
+    "Artificial Intelligence",
+    "Prediction Algorithms",
+    "Information Dissemination"
+   ],
    "departments": [
     "综合"
    ]
@@ -15443,21 +16394,33 @@
    "title_en": "Intravenous hyaluronidase-expressing oncolytic adenovirus with chemotherapy in metastatic pancreatic cancer: a randomized phase 2b trial.",
    "title_zh": "静脉注射表达透明质酸酶的溶瘤腺病毒联合化疗用于转移性胰腺癌：一项随机2b期试验。",
    "summary_en": "Zabilugene almadenorepvec (VCN-01) is a hyaluronidase-expressing oncolytic adenovirus with a favorable safety profile and encouraging antitumor activity in patients with pancreatic ductal adenocarcinoma. This randomized phase 2b trial evaluated the efficacy and safety of two doses of intravenous VCN-01 with gemcitabine and nab-paclitaxel (GnP) versus GnP alone as first-line therapy in metastatic pancreatic ductal adenocarcinoma. The primary endpoints were overall survival (OS) in the intent-to-treat and full analysis set (FAS) populations, and safety and tolerability in the safety population. In the intent-to-treat population (VCN-01 + GnP, n = 53; GnP, n = 48), median OS in the VCN-01 + GnP versus GnP group was 10.6 versus 8.6 months (hazard ratio (HR) = 0.69 (95% confidence interval (CI)",
-   "summary_zh": "【研究论文】Nat Med 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【随机对照试验】Nat Med 刊载。结论要点见下方原文摘要。",
    "citation": "Nat Med. 2026; 32(12): 4552-4561",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42816596/",
    "date": "2026-12-01",
    "authors": "Garcia-Carbonero R, Pazo Cid R, Macarulla T, Laquente B, Nguyen A, Guillén-Ponce C",
    "author_count": 25,
    "doi": "10.1038/s41591-026-04705-y",
-   "study_type": "研究论文",
+   "study_type": "随机对照试验",
    "pubtypes": [
-    "Journal Article"
+    "Journal Article",
+    "Clinical Trial, Phase II",
+    "Randomized Controlled Trial"
    ],
-   "mesh": [],
+   "mesh": [
+    "Humans",
+    "Hyaluronoglucosaminidase",
+    "Female",
+    "Pancreatic Neoplasms",
+    "Adenoviridae",
+    "Male",
+    "Oncolytic Virotherapy",
+    "Paclitaxel",
+    "Deoxycytidine",
+    "Gemcitabine"
+   ],
    "departments": [
     "肿瘤",
-    "感染",
     "消化器"
    ]
   },
@@ -15537,18 +16500,32 @@
    "title_en": "Evorpacept plus trastuzumab, ramucirumab and paclitaxel in HER2-positive gastric cancer: a randomized phase 2 trial.",
    "title_zh": "Evorpacept联合曲妥珠单抗、雷莫芦单抗和紫杉醇用于HER2阳性胃癌：一项随机2期试验。",
    "summary_en": "Evorpacept blocks the CD47-signal regulatory protein α interaction, enhancing antibody-dependent cellular phagocytosis. In the phase 2 portion of ASPEN-06 (a multicenter, open-label, randomized phase 2/3 study), 127 patients with pretreated, human epidermal growth factor receptor 2 (HER2)-overexpressing, advanced gastric/gastroesophageal junction cancer were randomized to evorpacept plus trastuzumab, ramucirumab and paclitaxel (evo + TRP; n = 63; fresh HER2+ biopsy, n = 22) or TRP alone (n = 64; fresh HER2+ biopsy, n = 26). The primary end point was investigator-assessed objective response rate (ORR). The primary analysis of ORR was designed to evaluate an ORR exceeding the historical 30% benchmark (ramucirumab/paclitaxel) (80% power for intent to treat (ITT) and 50% power for the ITT subp",
-   "summary_zh": "【研究论文】Nat Med 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【随机对照试验】Nat Med 刊载。结论要点见下方原文摘要。",
    "citation": "Nat Med. 2026; 32(12): 4576-4584",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42786305/",
    "date": "2026-12-01",
    "authors": "Shitara K, Wainberg Z, Tabernero J, Van Cutsem E, Coutzac C, De La Fouchardière C",
    "author_count": 17,
    "doi": "10.1038/s41591-026-04700-3",
-   "study_type": "研究论文",
+   "study_type": "随机对照试验",
    "pubtypes": [
-    "Journal Article"
+    "Journal Article",
+    "Randomized Controlled Trial",
+    "Clinical Trial, Phase II",
+    "Multicenter Study"
    ],
-   "mesh": [],
+   "mesh": [
+    "Humans",
+    "Stomach Neoplasms",
+    "Ramucirumab",
+    "Trastuzumab",
+    "Antibodies, Monoclonal, Humanized",
+    "Paclitaxel",
+    "Female",
+    "Erb-b2 Receptor Tyrosine Kinases",
+    "Antineoplastic Combined Chemotherapy Protocols",
+    "Middle Aged"
+   ],
    "departments": [
     "肿瘤"
    ]
@@ -15571,9 +16548,20 @@
    "pubtypes": [
     "Journal Article"
    ],
-   "mesh": [],
+   "mesh": [
+    "Humans",
+    "Enterocolitis",
+    "B-Cell Maturation Antigen",
+    "Intestinal Mucosa",
+    "B-Lymphocytes",
+    "Receptors, Chimeric Antigen",
+    "T-Lymphocytes",
+    "Female",
+    "Inflammation",
+    "Male"
+   ],
    "departments": [
-    "综合"
+    "消化器"
    ]
   },
   {
@@ -15594,9 +16582,15 @@
    "pubtypes": [
     "Journal Article"
    ],
-   "mesh": [],
+   "mesh": [
+    "Humans",
+    "Frozen Sections",
+    "Neoplasms",
+    "Intraoperative Period",
+    "Prospective Studies"
+   ],
    "departments": [
-    "综合"
+    "肿瘤"
    ]
   },
   {
@@ -15617,7 +16611,14 @@
    "pubtypes": [
     "Journal Article"
    ],
-   "mesh": [],
+   "mesh": [
+    "Humans",
+    "Electronic Health Records",
+    "Glucagon-Like Peptide-1 Receptor",
+    "Digital Health",
+    "Longitudinal Studies",
+    "Large Language Models"
+   ],
    "departments": [
     "综合"
    ]
@@ -15640,9 +16641,21 @@
    "pubtypes": [
     "Journal Article"
    ],
-   "mesh": [],
+   "mesh": [
+    "Humans",
+    "Female",
+    "Electronic Health Records",
+    "Pregnancy",
+    "Infant, Newborn",
+    "Infant",
+    "Pregnancy Outcome",
+    "Artificial Intelligence",
+    "Adult",
+    "Longitudinal Studies"
+   ],
    "departments": [
-    "儿科"
+    "儿科",
+    "妇产"
    ]
   },
   {
@@ -16133,29 +17146,6 @@
    ]
   },
   {
-   "pmid": "43112881",
-   "journal": "The Lancet",
-   "journal_abbr": "Lancet",
-   "title_en": "Efficacy and safety of amlitelimab, a non-depleting anti-OX40 ligand antibody, as monotherapy in moderate-to-severe atopic dermatitis: results from the COAST-1 and COAST-2 randomised phase 3 trials.",
-   "title_zh": "非消耗性抗OX40配体抗体amlitelimab作为单药治疗中重度特应性皮炎的疗效和安全性：COAST-1和COAST-2随机3期试验的结果。",
-   "summary_en": "BACKGROUND: Amlitelimab (SAR445229) is a fully human, non-depleting, anti-OX40 ligand (OX40L) monoclonal antibody that blocks OX40L during the inflammatory prequel, which is upstream of T-cell expansion and inflammatory cytokine production in atopic dermatitis. COAST-1 and COAST-2 were pivotal phase 3, replicate trials evaluating the efficacy and safety of amlitelimab monotherapy in moderate-to-severe atopic dermatitis. METHODS: COAST-1 and COAST-2 were 24-week, randomised, double-blind, placebo-controlled phase 3 trials conducted at 127 and 139 centres (hospitals and outpatient clinics) across 15 and 16 countries, respectively. Eligible participants were aged 12 years or older with a confirmed atopic dermatitis diagnosis (per American Academy of Dermatology Consensus Criteria) for at leas",
-   "summary_zh": "【研究论文】Lancet 刊载。结论要点见下方原文摘要。",
-   "citation": "Lancet. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43112881/",
-   "date": "2026-11-30",
-   "authors": "Gold LS, Hong HC, Simpson E, Mendes-Bastos P, Magnolo N, Reguiai Z",
-   "author_count": 19,
-   "doi": "10.1016/S0140-6736(26)01499-6",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
-   ]
-  },
-  {
    "pmid": "43112880",
    "journal": "The Lancet",
    "journal_abbr": "Lancet",
@@ -16169,29 +17159,6 @@
    "authors": "Long MD, Herfarth H",
    "author_count": 2,
    "doi": "10.1016/S0140-6736(26)02293-2",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
-   ]
-  },
-  {
-   "pmid": "43112879",
-   "journal": "The Lancet",
-   "journal_abbr": "Lancet",
-   "title_en": "OX40-OX40 ligand axis in atopic dermatitis: a compelling pathway still seeking its place.",
-   "title_zh": "特应性皮炎中的 OX40-OX40 配体轴：一条仍在寻找其位置的有说服力的通路。",
-   "summary_en": "",
-   "summary_zh": "【研究论文】Lancet 刊载。原文未附结构化摘要。",
-   "citation": "Lancet. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43112879/",
-   "date": "2026-11-30",
-   "authors": "Napolitano M, Patruno C",
-   "author_count": 2,
-   "doi": "10.1016/S0140-6736(26)01711-3",
    "study_type": "研究论文",
    "pubtypes": [
     "Journal Article"
@@ -25195,52 +26162,6 @@
    ]
   },
   {
-   "pmid": "43044617",
-   "journal": "The Lancet",
-   "journal_abbr": "Lancet",
-   "title_en": "Natural ligand-based CAR T-cell therapy targeting BCMA and TACI for relapsed or refractory multiple myeloma (TriPRIL): a non-randomised, phase 1, first-in-human trial.",
-   "title_zh": "靶向 BCMA 和 TACI 的基于天然配体的 CAR T 细胞疗法用于治疗复发性或难治性多发性骨髓瘤（TriPRIL）：一项非随机、1 期、首次人体试验。",
-   "summary_en": "BACKGROUND: Functional loss of B-cell maturation antigen (BCMA) is a recognised mechanism of relapse after BCMA-directed chimeric antigen receptor (CAR) T-cell therapy in patients with relapsed or refractory multiple myeloma. Targeting multiple tumour antigens simultaneously with a single CAR has the potential to mitigate antigen escape and prolong disease responses. Transmembrane activator and CAML interactor (TACI) and BCMA are both highly expressed on most myeloma cells and bind to the same natural ligand-a proliferation-inducing ligand (APRIL). We designed TriPRIL, a CAR that uses an engineered trimeric form of APRIL, to target both BCMA and TACI. We aimed to establish the safety, tolerability, preliminary efficacy, and recommended phase 2 dose of autologous TriPRIL CAR T cells. METHOD",
-   "summary_zh": "【研究论文】Lancet 刊载。原文未附结构化摘要。",
-   "citation": "Lancet. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43044617/",
-   "date": "2026-11-17",
-   "authors": "Puliafito BR, Graham CE, Raje NS, Yee AJ, Cirstea DD, Branagan AR",
-   "author_count": 16,
-   "doi": "10.1016/S0140-6736(26)01806-4",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
-   ]
-  },
-  {
-   "pmid": "43044616",
-   "journal": "The Lancet",
-   "journal_abbr": "Lancet",
-   "title_en": "APRIL-based CAR T-cell targeting of BCMA and TACI in multiple myeloma.",
-   "title_zh": "靶向多发性骨髓瘤中BCMA和TACI的APRIL介导的CAR T细胞。",
-   "summary_en": "",
-   "summary_zh": "【研究论文】Lancet 刊载。原文未附结构化摘要。",
-   "citation": "Lancet. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43044616/",
-   "date": "2026-11-17",
-   "authors": "Gyau BB, Freeman CL",
-   "author_count": 2,
-   "doi": "10.1016/S0140-6736(26)02157-4",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
-   ]
-  },
-  {
    "pmid": "43044583",
    "journal": "Cell",
    "journal_abbr": "Cell",
@@ -29699,29 +30620,6 @@
    "mesh": [],
    "departments": [
     "综合"
-   ]
-  },
-  {
-   "pmid": "43014326",
-   "journal": "The Lancet",
-   "journal_abbr": "Lancet",
-   "title_en": "Trevogrumab (anti-GDF8) with or without garetosmab (anti-activin A) for prevention of muscle loss during semaglutide-induced weight reduction in people with obesity (COURAGE): a two-part, phase 2, double-blind, placebo-controlled, randomised trial.",
-   "title_zh": "特沃格鲁单抗（抗GDF8）联合或不联合加雷托司单抗（抗激活素A）用于预防肥胖人群在司美格鲁肽诱导的体重减轻过程中发生的肌肉流失（COURAGE）：一项两部分、2期、双盲、安慰剂对照、随机试验。",
-   "summary_en": "BACKGROUND: Rapid weight loss, as induced by GLP-1 receptor agonists, is accompanied by pronounced muscle loss. GDF8 (myostatin) and activin A (ActA), acting via ActRIIA/B receptors, are negative regulators of muscle mass. The aim of this study was to evaluate the effect of antibodies blocking GDF8 (trevogrumab) and ActA (garetosmab) on semaglutide-induced weight and muscle loss. METHODS: COURAGE is a two-part, phase 2, double-blind, placebo-controlled, randomised trial. This multicentre (60 sites), US-based trial enrolled participants aged 18-80 years with obesity (BMI ≥30 kg/m2). In part A, participants were treated for 26 weeks with semaglutide (titrated to 2·4 mg subcutaneously weekly) in addition to a randomly assigned (1:1:1:1) concomitant treatment: placebo, trevogrumab 200 mg, trev",
-   "summary_zh": "【研究论文】Lancet 刊载。原文未附结构化摘要。",
-   "citation": "Lancet. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43014326/",
-   "date": "2026-11-11",
-   "authors": "Mosenzon O, Rosenstock J, Raya JG, Grimsby JS, Calle RA, Cannon K",
-   "author_count": 16,
-   "doi": "10.1016/S0140-6736(26)01953-7",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "内分泌/代谢"
    ]
   },
   {
@@ -34470,30 +35368,6 @@
    "study_type": "研究论文",
    "pubtypes": [
     "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
-   ]
-  },
-  {
-   "pmid": "42982077",
-   "journal": "The Lancet",
-   "journal_abbr": "Lancet",
-   "title_en": "Retinoblastoma.",
-   "title_zh": "视网膜母细胞瘤。",
-   "summary_en": "Retinoblastoma, the most common primary intraocular malignancy of childhood, represents a substantial global health equity concern, exemplifying profound disparities in global burden and outcome despite being a largely curable cancer. Retinoblastoma is thought to arise from cone photoreceptor precursor cells of the developing retina, mainly driven by biallelic inactivation of the RB1 tumour suppressor gene. Fewer than 2% of cases have no detectable RB1 pathogenic variant; approximately half of these cases instead show high-level amplification of the MYCN oncogene. Diagnosis and monitoring currently rely on clinical examination and multimodal imaging. Emerging molecular diagnostic approaches such as aqueous humour liquid biopsy hold promise for minimally invasive tumour characterisation and",
-   "summary_zh": "【综述】Lancet 刊载。原文未附结构化摘要。",
-   "citation": "Lancet. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42982077/",
-   "date": "2026-11-04",
-   "authors": "Toumasis PN, Chantada GL, Corson TW, de Graaf P, Gerrish A, Kaliki S",
-   "author_count": 10,
-   "doi": "10.1016/S0140-6736(26)01382-6",
-   "study_type": "综述",
-   "pubtypes": [
-    "Journal Article",
-    "Review"
    ],
    "mesh": [],
    "departments": [

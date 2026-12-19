@@ -1,0 +1,242 @@
+{
+ "schema_version": 1,
+ "date": "2026-12-19",
+ "generated_at": "2026-12-19T06:00:10+00:00",
+ "provider": "deepseek-chat",
+ "degraded": false,
+ "window_days": 3,
+ "count": 10,
+ "items": [
+  {
+   "pmid": "43112881",
+   "journal": "Lancet",
+   "date": "2027-12-19",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43112881/",
+   "title_en": "Efficacy and safety of amlitelimab, a non-depleting anti-OX40 ligand antibody, as monotherapy in moderate-to-severe atopic dermatitis: results from the COAST-1 and COAST-2 randomised phase 3 trials.",
+   "study_type": "随机对照试验",
+   "departments": [
+    "儿科"
+   ],
+   "title_zh": "Amlitelimab（非耗竭性抗OX40L抗体）单药治疗中重度特应性皮炎：COAST-1与COAST-2随机3期试验结果",
+   "one_liner": "两项3期试验中，amlitelimab单药在第24周达到主要终点。",
+   "key_finding": "COAST-1：4周组21%、12周组23%达到vIGA-AD 0/1，安慰剂9%（差值10.9%、12.7%）；COAST-2：25%、26% vs 15%（差值10.0%、10.9%）。",
+   "why_it_matters": "为中重度特应性皮炎提供一种不耗竭T细胞的单药选择，每4周或每12周皮下注射。",
+   "clinical_note": "纳入≥12岁、EASI≥16、vIGA-AD 3或4分者；摘要未给出完整安全性数据。",
+   "evidence": "两项24周随机双盲安慰剂对照3期试验，共1190例，15/16国",
+   "tags": [
+    "皮肤科",
+    "特应性皮炎",
+    "生物制剂"
+   ],
+   "confidence": "high"
+  },
+  {
+   "pmid": "43014326",
+   "journal": "Lancet",
+   "date": "2027-12-19",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43014326/",
+   "title_en": "Trevogrumab (anti-GDF8) with or without garetosmab (anti-activin A) for prevention of muscle loss during semaglutide-induced weight reduction in people with obesity (COURAGE): a two-part, phase 2, double-blind, placebo-controlled, randomised trial.",
+   "study_type": "随机对照试验",
+   "departments": [
+    "内分泌/代谢"
+   ],
+   "title_zh": "Trevogrumab（抗GDF8）联合或不联合garetosmab（抗activin A）预防semaglutide减重期间的肌肉流失（COURAGE）：两部分2期双盲安慰剂对照随机试验",
+   "one_liner": "加用trevogrumab可减轻semaglutide减重时的瘦体重下降。",
+   "key_finding": "A部分26周瘦体重变化：安慰剂组-6.6%；trevogrumab 200mg、400mg及400mg+garetosmab组较安慰剂分别高3.1%、2.7%、4.5%。",
+   "why_it_matters": "GLP-1受体激动剂减重伴随明显肌肉流失，联合抗GDF8抗体或可保留瘦体重。",
+   "clinical_note": "美国60中心，BMI≥30的18-80岁人群；2期试验，长期结局待验证。",
+   "evidence": "两部分2期双盲安慰剂对照试验，975例，美国60中心",
+   "tags": [
+    "内分泌科",
+    "肥胖",
+    "肌肉减少"
+   ],
+   "confidence": "high"
+  },
+  {
+   "pmid": "42785338",
+   "journal": "Lancet",
+   "date": "2027-12-19",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42785338/",
+   "title_en": "Faecal microbiota transplantation in irritable bowel syndrome (REFIT2): a randomised, double-blind, placebo-controlled, phase 3 trial.",
+   "study_type": "随机对照试验",
+   "departments": [
+    "移植"
+   ],
+   "title_zh": "粪菌移植治疗肠易激综合征（REFIT2）：随机双盲安慰剂对照3期试验",
+   "one_liner": "粪菌移植对肠易激综合征未见临床获益。",
+   "key_finding": "90天时IBS-SSS改善≥75分者：供体粪菌组40%（119/299）vs 安慰剂组38%（57/151），绝对差1.9个百分点（95% CI -8.1至12.0，p=0.76）。",
+   "why_it_matters": "提示单纯调节肠道菌群可能不足以改善IBS症状，不支持常规使用粪菌移植。",
+   "clinical_note": "挪威5家医院，18-65岁中重度IBS（Rome IV，IBS-SSS≥175）；单次直肠灌肠给药。",
+   "evidence": "随机双盲安慰剂对照3期试验，450例，挪威5家医院",
+   "tags": [
+    "消化科",
+    "肠易激综合征",
+    "粪菌移植"
+   ],
+   "confidence": "high"
+  },
+  {
+   "pmid": "43013837",
+   "journal": "N Engl J Med",
+   "date": "2026-12-17",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43013837/",
+   "title_en": "Intismeran Autogene plus Pembrolizumab for Resected Stage IIB to IV Melanoma.",
+   "study_type": "随机对照试验",
+   "departments": [
+    "肿瘤",
+    "皮肤",
+    "老年医学"
+   ],
+   "title_zh": "Intismeran Autogene联合pembrolizumab治疗已切除IIB至IV期黑色素瘤",
+   "one_liner": "个体化新抗原治疗联合pembrolizumab延长无复发生存。",
+   "key_finding": "24个月无复发生存率82.2% vs 70.0%（P<0.001）；6个月后piecewise HR 0.42（95% CI 0.30-0.58），6个月前HR 0.99。",
+   "why_it_matters": "为完全切除的高危皮肤黑色素瘤辅助治疗提供个体化新抗原疫苗联合免疫检查点抑制的新策略。",
+   "clinical_note": "3级及以上不良事件23.6% vs 20.3%；intismeran组8例（1.1%）因不良事件死亡。",
+   "evidence": "3期双盲随机试验，1137例，2:1分组，中位随访24.6个月",
+   "tags": [
+    "肿瘤科",
+    "黑色素瘤",
+    "肿瘤疫苗"
+   ],
+   "confidence": "high"
+  },
+  {
+   "pmid": "42911181",
+   "journal": "N Engl J Med",
+   "date": "2026-12-17",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42911181/",
+   "title_en": "Atacicept in IgA Nephropathy - Phase 3 Trial Final Efficacy Analysis.",
+   "study_type": "随机对照试验",
+   "departments": [
+    "综合"
+   ],
+   "title_zh": "Atacicept 治疗 IgA 肾病：3 期试验最终疗效分析",
+   "one_liner": "Atacicept 显著延缓 IgA 肾病患者肾功能下降",
+   "key_finding": "52 周 eGFR 变化 -0.11 vs -5.69 ml/min/1.73m²（差 5.58）；104 周年化斜率 -0.60 vs -5.60；肾脏病进展 5.1% vs 17.8%（HR 0.24）",
+   "why_it_matters": "IgA 肾病缺乏特效治疗，该药可能成为延缓肾功能恶化的新选择，且严重不良事件更少",
+   "clinical_note": "纳入活检确诊的成人患者，每周皮下注射 150 mg；长期安全性与成本效益待观察",
+   "evidence": "3 期随机双盲对照，428 例，多中心",
+   "tags": [
+    "肾脏病",
+    "IgA 肾病",
+    "临床试验"
+   ],
+   "confidence": "high"
+  },
+  {
+   "pmid": "42663312",
+   "journal": "N Engl J Med",
+   "date": "2026-12-17",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42663312/",
+   "title_en": "Aficamten for Symptomatic Nonobstructive Hypertrophic Cardiomyopathy.",
+   "study_type": "随机对照试验",
+   "departments": [
+    "综合"
+   ],
+   "title_zh": "Aficamten 治疗有症状的非梗阻性肥厚型心肌病",
+   "one_liner": "Aficamten 改善非梗阻性 HCM 患者运动能力与健康状况",
+   "key_finding": "36 周 KCCQ-CSS 变化 11.4 vs 8.4（差 3.0，P=0.02）；峰值摄氧量 0.64 vs -0.03 ml/kg/min（差 0.67，P=0.003）；LVEF<50% 10.5% vs 0.8%",
+   "why_it_matters": "非梗阻性 HCM 此前无证实有效的药物，该药提供了新的治疗方向，但需监测心功能",
+   "clinical_note": "成人有症状患者，起始 5 mg、最大 20 mg，最长 72 周；LVEF 可逆性下降需关注",
+   "evidence": "3 期双盲随机对照，517 例，多国",
+   "tags": [
+    "心血管",
+    "肥厚型心肌病",
+    "临床试验"
+   ],
+   "confidence": "high"
+  },
+  {
+   "pmid": "43160238",
+   "journal": "Lancet",
+   "date": "2027-12-19",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43160238/",
+   "title_en": "Ending violence against women: focusing on early intervention and prevention with boys and men.",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ],
+   "title_zh": "终结针对女性的暴力：聚焦男孩与男性的早期干预与预防",
+   "one_liner": "摘要未给出结果",
+   "key_finding": "摘要未给出结果",
+   "why_it_matters": "摘要未给出结果",
+   "clinical_note": "",
+   "evidence": "摘要未提供研究设计",
+   "tags": [
+    "公共卫生",
+    "暴力预防"
+   ],
+   "confidence": "low"
+  },
+  {
+   "pmid": "43112879",
+   "journal": "Lancet",
+   "date": "2027-12-19",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43112879/",
+   "title_en": "OX40-OX40 ligand axis in atopic dermatitis: a compelling pathway still seeking its place.",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ],
+   "title_zh": "特应性皮炎中的 OX40-OX40 配体轴：一条引人注目但仍待定位的通路",
+   "one_liner": "摘要未给出结果",
+   "key_finding": "摘要未给出结果",
+   "why_it_matters": "摘要未给出结果",
+   "clinical_note": "",
+   "evidence": "摘要未提供研究设计",
+   "tags": [
+    "皮肤科",
+    "特应性皮炎",
+    "免疫通路"
+   ],
+   "confidence": "low"
+  },
+  {
+   "pmid": "43044617",
+   "journal": "Lancet",
+   "date": "2027-12-19",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43044617/",
+   "title_en": "Natural ligand-based CAR T-cell therapy targeting BCMA and TACI for relapsed or refractory multiple myeloma (TriPRIL): a non-randomised, phase 1, first-in-human trial.",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ],
+   "title_zh": "基于天然配体的 BCMA/TACI 双靶点 CAR T 细胞治疗复发或难治性多发性骨髓瘤（TriPRIL）：一项非随机、1 期首次人体试验",
+   "one_liner": "TriPRIL 双靶点 CAR T 安全性可控，未出现剂量限制性毒性",
+   "key_finding": "15 例输注患者中无剂量限制性毒性；细胞因子释放综合征 13 例（87%，95% CI 60-98），均为 1-2 级；3 级及以上非血液学不良事件 5 例（33%）；推荐 2 期剂量为 3·0 × 108 个细胞。",
+   "why_it_matters": "为既往接受过 BCMA 靶向 CAR T 后复发的骨髓瘤患者提供新选择，双靶点设计有望减少抗原逃逸。",
+   "clinical_note": "单中心、样本量小（15 例输注），随访未成熟，疗效数据尚未报告。",
+   "evidence": "1 期首次人体、开放标签、剂量递增与扩展；16 例入组、15 例输注；美国单中心",
+   "tags": [
+    "血液肿瘤",
+    "CAR T 细胞治疗",
+    "多发性骨髓瘤"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "pmid": "43044616",
+   "journal": "Lancet",
+   "date": "2027-12-19",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43044616/",
+   "title_en": "APRIL-based CAR T-cell targeting of BCMA and TACI in multiple myeloma.",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ],
+   "title_zh": "基于 APRIL 的 CAR T 细胞靶向多发性骨髓瘤中的 BCMA 和 TACI",
+   "one_liner": "摘要未给出结果",
+   "key_finding": "摘要未给出结果",
+   "why_it_matters": "摘要未提供研究设计与数据，无法评估其临床意义。",
+   "clinical_note": "",
+   "evidence": "摘要未提供研究设计、样本量及地点信息",
+   "tags": [
+    "血液肿瘤",
+    "CAR T 细胞治疗",
+    "多发性骨髓瘤"
+   ],
+   "confidence": "low"
+  }
+ ]
+}

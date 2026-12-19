@@ -1,8 +1,264 @@
 {
  "schema_version": 2,
  "month": "2026-12",
- "count": 670,
+ "count": 687,
  "articles": [
+  {
+   "pmid": "43212079",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Two AI tools for prostate cancer screening are recommended by NICE.",
+   "title_zh": "NICE 推荐了两款用于前列腺癌筛查的 AI 工具。",
+   "citation": "BMJ. 2026; 395: e101783",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43212079/",
+   "date": "2026-12-18",
+   "authors": "Rimmer A",
+   "doi": "10.1136/bmj-2026-101783",
+   "study_type": "研究论文",
+   "departments": [
+    "肿瘤",
+    "肾脏/泌尿"
+   ]
+  },
+  {
+   "pmid": "43212073",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Asthma medication recalled as two deaths reported.",
+   "title_zh": "哮喘药物因有两例死亡报告而被召回。",
+   "citation": "BMJ. 2026; 395: e101784",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43212073/",
+   "date": "2026-12-18",
+   "authors": "Furneaux R",
+   "doi": "10.1136/bmj-2026-101784",
+   "study_type": "研究论文",
+   "departments": [
+    "呼吸器"
+   ]
+  },
+  {
+   "pmid": "43212071",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "England's vaccine gap hits deprived areas hardest, first official report shows.",
+   "title_zh": "英国首份官方报告显示，疫苗接种差距对贫困地区影响最大。",
+   "citation": "BMJ. 2026; 395: e101786",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43212071/",
+   "date": "2026-12-18",
+   "authors": "Furneaux R",
+   "doi": "10.1136/bmj-2026-101786",
+   "study_type": "研究论文",
+   "departments": [
+    "疫苗"
+   ]
+  },
+  {
+   "pmid": "43212070",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Mesh: Millions in industry payments to doctors will \"remain hidden,\" campaigners warn.",
+   "title_zh": "网状结构：活动人士警告称，业内向医生支付的数百万美元款项将“依然隐而不显”。",
+   "citation": "BMJ. 2026; 395: e101781",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43212070/",
+   "date": "2026-12-18",
+   "authors": "Iacobucci G",
+   "doi": "10.1136/bmj-2026-101781",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43212067",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Casey's interim report on the adult social care system in England paints a familiar and depressing picture of a system that is not fit for purpose.",
+   "title_zh": "凯西（Casey）关于英格兰成人社会照护系统的中期报告描绘了一幅熟悉而令人沮丧的图景，该系统并不适合其目的。",
+   "citation": "BMJ. 2026; 395: e101778",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43212067/",
+   "date": "2026-12-18",
+   "authors": "Bottery S",
+   "doi": "10.1136/bmj-2026-101778",
+   "study_type": "述评",
+   "departments": [
+    "精神"
+   ]
+  },
+  {
+   "pmid": "43211664",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Rapidly progressive dementia and intractable insomnia in a 31-year-old woman.",
+   "title_zh": "一名31岁女性的快速进展性痴呆和顽固性失眠。",
+   "citation": "Lancet. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43211664/",
+   "date": "2026-12-18",
+   "authors": "Radtke AV, Tchopev ZN, Brock MS, Williams AN, Jacobson JR, Clawson SA",
+   "doi": "10.1016/S0140-6736(26)01648-X",
+   "study_type": "研究论文",
+   "departments": [
+    "精神"
+   ]
+  },
+  {
+   "pmid": "43211633",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "First-in-class positron emission tomography tracer for in vivo imaging of senescence.",
+   "title_zh": "用于衰老体内成像的同类首创正电子发射断层扫描示踪剂。",
+   "citation": "Cell. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43211633/",
+   "date": "2026-12-18",
+   "authors": "Cotton J, Reche-Perez FJ, Zhou B, Trompak O, Krueger MA, Trautwein NF",
+   "doi": "10.1016/j.cell.2026.11.032",
+   "study_type": "研究论文",
+   "departments": [
+    "老年医学"
+   ]
+  },
+  {
+   "pmid": "43211631",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Red-shifted chemigenetic glutamate indicators for recording multiplexed neural computation.",
+   "title_zh": "用于记录多重神经计算的红移化学遗传谷氨酸指示剂。",
+   "citation": "Cell. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43211631/",
+   "date": "2026-12-18",
+   "authors": "Tjahjono N, Min JY, Chouinard JA, Mendonça PRF, Jin Y, Farrants H",
+   "doi": "10.1016/j.cell.2026.11.033",
+   "study_type": "研究论文",
+   "departments": [
+    "遗传/基因"
+   ]
+  },
+  {
+   "pmid": "43210689",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "JAMA Editors' Summary Podcast: December 18, 2026.",
+   "title_zh": "《JAMA》编辑摘要播客：2026年12月18日。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43210689/",
+   "date": "2026-12-18",
+   "doi": "10.1001/jama.2026.27447",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43210537",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "FDA Approves Higher-Dose Oral Semaglutide for Type 2 Diabetes.",
+   "title_zh": "FDA批准用于2型糖尿病的更高剂量口服司美格鲁肽。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43210537/",
+   "date": "2026-12-18",
+   "authors": "Richmond S",
+   "doi": "10.1001/jama.2026.26132",
+   "study_type": "研究论文",
+   "departments": [
+    "内分泌/代谢"
+   ]
+  },
+  {
+   "pmid": "43210536",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "What's Known About Whether GLP-1 Drugs Are Linked to a Rare Form of Vision Loss.",
+   "title_zh": "关于GLP-1药物是否与罕见的视力丧失有关，目前已知的信息。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43210536/",
+   "date": "2026-12-18",
+   "authors": "Rubin R",
+   "doi": "10.1001/jama.2026.22582",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43210533",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "ADHD Affected Nearly 8% of US Adults in 2025.",
+   "title_zh": "2025年，近8%的美国成年人患有ADHD。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43210533/",
+   "date": "2026-12-18",
+   "authors": "Richmond S",
+   "doi": "10.1001/jama.2026.26135",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43210532",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Reported Dengue Cases Have Surged Worldwide Since 1990.",
+   "title_zh": "自1990年以来，全球报告的登革热病例激增。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43210532/",
+   "date": "2026-12-18",
+   "authors": "Richmond S",
+   "doi": "10.1001/jama.2026.26133",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43210529",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "FDA Approves First-in-Class Medication for Stroke Prevention.",
+   "title_zh": "FDA批准首款用于预防中风的同类最佳药物。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43210529/",
+   "date": "2026-12-18",
+   "authors": "Richmond S",
+   "doi": "10.1001/jama.2026.26130",
+   "study_type": "研究论文",
+   "departments": [
+    "神经"
+   ]
+  },
+  {
+   "pmid": "43210524",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Agent Orange Exposure Linked to Parkinson Disease in US Veterans.",
+   "title_zh": "橙剂暴露与美国退伍军人帕金森病相关。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43210524/",
+   "date": "2026-12-18",
+   "authors": "Richmond S",
+   "doi": "10.1001/jama.2026.26131",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43210517",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "USDA and HHS Advance School Nutrition Changes.",
+   "title_zh": "美国农业部和卫生与公众服务部推动学校营养改革。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43210517/",
+   "date": "2026-12-18",
+   "authors": "Richmond S",
+   "doi": "10.1001/jama.2026.26134",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
   {
    "pmid": "43183191",
    "journal": "New England Journal of Medicine",
@@ -378,7 +634,7 @@
    "doi": "10.1056/NEJMcp2609888",
    "study_type": "综述",
    "departments": [
-    "内分泌/代谢"
+    "精神"
    ]
   },
   {
@@ -392,7 +648,7 @@
    "date": "2026-12-17",
    "authors": "Le X, Wu L, Daniele G, Yang TY, Lu S, Loong H",
    "doi": "10.1056/NEJMoa2612603",
-   "study_type": "研究论文",
+   "study_type": "II 期临床试验",
    "departments": [
     "肿瘤",
     "呼吸器"
@@ -409,9 +665,11 @@
    "date": "2026-12-17",
    "authors": "Long GV, Khattak MA, Gogas HJ, Schadendorf D, Arance A, Carlino MS",
    "doi": "10.1056/NEJMoa2609762",
-   "study_type": "研究论文",
+   "study_type": "随机对照试验",
    "departments": [
-    "综合"
+    "肿瘤",
+    "皮肤",
+    "老年医学"
    ]
   },
   {
@@ -442,7 +700,7 @@
    "date": "2026-12-17",
    "authors": "Barratt J, Brenner RM, Barbour SJ, Campbell KN, Doan T, Eren N",
    "doi": "10.1056/NEJMoa2610103",
-   "study_type": "研究论文",
+   "study_type": "随机对照试验",
    "departments": [
     "综合"
    ]
@@ -458,7 +716,7 @@
    "date": "2026-12-17",
    "authors": "Masri A, Maron MS, Bhatia A, Peña-Peña ML, Sherrid MV, Figueiredo EL",
    "doi": "10.1056/NEJMoa2603021",
-   "study_type": "研究论文",
+   "study_type": "随机对照试验",
    "departments": [
     "综合"
    ]
@@ -611,6 +869,7 @@
    "journal": "The Lancet",
    "journal_abbr": "Lancet",
    "title_en": "Limitations of using large, publicly available databases for studying delirium.",
+   "title_zh": "使用大型公开数据库研究谵妄的局限性",
    "citation": "Lancet. 2026",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43205432/",
    "date": "2026-12-17",
@@ -722,6 +981,7 @@
    "journal": "JAMA",
    "journal_abbr": "JAMA",
    "title_en": "Evolution of Medicine.",
+   "title_zh": "医学的演变",
    "citation": "JAMA. 2026",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43203465/",
    "date": "2026-12-17",
@@ -752,6 +1012,7 @@
    "journal": "JAMA",
    "journal_abbr": "JAMA",
    "title_en": "Errors in Figure 3.",
+   "title_zh": "图3中的错误",
    "citation": "JAMA. 2026",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43203451/",
    "date": "2026-12-17",
@@ -996,9 +1257,9 @@
    "date": "2026-12-16",
    "authors": "Weiler R, Peek K, Serner A, Massey A, Ahmed OH",
    "doi": "10.1136/bmj-2026-101551",
-   "study_type": "研究论文",
+   "study_type": "病例报告",
    "departments": [
-    "综合"
+    "神经"
    ]
   },
   {
@@ -1126,7 +1387,7 @@
    "doi": "10.1126/scitranslmed.aej2385",
    "study_type": "研究论文",
    "departments": [
-    "免疫/风湿"
+    "感染"
    ]
   },
   {
@@ -1159,6 +1420,7 @@
    "doi": "10.1126/scitranslmed.aei5629",
    "study_type": "研究论文",
    "departments": [
+    "感染",
     "免疫/风湿"
    ]
   },
@@ -1191,6 +1453,7 @@
    "doi": "10.1126/scitranslmed.aeh6358",
    "study_type": "研究论文",
    "departments": [
+    "神经",
     "肿瘤",
     "儿科"
    ]
@@ -1369,6 +1632,22 @@
    "study_type": "研究论文",
    "departments": [
     "综合"
+   ]
+  },
+  {
+   "pmid": "43211632",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Caging of membrane-to-cortex attachment proteins can trigger cellular symmetry breaking.",
+   "title_zh": "将膜-皮层连接蛋白笼罩起来可以触发细胞对称性破裂。",
+   "citation": "Cell. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43211632/",
+   "date": "2026-12-16",
+   "authors": "Dar S, Tesoro-Moreno R, Palaia I, Gopalan AB, Foster SK, Sun ZG",
+   "doi": "10.1016/j.cell.2026.11.030",
+   "study_type": "研究论文",
+   "departments": [
+    "老年医学"
    ]
   },
   {
@@ -2116,9 +2395,10 @@
    "date": "2026-12-15",
    "authors": "Li X, Wang H, Zhang W, You L, Qiu C, Jia F",
    "doi": "10.1001/jama.2026.18146",
-   "study_type": "研究论文",
+   "study_type": "随机对照试验",
    "departments": [
-    "综合"
+    "循环器",
+    "神经"
    ]
   },
   {
@@ -2227,9 +2507,9 @@
    "date": "2026-12-15",
    "authors": "Jerath A, Slessarev M, Martin C, D'Aragon F, Carrier FM, Senaratne J",
    "doi": "10.1001/jama.2026.18471",
-   "study_type": "研究论文",
+   "study_type": "随机对照试验",
    "departments": [
-    "呼吸器"
+    "感染"
    ]
   },
   {

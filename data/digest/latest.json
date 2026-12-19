@@ -1,12 +1,152 @@
 {
  "schema_version": 1,
- "date": "2026-12-18",
- "generated_at": "2026-12-18T06:22:22+00:00",
+ "date": "2026-12-19",
+ "generated_at": "2026-12-19T06:00:10+00:00",
  "provider": "deepseek-chat",
  "degraded": false,
  "window_days": 3,
  "count": 10,
  "items": [
+  {
+   "pmid": "43112881",
+   "journal": "Lancet",
+   "date": "2027-12-19",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43112881/",
+   "title_en": "Efficacy and safety of amlitelimab, a non-depleting anti-OX40 ligand antibody, as monotherapy in moderate-to-severe atopic dermatitis: results from the COAST-1 and COAST-2 randomised phase 3 trials.",
+   "study_type": "随机对照试验",
+   "departments": [
+    "儿科"
+   ],
+   "title_zh": "Amlitelimab（非耗竭性抗OX40L抗体）单药治疗中重度特应性皮炎：COAST-1与COAST-2随机3期试验结果",
+   "one_liner": "两项3期试验中，amlitelimab单药在第24周达到主要终点。",
+   "key_finding": "COAST-1：4周组21%、12周组23%达到vIGA-AD 0/1，安慰剂9%（差值10.9%、12.7%）；COAST-2：25%、26% vs 15%（差值10.0%、10.9%）。",
+   "why_it_matters": "为中重度特应性皮炎提供一种不耗竭T细胞的单药选择，每4周或每12周皮下注射。",
+   "clinical_note": "纳入≥12岁、EASI≥16、vIGA-AD 3或4分者；摘要未给出完整安全性数据。",
+   "evidence": "两项24周随机双盲安慰剂对照3期试验，共1190例，15/16国",
+   "tags": [
+    "皮肤科",
+    "特应性皮炎",
+    "生物制剂"
+   ],
+   "confidence": "high"
+  },
+  {
+   "pmid": "43014326",
+   "journal": "Lancet",
+   "date": "2027-12-19",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43014326/",
+   "title_en": "Trevogrumab (anti-GDF8) with or without garetosmab (anti-activin A) for prevention of muscle loss during semaglutide-induced weight reduction in people with obesity (COURAGE): a two-part, phase 2, double-blind, placebo-controlled, randomised trial.",
+   "study_type": "随机对照试验",
+   "departments": [
+    "内分泌/代谢"
+   ],
+   "title_zh": "Trevogrumab（抗GDF8）联合或不联合garetosmab（抗activin A）预防semaglutide减重期间的肌肉流失（COURAGE）：两部分2期双盲安慰剂对照随机试验",
+   "one_liner": "加用trevogrumab可减轻semaglutide减重时的瘦体重下降。",
+   "key_finding": "A部分26周瘦体重变化：安慰剂组-6.6%；trevogrumab 200mg、400mg及400mg+garetosmab组较安慰剂分别高3.1%、2.7%、4.5%。",
+   "why_it_matters": "GLP-1受体激动剂减重伴随明显肌肉流失，联合抗GDF8抗体或可保留瘦体重。",
+   "clinical_note": "美国60中心，BMI≥30的18-80岁人群；2期试验，长期结局待验证。",
+   "evidence": "两部分2期双盲安慰剂对照试验，975例，美国60中心",
+   "tags": [
+    "内分泌科",
+    "肥胖",
+    "肌肉减少"
+   ],
+   "confidence": "high"
+  },
+  {
+   "pmid": "42785338",
+   "journal": "Lancet",
+   "date": "2027-12-19",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42785338/",
+   "title_en": "Faecal microbiota transplantation in irritable bowel syndrome (REFIT2): a randomised, double-blind, placebo-controlled, phase 3 trial.",
+   "study_type": "随机对照试验",
+   "departments": [
+    "移植"
+   ],
+   "title_zh": "粪菌移植治疗肠易激综合征（REFIT2）：随机双盲安慰剂对照3期试验",
+   "one_liner": "粪菌移植对肠易激综合征未见临床获益。",
+   "key_finding": "90天时IBS-SSS改善≥75分者：供体粪菌组40%（119/299）vs 安慰剂组38%（57/151），绝对差1.9个百分点（95% CI -8.1至12.0，p=0.76）。",
+   "why_it_matters": "提示单纯调节肠道菌群可能不足以改善IBS症状，不支持常规使用粪菌移植。",
+   "clinical_note": "挪威5家医院，18-65岁中重度IBS（Rome IV，IBS-SSS≥175）；单次直肠灌肠给药。",
+   "evidence": "随机双盲安慰剂对照3期试验，450例，挪威5家医院",
+   "tags": [
+    "消化科",
+    "肠易激综合征",
+    "粪菌移植"
+   ],
+   "confidence": "high"
+  },
+  {
+   "pmid": "43013837",
+   "journal": "N Engl J Med",
+   "date": "2026-12-17",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43013837/",
+   "title_en": "Intismeran Autogene plus Pembrolizumab for Resected Stage IIB to IV Melanoma.",
+   "study_type": "随机对照试验",
+   "departments": [
+    "肿瘤",
+    "皮肤",
+    "老年医学"
+   ],
+   "title_zh": "Intismeran Autogene联合pembrolizumab治疗已切除IIB至IV期黑色素瘤",
+   "one_liner": "个体化新抗原治疗联合pembrolizumab延长无复发生存。",
+   "key_finding": "24个月无复发生存率82.2% vs 70.0%（P<0.001）；6个月后piecewise HR 0.42（95% CI 0.30-0.58），6个月前HR 0.99。",
+   "why_it_matters": "为完全切除的高危皮肤黑色素瘤辅助治疗提供个体化新抗原疫苗联合免疫检查点抑制的新策略。",
+   "clinical_note": "3级及以上不良事件23.6% vs 20.3%；intismeran组8例（1.1%）因不良事件死亡。",
+   "evidence": "3期双盲随机试验，1137例，2:1分组，中位随访24.6个月",
+   "tags": [
+    "肿瘤科",
+    "黑色素瘤",
+    "肿瘤疫苗"
+   ],
+   "confidence": "high"
+  },
+  {
+   "pmid": "42911181",
+   "journal": "N Engl J Med",
+   "date": "2026-12-17",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42911181/",
+   "title_en": "Atacicept in IgA Nephropathy - Phase 3 Trial Final Efficacy Analysis.",
+   "study_type": "随机对照试验",
+   "departments": [
+    "综合"
+   ],
+   "title_zh": "Atacicept 治疗 IgA 肾病：3 期试验最终疗效分析",
+   "one_liner": "Atacicept 显著延缓 IgA 肾病患者肾功能下降",
+   "key_finding": "52 周 eGFR 变化 -0.11 vs -5.69 ml/min/1.73m²（差 5.58）；104 周年化斜率 -0.60 vs -5.60；肾脏病进展 5.1% vs 17.8%（HR 0.24）",
+   "why_it_matters": "IgA 肾病缺乏特效治疗，该药可能成为延缓肾功能恶化的新选择，且严重不良事件更少",
+   "clinical_note": "纳入活检确诊的成人患者，每周皮下注射 150 mg；长期安全性与成本效益待观察",
+   "evidence": "3 期随机双盲对照，428 例，多中心",
+   "tags": [
+    "肾脏病",
+    "IgA 肾病",
+    "临床试验"
+   ],
+   "confidence": "high"
+  },
+  {
+   "pmid": "42663312",
+   "journal": "N Engl J Med",
+   "date": "2026-12-17",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42663312/",
+   "title_en": "Aficamten for Symptomatic Nonobstructive Hypertrophic Cardiomyopathy.",
+   "study_type": "随机对照试验",
+   "departments": [
+    "综合"
+   ],
+   "title_zh": "Aficamten 治疗有症状的非梗阻性肥厚型心肌病",
+   "one_liner": "Aficamten 改善非梗阻性 HCM 患者运动能力与健康状况",
+   "key_finding": "36 周 KCCQ-CSS 变化 11.4 vs 8.4（差 3.0，P=0.02）；峰值摄氧量 0.64 vs -0.03 ml/kg/min（差 0.67，P=0.003）；LVEF<50% 10.5% vs 0.8%",
+   "why_it_matters": "非梗阻性 HCM 此前无证实有效的药物，该药提供了新的治疗方向，但需监测心功能",
+   "clinical_note": "成人有症状患者，起始 5 mg、最大 20 mg，最长 72 周；LVEF 可逆性下降需关注",
+   "evidence": "3 期双盲随机对照，517 例，多国",
+   "tags": [
+    "心血管",
+    "肥厚型心肌病",
+    "临床试验"
+   ],
+   "confidence": "high"
+  },
   {
    "pmid": "43160238",
    "journal": "Lancet",
@@ -20,38 +160,14 @@
    "title_zh": "终结针对女性的暴力：聚焦男孩与男性的早期干预与预防",
    "one_liner": "摘要未给出结果",
    "key_finding": "摘要未给出结果",
-   "why_it_matters": "摘要未提供研究设计与数据，无法评估其临床或公共卫生意义。",
+   "why_it_matters": "摘要未给出结果",
    "clinical_note": "",
-   "evidence": "摘要未提供研究设计、样本量或地点",
+   "evidence": "摘要未提供研究设计",
    "tags": [
     "公共卫生",
-    "暴力预防",
-    "女性健康"
+    "暴力预防"
    ],
    "confidence": "low"
-  },
-  {
-   "pmid": "43112881",
-   "journal": "Lancet",
-   "date": "2027-12-19",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43112881/",
-   "title_en": "Efficacy and safety of amlitelimab, a non-depleting anti-OX40 ligand antibody, as monotherapy in moderate-to-severe atopic dermatitis: results from the COAST-1 and COAST-2 randomised phase 3 trials.",
-   "study_type": "研究论文",
-   "departments": [
-    "综合"
-   ],
-   "title_zh": "非清除性抗OX40配体抗体amlitelimab单药治疗中重度特应性皮炎：COAST-1与COAST-2随机3期试验结果",
-   "one_liner": "amlitelimab单药可提高中重度特应性皮炎皮肤清除率",
-   "key_finding": "第24周vIGA-AD 0/1：COAST-1为21%、23% vs 9%；COAST-2为25%、26% vs 15%，两项试验主要终点均达标。",
-   "why_it_matters": "为12岁及以上中重度特应性皮炎患者提供一种靶向OX40L的单药选择，每4周或每12周皮下给药。",
-   "clinical_note": "入组需EASI≥16、vIGA-AD 3或4、BSA≥10%、瘙痒NRS≥4；摘要未给出完整安全性数据。",
-   "evidence": "两项24周随机双盲安慰剂对照3期试验，共1190例，15/16国",
-   "tags": [
-    "皮肤科",
-    "特应性皮炎",
-    "生物制剂"
-   ],
-   "confidence": "high"
   },
   {
    "pmid": "43112879",
@@ -63,16 +179,16 @@
    "departments": [
     "综合"
    ],
-   "title_zh": "特应性皮炎中的OX40-OX40配体轴：一条引人注目但仍待定位的通路",
+   "title_zh": "特应性皮炎中的 OX40-OX40 配体轴：一条引人注目但仍待定位的通路",
    "one_liner": "摘要未给出结果",
    "key_finding": "摘要未给出结果",
-   "why_it_matters": "摘要未提供内容，无法判断该评论对临床实践的具体提示。",
+   "why_it_matters": "摘要未给出结果",
    "clinical_note": "",
-   "evidence": "摘要未提供研究设计、样本量或地点",
+   "evidence": "摘要未提供研究设计",
    "tags": [
     "皮肤科",
     "特应性皮炎",
-    "评论"
+    "免疫通路"
    ],
    "confidence": "low"
   },
@@ -86,16 +202,16 @@
    "departments": [
     "综合"
    ],
-   "title_zh": "靶向BCMA和TACI的天然配体CAR T细胞治疗复发或难治性多发性骨髓瘤（TriPRIL）：非随机1期首次人体试验",
-   "one_liner": "TriPRIL双靶点CAR T安全性可接受，推荐2期剂量已确定",
-   "key_finding": "15例输注，无剂量限制性毒性；CRS 13例（87%）均为1-2级，无治疗相关死亡；推荐2期剂量3·0 × 108细胞。",
-   "why_it_matters": "为既往接受过BCMA靶向CAR T后复发的骨髓瘤患者提供双靶点新策略，可减少抗原逃逸。",
-   "clinical_note": "单中心、样本量小、非随机；9例（60%）既往用过BCMA CAR T，需更大样本验证疗效。",
-   "evidence": "单中心开放标签1期剂量递增/扩展，16例入组15例输注",
+   "title_zh": "基于天然配体的 BCMA/TACI 双靶点 CAR T 细胞治疗复发或难治性多发性骨髓瘤（TriPRIL）：一项非随机、1 期首次人体试验",
+   "one_liner": "TriPRIL 双靶点 CAR T 安全性可控，未出现剂量限制性毒性",
+   "key_finding": "15 例输注患者中无剂量限制性毒性；细胞因子释放综合征 13 例（87%，95% CI 60-98），均为 1-2 级；3 级及以上非血液学不良事件 5 例（33%）；推荐 2 期剂量为 3·0 × 108 个细胞。",
+   "why_it_matters": "为既往接受过 BCMA 靶向 CAR T 后复发的骨髓瘤患者提供新选择，双靶点设计有望减少抗原逃逸。",
+   "clinical_note": "单中心、样本量小（15 例输注），随访未成熟，疗效数据尚未报告。",
+   "evidence": "1 期首次人体、开放标签、剂量递增与扩展；16 例入组、15 例输注；美国单中心",
    "tags": [
-    "血液科",
-    "多发性骨髓瘤",
-    "CAR T细胞治疗"
+    "血液肿瘤",
+    "CAR T 细胞治疗",
+    "多发性骨髓瘤"
    ],
    "confidence": "medium"
   },
@@ -109,131 +225,16 @@
    "departments": [
     "综合"
    ],
-   "title_zh": "基于 APRIL 的 CAR T 细胞靶向 BCMA 和 TACI 治疗多发性骨髓瘤",
-   "one_liner": "摘要未给出结果，无法判断疗效",
+   "title_zh": "基于 APRIL 的 CAR T 细胞靶向多发性骨髓瘤中的 BCMA 和 TACI",
+   "one_liner": "摘要未给出结果",
    "key_finding": "摘要未给出结果",
-   "why_it_matters": "该研究探索 CAR T 细胞同时靶向 BCMA 与 TACI 的新策略，但摘要无数据，暂无法评估其临床价值。",
+   "why_it_matters": "摘要未提供研究设计与数据，无法评估其临床意义。",
    "clinical_note": "",
-   "evidence": "研究论文，摘要未提供设计与样本量",
+   "evidence": "摘要未提供研究设计、样本量及地点信息",
    "tags": [
     "血液肿瘤",
     "CAR T 细胞治疗",
     "多发性骨髓瘤"
-   ],
-   "confidence": "low"
-  },
-  {
-   "pmid": "43014326",
-   "journal": "Lancet",
-   "date": "2027-12-19",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43014326/",
-   "title_en": "Trevogrumab (anti-GDF8) with or without garetosmab (anti-activin A) for prevention of muscle loss during semaglutide-induced weight reduction in people with obesity (COURAGE): a two-part, phase 2, double-blind, placebo-controlled, randomised trial.",
-   "study_type": "研究论文",
-   "departments": [
-    "内分泌/代谢"
-   ],
-   "title_zh": "Trevogrumab（抗 GDF8）联合或不联合 garetosmab（抗 activin A）预防 semaglutide 减重过程中的肌肉流失（COURAGE）：两部分、2 期、双盲、安慰剂对照、随机试验",
-   "one_liner": "加用 trevogrumab 可减轻 semaglutide 减重时的肌肉流失",
-   "key_finding": "A 部分第 26 周瘦体重变化：安慰剂组 -6·6%，加 trevogrumab 200 mg 的 ETD +3·1%，400 mg +2·7%，400 mg 加 garetosmab 10 mg/kg +4·5%。",
-   "why_it_matters": "GLP-1 受体激动剂减重常伴肌肉流失，联合阻断 GDF8/activin A 或可在减重同时保留瘦体重。",
-   "clinical_note": "2 期试验，随访 26/52 周；长期肌肉功能与结局尚待验证。",
-   "evidence": "2 期双盲安慰剂对照随机试验，975 人，美国 60 中心",
-   "tags": [
-    "内分泌代谢",
-    "肥胖",
-    "肌肉减少"
-   ],
-   "confidence": "high"
-  },
-  {
-   "pmid": "42982077",
-   "journal": "Lancet",
-   "date": "2027-12-19",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42982077/",
-   "title_en": "Retinoblastoma.",
-   "study_type": "综述",
-   "departments": [
-    "综合"
-   ],
-   "title_zh": "视网膜母细胞瘤",
-   "one_liner": "综述：视网膜母细胞瘤多可治愈，但全球诊疗差距显著",
-   "key_finding": "摘要未给出结果；综述指出该病主要由 RB1 双等位基因失活驱动，不足 2% 无 RB1 致病变异，其中约半数有 MYCN 扩增。",
-   "why_it_matters": "治疗转向保眼策略（动脉内、玻璃体内、前房内化疗），低社会人口指数地区负担与死亡率最高，需推动早诊与可及治疗。",
-   "clinical_note": "综述性文章，无原始数据；房水液体活检等分子诊断尚属新兴方向。",
-   "evidence": "综述（Seminar），无样本量",
-   "tags": [
-    "眼科",
-    "儿童肿瘤",
-    "全球健康"
-   ],
-   "confidence": "medium"
-  },
-  {
-   "pmid": "42785338",
-   "journal": "Lancet",
-   "date": "2027-12-19",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42785338/",
-   "title_en": "Faecal microbiota transplantation in irritable bowel syndrome (REFIT2): a randomised, double-blind, placebo-controlled, phase 3 trial.",
-   "study_type": "研究论文",
-   "departments": [
-    "移植"
-   ],
-   "title_zh": "粪菌移植治疗肠易激综合征（REFIT2）：随机、双盲、安慰剂对照 3 期试验",
-   "one_liner": "粪菌移植对肠易激综合征未见临床获益",
-   "key_finding": "90 天时 IBS-SSS 改善≥75 分者：供体粪菌组 119/299（40%），安慰剂组 57/151（38%），绝对差 1·9 个百分点（95% CI -8·1 至 12·0；p=0·76）。",
-   "why_it_matters": "提示单纯调节肠道菌群可能不足以改善 IBS 症状，为临床不推荐常规粪菌移植提供依据。",
-   "clinical_note": "中重度 IBS（Rome IV，IBS-SSS≥175），单次直肠灌肠给药；挪威 5 家医院。",
-   "evidence": "3 期双盲安慰剂对照随机试验，450 人，挪威 5 家医院",
-   "tags": [
-    "消化内科",
-    "肠易激综合征",
-    "粪菌移植"
-   ],
-   "confidence": "high"
-  },
-  {
-   "pmid": "42785337",
-   "journal": "Lancet",
-   "date": "2027-12-19",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42785337/",
-   "title_en": "Healthy donor faecal microbiota transplantation in irritable bowel syndrome: interpreting negative findings.",
-   "study_type": "研究论文",
-   "departments": [
-    "移植"
-   ],
-   "title_zh": "健康供体粪菌移植治疗肠易激综合征：如何解读阴性结果",
-   "one_liner": "摘要未给出结果，无法判断粪菌移植对肠易激综合征的疗效",
-   "key_finding": "摘要未给出结果",
-   "why_it_matters": "该文讨论如何解读阴性结果，提示读者不宜仅凭阴性结论否定粪菌移植在肠易激综合征中的价值",
-   "clinical_note": "",
-   "evidence": "研究论文，摘要未提供设计与样本量",
-   "tags": [
-    "消化内科",
-    "肠易激综合征",
-    "粪菌移植"
-   ],
-   "confidence": "low"
-  },
-  {
-   "pmid": "43205933",
-   "journal": "BMJ",
-   "date": "2026-12-17",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43205933/",
-   "title_en": "Ageing in space: getting younger and older at the same time, a paradox of biology and physics in orbit.",
-   "study_type": "研究论文",
-   "departments": [
-    "综合"
-   ],
-   "title_zh": "太空中的衰老：在轨道上同时变年轻与变老，生物学与物理学的悖论",
-   "one_liner": "摘要未给出结果，无法判断太空环境对衰老的具体影响",
-   "key_finding": "摘要未给出结果",
-   "why_it_matters": "该文探讨轨道环境中衰老相关生物学与物理学悖论，对长期航天健康管理有潜在意义",
-   "clinical_note": "",
-   "evidence": "研究论文，摘要未提供设计与样本量",
-   "tags": [
-    "航天医学",
-    "衰老",
-    "生物学"
    ],
    "confidence": "low"
   }

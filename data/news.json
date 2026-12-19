@@ -1,8 +1,8 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-18T06:21:54+00:00",
+ "generated_at": "2026-12-19T05:59:54+00:00",
  "window_days": 180,
- "count": 1962,
+ "count": 1979,
  "journals": [
   {
    "abbr": "N Engl J Med",
@@ -12,17 +12,17 @@
   {
    "abbr": "Lancet",
    "name": "The Lancet",
-   "count": 276
+   "count": 277
   },
   {
    "abbr": "JAMA",
    "name": "JAMA",
-   "count": 492
+   "count": 500
   },
   {
    "abbr": "BMJ",
    "name": "BMJ",
-   "count": 404
+   "count": 409
   },
   {
    "abbr": "Nat Med",
@@ -32,7 +32,7 @@
   {
    "abbr": "Cell",
    "name": "Cell",
-   "count": 188
+   "count": 191
   },
   {
    "abbr": "Sci Transl Med",
@@ -42,8 +42,8 @@
  ],
  "failures": [],
  "stats": {
-  "translate_used": 26,
-  "cache_size": 1879,
+  "translate_used": 23,
+  "cache_size": 1899,
   "translate_fails": 5
  },
  "articles": [
@@ -77,20 +77,34 @@
    "title_en": "Efficacy and safety of amlitelimab, a non-depleting anti-OX40 ligand antibody, as monotherapy in moderate-to-severe atopic dermatitis: results from the COAST-1 and COAST-2 randomised phase 3 trials.",
    "title_zh": "非消耗性抗OX40配体抗体amlitelimab作为单药治疗中重度特应性皮炎的疗效和安全性：COAST-1和COAST-2随机3期试验的结果。",
    "summary_en": "BACKGROUND: Amlitelimab (SAR445229) is a fully human, non-depleting, anti-OX40 ligand (OX40L) monoclonal antibody that blocks OX40L during the inflammatory prequel, which is upstream of T-cell expansion and inflammatory cytokine production in atopic dermatitis. COAST-1 and COAST-2 were pivotal phase 3, replicate trials evaluating the efficacy and safety of amlitelimab monotherapy in moderate-to-severe atopic dermatitis. METHODS: COAST-1 and COAST-2 were 24-week, randomised, double-blind, placebo-controlled phase 3 trials conducted at 127 and 139 centres (hospitals and outpatient clinics) across 15 and 16 countries, respectively. Eligible participants were aged 12 years or older with a confirmed atopic dermatitis diagnosis (per American Academy of Dermatology Consensus Criteria) for at leas",
-   "summary_zh": "【研究论文】Lancet 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【随机对照试验】Lancet 刊载。结论要点见下方原文摘要。",
    "citation": "Lancet. 2027; 408(10573): 2642-2657",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43112881/",
    "date": "2027-12-19",
    "authors": "Gold LS, Hong HC, Simpson E, Mendes-Bastos P, Magnolo N, Reguiai Z",
    "author_count": 19,
    "doi": "10.1016/S0140-6736(26)01499-6",
-   "study_type": "研究论文",
+   "study_type": "随机对照试验",
    "pubtypes": [
-    "Journal Article"
+    "Journal Article",
+    "Randomized Controlled Trial",
+    "Clinical Trial, Phase III",
+    "Multicenter Study"
    ],
-   "mesh": [],
+   "mesh": [
+    "Humans",
+    "Dermatitis, Atopic",
+    "Male",
+    "Antibodies, Monoclonal, Humanized",
+    "Female",
+    "Double-Blind Method",
+    "Adult",
+    "Middle Aged",
+    "Adolescent",
+    "Child"
+   ],
    "departments": [
-    "综合"
+    "儿科"
    ]
   },
   {
@@ -169,18 +183,32 @@
    "title_en": "Trevogrumab (anti-GDF8) with or without garetosmab (anti-activin A) for prevention of muscle loss during semaglutide-induced weight reduction in people with obesity (COURAGE): a two-part, phase 2, double-blind, placebo-controlled, randomised trial.",
    "title_zh": "特沃格鲁单抗（抗GDF8）联合或不联合加雷托司单抗（抗激活素A）用于预防肥胖人群在司美格鲁肽诱导的体重减轻过程中发生的肌肉流失（COURAGE）：一项两部分、2期、双盲、安慰剂对照、随机试验。",
    "summary_en": "BACKGROUND: Rapid weight loss, as induced by GLP-1 receptor agonists, is accompanied by pronounced muscle loss. GDF8 (myostatin) and activin A (ActA), acting via ActRIIA/B receptors, are negative regulators of muscle mass. The aim of this study was to evaluate the effect of antibodies blocking GDF8 (trevogrumab) and ActA (garetosmab) on semaglutide-induced weight and muscle loss. METHODS: COURAGE is a two-part, phase 2, double-blind, placebo-controlled, randomised trial. This multicentre (60 sites), US-based trial enrolled participants aged 18-80 years with obesity (BMI ≥30 kg/m2). In part A, participants were treated for 26 weeks with semaglutide (titrated to 2·4 mg subcutaneously weekly) in addition to a randomly assigned (1:1:1:1) concomitant treatment: placebo, trevogrumab 200 mg, trev",
-   "summary_zh": "【研究论文】Lancet 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【随机对照试验】Lancet 刊载。结论要点见下方原文摘要。",
    "citation": "Lancet. 2027; 408(10573): 2658-2674",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43014326/",
    "date": "2027-12-19",
    "authors": "Mosenzon O, Rosenstock J, Raya JG, Grimsby JS, Calle RA, Cannon K",
    "author_count": 16,
    "doi": "10.1016/S0140-6736(26)01953-7",
-   "study_type": "研究论文",
+   "study_type": "随机对照试验",
    "pubtypes": [
-    "Journal Article"
+    "Journal Article",
+    "Randomized Controlled Trial",
+    "Clinical Trial, Phase II",
+    "Multicenter Study"
    ],
-   "mesh": [],
+   "mesh": [
+    "Humans",
+    "Semaglutide",
+    "Male",
+    "Double-Blind Method",
+    "Female",
+    "Middle Aged",
+    "Glucagon-Like Peptides",
+    "Antibodies, Monoclonal, Humanized",
+    "Obesity",
+    "Adult"
+   ],
    "departments": [
     "内分泌/代谢"
    ]
@@ -216,18 +244,32 @@
    "title_en": "Faecal microbiota transplantation in irritable bowel syndrome (REFIT2): a randomised, double-blind, placebo-controlled, phase 3 trial.",
    "title_zh": "粪菌移植治疗肠易激综合征（REFIT2）：一项随机、双盲、安慰剂对照的III期试验。",
    "summary_en": "BACKGROUND: Gut microbiota composition might have a role in the pathogenesis of irritable bowel syndrome (IBS), and faecal microbiota transplantation has been proposed as a means of restoring healthy gut microbiota for individuals with this condition. We aimed to investigate the efficacy and safety of faecal microbiota transplantation in patients with IBS. METHODS: In this parallel-group, randomised, double-blind, placebo-controlled, phase 3 trial, conducted at five hospitals in Norway, we enrolled men and women aged 18-65 years with moderate-to-severe IBS. IBS diagnosis was defined by the Rome IV criteria and an IBS-Severity Scoring System (IBS-SSS) score of 175 points or higher. A colonoscopy within 5 years before study enrolment was required for all participants aged 50 years or older t",
-   "summary_zh": "【研究论文】Lancet 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【随机对照试验】Lancet 刊载。结论要点见下方原文摘要。",
    "citation": "Lancet. 2027; 408(10573): 2690-2700",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42785338/",
    "date": "2027-12-19",
    "authors": "Johnsen PH, Juul FE, Hoff DAL, Hillestad ER, Holme Ø, Skjevling LK",
    "author_count": 23,
    "doi": "10.1016/S0140-6736(26)01424-8",
-   "study_type": "研究论文",
+   "study_type": "随机对照试验",
    "pubtypes": [
-    "Journal Article"
+    "Journal Article",
+    "Randomized Controlled Trial",
+    "Clinical Trial, Phase III",
+    "Multicenter Study"
    ],
-   "mesh": [],
+   "mesh": [
+    "Humans",
+    "Irritable Bowel Syndrome",
+    "Fecal Microbiota Transplantation",
+    "Double-Blind Method",
+    "Female",
+    "Middle Aged",
+    "Adult",
+    "Male",
+    "Young Adult",
+    "Treatment Outcome"
+   ],
    "departments": [
     "移植"
    ]
@@ -253,6 +295,375 @@
    "mesh": [],
    "departments": [
     "移植"
+   ]
+  },
+  {
+   "pmid": "43212079",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Two AI tools for prostate cancer screening are recommended by NICE.",
+   "title_zh": "NICE 推荐了两款用于前列腺癌筛查的 AI 工具。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101783",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43212079/",
+   "date": "2026-12-18",
+   "authors": "Rimmer A",
+   "author_count": 1,
+   "doi": "10.1136/bmj-2026-101783",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "肿瘤",
+    "肾脏/泌尿"
+   ]
+  },
+  {
+   "pmid": "43212073",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Asthma medication recalled as two deaths reported.",
+   "title_zh": "哮喘药物因有两例死亡报告而被召回。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101784",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43212073/",
+   "date": "2026-12-18",
+   "authors": "Furneaux R",
+   "author_count": 1,
+   "doi": "10.1136/bmj-2026-101784",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "呼吸器"
+   ]
+  },
+  {
+   "pmid": "43212071",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "England's vaccine gap hits deprived areas hardest, first official report shows.",
+   "title_zh": "英国首份官方报告显示，疫苗接种差距对贫困地区影响最大。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101786",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43212071/",
+   "date": "2026-12-18",
+   "authors": "Furneaux R",
+   "author_count": 1,
+   "doi": "10.1136/bmj-2026-101786",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "疫苗"
+   ]
+  },
+  {
+   "pmid": "43212070",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Mesh: Millions in industry payments to doctors will \"remain hidden,\" campaigners warn.",
+   "title_zh": "网状结构：活动人士警告称，业内向医生支付的数百万美元款项将“依然隐而不显”。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101781",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43212070/",
+   "date": "2026-12-18",
+   "authors": "Iacobucci G",
+   "author_count": 1,
+   "doi": "10.1136/bmj-2026-101781",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43212067",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Casey's interim report on the adult social care system in England paints a familiar and depressing picture of a system that is not fit for purpose.",
+   "title_zh": "凯西（Casey）关于英格兰成人社会照护系统的中期报告描绘了一幅熟悉而令人沮丧的图景，该系统并不适合其目的。",
+   "summary_en": "",
+   "summary_zh": "【述评】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101778",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43212067/",
+   "date": "2026-12-18",
+   "authors": "Bottery S",
+   "author_count": 1,
+   "doi": "10.1136/bmj-2026-101778",
+   "study_type": "述评",
+   "pubtypes": [
+    "Editorial"
+   ],
+   "mesh": [],
+   "departments": [
+    "精神"
+   ]
+  },
+  {
+   "pmid": "43211664",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Rapidly progressive dementia and intractable insomnia in a 31-year-old woman.",
+   "title_zh": "一名31岁女性的快速进展性痴呆和顽固性失眠。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43211664/",
+   "date": "2026-12-18",
+   "authors": "Radtke AV, Tchopev ZN, Brock MS, Williams AN, Jacobson JR, Clawson SA",
+   "author_count": 7,
+   "doi": "10.1016/S0140-6736(26)01648-X",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "精神"
+   ]
+  },
+  {
+   "pmid": "43211633",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "First-in-class positron emission tomography tracer for in vivo imaging of senescence.",
+   "title_zh": "用于衰老体内成像的同类首创正电子发射断层扫描示踪剂。",
+   "summary_en": "The role of senescence in cancer pathogenesis and therapy is complex. While the senescence-associated cell-cycle arrest counteracts tumor progression, the long-term prognosis of tumor diseases is limited by therapy-induced intratumoral accumulation of secretory-active senescent cells, which can modulate the tumor microenvironment and suppress anti-tumor immune responses. Senotherapeutics are under development for elimination (senolytics) or modulation (senomorphics) of senescent cells, holding promise to improve the outcome of cancer therapies. However, a prerequisite for the personalized application of such therapeutics is the ability to detect and quantify senescence non-invasively in vivo. We herein describe the development and in vitro and in vivo characterization of [18F]FPyGal, a fir",
+   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "citation": "Cell. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43211633/",
+   "date": "2026-12-18",
+   "authors": "Cotton J, Reche-Perez FJ, Zhou B, Trompak O, Krueger MA, Trautwein NF",
+   "author_count": 28,
+   "doi": "10.1016/j.cell.2026.11.032",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "老年医学"
+   ]
+  },
+  {
+   "pmid": "43211631",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Red-shifted chemigenetic glutamate indicators for recording multiplexed neural computation.",
+   "title_zh": "用于记录多重神经计算的红移化学遗传谷氨酸指示剂。",
+   "summary_en": "Neural computation relies on the integration of neurotransmitters, neuromodulators, and intracellular signal transduction. However, the direct measurement of these interactions has been limited by spectral overlap among existing tools. Here, we introduce iHaloGluSnFR, a family of chemigenetic glutamate sensors, permitting multiplexed optical measurement of excitatory neurotransmission alongside other neural signals. iHaloGluSnFR possesses tunable kinetics and glutamate affinities and emission across red to far-red wavelengths. Using iHaloGluSnFR, we detected heterogeneous glutamate release profiles of boutons arising from a shared axonal arbor with quantal resolution and identified spatially restricted coupling between calcium and transmitter release. We performed chronic in vivo recording",
+   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "citation": "Cell. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43211631/",
+   "date": "2026-12-18",
+   "authors": "Tjahjono N, Min JY, Chouinard JA, Mendonça PRF, Jin Y, Farrants H",
+   "author_count": 15,
+   "doi": "10.1016/j.cell.2026.11.033",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "遗传/基因"
+   ]
+  },
+  {
+   "pmid": "43210689",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "JAMA Editors' Summary Podcast: December 18, 2026.",
+   "title_zh": "《JAMA》编辑摘要播客：2026年12月18日。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43210689/",
+   "date": "2026-12-18",
+   "authors": "",
+   "author_count": 0,
+   "doi": "10.1001/jama.2026.27447",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43210537",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "FDA Approves Higher-Dose Oral Semaglutide for Type 2 Diabetes.",
+   "title_zh": "FDA批准用于2型糖尿病的更高剂量口服司美格鲁肽。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43210537/",
+   "date": "2026-12-18",
+   "authors": "Richmond S",
+   "author_count": 1,
+   "doi": "10.1001/jama.2026.26132",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "内分泌/代谢"
+   ]
+  },
+  {
+   "pmid": "43210536",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "What's Known About Whether GLP-1 Drugs Are Linked to a Rare Form of Vision Loss.",
+   "title_zh": "关于GLP-1药物是否与罕见的视力丧失有关，目前已知的信息。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43210536/",
+   "date": "2026-12-18",
+   "authors": "Rubin R",
+   "author_count": 1,
+   "doi": "10.1001/jama.2026.22582",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43210533",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "ADHD Affected Nearly 8% of US Adults in 2025.",
+   "title_zh": "2025年，近8%的美国成年人患有ADHD。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43210533/",
+   "date": "2026-12-18",
+   "authors": "Richmond S",
+   "author_count": 1,
+   "doi": "10.1001/jama.2026.26135",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43210532",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Reported Dengue Cases Have Surged Worldwide Since 1990.",
+   "title_zh": "自1990年以来，全球报告的登革热病例激增。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43210532/",
+   "date": "2026-12-18",
+   "authors": "Richmond S",
+   "author_count": 1,
+   "doi": "10.1001/jama.2026.26133",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43210529",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "FDA Approves First-in-Class Medication for Stroke Prevention.",
+   "title_zh": "FDA批准首款用于预防中风的同类最佳药物。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43210529/",
+   "date": "2026-12-18",
+   "authors": "Richmond S",
+   "author_count": 1,
+   "doi": "10.1001/jama.2026.26130",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "神经"
+   ]
+  },
+  {
+   "pmid": "43210524",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Agent Orange Exposure Linked to Parkinson Disease in US Veterans.",
+   "title_zh": "橙剂暴露与美国退伍军人帕金森病相关。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43210524/",
+   "date": "2026-12-18",
+   "authors": "Richmond S",
+   "author_count": 1,
+   "doi": "10.1001/jama.2026.26131",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43210517",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "USDA and HHS Advance School Nutrition Changes.",
+   "title_zh": "美国农业部和卫生与公众服务部推动学校营养改革。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43210517/",
+   "date": "2026-12-18",
+   "authors": "Richmond S",
+   "author_count": 1,
+   "doi": "10.1001/jama.2026.26134",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
    ]
   },
   {
@@ -1150,9 +1561,20 @@
     "Journal Article",
     "Review"
    ],
-   "mesh": [],
+   "mesh": [
+    "Female",
+    "Humans",
+    "Hyperandrogenism",
+    "Polycystic Ovary Syndrome",
+    "Ovulation",
+    "Risk Factors",
+    "Anti-Mullerian Hormone",
+    "Sleep Apnea Syndromes",
+    "Depression",
+    "Anxiety"
+   ],
    "departments": [
-    "内分泌/代谢"
+    "精神"
    ]
   },
   {
@@ -1162,18 +1584,32 @@
    "title_en": "Sevabertinib and Acquired Resistance in HER2-Mutant Non-Small-Cell Lung Cancer.",
    "title_zh": "塞瓦替尼和HER2突变型非小细胞肺癌的获得性耐药。",
    "summary_en": "BACKGROUND: Human epidermal growth factor receptor 2 (HER2) mutation has been established as an oncogenic driver in non-small-cell lung cancer (NSCLC). Sevabertinib is an oral, reversible tyrosine kinase inhibitor for the treatment of advanced NSCLC with HER2 mutations. METHODS: We conducted an open-label, multicohort, phase 1-2 study to evaluate sevabertinib at a dose of 20 mg twice daily in patients with advanced or metastatic HER2-mutant NSCLC. Previously untreated patients were enrolled in cohort F, and previously treated patients with active brain metastases in cohort G. The primary end point was an objective response, as assessed by blinded independent central review. Secondary end points included duration of response and progression-free survival. Circulating tumor DNA (ctDNA) was a",
-   "summary_zh": "【研究论文】N Engl J Med 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【II 期临床试验】N Engl J Med 刊载。结论要点见下方原文摘要。",
    "citation": "N Engl J Med. 2026; 395(24): 2424-2435",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43198042/",
    "date": "2026-12-17",
    "authors": "Le X, Wu L, Daniele G, Yang TY, Lu S, Loong H",
    "author_count": 30,
    "doi": "10.1056/NEJMoa2612603",
-   "study_type": "研究论文",
+   "study_type": "II 期临床试验",
    "pubtypes": [
-    "Journal Article"
+    "Journal Article",
+    "Clinical Trial, Phase II",
+    "Clinical Trial, Phase I",
+    "Multicenter Study"
    ],
-   "mesh": [],
+   "mesh": [
+    "Humans",
+    "Carcinoma, Non-Small-Cell Lung",
+    "Lung Neoplasms",
+    "Drug Resistance, Neoplasm",
+    "Mutation",
+    "Female",
+    "Erb-b2 Receptor Tyrosine Kinases",
+    "Aged",
+    "Middle Aged",
+    "Protein Kinase Inhibitors"
+   ],
    "departments": [
     "肿瘤",
     "呼吸器"
@@ -1302,20 +1738,36 @@
    "title_en": "Intismeran Autogene plus Pembrolizumab for Resected Stage IIB to IV Melanoma.",
    "title_zh": "Intismeran Autogene联合帕博利珠单抗用于切除的IIB至IV期黑色素瘤。",
    "summary_en": "BACKGROUND: Intismeran autogene (intismeran) is an individualized neoantigen therapy that is designed to induce new T-cell responses and expand preexisting T-cell responses against patient-specific tumor neoantigens, which may potentially improve the efficacy of adjuvant therapy in patients with melanoma. METHODS: In this phase 3, double-blind trial, we randomly assigned patients with completely resected stage IIB to IV cutaneous melanoma in a 2:1 ratio to receive intramuscular intismeran (at a dose of 1 mg) or placebo every 3 weeks for nine doses; all the patients received intravenous pembrolizumab (at a dose of 400 mg) every 6 weeks for nine cycles. The primary end point was investigator-determined recurrence-free survival, assessed in a time-to-event analysis. Key secondary end points i",
-   "summary_zh": "【研究论文】N Engl J Med 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【随机对照试验】N Engl J Med 刊载。结论要点见下方原文摘要。",
    "citation": "N Engl J Med. 2026; 395(24): 2401-2411",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43013837/",
    "date": "2026-12-17",
    "authors": "Long GV, Khattak MA, Gogas HJ, Schadendorf D, Arance A, Carlino MS",
    "author_count": 30,
    "doi": "10.1056/NEJMoa2609762",
-   "study_type": "研究论文",
+   "study_type": "随机对照试验",
    "pubtypes": [
-    "Journal Article"
+    "Journal Article",
+    "Randomized Controlled Trial",
+    "Clinical Trial, Phase III",
+    "Multicenter Study"
    ],
-   "mesh": [],
+   "mesh": [
+    "Humans",
+    "Melanoma",
+    "Antibodies, Monoclonal, Humanized",
+    "Female",
+    "Skin Neoplasms",
+    "Double-Blind Method",
+    "Male",
+    "Middle Aged",
+    "Neoplasm Staging",
+    "Aged"
+   ],
    "departments": [
-    "综合"
+    "肿瘤",
+    "皮肤",
+    "老年医学"
    ]
   },
   {
@@ -1349,18 +1801,32 @@
    "title_en": "Atacicept in IgA Nephropathy - Phase 3 Trial Final Efficacy Analysis.",
    "title_zh": "Atacicept治疗IgA肾病——3期试验最终疗效分析。",
    "summary_en": "BACKGROUND: Atacicept resulted in a significantly greater reduction in the urinary protein-to-creatinine ratio than placebo in a previously published analysis of this trial, ORIGIN 3. Final prespecified efficacy results are reported here. METHODS: We randomly assigned adults with biopsy-confirmed IgA nephropathy to receive weekly subcutaneous atacicept at a dose of 150 mg or placebo. We carried out final analyses of two secondary end points: the change in the estimated glomerular filtration rate (eGFR) at week 52 and the annualized eGFR slope through week 104; additional hierarchically tested end points and safety were assessed. RESULTS: Of 431 patients who underwent randomization, 428 received atacicept or placebo (214 per group). At week 52, the mean change in the eGFR was -0.11 ml per m",
-   "summary_zh": "【研究论文】N Engl J Med 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【随机对照试验】N Engl J Med 刊载。结论要点见下方原文摘要。",
    "citation": "N Engl J Med. 2026; 395(24): 2436-2447",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42911181/",
    "date": "2026-12-17",
    "authors": "Barratt J, Brenner RM, Barbour SJ, Campbell KN, Doan T, Eren N",
    "author_count": 25,
    "doi": "10.1056/NEJMoa2610103",
-   "study_type": "研究论文",
+   "study_type": "随机对照试验",
    "pubtypes": [
-    "Journal Article"
+    "Journal Article",
+    "Randomized Controlled Trial",
+    "Clinical Trial, Phase III",
+    "Multicenter Study"
    ],
-   "mesh": [],
+   "mesh": [
+    "Adult",
+    "Female",
+    "Humans",
+    "Male",
+    "Middle Aged",
+    "Creatinine",
+    "Double-Blind Method",
+    "Glomerular Filtration Rate",
+    "Glomerulonephritis, IGA",
+    "Injections, Subcutaneous"
+   ],
    "departments": [
     "综合"
    ]
@@ -1372,20 +1838,57 @@
    "title_en": "Aficamten for Symptomatic Nonobstructive Hypertrophic Cardiomyopathy.",
    "title_zh": "用于治疗有症状性非梗阻性肥厚型心肌病的Aficamten。",
    "summary_en": "BACKGROUND: Nonobstructive hypertrophic cardiomyopathy (HCM) is a common condition that is associated with substantial morbidity and no proven medical therapy. Whether treatment with aficamten, a cardiac myosin inhibitor, can benefit patients with this condition is unknown. METHODS: In this phase 3, multinational, double-blind trial, we randomly assigned adults with symptomatic nonobstructive HCM in a 1:1 ratio to receive aficamten (starting dose, 5 mg; maximum dose, 20 mg) or placebo for up to 72 weeks. The dual primary end points were the change from baseline to week 36 in peak oxygen uptake and in the Kansas City Cardiomyopathy Questionnaire clinical summary score (KCCQ-CSS; range, 0 to 100, with higher scores indicating better health status). RESULTS: A total of 258 patients were assig",
-   "summary_zh": "【研究论文】N Engl J Med 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【随机对照试验】N Engl J Med 刊载。结论要点见下方原文摘要。",
    "citation": "N Engl J Med. 2026; 395(24): 2412-2423",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42663312/",
    "date": "2026-12-17",
    "authors": "Masri A, Maron MS, Bhatia A, Peña-Peña ML, Sherrid MV, Figueiredo EL",
    "author_count": 48,
    "doi": "10.1056/NEJMoa2603021",
+   "study_type": "随机对照试验",
+   "pubtypes": [
+    "Journal Article",
+    "Randomized Controlled Trial",
+    "Multicenter Study",
+    "Clinical Trial, Phase III"
+   ],
+   "mesh": [
+    "Humans",
+    "Female",
+    "Double-Blind Method",
+    "Middle Aged",
+    "Cardiomyopathy, Hypertrophic",
+    "Male",
+    "Adult",
+    "Aged",
+    "Oxygen Consumption",
+    "Quality of Life"
+   ],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43211632",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Caging of membrane-to-cortex attachment proteins can trigger cellular symmetry breaking.",
+   "title_zh": "将膜-皮层连接蛋白笼罩起来可以触发细胞对称性破裂。",
+   "summary_en": "To migrate, divide, and change shape, cells must regulate the mechanics of their periphery. The cell surface is a complex structure that consists of a contractile cortical actin network tethered to the plasma membrane by specialized membrane-to-cortex attachment (MCA) proteins. This active and constantly fluctuating system maintains a delicate mechanochemical state that permits shape change when needed. Combining in silico, in vitro, and in cellulo experiments, we show that membrane viscosity and MCA protein length are key parameters of this state, as changing them strongly impacts cortical dynamics. We reveal a mechanism whereby caging of linker proteins in the actin cortex allows the amplification of small changes, leading to major alterations of contractility and priming cells for symme",
+   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "citation": "Cell. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43211632/",
+   "date": "2026-12-16",
+   "authors": "Dar S, Tesoro-Moreno R, Palaia I, Gopalan AB, Foster SK, Sun ZG",
+   "author_count": 18,
+   "doi": "10.1016/j.cell.2026.11.030",
    "study_type": "研究论文",
    "pubtypes": [
     "Journal Article"
    ],
    "mesh": [],
    "departments": [
-    "综合"
+    "老年医学"
    ]
   },
   {
@@ -1498,7 +2001,10 @@
    "pubtypes": [
     "Journal Article"
    ],
-   "mesh": [],
+   "mesh": [
+    "Humans",
+    "Child"
+   ],
    "departments": [
     "儿科"
    ]
@@ -1694,20 +2200,31 @@
    "title_en": "Spotting missed concussions in Home Alone wet bandits using FIFA injury criteria: cross sectional analysis.",
    "title_zh": "使用FIFA伤情标准识别《小鬼当家》中湿漉漉的强盗所未发现的脑震荡：横断面分析。",
    "summary_en": "OBJECTIVES: To determine whether video analysis of the head impacts sustained by the so-called wet bandits (Harry and Marv) during attempted burglary in the popular festive film Home Alone, identified visible signs of suspected concussion according to the FIFA (Fédération Internationale de Football Association) injury spotter criteria, and to identify missed opportunities for recognising concussion, clinical assessment, and removal from burglary. DESIGN: Retrospective illustrative analysis. SETTING: Video based analysis of an attempted residential festive burglary spree in suburban Chicago, USA. PARTICIPANTS: Two adult male burglars sustaining 15 identifiable head impacts. All observable craniofacial impacts were included. MAIN OUTCOME MEASURES: Red and yellow flag signs of possible concus",
-   "summary_zh": "【研究论文】BMJ 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【病例报告】BMJ 刊载。结论要点见下方原文摘要。",
    "citation": "BMJ. 2026; 395: e101551",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43198968/",
    "date": "2026-12-16",
    "authors": "Weiler R, Peek K, Serner A, Massey A, Ahmed OH",
    "author_count": 5,
    "doi": "10.1136/bmj-2026-101551",
-   "study_type": "研究论文",
+   "study_type": "病例报告",
    "pubtypes": [
-    "Journal Article"
+    "Journal Article",
+    "Case Reports"
    ],
-   "mesh": [],
+   "mesh": [
+    "Humans",
+    "Brain Concussion",
+    "Male",
+    "Retrospective Studies",
+    "Cross-Sectional Studies",
+    "Adult",
+    "Video Recording",
+    "Chicago",
+    "Missed Diagnosis"
+   ],
    "departments": [
-    "综合"
+    "神经"
    ]
   },
   {
@@ -1889,9 +2406,20 @@
    "pubtypes": [
     "Journal Article"
    ],
-   "mesh": [],
+   "mesh": [
+    "Humans",
+    "HIV Infections",
+    "Antibodies, Neutralizing",
+    "CD8-Positive T-Lymphocytes",
+    "HIV-1",
+    "Treatment Interruption",
+    "HIV Antibodies",
+    "Virus Replication",
+    "Female",
+    "Lymphocyte Activation"
+   ],
    "departments": [
-    "免疫/风湿"
+    "感染"
    ]
   },
   {
@@ -1912,7 +2440,18 @@
    "pubtypes": [
     "Journal Article"
    ],
-   "mesh": [],
+   "mesh": [
+    "Animals",
+    "Brain Neoplasms",
+    "Hydrogels",
+    "Immunity, Innate",
+    "Immunotherapy",
+    "Adaptive Immunity",
+    "Cell Line, Tumor",
+    "Glioblastoma",
+    "Mice",
+    "Mice, Inbred C57BL"
+   ],
    "departments": [
     "神经",
     "肿瘤"
@@ -1936,8 +2475,20 @@
    "pubtypes": [
     "Journal Article"
    ],
-   "mesh": [],
+   "mesh": [
+    "Anthrax",
+    "Bacillus anthracis",
+    "Animals",
+    "Bacterial Toxins",
+    "Peptides",
+    "Polymers",
+    "Antigens, Bacterial",
+    "Immune Evasion",
+    "Spores, Bacterial",
+    "Reactive Oxygen Species"
+   ],
    "departments": [
+    "感染",
     "免疫/风湿"
    ]
   },
@@ -1959,7 +2510,18 @@
    "pubtypes": [
     "Journal Article"
    ],
-   "mesh": [],
+   "mesh": [
+    "Animals",
+    "Humans",
+    "Adenosine",
+    "Neurons",
+    "Deep Brain Stimulation",
+    "Epilepsy",
+    "Kainic Acid",
+    "Male",
+    "Mice",
+    "Glutamic Acid"
+   ],
    "departments": [
     "神经"
    ]
@@ -1982,8 +2544,20 @@
    "pubtypes": [
     "Journal Article"
    ],
-   "mesh": [],
+   "mesh": [
+    "Humans",
+    "Glioma",
+    "Tumor Microenvironment",
+    "Animals",
+    "Child",
+    "Brain Neoplasms",
+    "Proteomics",
+    "Artificial Intelligence",
+    "Female",
+    "Male"
+   ],
    "departments": [
+    "神经",
     "肿瘤",
     "儿科"
    ]
@@ -2006,7 +2580,18 @@
    "pubtypes": [
     "Journal Article"
    ],
-   "mesh": [],
+   "mesh": [
+    "Humans",
+    "Spike Glycoprotein, Coronavirus",
+    "CD4-Positive T-Lymphocytes",
+    "COVID-19",
+    "SARS-CoV-2",
+    "Lung",
+    "B-Lymphocytes",
+    "Immunological Synapses",
+    "Betacoronavirus",
+    "Pandemics"
+   ],
    "departments": [
     "感染",
     "呼吸器"
@@ -2979,7 +3564,13 @@
     "Journal Article",
     "Comment"
    ],
-   "mesh": [],
+   "mesh": [
+    "Humans",
+    "Obesity",
+    "United States",
+    "Exercise",
+    "Life Style"
+   ],
    "departments": [
     "内分泌/代谢"
    ]
@@ -3315,20 +3906,35 @@
    "title_en": "Left Bundle-Branch Area Pacing vs Right Ventricular Pacing for Atrioventricular Block and Preserved Left Ventricular Function: The LEAP-Block Randomized Clinical Trial.",
    "title_zh": "左束支区域起搏与右心室起搏治疗房室传导阻滞且左心室功能保留：LEAP-Block随机临床试验。",
    "summary_en": "IMPORTANCE: For patients with atrioventricular block requiring high-burden ventricular pacing, the optimal pacing strategy to reduce heart failure (HF) and all-cause mortality remains uncertain. Robust comparative evidence on the clinical outcomes of left bundle-branch area pacing (LBBAP) vs right ventricular pacing (RVP) in this population is needed. OBJECTIVE: To compare 24-month clinical outcomes of LBBAP vs RVP in patients with atrioventricular block and preserved left ventricular ejection fraction (LVEF; ≥50%). DESIGN, SETTING, AND PARTICIPANTS: The LEAP-Block study was a prospective, multicenter, randomized, controlled, superiority trial conducted across 14 Chinese hospitals from January 2021 to August 2025, with last follow-up on June 3, 2025. Of 551 patients with LVEF 50% or greate",
-   "summary_zh": "【研究论文】JAMA 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【随机对照试验】JAMA 刊载。结论要点见下方原文摘要。",
    "citation": "JAMA. 2026; 336(23): 2154-2163",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42949742/",
    "date": "2026-12-15",
    "authors": "Li X, Wang H, Zhang W, You L, Qiu C, Jia F",
    "author_count": 30,
    "doi": "10.1001/jama.2026.18146",
-   "study_type": "研究论文",
+   "study_type": "随机对照试验",
    "pubtypes": [
-    "Journal Article"
+    "Journal Article",
+    "Randomized Controlled Trial",
+    "Multicenter Study",
+    "Equivalence Trial"
    ],
-   "mesh": [],
+   "mesh": [
+    "Humans",
+    "Atrioventricular Block",
+    "Female",
+    "Cardiac Pacing, Artificial",
+    "Aged",
+    "Prospective Studies",
+    "Heart Failure",
+    "Male",
+    "Stroke Volume",
+    "Ventricular Function, Left"
+   ],
    "departments": [
-    "综合"
+    "循环器",
+    "神经"
    ]
   },
   {
@@ -3418,7 +4024,18 @@
    "pubtypes": [
     "Journal Article"
    ],
-   "mesh": [],
+   "mesh": [
+    "Humans",
+    "Cardiomyopathy, Dilated",
+    "CD36 Antigens",
+    "Connectin",
+    "Male",
+    "Female",
+    "White People",
+    "Black People",
+    "Middle Aged",
+    "Codon, Nonsense"
+   ],
    "departments": [
     "遗传/基因"
    ]
@@ -3476,20 +4093,34 @@
    "title_en": "Isoflurane-Based Inhaled Sedation in Mechanically Ventilated Adults With Acute Hypoxemic Respiratory Failure: The SAVE-ICU Randomized Clinical Trial.",
    "title_zh": "对患有急性低氧血症性呼吸衰竭并接受机械通气的成年患者实施基于异氟烷的吸入性镇静：SAVE-ICU随机临床试验。",
    "summary_en": "IMPORTANCE: Rigorous evidence for inhaled sedation using isoflurane in mechanically ventilated patients with acute hypoxemic respiratory failure (AHRF) is limited. OBJECTIVE: To evaluate whether an inhaled sedation strategy lowers hospital mortality compared with usual care intravenous sedation strategy in mechanically ventilated adults with AHRF. DESIGN, SETTING, AND PARTICIPANTS: Pragmatic, effectiveness, open-label, superiority, randomized clinical trial in 14 intensive care units (ICUs) in Canada. Adults (≥18 years) receiving sedation for less than 72 hours and receiving mechanical ventilation for AHRF from non-COVID respiratory failure (ratio of partial pressure of arterial oxygen [Pao2] to fraction of inspired oxygen [Fio2] <300 mm Hg) or COVID-19 were enrolled between September 2020",
-   "summary_zh": "【研究论文】JAMA 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【随机对照试验】JAMA 刊载。结论要点见下方原文摘要。",
    "citation": "JAMA. 2026; 336(23): 2144-2153",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42872958/",
    "date": "2026-12-15",
    "authors": "Jerath A, Slessarev M, Martin C, D'Aragon F, Carrier FM, Senaratne J",
    "author_count": 20,
    "doi": "10.1001/jama.2026.18471",
-   "study_type": "研究论文",
+   "study_type": "随机对照试验",
    "pubtypes": [
-    "Journal Article"
+    "Comparative Study",
+    "Equivalence Trial",
+    "Journal Article",
+    "Multicenter Study"
    ],
-   "mesh": [],
+   "mesh": [
+    "Aged",
+    "Female",
+    "Humans",
+    "Male",
+    "Middle Aged",
+    "Administration, Inhalation",
+    "Anesthetics, Inhalation",
+    "COVID-19",
+    "Delirium",
+    "Hospital Mortality"
+   ],
    "departments": [
-    "呼吸器"
+    "感染"
    ]
   },
   {
@@ -8389,7 +9020,7 @@
    "title_en": "Umbilical Cord Milking vs Early Cord Clamping in Nonvigorous Late Preterm and Term Infants: The CORDMILK Randomized Clinical Trial.",
    "title_zh": "对非活力晚期早产儿和足月儿进行脐带挤压与早期脐带结扎的比较：CORDMILK随机临床试验。",
    "summary_en": "IMPORTANCE: Nonvigorous infants may benefit from placental transfusion, but delayed cord clamping is often not feasible when immediate resuscitation is required. Umbilical cord milking is a rapid method of placental transfusion that can be performed before resuscitation; however, evidence regarding its safety and effectiveness in this population is limited. OBJECTIVE: To determine whether umbilical cord milking, compared with early cord clamping, reduces the composite outcome of death during the birth hospitalization or moderate to severe hypoxic-ischemic encephalopathy among nonvigorous late preterm and term infants. DESIGN, SETTING, AND PARTICIPANTS: Pragmatic, multicenter, cluster-randomized crossover trial conducted in 7 hospitals in India between October 2022 and September 2025 and en",
-   "summary_zh": "【研究论文】JAMA 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
    "citation": "JAMA. 2026",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43158682/",
    "date": "2026-12-09",
@@ -11340,7 +11971,7 @@
    "title_en": "Co-designing digital technology to optimise access to care and minimise burden for people with multimorbidity.",
    "title_zh": "共同设计数字技术，以优化医疗服务可及性，并最大限度地减轻多病患者的负担。",
    "summary_en": "Simon Fraser and colleagues argue that digital technologies could enable equitable access to appropriate care that improves continuity but also risk increasing the burden on patients with multimorbidity if not carefully designed",
-   "summary_zh": "【研究论文】BMJ 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】BMJ 刊载。原文未附结构化摘要。",
    "citation": "BMJ. 2026; 395: e101378",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43132506/",
    "date": "2026-12-03",
@@ -11363,7 +11994,7 @@
    "title_en": "Realising the potential of electronic health records to improve care of patients with multimorbidity in hospital.",
    "title_zh": "发挥电子健康档案的潜力以改善医院多重疾病患者的照护",
    "summary_en": "Care cannot be improved unless multimorbidity is recorded and visible, but substantial barriers need to be overcome, argue Miles Witham and colleagues",
-   "summary_zh": "【研究论文】BMJ 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】BMJ 刊载。原文未附结构化摘要。",
    "citation": "BMJ. 2026; 395: e101344",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43132505/",
    "date": "2026-12-03",
@@ -31298,7 +31929,7 @@
    "title_en": "COP1 is a temperature-responsive switch in Arabidopsis.",
    "title_zh": "COP1是拟南芥中的温度响应开关。",
    "summary_en": "Temperature is molecular motion, but how living systems sense this is poorly understood. Many responses in plants integrate light and temperature signals, for example, via light receptors and the circadian clock. CONSTITUTIVE PHOTOMORPHOGENESIS 1 (COP1) regulates light signaling and is necessary for responding to temperature. We show that COP1 acts as a temperature-dependent switch, becoming activated by a warm temperature-induced conformational change. An intramolecular Val-Pro (VP) motif binds to the active site of COP1 at low temperatures, preventing substrate docking. At warmer temperatures, the VP motif becomes detached, enabling client proteins to bind and be degraded. This discovery explains how plants are able to obtain a precise readout of temperature within a given climate range.",
-   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Cell 刊载。原文未附结构化摘要。",
    "citation": "Cell. 2026",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43008727/",
    "date": "2026-11-10",
@@ -31321,7 +31952,7 @@
    "title_en": "Nicotianamine-driven nickel transport to sink organs underpins maize productivity.",
    "title_zh": "由尼古丁驱动的镍向下沉器官的运输是玉米生产力的基础。",
    "summary_en": "Nickel (Ni), the last essential trace element identified in plants, has long been enigmatic regarding the genetic basis underlying its homeostasis and its agricultural significance. Using genome-wide association analysis, we identified ZmNAET1 as a key transporter controlling Ni allocation to seeds. Mechanistically, ZmNAET1 mediates nicotianamine secretion and enables nicotianamine-dependent phloem loading of Ni in nodes and subsequent Ni translocation into sink organs. Mutants lacking ZmNAET1 exhibit significant yield penalties, decreased seed germination velocity, and drastically shortened seed longevity. In an irreplaceable role, supplemented Ni fully rescued seed germination and proper vegetative development of the mutants. We show that NAET1-dependent delivery of Ni to urease is essen",
-   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Cell 刊载。原文未附结构化摘要。",
    "citation": "Cell. 2026",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43008726/",
    "date": "2026-11-10",
@@ -32519,7 +33150,7 @@
    "title_en": "Reconstructing developmental and disease progression with sample-level embeddings.",
    "title_zh": "利用样本水平嵌入重建发育与疾病进展",
    "summary_en": "Single-cell genomics is transformative for characterizing cellular heterogeneity, but many biological questions require comparing samples rather than individual cells. Typical analyses compare \"case\" and \"control\" groups, ignoring sample-level variation within them. Here, we present scSLIDE (single-cell sample-level inference using density estimation), a framework that transforms each sample's single-cell data into a compact profile describing where its cells are distributed in high-dimensional space. By comparing these density profiles, scSLIDE calculates embeddings to characterize variation across samples. We implement scSLIDE in version 6 of our Seurat package and apply it to COVID-19 infection, Alzheimer's disease, and zebrafish embryogenesis. scSLIDE reveals patient subgroups, reconst",
-   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Cell 刊载。原文未附结构化摘要。",
    "citation": "Cell. 2026",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43003088/",
    "date": "2026-11-09",

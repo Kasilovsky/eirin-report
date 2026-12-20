@@ -1,8 +1,8 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-19T05:59:54+00:00",
+ "generated_at": "2026-12-20T05:58:13+00:00",
  "window_days": 180,
- "count": 1979,
+ "count": 2003,
  "journals": [
   {
    "abbr": "N Engl J Med",
@@ -12,7 +12,7 @@
   {
    "abbr": "Lancet",
    "name": "The Lancet",
-   "count": 277
+   "count": 301
   },
   {
    "abbr": "JAMA",
@@ -42,7 +42,7 @@
  ],
  "failures": [],
  "stats": {
-  "translate_used": 23,
+  "translate_used": 0,
   "cache_size": 1899,
   "translate_fails": 5
  },
@@ -137,18 +137,30 @@
    "title_en": "Natural ligand-based CAR T-cell therapy targeting BCMA and TACI for relapsed or refractory multiple myeloma (TriPRIL): a non-randomised, phase 1, first-in-human trial.",
    "title_zh": "靶向 BCMA 和 TACI 的基于天然配体的 CAR T 细胞疗法用于治疗复发性或难治性多发性骨髓瘤（TriPRIL）：一项非随机、1 期、首次人体试验。",
    "summary_en": "BACKGROUND: Functional loss of B-cell maturation antigen (BCMA) is a recognised mechanism of relapse after BCMA-directed chimeric antigen receptor (CAR) T-cell therapy in patients with relapsed or refractory multiple myeloma. Targeting multiple tumour antigens simultaneously with a single CAR has the potential to mitigate antigen escape and prolong disease responses. Transmembrane activator and CAML interactor (TACI) and BCMA are both highly expressed on most myeloma cells and bind to the same natural ligand-a proliferation-inducing ligand (APRIL). We designed TriPRIL, a CAR that uses an engineered trimeric form of APRIL, to target both BCMA and TACI. We aimed to establish the safety, tolerability, preliminary efficacy, and recommended phase 2 dose of autologous TriPRIL CAR T cells. METHOD",
-   "summary_zh": "【研究论文】Lancet 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【I 期临床试验】Lancet 刊载。结论要点见下方原文摘要。",
    "citation": "Lancet. 2027; 408(10573): 2675-2689",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43044617/",
    "date": "2027-12-19",
    "authors": "Puliafito BR, Graham CE, Raje NS, Yee AJ, Cirstea DD, Branagan AR",
    "author_count": 16,
    "doi": "10.1016/S0140-6736(26)01806-4",
-   "study_type": "研究论文",
+   "study_type": "I 期临床试验",
    "pubtypes": [
-    "Journal Article"
+    "Journal Article",
+    "Clinical Trial, Phase I"
    ],
-   "mesh": [],
+   "mesh": [
+    "Humans",
+    "Multiple Myeloma",
+    "B-Cell Maturation Antigen",
+    "Female",
+    "Immunotherapy, Adoptive",
+    "Male",
+    "Middle Aged",
+    "Transmembrane Activator and CAML Interactor Protein",
+    "Aged",
+    "Receptors, Chimeric Antigen"
+   ],
    "departments": [
     "综合"
    ]
@@ -232,9 +244,14 @@
     "Journal Article",
     "Review"
    ],
-   "mesh": [],
+   "mesh": [
+    "Humans",
+    "Retinoblastoma",
+    "Retinal Neoplasms"
+   ],
    "departments": [
-    "综合"
+    "肿瘤",
+    "眼科"
    ]
   },
   {
@@ -295,6 +312,627 @@
    "mesh": [],
    "departments": [
     "移植"
+   ]
+  },
+  {
+   "pmid": "41421841",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Home.",
+   "title_zh": "",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2026; 406(10522): 2989-2990",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/41421841/",
+   "date": "2026-12-20",
+   "authors": "Wakefield D",
+   "author_count": 1,
+   "doi": "10.1016/S0140-6736(25)02467-5",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "41421840",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Department of Error.",
+   "title_zh": "勘误。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2026; 406(10522): 2926",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/41421840/",
+   "date": "2026-12-20",
+   "authors": "",
+   "author_count": 0,
+   "doi": "10.1016/S0140-6736(25)02551-6",
+   "study_type": "",
+   "pubtypes": [
+    "Published Erratum"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "41421839",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "The diabetic foot after SWHSI-2: healing is not one size fits all - Authors' reply.",
+   "title_zh": "SWHSI-2之后的糖尿病足：愈合并非千篇一律——作者回复",
+   "summary_en": "",
+   "summary_zh": "【通信】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2026; 406(10522): 2925-2926",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/41421839/",
+   "date": "2026-12-20",
+   "authors": "Arundel C, Mandefield L, Fairhurst C, Gkekas A, Chetter I",
+   "author_count": 5,
+   "doi": "10.1016/S0140-6736(25)02247-0",
+   "study_type": "通信",
+   "pubtypes": [
+    "Letter"
+   ],
+   "mesh": [],
+   "departments": [
+    "内分泌/代谢"
+   ]
+  },
+  {
+   "pmid": "41421838",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "The diabetic foot after SWHSI-2: healing is not one size fits all.",
+   "title_zh": "SWHSI-2之后的糖尿病足：愈合并非千篇一律",
+   "summary_en": "",
+   "summary_zh": "【通信】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2026; 406(10522): 2924-2925",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/41421838/",
+   "date": "2026-12-20",
+   "authors": "Vas P, Chong P",
+   "author_count": 2,
+   "doi": "10.1016/S0140-6736(25)02070-7",
+   "study_type": "通信",
+   "pubtypes": [
+    "Letter"
+   ],
+   "mesh": [],
+   "departments": [
+    "内分泌/代谢"
+   ]
+  },
+  {
+   "pmid": "41421837",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "The need for metabolic health stratification in global obesity forecasts - Authors' reply.",
+   "title_zh": "全球肥胖预测中需要按代谢健康进行分层——作者回复",
+   "summary_en": "",
+   "summary_zh": "【通信】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2026; 406(10522): 2923-2924",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/41421837/",
+   "date": "2026-12-20",
+   "authors": "Hay SI, Ng M, Gakidou E, Murray CJL",
+   "author_count": 4,
+   "doi": "10.1016/S0140-6736(25)02312-8",
+   "study_type": "通信",
+   "pubtypes": [
+    "Letter"
+   ],
+   "mesh": [],
+   "departments": [
+    "内分泌/代谢"
+   ]
+  },
+  {
+   "pmid": "41421836",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "The need for metabolic health stratification in global obesity forecasts.",
+   "title_zh": "全球肥胖预测中需要按代谢健康进行分层",
+   "summary_en": "",
+   "summary_zh": "【通信】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2026; 406(10522): 2923",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/41421836/",
+   "date": "2026-12-20",
+   "authors": "Fauchier L, Guglieri M, Fauchier G",
+   "author_count": 3,
+   "doi": "10.1016/S0140-6736(25)01234-6",
+   "study_type": "通信",
+   "pubtypes": [
+    "Letter"
+   ],
+   "mesh": [],
+   "departments": [
+    "内分泌/代谢"
+   ]
+  },
+  {
+   "pmid": "41421835",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Cerebral palsy: an update on its early detection - Authors' reply.",
+   "title_zh": "脑性瘫痪：早期识别的最新进展——作者回复",
+   "summary_en": "",
+   "summary_zh": "【通信】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2026; 406(10522): 2922-2923",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/41421835/",
+   "date": "2026-12-20",
+   "authors": "Novak I, Jackman M, Finch-Edmondson M, Fahey M",
+   "author_count": 4,
+   "doi": "10.1016/S0140-6736(25)02311-6",
+   "study_type": "通信",
+   "pubtypes": [
+    "Letter"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "41421834",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Cerebral palsy: an update on its early detection.",
+   "title_zh": "脑性瘫痪：早期识别的最新进展",
+   "summary_en": "",
+   "summary_zh": "【通信】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2026; 406(10522): 2921-2922",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/41421834/",
+   "date": "2026-12-20",
+   "authors": "Hadders-Algra M, Tacke U, Pietz J, Philippi H",
+   "author_count": 4,
+   "doi": "10.1016/S0140-6736(25)02310-4",
+   "study_type": "通信",
+   "pubtypes": [
+    "Letter"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "41421833",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Offline: Watching the watchers (part 3).",
+   "title_zh": "线下：注视注视者（第3部分）",
+   "summary_en": "",
+   "summary_zh": "【述评】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2026; 406(10522): 2878",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/41421833/",
+   "date": "2026-12-20",
+   "authors": "Horton R",
+   "author_count": 1,
+   "doi": "10.1016/S0140-6736(25)02516-4",
+   "study_type": "述评",
+   "pubtypes": [
+    "Editorial"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "41421831",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Oral small-molecule GLP-1 receptor agonist for type 2 diabetes and obesity.",
+   "title_zh": "口服小分子GLP-1受体激动剂治疗2型糖尿病和肥胖",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2026; 406(10522): 2866-2868",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/41421831/",
+   "date": "2026-12-20",
+   "authors": "Chow EW, Chow E",
+   "author_count": 2,
+   "doi": "10.1016/S0140-6736(25)02381-5",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "内分泌/代谢"
+   ]
+  },
+  {
+   "pmid": "41421830",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "2025: an annus horribilis for health in the USA.",
+   "title_zh": "2025年：美国卫生的灾难之年",
+   "summary_en": "",
+   "summary_zh": "【述评】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2026; 406(10522): 2865",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/41421830/",
+   "date": "2026-12-20",
+   "authors": "The Lancet",
+   "author_count": 1,
+   "doi": "10.1016/S0140-6736(25)02588-7",
+   "study_type": "述评",
+   "pubtypes": [
+    "Editorial"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "41397404",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Gender-based violence and displacement in Darfur's war.",
+   "title_zh": "达尔富尔战争中的性别暴力与流离失所",
+   "summary_en": "",
+   "summary_zh": "【通信】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2026; 406(10522): 2919-2920",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/41397404/",
+   "date": "2026-12-20",
+   "authors": "Hassan IN, Ahmed S",
+   "author_count": 2,
+   "doi": "10.1016/S0140-6736(25)02384-0",
+   "study_type": "通信",
+   "pubtypes": [
+    "Letter"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "41391463",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Darfur's humanitarian emergency: a call for immediate action.",
+   "title_zh": "达尔富尔人道主义紧急状况：呼吁立即行动",
+   "summary_en": "",
+   "summary_zh": "【通信】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2026; 406(10522): 2919",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/41391463/",
+   "date": "2026-12-20",
+   "authors": "Siddig EE, Azhary A, Ahmed AE, Muvunyi CM",
+   "author_count": 4,
+   "doi": "10.1016/S0140-6736(25)02383-9",
+   "study_type": "通信",
+   "pubtypes": [
+    "Letter"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "41391461",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Russia's health workers complicit in abducting Ukraine's children.",
+   "title_zh": "俄罗斯卫生工作者参与绑架乌克兰儿童",
+   "summary_en": "",
+   "summary_zh": "【通信】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2026; 406(10522): 2921",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/41391461/",
+   "date": "2026-12-20",
+   "authors": "Farrenkopf P, Poltavets U, Howarth C, Raymond NA, Poole DN",
+   "author_count": 5,
+   "doi": "10.1016/S0140-6736(25)02388-8",
+   "study_type": "通信",
+   "pubtypes": [
+    "Letter"
+   ],
+   "mesh": [],
+   "departments": [
+    "儿科"
+   ]
+  },
+  {
+   "pmid": "41317743",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "US CDC: a public health agency in critical condition.",
+   "title_zh": "美国CDC：一家处于危急状态的公共卫生机构",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2026; 406(10522): 2874-2877",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/41317743/",
+   "date": "2026-12-20",
+   "authors": "Houry D, Jernigan D, Daskalakis D",
+   "author_count": 3,
+   "doi": "10.1016/S0140-6736(25)02353-0",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "公共卫生"
+   ]
+  },
+  {
+   "pmid": "41275880",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Neoadjuvant quadruplet chemotherapy PAXG for pancreatic cancer.",
+   "title_zh": "胰腺癌新辅助四药化疗PAXG",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2026; 406(10522): 2868-2870",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/41275880/",
+   "date": "2026-12-20",
+   "authors": "Bredin P, Koerkamp BG, O'Kane GM",
+   "author_count": 3,
+   "doi": "10.1016/S0140-6736(25)01864-1",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "肿瘤",
+    "消化器"
+   ]
+  },
+  {
+   "pmid": "41275879",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Preoperative mFOLFIRINOX versus PAXG for stage I-III resectable and borderline resectable pancreatic ductal adenocarcinoma (PACT-21 CASSANDRA): results of the first randomisation analysis of a randomised, open-label, 2 × 2 factorial phase 3 trial.",
+   "title_zh": "术前mFOLFIRINOX与PAXG治疗I-III期可切除及交界可切除胰腺导管腺癌（PACT-21 CASSANDRA）：一项随机、开放标签、2×2析因3期试验首次随机化分析结果",
+   "summary_en": "BACKGROUND: Perioperative chemotherapy is a standard option for treatment of patients with resectable and borderline resectable pancreatic ductal adenocarcinoma (PDAC). This study aimed to assess the superiority of PAXG (cisplatin, nab-paclitaxel, capecitabine, and gemcitabine) over mFOLFIRINOX (modified fluorouracil, leucovorin, irinotecan, and oxaliplatin) in this population. METHODS: CASSANDRA is a randomised, open-label, 2 × 2 factorial phase 3 trial, involving 17 Italian academic hospitals. Eligible patients were aged 18-75 years with pathologically confirmed resectable or borderline resectable PDAC. Randomisation was performed by a central web-based system using R-code lists with a computerised algorithm. The design adopted a 1:1 randomisation, with a block stratification by centre a",
+   "summary_zh": "【随机对照试验】Lancet 刊载。结论要点见下方原文摘要。",
+   "citation": "Lancet. 2026; 406(10522): 2945-2956",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/41275879/",
+   "date": "2026-12-20",
+   "authors": "Reni M, Macchini M, Orsi G, Procaccio L, Malleo G, Carconi C",
+   "author_count": 25,
+   "doi": "10.1016/S0140-6736(25)01685-X",
+   "study_type": "随机对照试验",
+   "pubtypes": [
+    "Journal Article",
+    "Randomized Controlled Trial",
+    "Clinical Trial, Phase III",
+    "Multicenter Study"
+   ],
+   "mesh": [
+    "Humans",
+    "Middle Aged",
+    "Female",
+    "Male",
+    "Antineoplastic Combined Chemotherapy Protocols",
+    "Pancreatic Neoplasms",
+    "Carcinoma, Pancreatic Ductal",
+    "Leucovorin",
+    "Fluorouracil",
+    "Aged"
+   ],
+   "departments": [
+    "肿瘤",
+    "消化器"
+   ]
+  },
+  {
+   "pmid": "41275877",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Methoxyflurane: a promising non-intravenous, non-opioid analgesic.",
+   "title_zh": "甲氧氟烷：一种有前景的非静脉、非阿片类镇痛药",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2026; 406(10522): 2870-2872",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/41275877/",
+   "date": "2026-12-20",
+   "authors": "April MD, Schauer SG",
+   "author_count": 2,
+   "doi": "10.1016/S0140-6736(25)01532-6",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "41275876",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Comparison of inhalational methoxyflurane, intranasal fentanyl, and intravenous morphine for treatment of prehospital acute pain in Norway (PreMeFen): a randomised, non-inferiority, three-arm, phase 3 trial.",
+   "title_zh": "挪威院前急性疼痛治疗中吸入甲氧氟烷、鼻内芬太尼与静脉吗啡的比较（PreMeFen）：一项随机、非劣效性、三臂3期试验",
+   "summary_en": "BACKGROUND: Adequate pain control is essential; however, acute pain is often undertreated in prehospital care. This study aimed to evaluate three analgesic regimens for treating acute pain in an ambulance setting. METHODS: PreMeFen is a randomised, open-label, non-inferiority, three-arm, phase 3 trial conducted in the working areas of the ground ambulance service of the Innlandet Hospital Trust, Norway. Patients aged 18-69 years and 70 years and older with traumatic or medical acute pain scoring 4 or higher on the Numeric Rating Scale (NRS) were randomly assigned (1:1:1) to receive in titration doses 3 mL inhalational methoxyflurane, 50 μg or 100 μg intranasal fentanyl, or 0·05 mg/kg or 0·1 mg/kg intravenous morphine, respectively, depending on the age group. The primary endpoint was chang",
+   "summary_zh": "【随机对照试验】Lancet 刊载。结论要点见下方原文摘要。",
+   "citation": "Lancet. 2026; 406(10522): 2957-2967",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/41275876/",
+   "date": "2026-12-20",
+   "authors": "Simensen R, Fjose LO, Thorsen K, Olsen IC, Rehn M, Hagemo J",
+   "author_count": 8,
+   "doi": "10.1016/S0140-6736(25)01575-2",
+   "study_type": "随机对照试验",
+   "pubtypes": [
+    "Journal Article",
+    "Clinical Trial, Phase III",
+    "Randomized Controlled Trial",
+    "Comparative Study"
+   ],
+   "mesh": [
+    "Humans",
+    "Fentanyl",
+    "Morphine",
+    "Methoxyflurane",
+    "Middle Aged",
+    "Male",
+    "Female",
+    "Acute Pain",
+    "Aged",
+    "Adult"
+   ],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "41275875",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Orforglipron, an oral small-molecule GLP-1 receptor agonist, for the treatment of obesity in people with type 2 diabetes (ATTAIN-2): a phase 3, double-blind, randomised, multicentre, placebo-controlled trial.",
+   "title_zh": "口服小分子GLP-1受体激动剂Orforglipron治疗2型糖尿病患者的肥胖（ATTAIN-2）：一项3期、双盲、随机、多中心、安慰剂对照试验",
+   "summary_en": "BACKGROUND: Obesity is a chronic disease that significantly contributes to type 2 diabetes and its complications. We aimed to evaluate orforglipron, an oral small-molecule (non-peptide) GLP-1 receptor agonist, for obesity treatment in adults with type 2 diabetes. METHODS: This 72-week, phase 3, double-blind, placebo-controlled trial was conducted across 136 sites in ten countries. Participants with a BMI of 27 kg/m2 or higher and glycated haemoglobin (HbA1c) of 7-10% (53-86 mmol/mol) were randomly assigned (1:1:1:2) to once-daily orforglipron 6 mg, 12 mg, 36 mg, or placebo. The primary endpoint was the mean percent change in bodyweight from baseline to week 72. The treatment regimen estimand (using data from all randomly assigned participants, regardless of intercurrent events) was the pri",
+   "summary_zh": "【随机对照试验】Lancet 刊载。结论要点见下方原文摘要。",
+   "citation": "Lancet. 2026; 406(10522): 2927-2944",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/41275875/",
+   "date": "2026-12-20",
+   "authors": "Horn DB, Ryan DH, Kis SG, Alves B, Mu Y, Kim SG",
+   "author_count": 14,
+   "doi": "10.1016/S0140-6736(25)02165-8",
+   "study_type": "随机对照试验",
+   "pubtypes": [
+    "Journal Article",
+    "Randomized Controlled Trial",
+    "Multicenter Study",
+    "Clinical Trial, Phase III"
+   ],
+   "mesh": [
+    "Adult",
+    "Aged",
+    "Female",
+    "Humans",
+    "Male",
+    "Middle Aged",
+    "Administration, Oral",
+    "Body Mass Index",
+    "Diabetes Mellitus, Type 2",
+    "Double-Blind Method"
+   ],
+   "departments": [
+    "内分泌/代谢"
+   ]
+  },
+  {
+   "pmid": "41240965",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Exploring CAR NK-cell therapy for refractory lupus.",
+   "title_zh": "探索CAR NK细胞疗法治疗难治性狼疮",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2026; 406(10522): 2872-2874",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/41240965/",
+   "date": "2026-12-20",
+   "authors": "Hoi A",
+   "author_count": 1,
+   "doi": "10.1016/S0140-6736(25)01949-X",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "免疫/风湿"
+   ]
+  },
+  {
+   "pmid": "41240964",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Efficacy and safety of allogeneic CD19 CAR NK-cell therapy in systemic lupus erythematosus: a case series in China.",
+   "title_zh": "异基因CD19 CAR NK细胞治疗系统性红斑狼疮的疗效与安全性：中国病例系列",
+   "summary_en": "BACKGROUND: Lately, autologous CD19-targeting chimeric antigen receptor (CAR) T cells have shown excellent efficacy in treatment of autoimmune diseases, but with great safety concerns, such as infections. In this study, we aimed to evaluate the safety, tolerability, and efficacy of allogeneic CD19 CAR natural killer (NK)-cell therapy in patients with relapsed or refractory systemic lupus erythematosus (SLE). METHODS: In this open-label, single-arm, prospective, first-in-human case series, we evaluated allogeneic CD19 CAR NK-cell therapy in adult patients (aged 18-65 years) with relapsed or refractory SLE at one site in China. Patients who had received at least two previous standard systemic therapies and continued to exhibit moderate-to-severe disease activity were eligible for inclusion. ",
+   "summary_zh": "【I 期临床试验】Lancet 刊载。结论要点见下方原文摘要。",
+   "citation": "Lancet. 2026; 406(10522): 2968-2979",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/41240964/",
+   "date": "2026-12-20",
+   "authors": "Gao J, Li M, Sun M, Yu Y, Kong R, Xu X",
+   "author_count": 13,
+   "doi": "10.1016/S0140-6736(25)01671-X",
+   "study_type": "I 期临床试验",
+   "pubtypes": [
+    "Clinical Trial, Phase I",
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "mesh": [
+    "Adolescent",
+    "Adult",
+    "Aged",
+    "Female",
+    "Humans",
+    "Male",
+    "Middle Aged",
+    "Young Adult",
+    "Antigens, CD19",
+    "China"
+   ],
+   "departments": [
+    "免疫/风湿"
+   ]
+  },
+  {
+   "pmid": "41207308",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Amylin and the renin-angiotensin system: risk or opportunity in amylin-based therapy?",
+   "title_zh": "胰淀素与肾素-血管紧张素系统：基于胰淀素的治疗是风险还是机遇？",
+   "summary_en": "We hypothesise that amylin receptor agonists (eg, pramlintide) and dual amylin and calcitonin-receptor agonists (eg, cagrilintide), which are emerging treatments for obesity and type 2 diabetes, can activate the renin-angiotensin system (RAS) and potentially undermine the cardiorenal benefits of these therapies. Paradoxically, new-generation amylin-based therapies, such as CagriSema, showed substantial blood pressure reductions in phase 3 trials. Beyond amylin's weight loss-mediated effects, we hypothesise that concurrent use of RAS inhibitors (angiotensin-converting enzyme [ACE] inhibitors or angiotensin-receptor blockers) redirects amylin-induced RAS activation towards the protective alternative RAS pathway, which is characterised by vasodilatory, anti-inflammatory, and antiproliferative",
+   "summary_zh": "【综述】Lancet 刊载。结论要点见下方原文摘要。",
+   "citation": "Lancet. 2026; 406(10522): 2980-2983",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/41207308/",
+   "date": "2026-12-20",
+   "authors": "Muskiet MHA, Nardone M, Rensen PCN, Cherney DZI, Cooper ME",
+   "author_count": 5,
+   "doi": "10.1016/S0140-6736(25)01776-3",
+   "study_type": "综述",
+   "pubtypes": [
+    "Journal Article",
+    "Review",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "mesh": [
+    "Humans",
+    "Renin-Angiotensin System",
+    "Islet Amyloid Polypeptide",
+    "Diabetes Mellitus, Type 2",
+    "Angiotensin-Converting Enzyme Inhibitors",
+    "Amylin Receptor Agonists",
+    "Obesity",
+    "Angiotensin Receptor Antagonists"
+   ],
+   "departments": [
+    "内分泌/代谢"
+   ]
+  },
+  {
+   "pmid": "41202830",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Lessons from Africa: health diplomacy in HIV prevention.",
+   "title_zh": "来自非洲的经验：HIV预防中的卫生外交",
+   "summary_en": "",
+   "summary_zh": "【综述】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2026; 406(10522): 2984-2988",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/41202830/",
+   "date": "2026-12-20",
+   "authors": "Karim QA",
+   "author_count": 1,
+   "doi": "10.1016/S0140-6736(25)01976-2",
+   "study_type": "综述",
+   "pubtypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
    ]
   },
   {
@@ -11209,7 +11847,7 @@
    "title_en": "Human papillomavirus (HPV) infection, vaccination, and cervical screening in Britain from 1999 to 2024: findings from the repeated cross-sectional National Surveys of Sexual Attitudes and Lifestyles (Natsal).",
    "title_zh": "1999年至2024年英国的人乳头瘤病毒（HPV）感染、疫苗接种和宫颈筛查：来自重复性横断面全国性态度和生活方式调查（Natsal）的结果。",
    "summary_en": "BACKGROUND: Human papillomavirus (HPV) vaccination and cervical screening have substantially reduced overall cervical cancer risk, but differences in uptake must be quantified to inform equitable access. This study aimed to provide population-level evidence of the impact of HPV vaccination on HPV types 16 and 18 (hereafter HPV-16/18) prevalence in England, Scotland, and Wales (hereafter Britain), and uptake of cervical cancer prevention interventions (ie, vaccination and screening), 15 years after the introduction of the vaccination programme in 2008. METHODS: We conducted the National Surveys of Sexual Attitudes and Lifestyles (Natsal), which are nationally representative, cross-sectional population surveys with individual-level data and HPV testing of biosamples. Data from Natsal-2 (1999",
-   "summary_zh": "【研究论文】Lancet 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Lancet 刊载。原文未附结构化摘要。",
    "citation": "Lancet. 2026; 408(10571): 2449-2460",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43078110/",
    "date": "2026-12-05",
@@ -11290,7 +11928,7 @@
    "title_en": "Reproductive health in women in Britain from 2010 to 2024: findings from repeated, cross-sectional National Surveys of Sexual Attitudes and Lifestyles (Natsal).",
    "title_zh": "2010年至2024年英国女性的生殖健康：来自重复性横断面全国性态度和生活方式调查（Natsal）的结果。",
    "summary_en": "BACKGROUND: Major policy and funding shifts threaten access to essential reproductive services and reproductive autonomy in Britain (England, Scotland, and Wales) amid growing attention towards hormone hesitancy and declining birth rates. We report on prevalence, changes, and sociodemographic differences in reproductive health indicators among women of reproductive age in Britain from 2010 to 2024. METHODS: Britain's National Surveys of Sexual Attitudes and Lifestyles (Natsal) are cross-sectional, nationally representative surveys (Natsal-3 Sept 6, 2010, to Aug 31, 2012; Natsal-4 Sept 20, 2022, to April 5, 2024). Using 3198 Natsal-4 probability sample participants (assigned female at birth, aged 16-54 years, and reported vaginal sex ever), we estimated weighted prevalences of key health in",
-   "summary_zh": "【研究论文】Lancet 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Lancet 刊载。原文未附结构化摘要。",
    "citation": "Lancet. 2026; 408(10571): 2437-2448",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43057276/",
    "date": "2026-12-05",
@@ -11348,7 +11986,7 @@
    "title_en": "Strengthening health systems to prioritise, provide care, and prevent osteoarthritis: a roadmap for global health policy.",
    "title_zh": "加强卫生系统以优先考虑、提供护理和预防骨关节炎：全球卫生政策路线图。",
    "summary_en": "By 2050, almost 1 billion people are expected to live with osteoarthritis-a disabling musculoskeletal condition with currently no cure. Despite its burden and costs, osteoarthritis remains largely invisible in national and global health agendas, is poorly integrated within service models for other chronic health conditions, and is frequently perceived as inevitable with ageing and associated with limited therapeutic options. This context drives an osteoarthritis identity problem that fuels frustration among those living with the disease and health-care professionals, perpetuates stigma and inequities, undermines access to effective interventions, and crucially, deprioritises osteoarthritis in health policy. How can health systems be strengthened to mitigate the burden of disease and priori",
-   "summary_zh": "【综述】Lancet 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【综述】Lancet 刊载。原文未附结构化摘要。",
    "citation": "Lancet. 2026; 408(10571): 2475-2492",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42860133/",
    "date": "2026-12-05",
@@ -11381,7 +12019,7 @@
    "title_en": "A trembling detour to the diagnosis of encephalitis: a neuroborreliosis case report.",
    "title_zh": "诊断脑炎的曲折之路：一例神经性莱姆病的病例报告。",
    "summary_en": "In this Clinical Rounds, we present a case of neuroborreliosis in a man aged 59 years who initially complained of headache, tremor, and hiccups. Diagnosis was delayed, partly due to an atypical presentation but mainly because subtle MRI findings were overlooked. There is emerging recognition that radial and patchy hyperintensities in cerebral peduncles, mesencephalon, and pons is a distinct MRI feature of neuroborreliosis. Dissemination of this knowledge could contribute to more timely and efficient diagnoses in future patients.",
-   "summary_zh": "【病例报告】Lancet 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【病例报告】Lancet 刊载。原文未附结构化摘要。",
    "citation": "Lancet. 2026; 408(10571): 2493-2496",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42810373/",
    "date": "2026-12-05",
@@ -11599,7 +12237,7 @@
    "title_en": "SYS6010 versus chemotherapy in EGFR tyrosine kinase inhibitor-resistant, EGFR-mutated advanced non-small-cell lung cancer (SYNSTAR01): interim analysis of a multicentre, open-label, randomised, phase 3 trial in China.",
    "title_zh": "SYS6010与化疗在EGFR酪氨酸激酶抑制剂耐药、EGFR突变的晚期非小细胞肺癌中的对比（SYNSTAR01）：一项在中国开展的多中心、开放标签、随机、III期试验的期中分析。",
    "summary_en": "BACKGROUND: SYS6010, an EGFR-targeting antibody-drug conjugate, has shown promising antitumour activity for non-small-cell lung cancer (NSCLC) in early-phase studies. SYNSTAR01 aimed to evaluate SYS6010 versus chemotherapy in patients with EGFR-mutated advanced NSCLC who progressed on EGFR tyrosine kinase inhibitor (TKI) therapy. Here we report the prespecified interim analysis. METHODS: In this open-label, randomised, phase 3 trial conducted at 65 hospitals across China, patients aged 18-75 years with pathologically confirmed locally advanced or metastatic NSCLC who harboured EGFR mutations and had developed disease progression after EGFR-TKI therapy were enrolled. Eligible patients were randomly assigned in a 1:1 ratio to receive SYS6010 4·8 mg/kg or pemetrexed 500 mg/m2 plus platinum-ba",
-   "summary_zh": "【研究论文】Lancet 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Lancet 刊载。原文未附结构化摘要。",
    "citation": "Lancet. 2026",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43139048/",
    "date": "2026-12-04",
@@ -12317,7 +12955,7 @@
    "title_en": "Autism.",
    "title_zh": "孤独症。",
    "summary_en": "In this Seminar, we highlight developments in the field of autism over the past decade. Autism was initially considered a rare childhood disorder, but based on clinical experience, increased awareness, and improved screening, has become a much more common and varied condition identified across the lifespan. Autism is a lifelong condition, though outcomes are highly variable. The condition is predominantly genetic, caused by the additive effect of both common and rare variants, probably with a small contribution of prenatal and perinatal environmental factors. No reliable biomarkers exist at an individual level and there are no medical treatments for core autism symptoms. Factors such as intellectual disability, seizures, spoken language level, and broader mental and physical health contrib",
-   "summary_zh": "【综述】Lancet 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【综述】Lancet 刊载。原文未附结构化摘要。",
    "citation": "Lancet. 2026",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43132084/",
    "date": "2026-12-03",
@@ -12341,7 +12979,7 @@
    "title_en": "High-dose or low-dose oxytocin for induction of labour in nulliparous women in the UK (iHOLDs): a double-blind, randomised controlled trial.",
    "title_zh": "英国未产妇催产使用大剂量或小剂量催产素（iHOLDs）：一项双盲、随机对照试验。",
    "summary_en": "BACKGROUND: Women who undergo induction of labour are often prescribed oxytocin. Optimal oxytocin dosing during induction of labour remains uncertain despite widespread use. We aimed to determine whether a high-dose oxytocin regimen reduced caesarean section rates without increasing maternal or neonatal morbidity compared with a standard-dose regimen in nulliparous women. METHODS: We performed a multicentre, parallel-group, double-blind, randomised controlled trial across 16 maternity units in England, Scotland, and Wales. Nulliparous women undergoing induction of labour, who required oxytocin after rupture of membranes, were included in the study. Participants were centrally randomly assigned (1:1) to receive either high-dose oxytocin (starting 4 mU/min, titrated to a maximum dose of 64 m",
-   "summary_zh": "【研究论文】Lancet 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Lancet 刊载。原文未附结构化摘要。",
    "citation": "Lancet. 2026",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43132083/",
    "date": "2026-12-03",
@@ -12364,7 +13002,7 @@
    "title_en": "Perioperative ketamine for prevention of chronic post-surgical pain: a multicentre randomised controlled clinical trial.",
    "title_zh": "围手术期使用氯胺酮预防慢性术后疼痛：一项多中心随机对照临床试验。",
    "summary_en": "BACKGROUND: Chronic post-surgical pain is a common and debilitating surgical complication. Ketamine, a WHO-listed essential medicine, is an N-methyl-D-aspartate receptor antagonist with unique anaesthetic and analgesic properties, now widely used in multimodal perioperative analgesia for major surgery but with dose-limiting psychomimetic side-effects. Meta-analysis of small trials suggests it might prevent progression of acute postoperative pain to chronic post-surgical pain. We aimed to determine the effectiveness and safety of perioperative ketamine to prevent chronic post-surgical pain after major surgery. METHODS: The ROCKet (Reduction of Chronic Post-Surgical Pain with Ketamine) trial was a multicentre, placebo-controlled, superiority randomised trial conducted in 36 acute care hospit",
-   "summary_zh": "【研究论文】Lancet 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Lancet 刊载。原文未附结构化摘要。",
    "citation": "Lancet. 2026",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43132082/",
    "date": "2026-12-03",
@@ -17736,7 +18374,7 @@
    "title_en": "Risvutatug rezetecan versus topotecan in patients with relapsed small-cell lung cancer in China (ARTEMIS-008): an open-label, multicentre, phase 3 randomised controlled trial.",
    "title_zh": "利司戊塔ug瑞泽替康对比拓扑替康用于中国复发小细胞肺癌患者（ARTEMIS-008）：一项开放标签、多中心、III期随机对照试验。",
    "summary_en": "BACKGROUND: Treatment options remain limited for relapsed small-cell lung cancer (SCLC) after first-line platinum-based therapy. Risvutatug rezetecan, a B7-H3-directed antibody-drug conjugate, showed promising antitumour activity in the phase 1 ARTEMIS-001 trial. We therefore assessed the efficacy and safety of risvutatug rezetecan versus topotecan in patients with relapsed SCLC. METHODS: This multicentre, open-label, randomised, phase 3 controlled trial (ARTEMIS-008) was conducted at 57 hospitals in 20 provinces or municipalities in China. Adult patients with SCLC that had progressed or relapsed after first-line platinum-based therapy were randomly assigned (1:1) to receive either intravenous risvutatug rezetecan 8·0 mg/kg every 3 weeks or intravenous topotecan 1·2 mg/m2 on days 1-5 of ea",
-   "summary_zh": "【研究论文】Lancet 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Lancet 刊载。原文未附结构化摘要。",
    "citation": "Lancet. 2026",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43112883/",
    "date": "2026-11-30",
@@ -17760,7 +18398,7 @@
    "title_en": "Treatment targets in moderately-to-severely active ulcerative colitis (VERDICT): a phase 4, randomised controlled trial.",
    "title_zh": "中度至重度活动性溃疡性结肠炎的治疗目标（VERDICT）：一项 4 期随机对照试验。",
    "summary_en": "BACKGROUND: Observational data support improved outcomes with more stringent treatment targets in ulcerative colitis. We aimed to prospectively identify the optimal treatment target to reduce ulcerative colitis-related complications. METHODS: VERDICT was a phase 4, randomised controlled trial undertaken at academic, community, and private centres in ten North American and European countries. We recruited adults (aged ≥18 years) with moderately-to-severely active ulcerative colitis (defined by a Mayo rectal bleeding subscore ≥1 and a Mayo endoscopic score ≥2 on centrally read flexible sigmoidoscopy). We randomly assigned (2:3:5) participants using an interactive web response system to treatment targeting corticosteroid-free symptomatic remission (Mayo rectal bleeding subscore 0; group 1), c",
-   "summary_zh": "【研究论文】Lancet 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Lancet 刊载。原文未附结构化摘要。",
    "citation": "Lancet. 2026",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43112882/",
    "date": "2026-11-30",
@@ -17830,7 +18468,7 @@
    "title_en": "Supplemental MRI screening for breast cancer in women identified as high risk using artificial intelligence in Sweden (ScreenTrustMRI): a randomised controlled trial.",
    "title_zh": "在瑞典使用人工智能对被鉴定为高风险的女性进行乳腺癌的补充性MRI筛查（ScreenTrustMRI）：一项随机对照试验。",
    "summary_en": "BACKGROUND: Screening mammography lowers breast cancer mortality but misses a substantial proportion of clinically important cancers, including node-positive disease and larger invasive tumours. MRI offers higher sensitivity but is constrained by cost and capacity. Efficient implementation in population screening requires precise identification of women who would derive greatest benefit. We aimed to show whether supplemental MRI after negative mammography reduces early detection failure among women predicted to be at high risk by use of artificial intelligence (AI). METHODS: This pragmatic, randomised controlled trial (ScreenTrustMRI) was conducted at Karolinska University Hospital, Sweden. Women aged 40-74 years, with negative screening mammograms in the national breast screening programm",
-   "summary_zh": "【研究论文】Lancet 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Lancet 刊载。原文未附结构化摘要。",
    "citation": "Lancet. 2026",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43112877/",
    "date": "2026-11-30",

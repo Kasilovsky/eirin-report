@@ -1,8 +1,369 @@
 {
  "schema_version": 2,
  "month": "2026-12",
- "count": 687,
+ "count": 711,
  "articles": [
+  {
+   "pmid": "41421841",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Home.",
+   "citation": "Lancet. 2026; 406(10522): 2989-2990",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/41421841/",
+   "date": "2026-12-20",
+   "authors": "Wakefield D",
+   "doi": "10.1016/S0140-6736(25)02467-5",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "41421840",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Department of Error.",
+   "title_zh": "勘误。",
+   "citation": "Lancet. 2026; 406(10522): 2926",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/41421840/",
+   "date": "2026-12-20",
+   "doi": "10.1016/S0140-6736(25)02551-6",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "41421839",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "The diabetic foot after SWHSI-2: healing is not one size fits all - Authors' reply.",
+   "citation": "Lancet. 2026; 406(10522): 2925-2926",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/41421839/",
+   "date": "2026-12-20",
+   "authors": "Arundel C, Mandefield L, Fairhurst C, Gkekas A, Chetter I",
+   "doi": "10.1016/S0140-6736(25)02247-0",
+   "study_type": "通信",
+   "departments": [
+    "内分泌/代谢"
+   ]
+  },
+  {
+   "pmid": "41421838",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "The diabetic foot after SWHSI-2: healing is not one size fits all.",
+   "citation": "Lancet. 2026; 406(10522): 2924-2925",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/41421838/",
+   "date": "2026-12-20",
+   "authors": "Vas P, Chong P",
+   "doi": "10.1016/S0140-6736(25)02070-7",
+   "study_type": "通信",
+   "departments": [
+    "内分泌/代谢"
+   ]
+  },
+  {
+   "pmid": "41421837",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "The need for metabolic health stratification in global obesity forecasts - Authors' reply.",
+   "citation": "Lancet. 2026; 406(10522): 2923-2924",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/41421837/",
+   "date": "2026-12-20",
+   "authors": "Hay SI, Ng M, Gakidou E, Murray CJL",
+   "doi": "10.1016/S0140-6736(25)02312-8",
+   "study_type": "通信",
+   "departments": [
+    "内分泌/代谢"
+   ]
+  },
+  {
+   "pmid": "41421836",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "The need for metabolic health stratification in global obesity forecasts.",
+   "citation": "Lancet. 2026; 406(10522): 2923",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/41421836/",
+   "date": "2026-12-20",
+   "authors": "Fauchier L, Guglieri M, Fauchier G",
+   "doi": "10.1016/S0140-6736(25)01234-6",
+   "study_type": "通信",
+   "departments": [
+    "内分泌/代谢"
+   ]
+  },
+  {
+   "pmid": "41421835",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Cerebral palsy: an update on its early detection - Authors' reply.",
+   "citation": "Lancet. 2026; 406(10522): 2922-2923",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/41421835/",
+   "date": "2026-12-20",
+   "authors": "Novak I, Jackman M, Finch-Edmondson M, Fahey M",
+   "doi": "10.1016/S0140-6736(25)02311-6",
+   "study_type": "通信",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "41421834",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Cerebral palsy: an update on its early detection.",
+   "citation": "Lancet. 2026; 406(10522): 2921-2922",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/41421834/",
+   "date": "2026-12-20",
+   "authors": "Hadders-Algra M, Tacke U, Pietz J, Philippi H",
+   "doi": "10.1016/S0140-6736(25)02310-4",
+   "study_type": "通信",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "41421833",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Offline: Watching the watchers (part 3).",
+   "citation": "Lancet. 2026; 406(10522): 2878",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/41421833/",
+   "date": "2026-12-20",
+   "authors": "Horton R",
+   "doi": "10.1016/S0140-6736(25)02516-4",
+   "study_type": "述评",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "41421831",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Oral small-molecule GLP-1 receptor agonist for type 2 diabetes and obesity.",
+   "citation": "Lancet. 2026; 406(10522): 2866-2868",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/41421831/",
+   "date": "2026-12-20",
+   "authors": "Chow EW, Chow E",
+   "doi": "10.1016/S0140-6736(25)02381-5",
+   "study_type": "研究论文",
+   "departments": [
+    "内分泌/代谢"
+   ]
+  },
+  {
+   "pmid": "41421830",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "2025: an annus horribilis for health in the USA.",
+   "citation": "Lancet. 2026; 406(10522): 2865",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/41421830/",
+   "date": "2026-12-20",
+   "authors": "The Lancet",
+   "doi": "10.1016/S0140-6736(25)02588-7",
+   "study_type": "述评",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "41397404",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Gender-based violence and displacement in Darfur's war.",
+   "citation": "Lancet. 2026; 406(10522): 2919-2920",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/41397404/",
+   "date": "2026-12-20",
+   "authors": "Hassan IN, Ahmed S",
+   "doi": "10.1016/S0140-6736(25)02384-0",
+   "study_type": "通信",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "41391463",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Darfur's humanitarian emergency: a call for immediate action.",
+   "citation": "Lancet. 2026; 406(10522): 2919",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/41391463/",
+   "date": "2026-12-20",
+   "authors": "Siddig EE, Azhary A, Ahmed AE, Muvunyi CM",
+   "doi": "10.1016/S0140-6736(25)02383-9",
+   "study_type": "通信",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "41391461",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Russia's health workers complicit in abducting Ukraine's children.",
+   "citation": "Lancet. 2026; 406(10522): 2921",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/41391461/",
+   "date": "2026-12-20",
+   "authors": "Farrenkopf P, Poltavets U, Howarth C, Raymond NA, Poole DN",
+   "doi": "10.1016/S0140-6736(25)02388-8",
+   "study_type": "通信",
+   "departments": [
+    "儿科"
+   ]
+  },
+  {
+   "pmid": "41317743",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "US CDC: a public health agency in critical condition.",
+   "citation": "Lancet. 2026; 406(10522): 2874-2877",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/41317743/",
+   "date": "2026-12-20",
+   "authors": "Houry D, Jernigan D, Daskalakis D",
+   "doi": "10.1016/S0140-6736(25)02353-0",
+   "study_type": "研究论文",
+   "departments": [
+    "公共卫生"
+   ]
+  },
+  {
+   "pmid": "41275880",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Neoadjuvant quadruplet chemotherapy PAXG for pancreatic cancer.",
+   "citation": "Lancet. 2026; 406(10522): 2868-2870",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/41275880/",
+   "date": "2026-12-20",
+   "authors": "Bredin P, Koerkamp BG, O'Kane GM",
+   "doi": "10.1016/S0140-6736(25)01864-1",
+   "study_type": "研究论文",
+   "departments": [
+    "肿瘤",
+    "消化器"
+   ]
+  },
+  {
+   "pmid": "41275879",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Preoperative mFOLFIRINOX versus PAXG for stage I-III resectable and borderline resectable pancreatic ductal adenocarcinoma (PACT-21 CASSANDRA): results of the first randomisation analysis of a randomised, open-label, 2 × 2 factorial phase 3 trial.",
+   "citation": "Lancet. 2026; 406(10522): 2945-2956",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/41275879/",
+   "date": "2026-12-20",
+   "authors": "Reni M, Macchini M, Orsi G, Procaccio L, Malleo G, Carconi C",
+   "doi": "10.1016/S0140-6736(25)01685-X",
+   "study_type": "随机对照试验",
+   "departments": [
+    "肿瘤",
+    "消化器"
+   ]
+  },
+  {
+   "pmid": "41275877",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Methoxyflurane: a promising non-intravenous, non-opioid analgesic.",
+   "citation": "Lancet. 2026; 406(10522): 2870-2872",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/41275877/",
+   "date": "2026-12-20",
+   "authors": "April MD, Schauer SG",
+   "doi": "10.1016/S0140-6736(25)01532-6",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "41275876",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Comparison of inhalational methoxyflurane, intranasal fentanyl, and intravenous morphine for treatment of prehospital acute pain in Norway (PreMeFen): a randomised, non-inferiority, three-arm, phase 3 trial.",
+   "citation": "Lancet. 2026; 406(10522): 2957-2967",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/41275876/",
+   "date": "2026-12-20",
+   "authors": "Simensen R, Fjose LO, Thorsen K, Olsen IC, Rehn M, Hagemo J",
+   "doi": "10.1016/S0140-6736(25)01575-2",
+   "study_type": "随机对照试验",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "41275875",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Orforglipron, an oral small-molecule GLP-1 receptor agonist, for the treatment of obesity in people with type 2 diabetes (ATTAIN-2): a phase 3, double-blind, randomised, multicentre, placebo-controlled trial.",
+   "citation": "Lancet. 2026; 406(10522): 2927-2944",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/41275875/",
+   "date": "2026-12-20",
+   "authors": "Horn DB, Ryan DH, Kis SG, Alves B, Mu Y, Kim SG",
+   "doi": "10.1016/S0140-6736(25)02165-8",
+   "study_type": "随机对照试验",
+   "departments": [
+    "内分泌/代谢"
+   ]
+  },
+  {
+   "pmid": "41240965",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Exploring CAR NK-cell therapy for refractory lupus.",
+   "citation": "Lancet. 2026; 406(10522): 2872-2874",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/41240965/",
+   "date": "2026-12-20",
+   "authors": "Hoi A",
+   "doi": "10.1016/S0140-6736(25)01949-X",
+   "study_type": "研究论文",
+   "departments": [
+    "免疫/风湿"
+   ]
+  },
+  {
+   "pmid": "41240964",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Efficacy and safety of allogeneic CD19 CAR NK-cell therapy in systemic lupus erythematosus: a case series in China.",
+   "citation": "Lancet. 2026; 406(10522): 2968-2979",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/41240964/",
+   "date": "2026-12-20",
+   "authors": "Gao J, Li M, Sun M, Yu Y, Kong R, Xu X",
+   "doi": "10.1016/S0140-6736(25)01671-X",
+   "study_type": "I 期临床试验",
+   "departments": [
+    "免疫/风湿"
+   ]
+  },
+  {
+   "pmid": "41207308",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Amylin and the renin-angiotensin system: risk or opportunity in amylin-based therapy?",
+   "citation": "Lancet. 2026; 406(10522): 2980-2983",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/41207308/",
+   "date": "2026-12-20",
+   "authors": "Muskiet MHA, Nardone M, Rensen PCN, Cherney DZI, Cooper ME",
+   "doi": "10.1016/S0140-6736(25)01776-3",
+   "study_type": "综述",
+   "departments": [
+    "内分泌/代谢"
+   ]
+  },
+  {
+   "pmid": "41202830",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Lessons from Africa: health diplomacy in HIV prevention.",
+   "citation": "Lancet. 2026; 406(10522): 2984-2988",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/41202830/",
+   "date": "2026-12-20",
+   "authors": "Karim QA",
+   "doi": "10.1016/S0140-6736(25)01976-2",
+   "study_type": "综述",
+   "departments": [
+    "综合"
+   ]
+  },
   {
    "pmid": "43212079",
    "journal": "BMJ",

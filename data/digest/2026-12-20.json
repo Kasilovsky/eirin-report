@@ -1,0 +1,244 @@
+{
+ "schema_version": 1,
+ "date": "2026-12-20",
+ "generated_at": "2026-12-20T05:58:33+00:00",
+ "provider": "deepseek-chat",
+ "degraded": false,
+ "window_days": 3,
+ "count": 10,
+ "items": [
+  {
+   "pmid": "43112881",
+   "journal": "Lancet",
+   "date": "2027-12-19",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43112881/",
+   "title_en": "Efficacy and safety of amlitelimab, a non-depleting anti-OX40 ligand antibody, as monotherapy in moderate-to-severe atopic dermatitis: results from the COAST-1 and COAST-2 randomised phase 3 trials.",
+   "study_type": "随机对照试验",
+   "departments": [
+    "儿科"
+   ],
+   "title_zh": "Amlitelimab（非清除型抗OX40配体抗体）单药治疗中重度特应性皮炎：COAST-1与COAST-2随机3期试验结果",
+   "one_liner": "Amlitelimab单药治疗中重度特应性皮炎，两项3期试验均达到主要终点。",
+   "key_finding": "COAST-1第24周vIGA-AD 0/1：4周组21%、12周组23% vs 安慰剂9%（差值10.9%、12.7%）；COAST-2：25%、26% vs 15%（差值10.0%、10.9%）。",
+   "why_it_matters": "为12岁及以上中重度特应性皮炎患者提供了一种新的单药治疗选择，且每4周或每12周给药均有效。",
+   "clinical_note": "纳入EASI≥16、vIGA-AD 3或4、瘙痒NRS≥4者；摘要未给出完整安全性数据。",
+   "evidence": "两项24周随机双盲安慰剂对照3期试验，共1190例，15/16国",
+   "tags": [
+    "皮肤科",
+    "特应性皮炎",
+    "生物制剂"
+   ],
+   "confidence": "high"
+  },
+  {
+   "pmid": "43014326",
+   "journal": "Lancet",
+   "date": "2027-12-19",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43014326/",
+   "title_en": "Trevogrumab (anti-GDF8) with or without garetosmab (anti-activin A) for prevention of muscle loss during semaglutide-induced weight reduction in people with obesity (COURAGE): a two-part, phase 2, double-blind, placebo-controlled, randomised trial.",
+   "study_type": "随机对照试验",
+   "departments": [
+    "内分泌/代谢"
+   ],
+   "title_zh": "Trevogrumab（抗GDF8）联合或不联合garetosmab（抗activin A）预防semaglutide减重期间的肌肉流失（COURAGE）：2期随机试验",
+   "one_liner": "加用trevogrumab可减轻semaglutide减重期间的瘦体重下降。",
+   "key_finding": "A部分第26周瘦体重变化：安慰剂组-6.6%；trevogrumab 200mg、400mg及400mg+garetosmab组较安慰剂分别高3.1%、2.7%、4.5%。",
+   "why_it_matters": "GLP-1受体激动剂减重伴随明显肌肉流失，联合抗GDF8抗体可能保留瘦体重，但需更多研究确认。",
+   "clinical_note": "美国60中心，BMI≥30的18-80岁人群；B部分25mg组瘦体重差异无统计学意义。",
+   "evidence": "2期双盲安慰剂对照随机试验，975例，美国60中心",
+   "tags": [
+    "内分泌科",
+    "肥胖",
+    "肌肉减少"
+   ],
+   "confidence": "high"
+  },
+  {
+   "pmid": "42785338",
+   "journal": "Lancet",
+   "date": "2027-12-19",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42785338/",
+   "title_en": "Faecal microbiota transplantation in irritable bowel syndrome (REFIT2): a randomised, double-blind, placebo-controlled, phase 3 trial.",
+   "study_type": "随机对照试验",
+   "departments": [
+    "移植"
+   ],
+   "title_zh": "粪菌移植治疗肠易激综合征（REFIT2）：随机双盲安慰剂对照3期试验",
+   "one_liner": "粪菌移植未显示对肠易激综合征的临床获益。",
+   "key_finding": "90天时IBS-SSS改善≥75分：供体粪菌组40%（119/299）vs 安慰剂组38%（57/151），绝对差1.9个百分点（95% CI -8.1至12.0；p=0.76）。",
+   "why_it_matters": "提示单纯调节肠道菌群可能不足以改善IBS症状，为临床不推荐该疗法提供依据。",
+   "clinical_note": "挪威5家医院，18-65岁中重度IBS（Rome IV，IBS-SSS≥175）；单次直肠灌肠给药。",
+   "evidence": "3期随机双盲安慰剂对照试验，450例，挪威5家医院",
+   "tags": [
+    "消化科",
+    "肠易激综合征",
+    "粪菌移植"
+   ],
+   "confidence": "high"
+  },
+  {
+   "pmid": "41275879",
+   "journal": "Lancet",
+   "date": "2026-12-20",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/41275879/",
+   "title_en": "Preoperative mFOLFIRINOX versus PAXG for stage I-III resectable and borderline resectable pancreatic ductal adenocarcinoma (PACT-21 CASSANDRA): results of the first randomisation analysis of a randomised, open-label, 2 × 2 factorial phase 3 trial.",
+   "study_type": "随机对照试验",
+   "departments": [
+    "肿瘤",
+    "消化器"
+   ],
+   "title_zh": "术前mFOLFIRINOX对比PAXG治疗I-III期可切除及交界可切除胰腺导管腺癌（PACT-21 CASSANDRA）：3期随机试验首次随机化分析",
+   "one_liner": "术前PAXG较mFOLFIRINOX显著延长可切除或交界可切除胰腺癌的无事件生存期。",
+   "key_finding": "中位EFS：PAXG 16.0个月（95% CI 12.4-19.8）vs mFOLFIRINOX 10.2个月（8.6-13.5）；HR 0.63（0.47-0.84），p=0.0018。",
+   "why_it_matters": "术前PAXG可能成为可切除或交界可切除胰腺导管腺癌的标准治疗选择，并作为未来试验的标准对照。",
+   "clinical_note": "意大利17家医院，18-75岁；≥3级不良事件PAXG 66% vs mFOLFIRINOX 61%；总生存随访仍在进行。",
+   "evidence": "3期开放标签2×2析因随机试验，260例，意大利17家医院",
+   "tags": [
+    "肿瘤科",
+    "胰腺癌",
+    "围手术期化疗"
+   ],
+   "confidence": "high"
+  },
+  {
+   "pmid": "41275876",
+   "journal": "Lancet",
+   "date": "2026-12-20",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/41275876/",
+   "title_en": "Comparison of inhalational methoxyflurane, intranasal fentanyl, and intravenous morphine for treatment of prehospital acute pain in Norway (PreMeFen): a randomised, non-inferiority, three-arm, phase 3 trial.",
+   "study_type": "随机对照试验",
+   "departments": [
+    "综合"
+   ],
+   "title_zh": "吸入甲氧氟烷、鼻内芬太尼与静脉吗啡治疗挪威院前急性疼痛的比较（PreMeFen）：一项随机、非劣效、三臂、3期试验",
+   "one_liner": "院前急性疼痛：吸入甲氧氟烷10分钟止痛效果不劣于鼻内芬太尼和静脉吗啡。",
+   "key_finding": "10分钟NRS评分变化：甲氧氟烷-3.31、芬太尼-1.98、吗啡-2.74；甲氧氟烷不劣于芬太尼（-1.33，95% CI -2.01至-0.64）和吗啡（-0.36，-1.03至0.31）；芬太尼不劣于吗啡未成立。",
+   "why_it_matters": "吸入甲氧氟烷无需静脉通路，可作为院前早期止痛的非静脉选择，为后续长效镇痛药争取时间。",
+   "clinical_note": "纳入18岁以上、NRS≥4的创伤或内科急性疼痛患者；按方案分析281例，开放标签设计。",
+   "evidence": "随机开放标签非劣效3期试验，338例随机，挪威救护车服务",
+   "tags": [
+    "急诊医学",
+    "院前急救",
+    "镇痛"
+   ],
+   "confidence": "high"
+  },
+  {
+   "pmid": "41275875",
+   "journal": "Lancet",
+   "date": "2026-12-20",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/41275875/",
+   "title_en": "Orforglipron, an oral small-molecule GLP-1 receptor agonist, for the treatment of obesity in people with type 2 diabetes (ATTAIN-2): a phase 3, double-blind, randomised, multicentre, placebo-controlled trial.",
+   "study_type": "随机对照试验",
+   "departments": [
+    "内分泌/代谢"
+   ],
+   "title_zh": "口服小分子GLP-1受体激动剂orforglipron治疗2型糖尿病合并肥胖（ATTAIN-2）：一项3期、双盲、随机、多中心、安慰剂对照试验",
+   "one_liner": "口服orforglipron 72周减重最高9.6%，优于安慰剂。",
+   "key_finding": "72周体重平均变化：6 mg -5.1%、12 mg -7.0%、36 mg -9.6%，安慰剂-2.5%（均p<0.0001）；HbA1c等指标显著改善；因不良事件停药6.1-9.9% vs 4.1%。",
+   "why_it_matters": "口服非肽类GLP-1受体激动剂为2型糖尿病合并肥胖者提供注射之外的减重选择。",
+   "clinical_note": "BMI≥27 kg/m2且HbA1c 7-10%；不良事件以轻中度胃肠道反应为主，多发生于剂量递增期。",
+   "evidence": "3期双盲安慰剂对照试验，1613例随机，10国136中心",
+   "tags": [
+    "内分泌科",
+    "肥胖",
+    "2型糖尿病"
+   ],
+   "confidence": "high"
+  },
+  {
+   "pmid": "43013837",
+   "journal": "N Engl J Med",
+   "date": "2026-12-17",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43013837/",
+   "title_en": "Intismeran Autogene plus Pembrolizumab for Resected Stage IIB to IV Melanoma.",
+   "study_type": "随机对照试验",
+   "departments": [
+    "肿瘤",
+    "皮肤",
+    "老年医学"
+   ],
+   "title_zh": "Intismeran Autogene联合pembrolizumab治疗已切除IIB至IV期黑色素瘤",
+   "one_liner": "个体化新抗原疗法联合pembrolizumab可延长已切除高危黑色素瘤的无复发生存。",
+   "key_finding": "24个月无复发生存82.2% vs 70.0%（P<0.001）；6个月后分段HR 0.42（95% CI 0.30-0.58）；远处转移无生存88.5% vs 80.2%（P=0.002）；≥3级不良事件23.6% vs 20.3%。",
+   "why_it_matters": "为完全切除的高危皮肤黑色素瘤辅助治疗提供个体化新抗原疫苗联合免疫检查点抑制剂的新策略。",
+   "clinical_note": "2:1随机，中位随访24.6个月；intismeran组8例（1.1%）因不良事件死亡，其中5例发生于给药前。",
+   "evidence": "3期双盲随机试验，1137例，中位随访24.6个月",
+   "tags": [
+    "肿瘤科",
+    "黑色素瘤",
+    "免疫治疗"
+   ],
+   "confidence": "high"
+  },
+  {
+   "pmid": "42911181",
+   "journal": "N Engl J Med",
+   "date": "2026-12-17",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42911181/",
+   "title_en": "Atacicept in IgA Nephropathy - Phase 3 Trial Final Efficacy Analysis.",
+   "study_type": "随机对照试验",
+   "departments": [
+    "综合"
+   ],
+   "title_zh": "Atacicept治疗IgA肾病——3期试验最终疗效分析",
+   "one_liner": "Atacicept可延缓并稳定IgA肾病患者的eGFR下降。",
+   "key_finding": "52周eGFR变化-0.11 vs -5.69 ml/min/1.73 m2（差值5.58，95% CI 3.68-7.48，P<0.001）；104周年化斜率-0.60 vs -5.60（差值5.00，P<0.001）；复合肾脏病进展5.1% vs 17.8%（HR 0.24）。",
+   "why_it_matters": "每周皮下注射atacicept显著减缓肾功能下降，可能减少进展至透析、移植或死亡的风险。",
+   "clinical_note": "活检确诊的成人IgA肾病患者；严重不良事件7.0% vs 15.4%，安慰剂组1例死亡。",
+   "evidence": "3期随机对照试验（ORIGIN 3），428例接受治疗",
+   "tags": [
+    "肾内科",
+    "IgA肾病",
+    "生物制剂"
+   ],
+   "confidence": "high"
+  },
+  {
+   "pmid": "42663312",
+   "journal": "N Engl J Med",
+   "date": "2026-12-17",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42663312/",
+   "title_en": "Aficamten for Symptomatic Nonobstructive Hypertrophic Cardiomyopathy.",
+   "study_type": "随机对照试验",
+   "departments": [
+    "综合"
+   ],
+   "title_zh": "Aficamten 治疗有症状的非梗阻性肥厚型心肌病",
+   "one_liner": "Aficamten 可改善非梗阻性 HCM 患者的运动能力和健康状况",
+   "key_finding": "36 周时 KCCQ-CSS 变化：aficamten 组 11.4 分，安慰剂组 8.4 分，差值 3.0 分（P=0.02）；峰值摄氧量差值 0.67 ml/kg/min（P=0.003）",
+   "why_it_matters": "非梗阻性 HCM 此前没有已证实的药物治疗，这项 3 期试验提示心肌肌球蛋白抑制剂可能带来获益",
+   "clinical_note": "LVEF 降至 50% 以下者 aficamten 组 10.5%、安慰剂组 0.8%，为可逆性；严重不良事件 20.2% vs 14.7%",
+   "evidence": "3 期双盲随机对照，517 例，多国",
+   "tags": [
+    "心血管",
+    "肥厚型心肌病",
+    "临床试验"
+   ],
+   "confidence": "high"
+  },
+  {
+   "pmid": "43160238",
+   "journal": "Lancet",
+   "date": "2027-12-19",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43160238/",
+   "title_en": "Ending violence against women: focusing on early intervention and prevention with boys and men.",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ],
+   "title_zh": "终结针对女性的暴力：聚焦男孩与男性的早期干预和预防",
+   "one_liner": "摘要未给出结果",
+   "key_finding": "摘要未给出结果",
+   "why_it_matters": "摘要未给出结果，无法判断该研究对临床或公共卫生的意义",
+   "clinical_note": "",
+   "evidence": "摘要未提供研究设计、样本量或地点",
+   "tags": [
+    "公共卫生",
+    "暴力预防",
+    "女性健康"
+   ],
+   "confidence": "low"
+  }
+ ]
+}

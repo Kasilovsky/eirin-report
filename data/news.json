@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-20T05:58:13+00:00",
+ "generated_at": "2026-12-21T07:00:07+00:00",
  "window_days": 180,
  "count": 2003,
  "journals": [
@@ -42,8 +42,8 @@
  ],
  "failures": [],
  "stats": {
-  "translate_used": 0,
-  "cache_size": 1899,
+  "translate_used": 5,
+  "cache_size": 1921,
   "translate_fails": 5
  },
  "articles": [
@@ -4190,17 +4190,16 @@
    "title_en": "Toward a Healthier Future Through Obesity Prevention and Care: The JAMA Summit Report on Obesity.",
    "title_zh": "通过预防和治疗肥胖迈向更健康的未来：《JAMA》肥胖症峰会报告。",
    "summary_en": "IMPORTANCE: Obesity is one of the most difficult challenges of the modern era, affecting more than 1 billion people worldwide. Nearly half of US adults and 1 in 5 US children meet the medical definition of having obesity, with major consequences for cardiometabolic, kidney, hepatic, pulmonary, musculoskeletal, reproductive, oncologic, and mental health. Obesity also carries social and economic harms through stigma, discrimination, and bias. OBSERVATIONS: Drivers of the obesity epidemic include changes in food production and consumption accompanied by social, economic, and technological shifts that reduce food preparation, disrupt sleep, and decrease physical activity. The burden of these changes is not equally distributed, with higher obesity prevalence among socioeconomically disadvantage",
-   "summary_zh": "【评论】JAMA 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】JAMA 刊载。结论要点见下方原文摘要。",
    "citation": "JAMA. 2026; 336(23): 2175-2185",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43042892/",
    "date": "2026-12-15",
    "authors": "Cappola AR, Angus DC, Ahima RS, Aronne LJ, Bibbins-Domingo K, Dawson L",
    "author_count": 54,
    "doi": "10.1001/jama.2026.19759",
-   "study_type": "评论",
+   "study_type": "研究论文",
    "pubtypes": [
-    "Journal Article",
-    "Comment"
+    "Journal Article"
    ],
    "mesh": [
     "Humans",

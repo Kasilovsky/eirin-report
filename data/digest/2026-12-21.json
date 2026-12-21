@@ -1,0 +1,241 @@
+{
+ "schema_version": 1,
+ "date": "2026-12-21",
+ "generated_at": "2026-12-21T07:00:26+00:00",
+ "provider": "deepseek-chat",
+ "degraded": false,
+ "window_days": 3,
+ "count": 10,
+ "items": [
+  {
+   "pmid": "43112881",
+   "journal": "Lancet",
+   "date": "2027-12-19",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43112881/",
+   "title_en": "Efficacy and safety of amlitelimab, a non-depleting anti-OX40 ligand antibody, as monotherapy in moderate-to-severe atopic dermatitis: results from the COAST-1 and COAST-2 randomised phase 3 trials.",
+   "study_type": "随机对照试验",
+   "departments": [
+    "儿科"
+   ],
+   "title_zh": "Amlitelimab（非清除型抗OX40L抗体）单药治疗中重度特应性皮炎：COAST-1与COAST-2随机3期试验结果",
+   "one_liner": "Amlitelimab单药治疗中重度特应性皮炎，两项3期试验均达到主要终点",
+   "key_finding": "COAST-1中，每4周和每12周给药组分别有21%和23%的患者达到vIGA-AD 0或1，安慰剂组为9%；COAST-2中分别为25%、26%和15%。",
+   "why_it_matters": "Amlitelimab是一种非清除型抗OX40L抗体，单药治疗即可改善皮损，为特应性皮炎提供了新的治疗选择。",
+   "clinical_note": "纳入12岁及以上中重度患者；主要终点为第24周vIGA-AD 0或1，安全性数据摘要未完整给出。",
+   "evidence": "两项3期随机双盲安慰剂对照试验，COAST-1纳入601例、COAST-2纳入589例，共15和16个国家",
+   "tags": [
+    "皮肤科",
+    "特应性皮炎",
+    "生物制剂"
+   ],
+   "confidence": "high"
+  },
+  {
+   "pmid": "43014326",
+   "journal": "Lancet",
+   "date": "2027-12-19",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43014326/",
+   "title_en": "Trevogrumab (anti-GDF8) with or without garetosmab (anti-activin A) for prevention of muscle loss during semaglutide-induced weight reduction in people with obesity (COURAGE): a two-part, phase 2, double-blind, placebo-controlled, randomised trial.",
+   "study_type": "随机对照试验",
+   "departments": [
+    "内分泌/代谢"
+   ],
+   "title_zh": "Trevogrumab（抗GDF8）联合或不联合garetosmab（抗activin A）预防semaglutide减重期间的肌肉流失（COURAGE）：2期随机试验",
+   "one_liner": "Trevogrumab可减轻semaglutide减重期间的瘦体重流失",
+   "key_finding": "A部分第26周，semaglutide+安慰剂组瘦体重下降6.6%；加用trevogrumab 200mg、400mg或400mg+garetosmab后，瘦体重变化分别改善+3.1%、+2.7%、+4.5%。",
+   "why_it_matters": "GLP-1受体激动剂减重常伴随明显肌肉流失，联合抗GDF8抗体可能有助于保留瘦体重。",
+   "clinical_note": "美国60个中心，BMI≥30的18-80岁肥胖人群；B部分trevogrumab 25mg组瘦体重改善未达显著。",
+   "evidence": "2期双盲安慰剂对照随机试验，975例，美国60个中心",
+   "tags": [
+    "内分泌科",
+    "肥胖",
+    "减重"
+   ],
+   "confidence": "high"
+  },
+  {
+   "pmid": "42785338",
+   "journal": "Lancet",
+   "date": "2027-12-19",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42785338/",
+   "title_en": "Faecal microbiota transplantation in irritable bowel syndrome (REFIT2): a randomised, double-blind, placebo-controlled, phase 3 trial.",
+   "study_type": "随机对照试验",
+   "departments": [
+    "移植"
+   ],
+   "title_zh": "粪菌移植治疗肠易激综合征（REFIT2）：随机双盲安慰剂对照3期试验",
+   "one_liner": "粪菌移植对肠易激综合征未见临床获益",
+   "key_finding": "治疗后90天，供体粪菌移植组40%和安慰剂组38%的患者IBS-SSS评分改善≥75分，绝对差异1.9个百分点（95% CI -8.1至12.0；p=0.76）。",
+   "why_it_matters": "该3期试验未显示粪菌移植对IBS的临床获益，提示单纯调节菌群可能不足以改善症状。",
+   "clinical_note": "挪威5家医院，18-65岁中重度IBS（Rome IV，IBS-SSS≥175）；单次直肠灌肠给药。",
+   "evidence": "3期随机双盲安慰剂对照试验，450例，挪威5家医院",
+   "tags": [
+    "消化内科",
+    "肠易激综合征",
+    "粪菌移植"
+   ],
+   "confidence": "high"
+  },
+  {
+   "pmid": "41275879",
+   "journal": "Lancet",
+   "date": "2026-12-20",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/41275879/",
+   "title_en": "Preoperative mFOLFIRINOX versus PAXG for stage I-III resectable and borderline resectable pancreatic ductal adenocarcinoma (PACT-21 CASSANDRA): results of the first randomisation analysis of a randomised, open-label, 2 × 2 factorial phase 3 trial.",
+   "study_type": "随机对照试验",
+   "departments": [
+    "肿瘤",
+    "消化器"
+   ],
+   "title_zh": "术前mFOLFIRINOX对比PAXG治疗I-III期可切除及交界可切除胰腺导管腺癌（PACT-21 CASSANDRA）：3期随机试验首次随机化分析",
+   "one_liner": "术前PAXG较mFOLFIRINOX显著延长可切除或交界可切除胰腺癌的无事件生存期",
+   "key_finding": "PAXG组中位EFS为16.0个月，mFOLFIRINOX组为10.2个月（HR 0.63，95% CI 0.47-0.84；p=0.0018）。",
+   "why_it_matters": "PAXG可能成为可切除或交界可切除胰腺导管腺癌的术前标准方案，并作为未来试验的标准对照。",
+   "clinical_note": "意大利17家学术医院，18-75岁病理确诊患者；3级及以上不良事件PAXG组66%、mFOLFIRINOX组61%。",
+   "evidence": "3期开放标签2×2析因随机试验，260例，意大利17家医院",
+   "tags": [
+    "肿瘤科",
+    "胰腺癌",
+    "围手术期化疗"
+   ],
+   "confidence": "high"
+  },
+  {
+   "pmid": "41275876",
+   "journal": "Lancet",
+   "date": "2026-12-20",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/41275876/",
+   "title_en": "Comparison of inhalational methoxyflurane, intranasal fentanyl, and intravenous morphine for treatment of prehospital acute pain in Norway (PreMeFen): a randomised, non-inferiority, three-arm, phase 3 trial.",
+   "study_type": "随机对照试验",
+   "departments": [
+    "综合"
+   ],
+   "title_zh": "吸入甲氧氟烷、鼻内芬太尼与静脉吗啡治疗挪威院前急性疼痛的比较（PreMeFen）：一项随机、非劣效性、三臂、3期试验",
+   "one_liner": "院前急性疼痛，吸入甲氧氟烷10分钟止痛效果不劣于芬太尼和吗啡",
+   "key_finding": "10分钟NRS降幅：甲氧氟烷-3.31、芬太尼-1.98、吗啡-2.74；甲氧氟烷非劣于芬太尼（-1.33，95% CI -2.01至-0.64）和吗啡（-0.36，-1.03至0.31）；芬太尼未达对吗啡非劣效（0.91，0.27至1.55）。",
+   "why_it_matters": "吸入甲氧氟烷无需静脉通路，可作为院前早期镇痛的替代选择，为后续长效镇痛药争取时间。",
+   "clinical_note": "纳入NRS≥4的18岁及以上创伤或内科急性疼痛患者；按方案人群分析，281例；甲氧氟烷组1例出现呼吸抑制和意识丧失。",
+   "evidence": "随机开放标签非劣效3期试验，338例随机，挪威救护车服务",
+   "tags": [
+    "急诊医学",
+    "院前急救",
+    "疼痛管理"
+   ],
+   "confidence": "high"
+  },
+  {
+   "pmid": "41275875",
+   "journal": "Lancet",
+   "date": "2026-12-20",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/41275875/",
+   "title_en": "Orforglipron, an oral small-molecule GLP-1 receptor agonist, for the treatment of obesity in people with type 2 diabetes (ATTAIN-2): a phase 3, double-blind, randomised, multicentre, placebo-controlled trial.",
+   "study_type": "随机对照试验",
+   "departments": [
+    "内分泌/代谢"
+   ],
+   "title_zh": "口服小分子GLP-1受体激动剂orforglipron治疗2型糖尿病合并肥胖（ATTAIN-2）：一项3期、双盲、随机、多中心、安慰剂对照试验",
+   "one_liner": "口服orforglipron 72周减重最高9.6%，优于安慰剂",
+   "key_finding": "72周体重平均变化：6 mg -5.1%、12 mg -7.0%、36 mg -9.6%，安慰剂-2.5%（均p<0.0001）；HbA1c等指标显著改善；因不良事件停药6.1-9.9% vs 4.1%。",
+   "why_it_matters": "为2型糖尿病合并肥胖者提供口服非肽类GLP-1受体激动剂选择，减重效果随剂量增加。",
+   "clinical_note": "纳入BMI≥27 kg/m2且HbA1c 7-10%的成人；不良事件以轻中度胃肠道反应为主，多发生于剂量递增期。",
+   "evidence": "3期双盲安慰剂对照试验，1613例随机，10国136中心",
+   "tags": [
+    "内分泌科",
+    "肥胖",
+    "2型糖尿病"
+   ],
+   "confidence": "high"
+  },
+  {
+   "pmid": "43160238",
+   "journal": "Lancet",
+   "date": "2027-12-19",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43160238/",
+   "title_en": "Ending violence against women: focusing on early intervention and prevention with boys and men.",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ],
+   "title_zh": "终结针对女性的暴力：聚焦于男孩和男性的早期干预与预防",
+   "one_liner": "摘要未给出结果",
+   "key_finding": "摘要未给出结果",
+   "why_it_matters": "摘要未给出结果",
+   "clinical_note": "",
+   "evidence": "摘要未提供研究设计及样本量",
+   "tags": [
+    "公共卫生",
+    "暴力预防"
+   ],
+   "confidence": "low"
+  },
+  {
+   "pmid": "43112879",
+   "journal": "Lancet",
+   "date": "2027-12-19",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43112879/",
+   "title_en": "OX40-OX40 ligand axis in atopic dermatitis: a compelling pathway still seeking its place.",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ],
+   "title_zh": "特应性皮炎中的OX40-OX40配体轴：一条引人注目但仍待定位的通路",
+   "one_liner": "摘要未给出结果",
+   "key_finding": "摘要未给出结果",
+   "why_it_matters": "摘要未给出结果",
+   "clinical_note": "",
+   "evidence": "摘要未提供研究设计及样本量",
+   "tags": [
+    "皮肤科",
+    "特应性皮炎",
+    "免疫治疗"
+   ],
+   "confidence": "low"
+  },
+  {
+   "pmid": "43044617",
+   "journal": "Lancet",
+   "date": "2027-12-19",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43044617/",
+   "title_en": "Natural ligand-based CAR T-cell therapy targeting BCMA and TACI for relapsed or refractory multiple myeloma (TriPRIL): a non-randomised, phase 1, first-in-human trial.",
+   "study_type": "I 期临床试验",
+   "departments": [
+    "综合"
+   ],
+   "title_zh": "基于天然配体的 BCMA/TACI 双靶点 CAR T 细胞治疗复发或难治性多发性骨髓瘤（TriPRIL）：非随机 I 期首次人体试验",
+   "one_liner": "TriPRIL 双靶点 CAR T 细胞安全性可控，未出现剂量限制性毒性",
+   "key_finding": "15 例输注患者中无剂量限制性毒性；细胞因子释放综合征 13 例（87%，95% CI 60-98），均为 1-2 级；无治疗相关死亡；推荐 II 期剂量为 3·0 × 108 细胞。",
+   "why_it_matters": "为既往接受过 BCMA 靶向 CAR T 治疗后复发的骨髓瘤患者提供新选择，双靶点设计有望减少抗原逃逸。",
+   "clinical_note": "单中心、样本量小（15 例输注），随访尚短，疗效数据未在摘要中报告。",
+   "evidence": "I 期开放标签剂量递增/扩展，16 例入组、15 例输注，美国单中心",
+   "tags": [
+    "血液肿瘤",
+    "CAR T 细胞治疗",
+    "多发性骨髓瘤"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "pmid": "43044616",
+   "journal": "Lancet",
+   "date": "2027-12-19",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43044616/",
+   "title_en": "APRIL-based CAR T-cell targeting of BCMA and TACI in multiple myeloma.",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ],
+   "title_zh": "靶向 BCMA 和 TACI 的 APRIL 基 CAR T 细胞治疗多发性骨髓瘤",
+   "one_liner": "摘要未给出结果",
+   "key_finding": "摘要未给出结果",
+   "why_it_matters": "摘要未提供研究设计与结果信息，无法评估其临床意义。",
+   "clinical_note": "",
+   "evidence": "摘要未提供研究设计及样本量",
+   "tags": [
+    "血液肿瘤",
+    "CAR T 细胞治疗",
+    "多发性骨髓瘤"
+   ],
+   "confidence": "low"
+  }
+ ]
+}

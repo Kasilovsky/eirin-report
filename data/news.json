@@ -1,8 +1,8 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-21T07:00:07+00:00",
+ "generated_at": "2026-12-22T07:24:26+00:00",
  "window_days": 180,
- "count": 2003,
+ "count": 2016,
  "journals": [
   {
    "abbr": "N Engl J Med",
@@ -12,17 +12,17 @@
   {
    "abbr": "Lancet",
    "name": "The Lancet",
-   "count": 301
+   "count": 303
   },
   {
    "abbr": "JAMA",
    "name": "JAMA",
-   "count": 500
+   "count": 508
   },
   {
    "abbr": "BMJ",
    "name": "BMJ",
-   "count": 409
+   "count": 412
   },
   {
    "abbr": "Nat Med",
@@ -42,8 +42,8 @@
  ],
  "failures": [],
  "stats": {
-  "translate_used": 5,
-  "cache_size": 1921,
+  "translate_used": 16,
+  "cache_size": 1931,
   "translate_fails": 5
  },
  "articles": [
@@ -210,16 +210,16 @@
     "Multicenter Study"
    ],
    "mesh": [
-    "Humans",
-    "Semaglutide",
-    "Male",
-    "Double-Blind Method",
+    "Adolescent",
+    "Adult",
+    "Aged",
+    "Aged, 80 and over",
     "Female",
+    "Humans",
+    "Male",
     "Middle Aged",
-    "Glucagon-Like Peptides",
-    "Antibodies, Monoclonal, Humanized",
-    "Obesity",
-    "Adult"
+    "Young Adult",
+    "Antibodies, Monoclonal, Humanized"
    ],
    "departments": [
     "内分泌/代谢"
@@ -276,16 +276,16 @@
     "Multicenter Study"
    ],
    "mesh": [
-    "Humans",
-    "Irritable Bowel Syndrome",
-    "Fecal Microbiota Transplantation",
-    "Double-Blind Method",
-    "Female",
-    "Middle Aged",
+    "Adolescent",
     "Adult",
+    "Aged",
+    "Female",
+    "Humans",
     "Male",
+    "Middle Aged",
     "Young Adult",
-    "Treatment Outcome"
+    "Double-Blind Method",
+    "Fecal Microbiota Transplantation"
    ],
    "departments": [
     "移植"
@@ -312,6 +312,306 @@
    "mesh": [],
    "departments": [
     "移植"
+   ]
+  },
+  {
+   "pmid": "43223661",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "MERS: China confirms three cases, including one death.",
+   "title_zh": "MERS：中国确诊三例病例，其中一例死亡。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101794",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43223661/",
+   "date": "2026-12-21",
+   "authors": "Iacobucci G",
+   "author_count": 1,
+   "doi": "10.1136/bmj-2026-101794",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43223660",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Malhotra covid vaccine claims: GMC formally warns cardiologist but will take no further action.",
+   "title_zh": "马尔霍特拉的新冠疫苗言论：英国总医委会正式警告该名心脏病专家，但不会采取进一步行动。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101792",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43223660/",
+   "date": "2026-12-21",
+   "authors": "Iacobucci G",
+   "author_count": 1,
+   "doi": "10.1136/bmj-2026-101792",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "感染",
+    "疫苗"
+   ]
+  },
+  {
+   "pmid": "43223659",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Ehlers-Danlos syndromes: Journal pulls controversial reclassification papers after backlash.",
+   "title_zh": "埃勒斯-当洛斯综合征：期刊在遭到强烈反弹后撤回有争议的重新分类论文。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101795",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43223659/",
+   "date": "2026-12-21",
+   "authors": "Iacobucci G",
+   "author_count": 1,
+   "doi": "10.1136/bmj-2026-101795",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43223211",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Updates to efficacy data in ICONIC-ADVANCE 2.",
+   "title_zh": "ICONIC-ADVANCE 2 中有效性数据的更新。",
+   "summary_en": "",
+   "summary_zh": "【通信】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43223211/",
+   "date": "2026-12-21",
+   "authors": "Stein Gold L, Armstrong AW, Bissonnette R, Magnolo N, Vender RB, Sebastian M",
+   "author_count": 7,
+   "doi": "10.1016/S0140-6736(26)02297-X",
+   "study_type": "通信",
+   "pubtypes": [
+    "Letter"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43223210",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Department of Error.",
+   "title_zh": "勘误。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43223210/",
+   "date": "2026-12-21",
+   "authors": "",
+   "author_count": 0,
+   "doi": "10.1016/S0140-6736(26)02609-7",
+   "study_type": "",
+   "pubtypes": [
+    "Published Erratum"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43222226",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Dupuytren Contracture.",
+   "title_zh": "Dupuytren挛缩",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43222226/",
+   "date": "2026-12-21",
+   "authors": "Chung KC",
+   "author_count": 1,
+   "doi": "10.1001/jama.2026.23195",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43222223",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Heat-Related Mortality in Working-Age Adults.",
+   "title_zh": "工作年龄成年人的与高温相关的死亡率。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43222223/",
+   "date": "2026-12-21",
+   "authors": "Haber LA, Williams BA",
+   "author_count": 2,
+   "doi": "10.1001/jama.2026.26415",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43222221",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "What Is Dupuytren Contracture?",
+   "title_zh": "什么是杜氏挛缩？",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43222221/",
+   "date": "2026-12-21",
+   "authors": "Walter KL",
+   "author_count": 1,
+   "doi": "10.1001/jama.2026.25890",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43222215",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Heat-Related Mortality in Working-Age Adults-Reply.",
+   "title_zh": "工作年龄成年人的高温相关死亡率——答复。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43222215/",
+   "date": "2026-12-21",
+   "authors": "Szeto JJ, Hennessy S, Khatana SAM",
+   "author_count": 3,
+   "doi": "10.1001/jama.2026.26418",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43222213",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Euphemisms and Equivalents in Teaching and Practice.",
+   "title_zh": "教学与实践中的委婉语和同义词。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43222213/",
+   "date": "2026-12-21",
+   "authors": "",
+   "author_count": 0,
+   "doi": "10.1001/jama.2026.20887",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43222212",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Tides Like Blood Flow: Poetry, Medicine, and the Extended Metaphor.",
+   "title_zh": "潮汐如血流：诗歌、医学和延伸隐喻。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43222212/",
+   "date": "2026-12-21",
+   "authors": "Campo R",
+   "author_count": 1,
+   "doi": "10.1001/jama.2026.20861",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43222210",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Prior Authorization Denial or Delay Reported by Adults With Insurance.",
+   "title_zh": "有保险的成年人报告的预先授权被拒或延迟。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43222210/",
+   "date": "2026-12-21",
+   "authors": "Hong YR, Lipscomb J, Mainous AG",
+   "author_count": 3,
+   "doi": "10.1001/jama.2026.25953",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43222194",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Watershed.",
+   "title_zh": "",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43222194/",
+   "date": "2026-12-21",
+   "authors": "Wallace AE",
+   "author_count": 1,
+   "doi": "10.1001/jama.2026.20858",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
    ]
   },
   {
@@ -1134,9 +1434,9 @@
    "authors": "",
    "author_count": 0,
    "doi": "10.1001/jama.2026.27447",
-   "study_type": "研究论文",
+   "study_type": "",
    "pubtypes": [
-    "Journal Article"
+    "Conference Proceedings"
    ],
    "mesh": [],
    "departments": [
@@ -1203,9 +1503,9 @@
    "authors": "Richmond S",
    "author_count": 1,
    "doi": "10.1001/jama.2026.26135",
-   "study_type": "研究论文",
+   "study_type": "",
    "pubtypes": [
-    "Journal Article"
+    "News"
    ],
    "mesh": [],
    "departments": [
@@ -2237,18 +2537,19 @@
     "Multicenter Study"
    ],
    "mesh": [
-    "Humans",
-    "Carcinoma, Non-Small-Cell Lung",
-    "Lung Neoplasms",
-    "Drug Resistance, Neoplasm",
-    "Mutation",
-    "Female",
-    "Erb-b2 Receptor Tyrosine Kinases",
+    "Adult",
     "Aged",
+    "Aged, 80 and over",
+    "Female",
+    "Humans",
+    "Male",
     "Middle Aged",
-    "Protein Kinase Inhibitors"
+    "Antineoplastic Agents",
+    "Brain Neoplasms",
+    "Carcinoma, Non-Small-Cell Lung"
    ],
    "departments": [
+    "神经",
     "肿瘤",
     "呼吸器"
    ]
@@ -2391,21 +2692,19 @@
     "Multicenter Study"
    ],
    "mesh": [
-    "Humans",
-    "Melanoma",
-    "Antibodies, Monoclonal, Humanized",
+    "Adult",
+    "Aged",
+    "Aged, 80 and over",
     "Female",
-    "Skin Neoplasms",
-    "Double-Blind Method",
+    "Humans",
     "Male",
     "Middle Aged",
-    "Neoplasm Staging",
-    "Aged"
+    "Antibodies, Monoclonal, Humanized",
+    "Double-Blind Method",
+    "Melanoma"
    ],
    "departments": [
-    "肿瘤",
-    "皮肤",
-    "老年医学"
+    "综合"
    ]
   },
   {
@@ -2491,16 +2790,16 @@
     "Clinical Trial, Phase III"
    ],
    "mesh": [
-    "Humans",
-    "Female",
-    "Double-Blind Method",
-    "Middle Aged",
-    "Cardiomyopathy, Hypertrophic",
-    "Male",
     "Adult",
     "Aged",
-    "Oxygen Consumption",
-    "Quality of Life"
+    "Female",
+    "Humans",
+    "Male",
+    "Middle Aged",
+    "Cardiomyopathy, Hypertrophic",
+    "Double-Blind Method",
+    "Exercise Test",
+    "Health Status"
    ],
    "departments": [
     "综合"
@@ -2640,8 +2939,9 @@
     "Journal Article"
    ],
    "mesh": [
+    "Child",
     "Humans",
-    "Child"
+    "Wit and Humor as Topic"
    ],
    "departments": [
     "儿科"
@@ -4190,26 +4490,33 @@
    "title_en": "Toward a Healthier Future Through Obesity Prevention and Care: The JAMA Summit Report on Obesity.",
    "title_zh": "通过预防和治疗肥胖迈向更健康的未来：《JAMA》肥胖症峰会报告。",
    "summary_en": "IMPORTANCE: Obesity is one of the most difficult challenges of the modern era, affecting more than 1 billion people worldwide. Nearly half of US adults and 1 in 5 US children meet the medical definition of having obesity, with major consequences for cardiometabolic, kidney, hepatic, pulmonary, musculoskeletal, reproductive, oncologic, and mental health. Obesity also carries social and economic harms through stigma, discrimination, and bias. OBSERVATIONS: Drivers of the obesity epidemic include changes in food production and consumption accompanied by social, economic, and technological shifts that reduce food preparation, disrupt sleep, and decrease physical activity. The burden of these changes is not equally distributed, with higher obesity prevalence among socioeconomically disadvantage",
-   "summary_zh": "【研究论文】JAMA 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【评论】JAMA 刊载。结论要点见下方原文摘要。",
    "citation": "JAMA. 2026; 336(23): 2175-2185",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43042892/",
    "date": "2026-12-15",
    "authors": "Cappola AR, Angus DC, Ahima RS, Aronne LJ, Bibbins-Domingo K, Dawson L",
    "author_count": 54,
    "doi": "10.1001/jama.2026.19759",
-   "study_type": "研究论文",
+   "study_type": "评论",
    "pubtypes": [
-    "Journal Article"
+    "Journal Article",
+    "Comment"
    ],
    "mesh": [
     "Humans",
+    "Exercise",
     "Obesity",
     "United States",
-    "Exercise",
-    "Life Style"
+    "Health Policy",
+    "Food Labeling",
+    "Nutrition Policy",
+    "Healthy Lifestyle",
+    "Glucagon-Like Peptide-1 Receptor Agonists",
+    "Anti-Obesity Agents"
    ],
    "departments": [
-    "内分泌/代谢"
+    "内分泌/代谢",
+    "公共卫生"
    ]
   },
   {
@@ -4558,20 +4865,19 @@
     "Equivalence Trial"
    ],
    "mesh": [
-    "Humans",
-    "Atrioventricular Block",
-    "Female",
-    "Cardiac Pacing, Artificial",
     "Aged",
-    "Prospective Studies",
-    "Heart Failure",
+    "Female",
+    "Humans",
     "Male",
-    "Stroke Volume",
-    "Ventricular Function, Left"
+    "Middle Aged",
+    "Atrioventricular Block",
+    "Bundle of His",
+    "Cardiac Pacing, Artificial",
+    "Heart Failure",
+    "Heart Ventricles"
    ],
    "departments": [
-    "循环器",
-    "神经"
+    "循环器"
    ]
   },
   {
@@ -4650,28 +4956,29 @@
    "title_en": "A Common CD36 Variant and the Genetic Landscape of Dilated Cardiomyopathy in Individuals of African Ancestry.",
    "title_zh": "一种常见的CD36变异以及非洲裔个体中扩张型心肌病的遗传图谱。",
    "summary_en": "IMPORTANCE: Dilated cardiomyopathy (DCM) is a major cause of heart failure that disproportionately affects individuals of predominantly African ancestry, among whom familial clustering of disease is more pronounced relative to those of predominantly European ancestry. Truncating variants in TTN, which encodes the sarcomeric protein titin, are the most common established monogenic cause of DCM. A common CD36 nonsense variant enriched among individuals of African ancestry has also been shown to account for a substantial burden of DCM. OBJECTIVE: To compare the contribution of a CD36 nonsense variant to DCM risk with that of truncating variants in TTN and pathogenic or likely pathogenic variants in other established genes for DCM. DESIGN, SETTING, AND PARTICIPANTS: Multicohort genetic associa",
-   "summary_zh": "【研究论文】JAMA 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【观察性研究】JAMA 刊载。结论要点见下方原文摘要。",
    "citation": "JAMA. 2026; 336(23): 2164-2174",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42895716/",
    "date": "2026-12-15",
    "authors": "Challa SP, Biddinger KJ, Abramowitz SA, Zheng A, Mead JO, Judy RL",
    "author_count": 24,
    "doi": "10.1001/jama.2026.18449",
-   "study_type": "研究论文",
+   "study_type": "观察性研究",
    "pubtypes": [
-    "Journal Article"
+    "Journal Article",
+    "Observational Study"
    ],
    "mesh": [
+    "Adult",
+    "Female",
     "Humans",
+    "Male",
+    "Middle Aged",
+    "Black or African American",
     "Cardiomyopathy, Dilated",
     "CD36 Antigens",
-    "Connectin",
-    "Male",
-    "Female",
-    "White People",
-    "Black People",
-    "Middle Aged",
-    "Codon, Nonsense"
+    "Codon, Nonsense",
+    "Connectin"
    ],
    "departments": [
     "遗传/基因"
@@ -4897,19 +5204,18 @@
     "Randomized Controlled Trial"
    ],
    "mesh": [
-    "Humans",
-    "Single-Blind Method",
+    "Adult",
+    "Aged",
     "Female",
-    "Postoperative Nausea and Vomiting",
+    "Humans",
     "Male",
-    "Anesthesia Recovery Period",
-    "Postoperative Pain",
-    "Ice",
     "Middle Aged",
-    "Germany"
+    "Anesthesia Recovery Period",
+    "Antiemetics",
+    "Germany",
+    "Ice"
    ],
    "departments": [
-    "外科",
     "麻醉/重症"
    ]
   },
@@ -9450,7 +9756,7 @@
    "title_en": "Long-Term Legacy of Statins for Primary Cardiovascular Disease Prevention in Men: The West of Scotland Coronary Prevention Study.",
    "title_zh": "他汀类药物在男性中用于心血管疾病一级预防的长期影响：苏格兰西部冠心病预防研究。",
    "summary_en": "IMPORTANCE: Uncertainty regarding long-term efficacy and safety of statins may contribute to suboptimal uptake for primary prevention of cardiovascular disease. OBJECTIVE: To report long-term outcomes for men randomized to low-density lipoprotein cholesterol (LDL-C) lowering with pravastatin in the West of Scotland Coronary Prevention Study. DESIGN, SETTING, AND PARTICIPANTS: Remote follow-up at up to 29.8 years (November 1, 2018) of 6595 men aged 45 to 64 years with high LDL-C levels (≥155 mg/dL [4.0 mmol/L] on 2 separate occasions) and no history of myocardial infarction who were randomized in 120 primary care screening clinics in Scotland (February 1, 1989, through September 30, 1991). Incident events and long-term posttrial statin use were ascertained via linkage to routine electronic ",
-   "summary_zh": "【研究论文】JAMA 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
    "citation": "JAMA. 2026",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43159101/",
    "date": "2026-12-09",
@@ -11778,7 +12084,7 @@
    "title_en": "Prevalence and trends in sexual behaviour in Britain from 1990 to 2024: findings from the repeated cross-sectional National Surveys of Sexual Attitudes and Lifestyles (Natsal).",
    "title_zh": "1990年至2024年英国性行为的流行情况和趋势：来自重复性横断面全国性态度和生活方式调查（Natsal）的结果。",
    "summary_en": "BACKGROUND: Contemporary data on sexual behaviour are needed to inform and evaluate sexual and reproductive health strategies and services and understand societal shifts. In this assessment of the National Surveys of Sexual Attitudes and Lifestyles (Natsal), we aimed to provide up-to-date prevalence estimates and examine changes in key sexual behaviours in Britain reported between 1990 and 2024. METHODS: The Natsal study is repeat cross-sectional probability-sample surveys of the British population, undertaken approximately decennially since 1990. Natsal-4 (2022-24) used interviewer-administered and self-completion questionnaires, among two probability samples: an address-based sample and a probability panel. Data were weighted to broadly align with Britain's sociodemographic structure. In",
-   "summary_zh": "【研究论文】Lancet 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Lancet 刊载。原文未附结构化摘要。",
    "citation": "Lancet. 2026; 408(10571): 2407-2421",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43078112/",
    "date": "2026-12-05",
@@ -11812,7 +12118,7 @@
    "title_en": "Sexually transmitted infections, behavioural risks, and uptake of sexual health services in Britain from 2010 to 2024: findings from the repeated cross-sectional National Surveys of Sexual Attitudes and Lifestyles (Natsal).",
    "title_zh": "2010年至2024年英国的性传播感染、行为风险和性健康服务利用情况：来自重复性横断面全国性态度和生活方式调查（Natsal）的结果。",
    "summary_en": "BACKGROUND: Sexually transmitted infection (STI) diagnoses have increased in Britain since 2010, alongside major changes to sexual health policy, services, and disruptions owing to the COVID-19 pandemic. Meanwhile, sexual activity has decreased at population level, and more people report same-sex behaviours. To understand implications for HIV and STI control, we examined the general population prevalence of three STIs, sexual behaviours associated with STIs, and uptake of sexual health services, including HIV and chlamydia testing. METHODS: We conducted the fourth National Surveys of Sexual Attitudes and Lifestyles (Natsal-4) between Sept 20, 2022, and April 5, 2024. In this analysis, we used cross-sectional data from 5949 sexually experienced (who reported ever having sex) participants ag",
-   "summary_zh": "【研究论文】Lancet 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Lancet 刊载。原文未附结构化摘要。",
    "citation": "Lancet. 2026; 408(10571): 2422-2436",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43078111/",
    "date": "2026-12-05",

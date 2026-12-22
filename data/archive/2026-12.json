@@ -1,8 +1,212 @@
 {
  "schema_version": 2,
  "month": "2026-12",
- "count": 711,
+ "count": 724,
  "articles": [
+  {
+   "pmid": "43223661",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "MERS: China confirms three cases, including one death.",
+   "title_zh": "MERS：中国确诊三例病例，其中一例死亡。",
+   "citation": "BMJ. 2026; 395: e101794",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43223661/",
+   "date": "2026-12-21",
+   "authors": "Iacobucci G",
+   "doi": "10.1136/bmj-2026-101794",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43223660",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Malhotra covid vaccine claims: GMC formally warns cardiologist but will take no further action.",
+   "title_zh": "马尔霍特拉的新冠疫苗言论：英国总医委会正式警告该名心脏病专家，但不会采取进一步行动。",
+   "citation": "BMJ. 2026; 395: e101792",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43223660/",
+   "date": "2026-12-21",
+   "authors": "Iacobucci G",
+   "doi": "10.1136/bmj-2026-101792",
+   "study_type": "研究论文",
+   "departments": [
+    "感染",
+    "疫苗"
+   ]
+  },
+  {
+   "pmid": "43223659",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Ehlers-Danlos syndromes: Journal pulls controversial reclassification papers after backlash.",
+   "title_zh": "埃勒斯-当洛斯综合征：期刊在遭到强烈反弹后撤回有争议的重新分类论文。",
+   "citation": "BMJ. 2026; 395: e101795",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43223659/",
+   "date": "2026-12-21",
+   "authors": "Iacobucci G",
+   "doi": "10.1136/bmj-2026-101795",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43223211",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Updates to efficacy data in ICONIC-ADVANCE 2.",
+   "title_zh": "ICONIC-ADVANCE 2 中有效性数据的更新。",
+   "citation": "Lancet. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43223211/",
+   "date": "2026-12-21",
+   "authors": "Stein Gold L, Armstrong AW, Bissonnette R, Magnolo N, Vender RB, Sebastian M",
+   "doi": "10.1016/S0140-6736(26)02297-X",
+   "study_type": "通信",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43223210",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Department of Error.",
+   "title_zh": "勘误。",
+   "citation": "Lancet. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43223210/",
+   "date": "2026-12-21",
+   "doi": "10.1016/S0140-6736(26)02609-7",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43222226",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Dupuytren Contracture.",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43222226/",
+   "date": "2026-12-21",
+   "authors": "Chung KC",
+   "doi": "10.1001/jama.2026.23195",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43222223",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Heat-Related Mortality in Working-Age Adults.",
+   "title_zh": "工作年龄成年人的与高温相关的死亡率。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43222223/",
+   "date": "2026-12-21",
+   "authors": "Haber LA, Williams BA",
+   "doi": "10.1001/jama.2026.26415",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43222221",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "What Is Dupuytren Contracture?",
+   "title_zh": "什么是杜氏挛缩？",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43222221/",
+   "date": "2026-12-21",
+   "authors": "Walter KL",
+   "doi": "10.1001/jama.2026.25890",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43222215",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Heat-Related Mortality in Working-Age Adults-Reply.",
+   "title_zh": "工作年龄成年人的高温相关死亡率——答复。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43222215/",
+   "date": "2026-12-21",
+   "authors": "Szeto JJ, Hennessy S, Khatana SAM",
+   "doi": "10.1001/jama.2026.26418",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43222213",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Euphemisms and Equivalents in Teaching and Practice.",
+   "title_zh": "教学与实践中的委婉语和同义词。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43222213/",
+   "date": "2026-12-21",
+   "doi": "10.1001/jama.2026.20887",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43222212",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Tides Like Blood Flow: Poetry, Medicine, and the Extended Metaphor.",
+   "title_zh": "潮汐如血流：诗歌、医学和延伸隐喻。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43222212/",
+   "date": "2026-12-21",
+   "authors": "Campo R",
+   "doi": "10.1001/jama.2026.20861",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43222210",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Prior Authorization Denial or Delay Reported by Adults With Insurance.",
+   "title_zh": "有保险的成年人报告的预先授权被拒或延迟。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43222210/",
+   "date": "2026-12-21",
+   "authors": "Hong YR, Lipscomb J, Mainous AG",
+   "doi": "10.1001/jama.2026.25953",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43222194",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Watershed.",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43222194/",
+   "date": "2026-12-21",
+   "authors": "Wallace AE",
+   "doi": "10.1001/jama.2026.20858",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
   {
    "pmid": "41421841",
    "journal": "The Lancet",
@@ -525,7 +729,6 @@
    "link": "https://pubmed.ncbi.nlm.nih.gov/43210689/",
    "date": "2026-12-18",
    "doi": "10.1001/jama.2026.27447",
-   "study_type": "研究论文",
    "departments": [
     "综合"
    ]
@@ -573,7 +776,6 @@
    "date": "2026-12-18",
    "authors": "Richmond S",
    "doi": "10.1001/jama.2026.26135",
-   "study_type": "研究论文",
    "departments": [
     "综合"
    ]
@@ -1033,6 +1235,7 @@
    "doi": "10.1056/NEJMoa2612603",
    "study_type": "II 期临床试验",
    "departments": [
+    "神经",
     "肿瘤",
     "呼吸器"
    ]
@@ -1050,9 +1253,7 @@
    "doi": "10.1056/NEJMoa2609762",
    "study_type": "随机对照试验",
    "departments": [
-    "肿瘤",
-    "皮肤",
-    "老年医学"
+    "综合"
    ]
   },
   {
@@ -2537,9 +2738,10 @@
    "date": "2026-12-15",
    "authors": "Cappola AR, Angus DC, Ahima RS, Aronne LJ, Bibbins-Domingo K, Dawson L",
    "doi": "10.1001/jama.2026.19759",
-   "study_type": "研究论文",
+   "study_type": "评论",
    "departments": [
-    "内分泌/代谢"
+    "内分泌/代谢",
+    "公共卫生"
    ]
   },
   {
@@ -2780,8 +2982,7 @@
    "doi": "10.1001/jama.2026.18146",
    "study_type": "随机对照试验",
    "departments": [
-    "循环器",
-    "神经"
+    "循环器"
    ]
   },
   {
@@ -2842,7 +3043,7 @@
    "date": "2026-12-15",
    "authors": "Challa SP, Biddinger KJ, Abramowitz SA, Zheng A, Mead JO, Judy RL",
    "doi": "10.1001/jama.2026.18449",
-   "study_type": "研究论文",
+   "study_type": "观察性研究",
    "departments": [
     "遗传/基因"
    ]
@@ -2987,7 +3188,6 @@
    "doi": "10.1136/bmj-2026-101491",
    "study_type": "随机对照试验",
    "departments": [
-    "外科",
     "麻醉/重症"
    ]
   },

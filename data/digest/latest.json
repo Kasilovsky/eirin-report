@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "date": "2026-12-22",
- "generated_at": "2026-12-22T07:24:44+00:00",
+ "date": "2026-12-23",
+ "generated_at": "2026-12-23T06:58:23+00:00",
  "provider": "deepseek-chat",
  "degraded": false,
  "window_days": 3,
@@ -17,12 +17,12 @@
    "departments": [
     "儿科"
    ],
-   "title_zh": "Amlitelimab（非耗竭性抗OX40配体抗体）单药治疗中重度特应性皮炎：COAST-1与COAST-2随机3期试验结果",
-   "one_liner": "Amlitelimab单药治疗中重度特应性皮炎，两项3期试验均达到主要终点。",
-   "key_finding": "COAST-1第24周vIGA-AD 0/1：4周组21%、12周组23%，安慰剂9%；COAST-2：25%、26% vs 15%。",
-   "why_it_matters": "为不愿或不能用激素/生物制剂的中重度特应性皮炎患者提供新的单药选择，且12周给药间隔更便利。",
-   "clinical_note": "纳入≥12岁、EASI≥16、vIGA-AD 3-4分者；摘要未给出安全性完整数据。",
-   "evidence": "两项3期双盲安慰剂对照试验，601例与589例，15/16国",
+   "title_zh": "Amlitelimab（非清除性抗OX40配体抗体）单药治疗中重度特应性皮炎：COAST-1与COAST-2两项3期随机试验结果",
+   "one_liner": "两项3期试验中，amlitelimab单药治疗中重度特应性皮炎达到主要终点。",
+   "key_finding": "第24周vIGA-AD 0/1比例：COAST-1为21%（4周组）、23%（12周组）vs 9%（安慰剂）；COAST-2为25%、26% vs 15%。",
+   "why_it_matters": "为不愿或不能使用其他系统治疗的中重度特应性皮炎患者提供了一种新的单药选择。",
+   "clinical_note": "纳入12岁及以上、EASI≥16、vIGA-AD 3或4分者；24周数据，长期安全性未知。",
+   "evidence": "两项3期双盲安慰剂对照试验，COAST-1 601例、COAST-2 589例，共31国",
    "tags": [
     "皮肤科",
     "特应性皮炎",
@@ -40,12 +40,12 @@
    "departments": [
     "内分泌/代谢"
    ],
-   "title_zh": "Trevogrumab（抗GDF8）联合或不联合garetosmab（抗activin A）预防semaglutide减重期间的肌肉流失（COURAGE）：2期随机试验",
-   "one_liner": "加用trevogrumab可减轻semaglutide减重期间的瘦体重流失。",
-   "key_finding": "A部分第26周瘦体重：安慰剂组-6.6%；trevogrumab 200mg +3.1%、400mg +2.7%、400mg+garetosmab +4.5%（ETD）。",
-   "why_it_matters": "GLP-1减重伴随明显肌肉流失，联合抗GDF8抗体可能保住瘦体重，但长期获益待验证。",
-   "clinical_note": "美国60中心、BMI≥30的18-80岁人群；B部分25mg组瘦体重差异无统计学意义。",
-   "evidence": "2期双盲安慰剂对照，975例，美国60中心",
+   "title_zh": "Trevogrumab（抗GDF8）联合或不联合garetosmab（抗activin A）预防semaglutide减重期间的肌肉流失（COURAGE）：2期双盲安慰剂对照随机试验",
+   "one_liner": "加用trevogrumab可减轻semaglutide减重期间的瘦体重下降。",
+   "key_finding": "A部分第26周瘦体重变化：安慰剂组-6·6%；trevogrumab 200mg、400mg及400mg+garetosmab组较安慰剂分别高+3·1%、+2·7%、+4·5%。",
+   "why_it_matters": "提示阻断GDF8/activin A通路可能保留GLP-1受体激动剂减重时的肌肉量，但需更大规模验证。",
+   "clinical_note": "美国60中心、BMI≥30的18-80岁人群；2期试验，长期功能与结局未评估。",
+   "evidence": "2期双盲安慰剂对照试验，975例，美国60中心",
    "tags": [
     "内分泌",
     "肥胖",
@@ -63,16 +63,62 @@
    "departments": [
     "移植"
    ],
-   "title_zh": "粪菌移植治疗肠易激综合征（REFIT2）：随机双盲安慰剂对照3期试验",
-   "one_liner": "粪菌移植对肠易激综合征未见临床获益。",
-   "key_finding": "90天IBS-SSS改善≥75分：供体粪菌组40%（119/299）vs 安慰剂38%（57/151），绝对差1.9个百分点（95% CI -8.1至12.0；p=0.76）。",
-   "why_it_matters": "提示单纯调节菌群可能不足以改善IBS症状，应谨慎看待粪菌移植的商业化宣传。",
-   "clinical_note": "挪威5家医院，18-65岁中重度IBS（Rome IV，IBS-SSS≥175），单次直肠灌肠。",
-   "evidence": "3期双盲安慰剂对照，450例，挪威5家医院",
+   "title_zh": "粪菌移植治疗肠易激综合征（REFIT2）：3期随机双盲安慰剂对照试验",
+   "one_liner": "单次粪菌移植对中重度肠易激综合征未见临床获益。",
+   "key_finding": "第90天IBS-SSS改善≥75分：供体粪菌组40%（119/299）vs 安慰剂组38%（57/151），绝对差1·9个百分点（95% CI -8·1至12·0；p=0·76）。",
+   "why_it_matters": "提示仅靠调节肠道菌群可能不足以改善IBS症状，应谨慎看待粪菌移植的推广。",
+   "clinical_note": "挪威5家医院，18-65岁Rome IV诊断、IBS-SSS≥175者；单次直肠灌肠给药。",
+   "evidence": "3期双盲安慰剂对照试验，450例，挪威5家医院",
    "tags": [
     "消化科",
     "肠易激综合征",
     "粪菌移植"
+   ],
+   "confidence": "high"
+  },
+  {
+   "pmid": "42998244",
+   "journal": "JAMA",
+   "date": "2026-12-22",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42998244/",
+   "title_en": "Long-Term Survival After Initial Invasive or Conservative Management of Stable Coronary Disease in ISCHEMIA-EXTEND.",
+   "study_type": "随机对照试验",
+   "departments": [
+    "循环器"
+   ],
+   "title_zh": "稳定性冠心病初始侵入性或保守治疗的长期生存：ISCHEMIA-EXTEND",
+   "one_liner": "高危稳定性冠心病患者，初始侵入性与保守治疗的长期全因死亡无显著差异。",
+   "key_finding": "11年全因死亡25.8%（侵入性）vs 26.9%（保守性），差异-1.0个百分点（95% CI -4.2至2.1），AHR 0.97（0.86-1.09）。",
+   "why_it_matters": "支持在指南导向药物治疗基础上，常规早期血运重建并未带来长期生存获益。",
+   "clinical_note": "中重度缺血、LVEF≥35%、无左主干病变者；中位随访9年，属长期随访研究。",
+   "evidence": "国际随机试验长期随访，5179例，37国320中心",
+   "tags": [
+    "心内科",
+    "冠心病",
+    "血运重建"
+   ],
+   "confidence": "high"
+  },
+  {
+   "pmid": "42896534",
+   "journal": "JAMA",
+   "date": "2026-12-22",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42896534/",
+   "title_en": "Individualized Cardiac Index-Guided Hemodynamic Therapy in High-Risk Patients Undergoing Elective Major Abdominal Surgery: The PELICAN Randomized Clinical Trial.",
+   "study_type": "随机对照试验",
+   "departments": [
+    "外科"
+   ],
+   "title_zh": "个体化心脏指数导向血流动力学治疗用于择期大型腹部手术高危患者：PELICAN 随机临床试验",
+   "one_liner": "按术前静息心脏指数个体化调控血流动力学，未改善术后7天复合结局。",
+   "key_finding": "主要复合结局（AKI、急性心肌损伤、严重感染、非致命性心脏骤停或死亡）发生率：个体化组 243/549（44.3%）vs 常规组 256/546（46.9%），RR 0.94（95.1% CI 0.83-1.08），P=.38。",
+   "why_it_matters": "提示术中常规以心脏指数为目标导向的血流动力学管理，并不优于常规治疗，临床不必为此增加监测与干预强度。",
+   "clinical_note": "纳入择期大型腹部手术高危成人，中位年龄67岁，女性49.4%；随访至术后7天，未报告长期结局。",
+   "evidence": "多中心单盲优效性RCT，5国12家大学医学中心，1095例纳入分析",
+   "tags": [
+    "麻醉与围术期医学",
+    "腹部外科",
+    "血流动力学监测"
    ],
    "confidence": "high"
   },
@@ -87,16 +133,16 @@
     "肿瘤",
     "消化器"
    ],
-   "title_zh": "术前mFOLFIRINOX对比PAXG治疗I-III期可切除及交界可切除胰腺导管腺癌（PACT-21 CASSANDRA）：3期随机试验首次随机化分析",
-   "one_liner": "术前PAXG较mFOLFIRINOX显著延长可切除/交界可切除胰腺癌的无事件生存。",
-   "key_finding": "中位EFS：PAXG 16.0个月 vs mFOLFIRINOX 10.2个月；HR 0.63（95% CI 0.47-0.84），p=0.0018。",
-   "why_it_matters": "PAXG或可成为可切除及交界可切除胰腺癌术前化疗的新标准方案，并作为未来试验对照。",
-   "clinical_note": "意大利17家医院，18-75岁；≥3级不良事件66% vs 61%，含1例致死事件；OS随访未完成。",
-   "evidence": "3期开放标签2×2析因试验，260例，意大利17家医院",
+   "title_zh": "术前 mFOLFIRINOX 对比 PAXG 治疗 I-III 期可切除及交界可切除胰腺导管腺癌（PACT-21 CASSANDRA）：3期随机试验首次随机化分析",
+   "one_liner": "术前 PAXG 方案较 mFOLFIRINOX 显著延长无事件生存期。",
+   "key_finding": "中位 EFS：PAXG 16.0 个月（95% CI 12.4-19.8）vs mFOLFIRINOX 10.2 个月（8.6-13.5），HR 0.63（0.47-0.84），p=0.0018；≥3级不良事件 66% vs 61%。",
+   "why_it_matters": "术前 PAXG 可作为可切除或交界可切除 PDAC 的标准选择，并成为未来试验的标准对照。",
+   "clinical_note": "意大利17家学术医院，18-75岁病理确诊患者；总生存随访仍在进行，本次仅报告首次随机化结果。",
+   "evidence": "开放标签2×2析因3期RCT，260例随机（PAXG 132 / mFOLFIRINOX 128）",
    "tags": [
-    "肿瘤科",
-    "胰腺癌",
-    "围手术期化疗"
+    "肿瘤内科",
+    "胰腺外科",
+    "消化道肿瘤"
    ],
    "confidence": "high"
   },
@@ -110,12 +156,12 @@
    "departments": [
     "综合"
    ],
-   "title_zh": "吸入甲氧氟烷、鼻内芬太尼与静脉吗啡治疗挪威院前急性疼痛的比较（PreMeFen）：一项随机、非劣效、三臂、3期试验",
-   "one_liner": "院前急性疼痛，吸入甲氧氟烷10分钟止痛不劣于鼻内芬太尼和静脉吗啡",
-   "key_finding": "10分钟NRS降幅：甲氧氟烷-3.31、芬太尼-1.98、吗啡-2.74；甲氧氟烷非劣于芬太尼（-1.33，95% CI -2.01至-0.64）和吗啡（-0.36，-1.03至0.31）；芬太尼未达非劣于吗啡（0.91，0.27至1.55）",
-   "why_it_matters": "吸入甲氧氟烷无需静脉通路，可作为院前早期止痛的非静脉选择，或为后续长效镇痛药争取时间",
-   "clinical_note": "纳入18岁及以上、NRS≥4的创伤或内科急性疼痛患者；按方案人群分析，开放标签设计",
-   "evidence": "随机开放标签非劣效3期试验，338例随机、281例按方案分析，挪威",
+   "title_zh": "吸入甲氧氟烷、鼻内芬太尼与静脉吗啡治疗院前急性疼痛的比较（挪威 PreMeFen）：随机、非劣效、三臂3期试验",
+   "one_liner": "给药10分钟时，吸入甲氧氟烷止痛效果不劣于鼻内芬太尼和静脉吗啡。",
+   "key_finding": "10分钟 NRS 平均降幅：甲氧氟烷 -3.31、芬太尼 -1.98、吗啡 -2.74；甲氧氟烷对芬太尼 -1.33（95% CI -2.01至-0.64）、对吗啡 -0.36（-1.03至0.31），均达非劣效；芬太尼对吗啡未达非劣效。",
+   "why_it_matters": "吸入甲氧氟烷为院前早期镇痛提供无需静脉通路的替代选择，可衔接长效镇痛药。",
+   "clinical_note": "挪威地面救护车环境，18岁及以上、NRS≥4的创伤或内科急性疼痛；按方案人群分析，非劣效界值1.3。",
+   "evidence": "开放标签非劣效三臂3期RCT，338例随机，281例按方案分析",
    "tags": [
     "急诊医学",
     "院前急救",
@@ -133,16 +179,16 @@
    "departments": [
     "内分泌/代谢"
    ],
-   "title_zh": "口服小分子GLP-1受体激动剂orforglipron治疗2型糖尿病合并肥胖（ATTAIN-2）：一项3期、双盲、随机、多中心、安慰剂对照试验",
-   "one_liner": "口服orforglipron 72周减重最高9.6%，优于安慰剂",
-   "key_finding": "72周体重平均变化：6 mg -5.1%、12 mg -7.0%、36 mg -9.6%，安慰剂-2.5%（均p<0.0001）；HbA1c等指标显著改善；因不良事件停药6.1-9.9% vs 4.1%",
-   "why_it_matters": "口服小分子GLP-1受体激动剂为2型糖尿病合并肥胖者提供非注射选择，安全性与其他GLP-1受体激动剂相似",
-   "clinical_note": "纳入BMI≥27 kg/m2且HbA1c 7-10%的成人；不良事件以轻中度胃肠道反应为主，多见于剂量递增期",
-   "evidence": "3期双盲安慰剂对照试验，1613例随机，10国136个中心，72周",
+   "title_zh": "口服小分子 GLP-1 受体激动剂 orforglipron 治疗2型糖尿病合并肥胖（ATTAIN-2）：3期双盲随机安慰剂对照试验",
+   "one_liner": "每日一次口服 orforglipron 联合生活方式干预，72周体重降幅显著优于安慰剂。",
+   "key_finding": "72周体重平均变化：6 mg -5.1%、12 mg -7.0%、36 mg -9.6%，安慰剂 -2.5%（各剂量对比安慰剂 p<0.0001）；因不良事件停药 6.1-9.9% vs 4.1%。",
+   "why_it_matters": "为2型糖尿病合并肥胖人群提供口服非肽类 GLP-1 受体激动剂选择，安全性与其他 GLP-1 受体激动剂相似。",
+   "clinical_note": "BMI≥27 kg/m2 且 HbA1c 7-10% 的成人；不良事件以轻中度胃肠道反应为主，多发生于剂量递增期。",
+   "evidence": "3期双盲安慰剂对照RCT，10国136个中心，1613例随机",
    "tags": [
     "内分泌科",
-    "肥胖",
-    "2型糖尿病"
+    "肥胖与代谢",
+    "药物治疗"
    ],
    "confidence": "high"
   },
@@ -156,15 +202,16 @@
    "departments": [
     "综合"
    ],
-   "title_zh": "终结针对女性的暴力：聚焦男孩与男性的早期干预与预防",
-   "one_liner": "摘要未给出结果",
+   "title_zh": "终结针对女性的暴力：聚焦于对男孩和男性的早期干预与预防",
+   "one_liner": "摘要未给出结果，无法判断干预效果",
    "key_finding": "摘要未给出结果",
-   "why_it_matters": "摘要未给出结果",
+   "why_it_matters": "该文关注针对女性的暴力，提出把男孩和男性作为早期干预与预防的重点；但摘要未提供数据，无法评估效果。",
    "clinical_note": "",
-   "evidence": "摘要未提供研究设计与样本量",
+   "evidence": "摘要未提供研究设计、样本量或地点",
    "tags": [
     "公共卫生",
-    "暴力预防"
+    "暴力预防",
+    "女性健康"
    ],
    "confidence": "low"
   },
@@ -178,61 +225,16 @@
    "departments": [
     "综合"
    ],
-   "title_zh": "特应性皮炎中的OX40-OX40配体轴：一条仍待定位的有前景通路",
-   "one_liner": "摘要未给出结果",
+   "title_zh": "特应性皮炎中的 OX40-OX40 ligand 轴：一条引人关注但仍在寻找定位的通路",
+   "one_liner": "OX40-OX40 ligand 轴受关注，但定位未定",
    "key_finding": "摘要未给出结果",
-   "why_it_matters": "摘要未给出结果",
+   "why_it_matters": "该通路被视为特应性皮炎的有前景靶点，但摘要未提供疗效或安全性数据，尚不能判断其临床价值。",
    "clinical_note": "",
-   "evidence": "摘要未提供研究设计与样本量",
+   "evidence": "摘要未提供研究设计、样本量或地点",
    "tags": [
     "皮肤科",
-    "特应性皮炎"
-   ],
-   "confidence": "low"
-  },
-  {
-   "pmid": "43044617",
-   "journal": "Lancet",
-   "date": "2027-12-19",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43044617/",
-   "title_en": "Natural ligand-based CAR T-cell therapy targeting BCMA and TACI for relapsed or refractory multiple myeloma (TriPRIL): a non-randomised, phase 1, first-in-human trial.",
-   "study_type": "I 期临床试验",
-   "departments": [
-    "综合"
-   ],
-   "title_zh": "基于天然配体的 BCMA/TACI 双靶点 CAR T 细胞治疗复发或难治性多发性骨髓瘤（TriPRIL）：一项非随机、I 期首次人体试验",
-   "one_liner": "TriPRIL 双靶点 CAR T 细胞安全性可接受，未出现剂量限制性毒性",
-   "key_finding": "15 例输注患者中无剂量限制性毒性；细胞因子释放综合征 13 例（87%，95% CI 60-98），均为 1-2 级；无治疗相关死亡；推荐 II 期剂量为 3·0 × 108 细胞。",
-   "why_it_matters": "为既往接受过 BCMA 靶向 CAR T 治疗后复发的骨髓瘤患者提供新选择，双靶点设计有望减少抗原逃逸。",
-   "clinical_note": "单中心、样本量小（15 例输注），随访未成熟，疗效数据尚未报告。",
-   "evidence": "I 期首次人体、开放标签、剂量递增与扩展，16 例入组、15 例输注，美国单中心",
-   "tags": [
-    "血液肿瘤",
-    "CAR T 细胞治疗",
-    "多发性骨髓瘤"
-   ],
-   "confidence": "medium"
-  },
-  {
-   "pmid": "43044616",
-   "journal": "Lancet",
-   "date": "2027-12-19",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43044616/",
-   "title_en": "APRIL-based CAR T-cell targeting of BCMA and TACI in multiple myeloma.",
-   "study_type": "研究论文",
-   "departments": [
-    "综合"
-   ],
-   "title_zh": "靶向 BCMA 和 TACI 的 APRIL 基 CAR T 细胞治疗多发性骨髓瘤",
-   "one_liner": "摘要未给出结果",
-   "key_finding": "摘要未给出结果",
-   "why_it_matters": "摘要未给出结果",
-   "clinical_note": "",
-   "evidence": "摘要未提供研究设计及样本量信息",
-   "tags": [
-    "血液肿瘤",
-    "CAR T 细胞治疗",
-    "多发性骨髓瘤"
+    "特应性皮炎",
+    "免疫治疗"
    ],
    "confidence": "low"
   }

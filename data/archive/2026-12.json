@@ -1,8 +1,716 @@
 {
  "schema_version": 2,
  "month": "2026-12",
- "count": 724,
+ "count": 769,
  "articles": [
+  {
+   "pmid": "43228400",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Carr-Hill formula and GP funding: review recommends major overhaul.",
+   "citation": "BMJ. 2026; 395: e101804",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43228400/",
+   "date": "2026-12-22",
+   "authors": "Iacobucci G",
+   "doi": "10.1136/bmj-2026-101804",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43228397",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "In place of fear: The NHS protects people in the UK from financial ruin, the US cannot say the same of its health system.",
+   "citation": "BMJ. 2026; 395: e101803",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43228397/",
+   "date": "2026-12-22",
+   "authors": "Hiam L",
+   "doi": "10.1136/bmj-2026-101803",
+   "study_type": "述评",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43228396",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Milburn's plan for youth employment disregards health.",
+   "citation": "BMJ. 2026; 395: e101746",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43228396/",
+   "date": "2026-12-22",
+   "authors": "Barr B, Mchale P, Jarvis S",
+   "doi": "10.1136/bmj-2026-101746",
+   "study_type": "述评",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43228395",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Medicine at the end of the world.",
+   "citation": "BMJ. 2026; 395: e101791",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43228395/",
+   "date": "2026-12-22",
+   "authors": "Krishnan L",
+   "doi": "10.1136/bmj-2026-101791",
+   "study_type": "述评",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43228394",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Almost half of patients with cancer not diagnosed within NHS target, analysis finds.",
+   "citation": "BMJ. 2026; 395: e101802",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43228394/",
+   "date": "2026-12-22",
+   "authors": "Iacobucci G",
+   "doi": "10.1136/bmj-2026-101802",
+   "study_type": "研究论文",
+   "departments": [
+    "肿瘤"
+   ]
+  },
+  {
+   "pmid": "43084388",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "JAMA Editors' Summary Podcast: November 25, 2026.",
+   "title_zh": "《JAMA》编辑摘要播客：2026年11月25日。",
+   "citation": "JAMA. 2026; 336(24): e2516145",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43084388/",
+   "date": "2026-12-22",
+   "doi": "10.1001/jama.2025.16145",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43084318",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Teen Social Media Use and Potential Impact of Platform-Based Safety Restrictions.",
+   "title_zh": "青少年社交媒体使用情况以及基于平台的安全限制的潜在影响。",
+   "citation": "JAMA. 2026; 336(24): 2281-2283",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43084318/",
+   "date": "2026-12-22",
+   "authors": "Zhao Y, Hale L, Christakis DA",
+   "doi": "10.1001/jama.2026.22864",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43084291",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Review of Postural Orthostatic Tachycardia Syndrome-Reply.",
+   "title_zh": "体位性直立性心动过速综合征综述——答复。",
+   "citation": "JAMA. 2026; 336(24): 2291",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43084291/",
+   "date": "2026-12-22",
+   "authors": "Chung TH, Raj SR",
+   "doi": "10.1001/jama.2026.22231",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43084281",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Review of Postural Orthostatic Tachycardia Syndrome.",
+   "title_zh": "体位性直立性心动过速综合征综述。",
+   "citation": "JAMA. 2026; 336(24): 2290-2291",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43084281/",
+   "date": "2026-12-22",
+   "authors": "Chard T, Lin J, Sheng H",
+   "doi": "10.1001/jama.2026.22228",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43084279",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Dapagliflozin and Acute Kidney Injury After Cardiac Surgery.",
+   "title_zh": "达格列净与心脏手术后的急性肾损伤。",
+   "citation": "JAMA. 2026; 336(24): 2285-2286",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43084279/",
+   "date": "2026-12-22",
+   "authors": "Legrand M",
+   "doi": "10.1001/jama.2026.21855",
+   "study_type": "研究论文",
+   "departments": [
+    "循环器",
+    "肾脏/泌尿",
+    "外科"
+   ]
+  },
+  {
+   "pmid": "43084263",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Dapagliflozin and Acute Kidney Injury After Cardiac Surgery.",
+   "title_zh": "达格列净与心脏手术后的急性肾损伤。",
+   "citation": "JAMA. 2026; 336(24): 2286",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43084263/",
+   "date": "2026-12-22",
+   "authors": "Hofmann P, Bagchi A, Leaf DE",
+   "doi": "10.1001/jama.2026.21858",
+   "study_type": "研究论文",
+   "departments": [
+    "循环器",
+    "肾脏/泌尿",
+    "外科"
+   ]
+  },
+  {
+   "pmid": "43084261",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Dapagliflozin and Acute Kidney Injury After Cardiac Surgery-Reply.",
+   "title_zh": "达格列净与心脏手术后的急性肾损伤——答复。",
+   "citation": "JAMA. 2026; 336(24): 2286-2287",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43084261/",
+   "date": "2026-12-22",
+   "authors": "Oosterom-Eijmael MJP, Hulst AH, Hermanides J",
+   "doi": "10.1001/jama.2026.21853",
+   "study_type": "研究论文",
+   "departments": [
+    "循环器",
+    "肾脏/泌尿",
+    "外科"
+   ]
+  },
+  {
+   "pmid": "43071400",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Total Intravenous vs Volatile Inhalational Anesthesia and Recovery From Major Noncardiac Surgery.",
+   "title_zh": "全静脉麻醉与挥发性吸入麻醉以及非心脏大手术后的苏醒。",
+   "citation": "JAMA. 2026; 336(24): 2288-2289",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43071400/",
+   "date": "2026-12-22",
+   "authors": "van Zuylen ML, Sperna Weiland NH, Kampman JM",
+   "doi": "10.1001/jama.2026.21847",
+   "study_type": "研究论文",
+   "departments": [
+    "循环器",
+    "外科",
+    "麻醉/重症"
+   ]
+  },
+  {
+   "pmid": "43071399",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Total Intravenous vs Volatile Inhalational Anesthesia and Recovery From Major Noncardiac Surgery.",
+   "title_zh": "全静脉麻醉与挥发性吸入麻醉以及非心脏大手术后的苏醒。",
+   "citation": "JAMA. 2026; 336(24): 2289-2290",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43071399/",
+   "date": "2026-12-22",
+   "authors": "Zhang W, Bo L",
+   "doi": "10.1001/jama.2026.21850",
+   "study_type": "研究论文",
+   "departments": [
+    "循环器",
+    "外科",
+    "麻醉/重症"
+   ]
+  },
+  {
+   "pmid": "43071397",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Hypertrophic Cardiomyopathy: A Review.",
+   "title_zh": "肥厚型心肌病：综述。",
+   "citation": "JAMA. 2026; 336(24): 2267-2276",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43071397/",
+   "date": "2026-12-22",
+   "authors": "Ommen SR",
+   "doi": "10.1001/jama.2026.21415",
+   "study_type": "综述",
+   "departments": [
+    "遗传/基因"
+   ]
+  },
+  {
+   "pmid": "43071387",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Total Intravenous vs Volatile Inhalational Anesthesia and Recovery From Major Noncardiac Surgery.",
+   "title_zh": "全静脉麻醉与挥发性吸入麻醉以及非心脏大手术后的苏醒。",
+   "citation": "JAMA. 2026; 336(24): 2287-2288",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43071387/",
+   "date": "2026-12-22",
+   "authors": "Yang G, Chu Q",
+   "doi": "10.1001/jama.2026.21844",
+   "study_type": "研究论文",
+   "departments": [
+    "循环器",
+    "外科",
+    "麻醉/重症"
+   ]
+  },
+  {
+   "pmid": "43071384",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Total Intravenous vs Volatile Inhalational Anesthesia and Recovery From Major Noncardiac Surgery-Reply.",
+   "title_zh": "全静脉麻醉与挥发性吸入麻醉以及非心脏大手术后的苏醒——答复。",
+   "citation": "JAMA. 2026; 336(24): 2290",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43071384/",
+   "date": "2026-12-22",
+   "authors": "Yeung J, Hill L, Jhanji S",
+   "doi": "10.1001/jama.2026.21838",
+   "study_type": "研究论文",
+   "departments": [
+    "循环器",
+    "外科",
+    "麻醉/重症"
+   ]
+  },
+  {
+   "pmid": "43071363",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Postherpetic Neuralgia.",
+   "title_zh": "带状疱疹后神经痛。",
+   "citation": "JAMA. 2026; 336(24): 2277-2278",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43071363/",
+   "date": "2026-12-22",
+   "authors": "Vollert J, Attal N, Baron R",
+   "doi": "10.1001/jama.2026.19825",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43071359",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Total Intravenous vs Volatile Inhalational Anesthesia and Recovery From Major Noncardiac Surgery.",
+   "title_zh": "全静脉麻醉与挥发性吸入麻醉以及非心脏大手术后的苏醒。",
+   "citation": "JAMA. 2026; 336(24): 2288",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43071359/",
+   "date": "2026-12-22",
+   "authors": "Vikram S, Tse C, Coeckelenbergh S",
+   "doi": "10.1001/jama.2026.21841",
+   "study_type": "研究论文",
+   "departments": [
+    "循环器",
+    "外科",
+    "麻醉/重症"
+   ]
+  },
+  {
+   "pmid": "43071358",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Some Lessons of War-Time Undernutrition.",
+   "title_zh": "战争时期营养不良的一些教训。",
+   "citation": "JAMA. 2026; 336(24): 2293",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43071358/",
+   "date": "2026-12-22",
+   "doi": "10.1001/jama.2025.16146",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43062844",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Delirium During Hospitalization Linked to Long-Term Cognitive Decline.",
+   "title_zh": "住院期间谵妄与长期认知功能下降相关",
+   "citation": "JAMA. 2026; 336(24): 2211",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43062844/",
+   "date": "2026-12-22",
+   "authors": "Richmond S",
+   "doi": "10.1001/jama.2026.24051",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43062843",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "FDA Approves Weekly Insulin for Pediatric Type 2 Diabetes.",
+   "title_zh": "FDA批准每周一次胰岛素用于儿童2型糖尿病",
+   "citation": "JAMA. 2026; 336(24): 2211",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43062843/",
+   "date": "2026-12-22",
+   "authors": "Richmond S",
+   "doi": "10.1001/jama.2026.24049",
+   "study_type": "研究论文",
+   "departments": [
+    "内分泌/代谢",
+    "儿科"
+   ]
+  },
+  {
+   "pmid": "43062841",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "NASEM Report Calls for New Funding Model to Strengthen Primary Care Access.",
+   "title_zh": "NASEM报告呼吁建立新资助模式以加强初级保健可及性",
+   "citation": "JAMA. 2026; 336(24): 2212",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43062841/",
+   "date": "2026-12-22",
+   "authors": "Richmond S",
+   "doi": "10.1001/jama.2026.24054",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43062838",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Symptom Misrepresentation May Contribute to Antibiotic Overuse.",
+   "title_zh": "症状虚假陈述可能导致抗生素过度使用",
+   "citation": "JAMA. 2026; 336(24): 2211-2212",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43062838/",
+   "date": "2026-12-22",
+   "authors": "Richmond S",
+   "doi": "10.1001/jama.2026.24053",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43062823",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "CDC Imposes New Ebola-Related Air Travel Regulations.",
+   "title_zh": "CDC实施新的埃博拉相关航空旅行规定",
+   "citation": "JAMA. 2026; 336(24): 2211",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43062823/",
+   "date": "2026-12-22",
+   "authors": "Richmond S",
+   "doi": "10.1001/jama.2026.24050",
+   "study_type": "研究论文",
+   "departments": [
+    "感染"
+   ]
+  },
+  {
+   "pmid": "43062810",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Global Burden of Anorexia and Bulimia Continues to Rise.",
+   "title_zh": "神经性厌食症和贪食症的全球负担持续上升",
+   "citation": "JAMA. 2026; 336(24): 2211",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43062810/",
+   "date": "2026-12-22",
+   "authors": "Richmond S",
+   "doi": "10.1001/jama.2026.24052",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43062808",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "\"Bikini Medicine\" No More-Major Medical Societies Propose New Framework for Female Heart Health.",
+   "title_zh": "不再只是“比基尼医学”——主要医学学会提出女性心脏健康新框架",
+   "citation": "JAMA. 2026; 336(24): 2209-2210",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43062808/",
+   "date": "2026-12-22",
+   "authors": "Anderer S",
+   "doi": "10.1001/jama.2026.24772",
+   "study_type": "研究论文",
+   "departments": [
+    "循环器"
+   ]
+  },
+  {
+   "pmid": "43056099",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Make It Beautiful.",
+   "title_zh": "使之美丽",
+   "citation": "JAMA. 2026; 336(24): 2221-2222",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43056099/",
+   "date": "2026-12-22",
+   "authors": "Brandeland M",
+   "doi": "10.1001/jama.2026.22996",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43056087",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Trends in Menopause Hormone Therapy.",
+   "title_zh": "更年期激素治疗的趋势。",
+   "citation": "JAMA. 2026; 336(24): 2283-2285",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43056087/",
+   "date": "2026-12-22",
+   "authors": "Sarnak DO, Shen W, Alexander GC",
+   "doi": "10.1001/jama.2026.22619",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43018940",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "What Is Postural Orthostatic Tachycardia Syndrome?",
+   "title_zh": "什么是体位性直立性心动过速综合征？",
+   "citation": "JAMA. 2026; 336(24): 2296",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43018940/",
+   "date": "2026-12-22",
+   "authors": "Walter KL",
+   "doi": "10.1001/jama.2026.18692",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43013314",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "HOPO 14-1, an Oral Actinide Chelator: A Phase 1 Nonrandomized Clinical Trial.",
+   "title_zh": "HOPO 14-1，一种口服锕系元素螯合剂：一项非随机1期临床试验。",
+   "citation": "JAMA. 2026; 336(24): 2250-2261",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43013314/",
+   "date": "2026-12-22",
+   "authors": "Goonewardena SN, Atleski L, Bunin DI, Furimsky AM, Pui S, Green CE",
+   "doi": "10.1001/jama.2026.19809",
+   "study_type": "I 期临床试验",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43013278",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Medical Countermeasures for Radionuclide Internal Contamination.",
+   "title_zh": "放射性核素体内污染的医学应对措施",
+   "citation": "JAMA. 2026; 336(24): 2225-2227",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43013278/",
+   "date": "2026-12-22",
+   "authors": "Chang A, Iddins CJ, Lewis RJ",
+   "doi": "10.1001/jama.2026.21948",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "42998244",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Long-Term Survival After Initial Invasive or Conservative Management of Stable Coronary Disease in ISCHEMIA-EXTEND.",
+   "title_zh": "ISCHEMIA-EXTEND中稳定冠状动脉疾病的初始侵袭性或保守性治疗后的长期生存率。",
+   "citation": "JAMA. 2026; 336(24): 2228-2238",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42998244/",
+   "date": "2026-12-22",
+   "authors": "Hochman JS, Anthopolos R, Reynolds HR, Bangalore S, Xu Y, O'Brien SM",
+   "doi": "10.1001/jama.2026.20375",
+   "study_type": "随机对照试验",
+   "departments": [
+    "循环器"
+   ]
+  },
+  {
+   "pmid": "42998243",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Long-Term Survival After Initial Invasive or Conservative Management of Stable Coronary Disease in ISCHEMIA-EXTEND: Research Summary.",
+   "title_zh": "ISCHEMIA-EXTEND中稳定冠状动脉疾病的初始侵袭性或保守性治疗后的长期生存率：研究总结。",
+   "citation": "JAMA. 2026; 336(24): e2621188",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42998243/",
+   "date": "2026-12-22",
+   "doi": "10.1001/jama.2026.21188",
+   "study_type": "研究论文",
+   "departments": [
+    "循环器"
+   ]
+  },
+  {
+   "pmid": "42998241",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "The ISCHEMIA Trial a Decade Later-What Have We Learned?",
+   "title_zh": "十年后的缺血试验--我们学到了什么？",
+   "citation": "JAMA. 2026; 336(24): 2223-2224",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42998241/",
+   "date": "2026-12-22",
+   "authors": "Cutlip DE, Yeh RW",
+   "doi": "10.1001/jama.2026.23003",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "42986609",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Navigational Health-The Next Transformation in Health Care.",
+   "title_zh": "导航式健康——医疗保健的下一次变革",
+   "citation": "JAMA. 2026; 336(24): 2213-2214",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42986609/",
+   "date": "2026-12-22",
+   "authors": "Snyderman R",
+   "doi": "10.1001/jama.2026.20176",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "42981051",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Erasing Federal Sexual Orientation and Gender Identity Data.",
+   "title_zh": "抹除联邦性取向和性别认同数据。",
+   "citation": "JAMA. 2026; 336(24): 2217-2218",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42981051/",
+   "date": "2026-12-22",
+   "authors": "Charlton BM, Hoatson T, Dragon CN, Hughes LD",
+   "doi": "10.1001/jama.2026.19675",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "42970278",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Can Payment Reform Transform Heart Failure Care?",
+   "title_zh": "支付改革能否改变心力衰竭诊疗？",
+   "citation": "JAMA. 2026; 336(24): 2219-2220",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42970278/",
+   "date": "2026-12-22",
+   "authors": "Chuzi S, Maddox KJ, Lagu T",
+   "doi": "10.1001/jama.2026.19267",
+   "study_type": "研究论文",
+   "departments": [
+    "循环器"
+   ]
+  },
+  {
+   "pmid": "42955014",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Wagering on Unfinished Experiments-Prediction Markets and Clinical Trial Integrity.",
+   "title_zh": "押注未完成的试验——预测市场与临床试验诚信。",
+   "citation": "JAMA. 2026; 336(24): 2215-2216",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42955014/",
+   "date": "2026-12-22",
+   "authors": "Lusk JB, Califf RM, Navar AM, O'Brien EC",
+   "doi": "10.1001/jama.2026.19361",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "42905692",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Childhood Cancer Risk After Assisted Reproductive Technology.",
+   "citation": "JAMA. 2026; 336(24): 2262-2266",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42905692/",
+   "date": "2026-12-22",
+   "authors": "Mose K, Kjaer SK, Jensen A, Grell K, Pottegård A, Hargreave M",
+   "doi": "10.1001/jama.2026.18862",
+   "study_type": "研究论文",
+   "departments": [
+    "肿瘤",
+    "儿科"
+   ]
+  },
+  {
+   "pmid": "42896542",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Incorrect Affiliation.",
+   "citation": "JAMA. 2026; 336(24): 2291",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42896542/",
+   "date": "2026-12-22",
+   "doi": "10.1001/jama.2026.22423",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "42896534",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Individualized Cardiac Index-Guided Hemodynamic Therapy in High-Risk Patients Undergoing Elective Major Abdominal Surgery: The PELICAN Randomized Clinical Trial.",
+   "citation": "JAMA. 2026; 336(24): 2239-2249",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42896534/",
+   "date": "2026-12-22",
+   "authors": "Saugel B, Meidert AS, Meyhoff CS, Sort R, Aasvang EK, Bergholz A",
+   "doi": "10.1001/jama.2026.18574",
+   "study_type": "随机对照试验",
+   "departments": [
+    "外科"
+   ]
+  },
+  {
+   "pmid": "42896533",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Individualized Cardiac Index-Guided Hemodynamic Therapy in High-Risk Patients Undergoing Elective Major Abdominal Surgery: Research Summary.",
+   "citation": "JAMA. 2026; 336(24): e2618706",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42896533/",
+   "date": "2026-12-22",
+   "doi": "10.1001/jama.2026.18706",
+   "study_type": "研究论文",
+   "departments": [
+    "循环器",
+    "外科"
+   ]
+  },
+  {
+   "pmid": "42714901",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Narcolepsy.",
+   "citation": "JAMA. 2026; 336(24): 2279-2280",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42714901/",
+   "date": "2026-12-22",
+   "authors": "Maski KP, Scammell TE",
+   "doi": "10.1001/jama.2026.14685",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
   {
    "pmid": "43223661",
    "journal": "BMJ",
@@ -87,6 +795,7 @@
    "journal": "JAMA",
    "journal_abbr": "JAMA",
    "title_en": "Dupuytren Contracture.",
+   "title_zh": "Dupuytren挛缩",
    "citation": "JAMA. 2026",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43222226/",
    "date": "2026-12-21",
@@ -205,6 +914,20 @@
    "study_type": "研究论文",
    "departments": [
     "综合"
+   ]
+  },
+  {
+   "pmid": "43224044",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Author Correction: Resistance to autosomal dominant Alzheimer's disease in an APOE3 Christchurch homozygote: a case report.",
+   "citation": "Nat Med. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43224044/",
+   "date": "2026-12-21",
+   "authors": "Arboleda-Velasquez JF, Lopera F, O'Hare M, Delgado-Tirado S, Marino C, Chmielewska N",
+   "doi": "10.1038/s41591-026-04865-x",
+   "departments": [
+    "神经"
    ]
   },
   {
@@ -11050,7 +11773,7 @@
    "date": "2026-12-01",
    "authors": "Mikkilineni L, Hamilton MP, Jensen A, Lim KJ, Galarza-Fortuna GM, Kumar AD",
    "doi": "10.1038/s41591-026-04783-y",
-   "study_type": "研究论文",
+   "study_type": "观察性研究",
    "departments": [
     "综合"
    ]
@@ -11465,6 +12188,7 @@
    "doi": "10.1038/s41591-026-04715-w",
    "study_type": "I 期临床试验",
    "departments": [
+    "神经",
     "肿瘤"
    ]
   },

@@ -1,8 +1,8 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-22T07:24:26+00:00",
+ "generated_at": "2026-12-23T06:57:49+00:00",
  "window_days": 180,
- "count": 2016,
+ "count": 2027,
  "journals": [
   {
    "abbr": "N Engl J Med",
@@ -17,17 +17,17 @@
   {
    "abbr": "JAMA",
    "name": "JAMA",
-   "count": 508
+   "count": 513
   },
   {
    "abbr": "BMJ",
    "name": "BMJ",
-   "count": 412
+   "count": 417
   },
   {
    "abbr": "Nat Med",
    "name": "Nature Medicine",
-   "count": 192
+   "count": 193
   },
   {
    "abbr": "Cell",
@@ -42,8 +42,8 @@
  ],
  "failures": [],
  "stats": {
-  "translate_used": 16,
-  "cache_size": 1931,
+  "translate_used": 0,
+  "cache_size": 1932,
   "translate_fails": 5
  },
  "articles": [
@@ -150,19 +150,19 @@
     "Clinical Trial, Phase I"
    ],
    "mesh": [
-    "Humans",
-    "Multiple Myeloma",
-    "B-Cell Maturation Antigen",
+    "Aged",
     "Female",
-    "Immunotherapy, Adoptive",
+    "Humans",
     "Male",
     "Middle Aged",
-    "Transmembrane Activator and CAML Interactor Protein",
-    "Aged",
+    "B-Cell Maturation Antigen",
+    "Immunotherapy, Adoptive",
+    "Multiple Myeloma",
+    "Neoplasm Recurrence, Local",
     "Receptors, Chimeric Antigen"
    ],
    "departments": [
-    "综合"
+    "肿瘤"
    ]
   },
   {
@@ -312,6 +312,1118 @@
    "mesh": [],
    "departments": [
     "移植"
+   ]
+  },
+  {
+   "pmid": "43228400",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Carr-Hill formula and GP funding: review recommends major overhaul.",
+   "title_zh": "Carr-Hill公式与全科医生经费：综述建议进行重大改革。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101804",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43228400/",
+   "date": "2026-12-22",
+   "authors": "Iacobucci G",
+   "author_count": 1,
+   "doi": "10.1136/bmj-2026-101804",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43228397",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "In place of fear: The NHS protects people in the UK from financial ruin, the US cannot say the same of its health system.",
+   "title_zh": "以恐惧为代价：NHS保护英国民众免于财务崩溃，而美国无法对其医疗体系作出同样保证。",
+   "summary_en": "",
+   "summary_zh": "【述评】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101803",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43228397/",
+   "date": "2026-12-22",
+   "authors": "Hiam L",
+   "author_count": 1,
+   "doi": "10.1136/bmj-2026-101803",
+   "study_type": "述评",
+   "pubtypes": [
+    "Editorial"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43228396",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Milburn's plan for youth employment disregards health.",
+   "title_zh": "Milburn的青年就业计划忽视了健康。",
+   "summary_en": "",
+   "summary_zh": "【述评】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101746",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43228396/",
+   "date": "2026-12-22",
+   "authors": "Barr B, Mchale P, Jarvis S",
+   "author_count": 3,
+   "doi": "10.1136/bmj-2026-101746",
+   "study_type": "述评",
+   "pubtypes": [
+    "Editorial"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43228395",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Medicine at the end of the world.",
+   "title_zh": "世界尽头的医学。",
+   "summary_en": "",
+   "summary_zh": "【述评】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101791",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43228395/",
+   "date": "2026-12-22",
+   "authors": "Krishnan L",
+   "author_count": 1,
+   "doi": "10.1136/bmj-2026-101791",
+   "study_type": "述评",
+   "pubtypes": [
+    "Editorial"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43228394",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Almost half of patients with cancer not diagnosed within NHS target, analysis finds.",
+   "title_zh": "分析发现，近半数癌症患者未在NHS目标时限内确诊。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101802",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43228394/",
+   "date": "2026-12-22",
+   "authors": "Iacobucci G",
+   "author_count": 1,
+   "doi": "10.1136/bmj-2026-101802",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "肿瘤"
+   ]
+  },
+  {
+   "pmid": "43084388",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "JAMA Editors' Summary Podcast: November 25, 2026.",
+   "title_zh": "《JAMA》编辑摘要播客：2026年11月25日。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026; 336(24): e2516145",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43084388/",
+   "date": "2026-12-22",
+   "authors": "",
+   "author_count": 0,
+   "doi": "10.1001/jama.2025.16145",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43084318",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Teen Social Media Use and Potential Impact of Platform-Based Safety Restrictions.",
+   "title_zh": "青少年社交媒体使用情况以及基于平台的安全限制的潜在影响。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026; 336(24): 2281-2283",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43084318/",
+   "date": "2026-12-22",
+   "authors": "Zhao Y, Hale L, Christakis DA",
+   "author_count": 3,
+   "doi": "10.1001/jama.2026.22864",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43084291",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Review of Postural Orthostatic Tachycardia Syndrome-Reply.",
+   "title_zh": "体位性直立性心动过速综合征综述——答复。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026; 336(24): 2291",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43084291/",
+   "date": "2026-12-22",
+   "authors": "Chung TH, Raj SR",
+   "author_count": 2,
+   "doi": "10.1001/jama.2026.22231",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43084281",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Review of Postural Orthostatic Tachycardia Syndrome.",
+   "title_zh": "体位性直立性心动过速综合征综述。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026; 336(24): 2290-2291",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43084281/",
+   "date": "2026-12-22",
+   "authors": "Chard T, Lin J, Sheng H",
+   "author_count": 3,
+   "doi": "10.1001/jama.2026.22228",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43084279",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Dapagliflozin and Acute Kidney Injury After Cardiac Surgery.",
+   "title_zh": "达格列净与心脏手术后的急性肾损伤。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026; 336(24): 2285-2286",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43084279/",
+   "date": "2026-12-22",
+   "authors": "Legrand M",
+   "author_count": 1,
+   "doi": "10.1001/jama.2026.21855",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "循环器",
+    "肾脏/泌尿",
+    "外科"
+   ]
+  },
+  {
+   "pmid": "43084263",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Dapagliflozin and Acute Kidney Injury After Cardiac Surgery.",
+   "title_zh": "达格列净与心脏手术后的急性肾损伤。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026; 336(24): 2286",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43084263/",
+   "date": "2026-12-22",
+   "authors": "Hofmann P, Bagchi A, Leaf DE",
+   "author_count": 3,
+   "doi": "10.1001/jama.2026.21858",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "循环器",
+    "肾脏/泌尿",
+    "外科"
+   ]
+  },
+  {
+   "pmid": "43084261",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Dapagliflozin and Acute Kidney Injury After Cardiac Surgery-Reply.",
+   "title_zh": "达格列净与心脏手术后的急性肾损伤——答复。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026; 336(24): 2286-2287",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43084261/",
+   "date": "2026-12-22",
+   "authors": "Oosterom-Eijmael MJP, Hulst AH, Hermanides J",
+   "author_count": 3,
+   "doi": "10.1001/jama.2026.21853",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "循环器",
+    "肾脏/泌尿",
+    "外科"
+   ]
+  },
+  {
+   "pmid": "43071400",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Total Intravenous vs Volatile Inhalational Anesthesia and Recovery From Major Noncardiac Surgery.",
+   "title_zh": "全静脉麻醉与挥发性吸入麻醉以及非心脏大手术后的苏醒。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026; 336(24): 2288-2289",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43071400/",
+   "date": "2026-12-22",
+   "authors": "van Zuylen ML, Sperna Weiland NH, Kampman JM",
+   "author_count": 3,
+   "doi": "10.1001/jama.2026.21847",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "循环器",
+    "外科",
+    "麻醉/重症"
+   ]
+  },
+  {
+   "pmid": "43071399",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Total Intravenous vs Volatile Inhalational Anesthesia and Recovery From Major Noncardiac Surgery.",
+   "title_zh": "全静脉麻醉与挥发性吸入麻醉以及非心脏大手术后的苏醒。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026; 336(24): 2289-2290",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43071399/",
+   "date": "2026-12-22",
+   "authors": "Zhang W, Bo L",
+   "author_count": 2,
+   "doi": "10.1001/jama.2026.21850",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "循环器",
+    "外科",
+    "麻醉/重症"
+   ]
+  },
+  {
+   "pmid": "43071397",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Hypertrophic Cardiomyopathy: A Review.",
+   "title_zh": "肥厚型心肌病：综述。",
+   "summary_en": "IMPORTANCE: Hypertrophic cardiomyopathy is defined as left ventricular hypertrophy of greater than 15 mm in any part of the left ventricular wall in the absence of valvular disease, uncontrolled hypertension, or other chronic conditions causing severe left ventricular hypertrophy such as uncontrolled hypertension or cardiac amyloidosis. Most people with hypertrophic cardiomyopathy have a normal lifespan; however, hypertrophic cardiomyopathy is associated with a 0.8% annual incidence of sudden cardiac death. OBSERVATIONS: Hypertrophic cardiomyopathy affects an estimated 0.2% of people worldwide (including more than 600 000 people in the US) and is typically diagnosed with echocardiography. Approximately 35% to 40% of patients report effort-related dyspnea, chest pain or pressure, or lighthe",
+   "summary_zh": "【综述】JAMA 刊载。关键数据：30%、40%、0.8%。结论要点见下方原文摘要。",
+   "citation": "JAMA. 2026; 336(24): 2267-2276",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43071397/",
+   "date": "2026-12-22",
+   "authors": "Ommen SR",
+   "author_count": 1,
+   "doi": "10.1001/jama.2026.21415",
+   "study_type": "综述",
+   "pubtypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "mesh": [
+    "Humans",
+    "Cardiomyopathy, Hypertrophic",
+    "Sarcomeres",
+    "Genetic Predisposition to Disease"
+   ],
+   "departments": [
+    "遗传/基因"
+   ]
+  },
+  {
+   "pmid": "43071387",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Total Intravenous vs Volatile Inhalational Anesthesia and Recovery From Major Noncardiac Surgery.",
+   "title_zh": "全静脉麻醉与挥发性吸入麻醉以及非心脏大手术后的苏醒。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026; 336(24): 2287-2288",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43071387/",
+   "date": "2026-12-22",
+   "authors": "Yang G, Chu Q",
+   "author_count": 2,
+   "doi": "10.1001/jama.2026.21844",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "循环器",
+    "外科",
+    "麻醉/重症"
+   ]
+  },
+  {
+   "pmid": "43071384",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Total Intravenous vs Volatile Inhalational Anesthesia and Recovery From Major Noncardiac Surgery-Reply.",
+   "title_zh": "全静脉麻醉与挥发性吸入麻醉以及非心脏大手术后的苏醒——答复。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026; 336(24): 2290",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43071384/",
+   "date": "2026-12-22",
+   "authors": "Yeung J, Hill L, Jhanji S",
+   "author_count": 3,
+   "doi": "10.1001/jama.2026.21838",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "循环器",
+    "外科",
+    "麻醉/重症"
+   ]
+  },
+  {
+   "pmid": "43071363",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Postherpetic Neuralgia.",
+   "title_zh": "带状疱疹后神经痛。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026; 336(24): 2277-2278",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43071363/",
+   "date": "2026-12-22",
+   "authors": "Vollert J, Attal N, Baron R",
+   "author_count": 3,
+   "doi": "10.1001/jama.2026.19825",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43071359",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Total Intravenous vs Volatile Inhalational Anesthesia and Recovery From Major Noncardiac Surgery.",
+   "title_zh": "全静脉麻醉与挥发性吸入麻醉以及非心脏大手术后的苏醒。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026; 336(24): 2288",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43071359/",
+   "date": "2026-12-22",
+   "authors": "Vikram S, Tse C, Coeckelenbergh S",
+   "author_count": 3,
+   "doi": "10.1001/jama.2026.21841",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "循环器",
+    "外科",
+    "麻醉/重症"
+   ]
+  },
+  {
+   "pmid": "43071358",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Some Lessons of War-Time Undernutrition.",
+   "title_zh": "战争时期营养不良的一些教训。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026; 336(24): 2293",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43071358/",
+   "date": "2026-12-22",
+   "authors": "",
+   "author_count": 0,
+   "doi": "10.1001/jama.2025.16146",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43062844",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Delirium During Hospitalization Linked to Long-Term Cognitive Decline.",
+   "title_zh": "住院期间谵妄与长期认知功能下降相关",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026; 336(24): 2211",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43062844/",
+   "date": "2026-12-22",
+   "authors": "Richmond S",
+   "author_count": 1,
+   "doi": "10.1001/jama.2026.24051",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43062843",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "FDA Approves Weekly Insulin for Pediatric Type 2 Diabetes.",
+   "title_zh": "FDA批准每周一次胰岛素用于儿童2型糖尿病",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026; 336(24): 2211",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43062843/",
+   "date": "2026-12-22",
+   "authors": "Richmond S",
+   "author_count": 1,
+   "doi": "10.1001/jama.2026.24049",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "内分泌/代谢",
+    "儿科"
+   ]
+  },
+  {
+   "pmid": "43062841",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "NASEM Report Calls for New Funding Model to Strengthen Primary Care Access.",
+   "title_zh": "NASEM报告呼吁建立新资助模式以加强初级保健可及性",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026; 336(24): 2212",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43062841/",
+   "date": "2026-12-22",
+   "authors": "Richmond S",
+   "author_count": 1,
+   "doi": "10.1001/jama.2026.24054",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43062838",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Symptom Misrepresentation May Contribute to Antibiotic Overuse.",
+   "title_zh": "症状虚假陈述可能导致抗生素过度使用",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026; 336(24): 2211-2212",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43062838/",
+   "date": "2026-12-22",
+   "authors": "Richmond S",
+   "author_count": 1,
+   "doi": "10.1001/jama.2026.24053",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43062823",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "CDC Imposes New Ebola-Related Air Travel Regulations.",
+   "title_zh": "CDC实施新的埃博拉相关航空旅行规定",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026; 336(24): 2211",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43062823/",
+   "date": "2026-12-22",
+   "authors": "Richmond S",
+   "author_count": 1,
+   "doi": "10.1001/jama.2026.24050",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "感染"
+   ]
+  },
+  {
+   "pmid": "43062810",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Global Burden of Anorexia and Bulimia Continues to Rise.",
+   "title_zh": "神经性厌食症和贪食症的全球负担持续上升",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026; 336(24): 2211",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43062810/",
+   "date": "2026-12-22",
+   "authors": "Richmond S",
+   "author_count": 1,
+   "doi": "10.1001/jama.2026.24052",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43062808",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "\"Bikini Medicine\" No More-Major Medical Societies Propose New Framework for Female Heart Health.",
+   "title_zh": "不再只是“比基尼医学”——主要医学学会提出女性心脏健康新框架",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026; 336(24): 2209-2210",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43062808/",
+   "date": "2026-12-22",
+   "authors": "Anderer S",
+   "author_count": 1,
+   "doi": "10.1001/jama.2026.24772",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "循环器"
+   ]
+  },
+  {
+   "pmid": "43056099",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Make It Beautiful.",
+   "title_zh": "使之美丽",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026; 336(24): 2221-2222",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43056099/",
+   "date": "2026-12-22",
+   "authors": "Brandeland M",
+   "author_count": 1,
+   "doi": "10.1001/jama.2026.22996",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43056087",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Trends in Menopause Hormone Therapy.",
+   "title_zh": "更年期激素治疗的趋势。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026; 336(24): 2283-2285",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43056087/",
+   "date": "2026-12-22",
+   "authors": "Sarnak DO, Shen W, Alexander GC",
+   "author_count": 3,
+   "doi": "10.1001/jama.2026.22619",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43018940",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "What Is Postural Orthostatic Tachycardia Syndrome?",
+   "title_zh": "什么是体位性直立性心动过速综合征？",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026; 336(24): 2296",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43018940/",
+   "date": "2026-12-22",
+   "authors": "Walter KL",
+   "author_count": 1,
+   "doi": "10.1001/jama.2026.18692",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43013314",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "HOPO 14-1, an Oral Actinide Chelator: A Phase 1 Nonrandomized Clinical Trial.",
+   "title_zh": "HOPO 14-1，一种口服锕系元素螯合剂：一项非随机1期临床试验。",
+   "summary_en": "IMPORTANCE: Current treatments approved by the US Food and Drug Administration for internal actinide contamination (pentetate calcium trisodium and pentetate zinc trisodium) require intravenous injection or nebulized inhalation under medical supervision and have limited radionuclide coverage. HOPO 14-1, an oral form of 3,4,3-LI(1,2-HOPO), is the first shelf-stable, broad-spectrum actinide chelator in clinical development that does not require intravenous access or trained personnel. In preclinical models, 3,4,3-LI(1,2-HOPO) removed a broad range of actinides, and its oral route supports scalable emergency medical use. OBJECTIVE: To evaluate the safety, tolerability, pharmacokinetic parameters, and excretion of a single dose of HOPO 14-1 in healthy adults. DESIGN, SETTING, AND PARTICIPANTS:",
+   "summary_zh": "【I 期临床试验】JAMA 刊载。结论要点见下方原文摘要。",
+   "citation": "JAMA. 2026; 336(24): 2250-2261",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43013314/",
+   "date": "2026-12-22",
+   "authors": "Goonewardena SN, Atleski L, Bunin DI, Furimsky AM, Pui S, Green CE",
+   "author_count": 7,
+   "doi": "10.1001/jama.2026.19809",
+   "study_type": "I 期临床试验",
+   "pubtypes": [
+    "Journal Article",
+    "Clinical Trial, Phase I",
+    "Comment"
+   ],
+   "mesh": [
+    "Humans",
+    "Female",
+    "Adult",
+    "Chelating Agents",
+    "Male",
+    "Administration, Oral",
+    "Middle Aged",
+    "Actinoid Series Elements",
+    "Young Adult"
+   ],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43013278",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Medical Countermeasures for Radionuclide Internal Contamination.",
+   "title_zh": "放射性核素体内污染的医学应对措施",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026; 336(24): 2225-2227",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43013278/",
+   "date": "2026-12-22",
+   "authors": "Chang A, Iddins CJ, Lewis RJ",
+   "author_count": 3,
+   "doi": "10.1001/jama.2026.21948",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "42998244",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Long-Term Survival After Initial Invasive or Conservative Management of Stable Coronary Disease in ISCHEMIA-EXTEND.",
+   "title_zh": "ISCHEMIA-EXTEND中稳定冠状动脉疾病的初始侵袭性或保守性治疗后的长期生存率。",
+   "summary_en": "IMPORTANCE: It is unknown whether routine invasive management of chronic coronary disease improves long-term survival when added to guideline-directed medical therapy. OBJECTIVE: To compare the effects of initial invasive and conservative strategies on long-term mortality in patients with chronic coronary disease. DESIGN, SETTING, AND PARTICIPANTS: In this long-term follow-up study of the International Study of Comparative Health Effectiveness with Medical and Invasive Approaches (ISCHEMIA), an international trial of patients with chronic coronary disease, moderate or severe ischemia, left ventricular ejection fraction of 35% or more, and no left main coronary artery disease, unacceptable angina, or recent acute coronary syndrome, participants were randomized at 320 sites in 37 countries b",
+   "summary_zh": "【随机对照试验】JAMA 刊载。结论要点见下方原文摘要。",
+   "citation": "JAMA. 2026; 336(24): 2228-2238",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42998244/",
+   "date": "2026-12-22",
+   "authors": "Hochman JS, Anthopolos R, Reynolds HR, Bangalore S, Xu Y, O'Brien SM",
+   "author_count": 29,
+   "doi": "10.1001/jama.2026.20375",
+   "study_type": "随机对照试验",
+   "pubtypes": [
+    "Journal Article",
+    "Randomized Controlled Trial",
+    "Multicenter Study",
+    "Comparative Study"
+   ],
+   "mesh": [
+    "Humans",
+    "Female",
+    "Male",
+    "Middle Aged",
+    "Follow-Up Studies",
+    "Aged",
+    "Myocardial Ischemia",
+    "Conservative Treatment",
+    "Chronic Disease",
+    "Myocardial Revascularization"
+   ],
+   "departments": [
+    "循环器"
+   ]
+  },
+  {
+   "pmid": "42998243",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Long-Term Survival After Initial Invasive or Conservative Management of Stable Coronary Disease in ISCHEMIA-EXTEND: Research Summary.",
+   "title_zh": "ISCHEMIA-EXTEND中稳定冠状动脉疾病的初始侵袭性或保守性治疗后的长期生存率：研究总结。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026; 336(24): e2621188",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42998243/",
+   "date": "2026-12-22",
+   "authors": "",
+   "author_count": 0,
+   "doi": "10.1001/jama.2026.21188",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "循环器"
+   ]
+  },
+  {
+   "pmid": "42998241",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "The ISCHEMIA Trial a Decade Later-What Have We Learned?",
+   "title_zh": "十年后的缺血试验--我们学到了什么？",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026; 336(24): 2223-2224",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42998241/",
+   "date": "2026-12-22",
+   "authors": "Cutlip DE, Yeh RW",
+   "author_count": 2,
+   "doi": "10.1001/jama.2026.23003",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "42986609",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Navigational Health-The Next Transformation in Health Care.",
+   "title_zh": "导航式健康——医疗保健的下一次变革",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026; 336(24): 2213-2214",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42986609/",
+   "date": "2026-12-22",
+   "authors": "Snyderman R",
+   "author_count": 1,
+   "doi": "10.1001/jama.2026.20176",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "42981051",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Erasing Federal Sexual Orientation and Gender Identity Data.",
+   "title_zh": "抹除联邦性取向和性别认同数据。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026; 336(24): 2217-2218",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42981051/",
+   "date": "2026-12-22",
+   "authors": "Charlton BM, Hoatson T, Dragon CN, Hughes LD",
+   "author_count": 4,
+   "doi": "10.1001/jama.2026.19675",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "42970278",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Can Payment Reform Transform Heart Failure Care?",
+   "title_zh": "支付改革能否改变心力衰竭诊疗？",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026; 336(24): 2219-2220",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42970278/",
+   "date": "2026-12-22",
+   "authors": "Chuzi S, Maddox KJ, Lagu T",
+   "author_count": 3,
+   "doi": "10.1001/jama.2026.19267",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "循环器"
+   ]
+  },
+  {
+   "pmid": "42955014",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Wagering on Unfinished Experiments-Prediction Markets and Clinical Trial Integrity.",
+   "title_zh": "押注未完成的试验——预测市场与临床试验诚信。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026; 336(24): 2215-2216",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42955014/",
+   "date": "2026-12-22",
+   "authors": "Lusk JB, Califf RM, Navar AM, O'Brien EC",
+   "author_count": 4,
+   "doi": "10.1001/jama.2026.19361",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "42905692",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Childhood Cancer Risk After Assisted Reproductive Technology.",
+   "title_zh": "辅助生殖技术后的儿童期癌症风险。",
+   "summary_en": "IMPORTANCE: Childhood cancer risk after assisted reproductive technology (ART) remains uncertain, particularly by procedure and cancer type. OBJECTIVE: To examine associations between ART and childhood cancer overall and by ART modality and cancer type. DESIGN, SETTING, AND POPULATION: Nationwide Danish cohort of 1 086 136 live-born children from 1996 to 2012, of whom 37 228 (3.4%) were conceived using ART, with follow-up through 2023. EXPOSURES: Maternal ART, classified as in vitro fertilization (IVF), intracytoplasmic sperm injection, or frozen embryo transfer. MAIN OUTCOMES AND MEASURES: Incident childhood cancer. Cox proportional hazards models estimated hazard ratios (HRs); Poisson models estimated incidence rates. Non-ART births were the primary reference; secondary analyses used chi",
+   "summary_zh": "【研究论文】JAMA 刊载。结论要点见下方原文摘要。",
+   "citation": "JAMA. 2026; 336(24): 2262-2266",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42905692/",
+   "date": "2026-12-22",
+   "authors": "Mose K, Kjaer SK, Jensen A, Grell K, Pottegård A, Hargreave M",
+   "author_count": 6,
+   "doi": "10.1001/jama.2026.18862",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [
+    "Humans",
+    "Female",
+    "Neoplasms",
+    "Denmark",
+    "Incidence",
+    "Reproductive Techniques, Assisted",
+    "Child",
+    "Sperm Injections, Intracytoplasmic",
+    "Fertilization in Vitro",
+    "Child, Preschool"
+   ],
+   "departments": [
+    "肿瘤",
+    "儿科"
+   ]
+  },
+  {
+   "pmid": "42896542",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Incorrect Affiliation.",
+   "title_zh": "单位信息更正。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026; 336(24): 2291",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42896542/",
+   "date": "2026-12-22",
+   "authors": "",
+   "author_count": 0,
+   "doi": "10.1001/jama.2026.22423",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article",
+    "Published Erratum"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "42896534",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Individualized Cardiac Index-Guided Hemodynamic Therapy in High-Risk Patients Undergoing Elective Major Abdominal Surgery: The PELICAN Randomized Clinical Trial.",
+   "title_zh": "个体化心脏指数指导的血流动力学治疗用于择期大型腹部手术高危患者：PELICAN随机临床试验。",
+   "summary_en": "IMPORTANCE: It remains unclear if intraoperative hemodynamic therapy should be guided by cardiac index. OBJECTIVE: To evaluate whether individualized cardiac index-guided hemodynamic therapy vs routine hemodynamic therapy improves outcomes in high-risk patients undergoing elective major abdominal surgery. DESIGN, SETTING, AND PARTICIPANTS: This multicenter, single-blind, superiority randomized clinical trial enrolled high-risk patients undergoing elective major abdominal surgery between October 8, 2023, and October 25, 2025, at 12 university medical centers in Austria, the Czech Republic, Denmark, Germany, and Spain. The date of last follow-up was January 15, 2026. INTERVENTIONS: Patients were randomized to individualized cardiac index-guided hemodynamic therapy targeting the patient's pre",
+   "summary_zh": "【随机对照试验】JAMA 刊载。结论要点见下方原文摘要。",
+   "citation": "JAMA. 2026; 336(24): 2239-2249",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42896534/",
+   "date": "2026-12-22",
+   "authors": "Saugel B, Meidert AS, Meyhoff CS, Sort R, Aasvang EK, Bergholz A",
+   "author_count": 33,
+   "doi": "10.1001/jama.2026.18574",
+   "study_type": "随机对照试验",
+   "pubtypes": [
+    "Journal Article",
+    "Multicenter Study",
+    "Randomized Controlled Trial",
+    "Equivalence Trial"
+   ],
+   "mesh": [
+    "Humans",
+    "Female",
+    "Elective Surgical Procedures",
+    "Abdomen",
+    "Single-Blind Method",
+    "Male",
+    "Hemodynamics",
+    "Middle Aged",
+    "Postoperative Complications",
+    "Aged"
+   ],
+   "departments": [
+    "外科"
+   ]
+  },
+  {
+   "pmid": "42896533",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Individualized Cardiac Index-Guided Hemodynamic Therapy in High-Risk Patients Undergoing Elective Major Abdominal Surgery: Research Summary.",
+   "title_zh": "个体化心脏指数指导的血流动力学治疗用于择期大型腹部手术高危患者：研究摘要。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026; 336(24): e2618706",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42896533/",
+   "date": "2026-12-22",
+   "authors": "",
+   "author_count": 0,
+   "doi": "10.1001/jama.2026.18706",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "循环器",
+    "外科"
+   ]
+  },
+  {
+   "pmid": "42714901",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Narcolepsy.",
+   "title_zh": "发作性睡病。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026; 336(24): 2279-2280",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42714901/",
+   "date": "2026-12-22",
+   "authors": "Maski KP, Scammell TE",
+   "author_count": 2,
+   "doi": "10.1001/jama.2026.14685",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43224044",
+   "journal": "Nature Medicine",
+   "journal_abbr": "Nat Med",
+   "title_en": "Author Correction: Resistance to autosomal dominant Alzheimer's disease in an APOE3 Christchurch homozygote: a case report.",
+   "title_zh": "作者更正：APOE3 Christchurch纯合子对常染色体显性阿尔茨海默病的抵抗性：一例病例报告。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Nat Med 刊载。原文未附结构化摘要。",
+   "citation": "Nat Med. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43224044/",
+   "date": "2026-12-21",
+   "authors": "Arboleda-Velasquez JF, Lopera F, O'Hare M, Delgado-Tirado S, Marino C, Chmielewska N",
+   "author_count": 44,
+   "doi": "10.1038/s41591-026-04865-x",
+   "study_type": "",
+   "pubtypes": [
+    "Published Erratum"
+   ],
+   "mesh": [],
+   "departments": [
+    "神经"
    ]
   },
   {
@@ -596,7 +1708,7 @@
    "journal": "JAMA",
    "journal_abbr": "JAMA",
    "title_en": "Watershed.",
-   "title_zh": "",
+   "title_zh": "分水岭。",
    "summary_en": "",
    "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
    "citation": "JAMA. 2026",
@@ -1632,7 +2744,7 @@
    "journal": "BMJ",
    "journal_abbr": "BMJ",
    "title_en": "On silence.",
-   "title_zh": "",
+   "title_zh": "论沉默。",
    "summary_en": "",
    "summary_zh": "【述评】BMJ 刊载。原文未附结构化摘要。",
    "citation": "BMJ. 2026; 395: e101557",
@@ -3655,7 +4767,7 @@
    "journal": "JAMA",
    "journal_abbr": "JAMA",
    "title_en": "Heavy Metal.",
-   "title_zh": "",
+   "title_zh": "重金属。",
    "summary_en": "",
    "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
    "citation": "JAMA. 2026",
@@ -5037,7 +6149,7 @@
    "title_en": "Isoflurane-Based Inhaled Sedation in Mechanically Ventilated Adults With Acute Hypoxemic Respiratory Failure: The SAVE-ICU Randomized Clinical Trial.",
    "title_zh": "对患有急性低氧血症性呼吸衰竭并接受机械通气的成年患者实施基于异氟烷的吸入性镇静：SAVE-ICU随机临床试验。",
    "summary_en": "IMPORTANCE: Rigorous evidence for inhaled sedation using isoflurane in mechanically ventilated patients with acute hypoxemic respiratory failure (AHRF) is limited. OBJECTIVE: To evaluate whether an inhaled sedation strategy lowers hospital mortality compared with usual care intravenous sedation strategy in mechanically ventilated adults with AHRF. DESIGN, SETTING, AND PARTICIPANTS: Pragmatic, effectiveness, open-label, superiority, randomized clinical trial in 14 intensive care units (ICUs) in Canada. Adults (≥18 years) receiving sedation for less than 72 hours and receiving mechanical ventilation for AHRF from non-COVID respiratory failure (ratio of partial pressure of arterial oxygen [Pao2] to fraction of inspired oxygen [Fio2] <300 mm Hg) or COVID-19 were enrolled between September 2020",
-   "summary_zh": "【随机对照试验】JAMA 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【随机对照试验】JAMA 刊载。原文未附结构化摘要。",
    "citation": "JAMA. 2026; 336(23): 2144-2153",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42872958/",
    "date": "2026-12-15",
@@ -5678,7 +6790,7 @@
    "title_en": "Bacille Calmette-Guérin (BCG) Strain and Priming for Treatment of Bladder Cancer: A Randomized Clinical Trial.",
    "title_zh": "卡介苗 (BCG) 菌株和膀胱癌治疗的诱导：一项随机临床试验。",
    "summary_en": "IMPORTANCE: Intravesical TICE (bacille Calmette-Guérin [BCG] live) is the standard treatment for patients with high-grade (HG) non-muscle-invasive bladder cancer (NMIBC) in the US. Disease recurrence after BCG live treatment of NMIBC has been exacerbated by drug shortages. Alternative BCG strains could mitigate deficiencies. Priming the immune system with intradermal BCG could enhance intravesical BCG efficacy. OBJECTIVE: To test coprimary hypotheses that Tokyo strain BCG is noninferior to BCG live and that adding intradermal priming to intravesical Tokyo strain BCG is superior to intravesical Tokyo strain BCG alone. DESIGN, SETTING, AND PARTICIPANTS: Phase 3, open-label, randomized clinical trial conducted at 70 sites in the US for 1000 patients with BCG-naive HG NMIBC and negative purifi",
-   "summary_zh": "【研究论文】JAMA 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
    "citation": "JAMA. 2026",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43185215/",
    "date": "2026-12-14",
@@ -7097,7 +8209,7 @@
    "title_en": "Intra-Arterial Cooled Saline During Endovascular Thrombectomy for Acute Ischemic Stroke: A Randomized Clinical Trial.",
    "title_zh": "急性缺血性卒中血管内取栓术期间的动脉内冷却盐水：一项随机临床试验。",
    "summary_en": "IMPORTANCE: Endovascular thrombectomy (EVT) is standard treatment for eligible patients with large vessel occlusion stroke, but nearly half remain functionally dependent, and no adjunctive neuroprotective therapy is proven. Selective intra-arterial cooling may confer focal neuroprotection without systemic hypothermia. OBJECTIVE: To determine whether intra-arterial cooled saline during EVT improves 90-day functional outcomes in anterior circulation large vessel occlusion stroke. DESIGN, SETTING, AND PARTICIPANTS: Multicenter, randomized, open-label trial with blinded outcome assessment at 26 stroke centers in China. Adults aged 18 to 85 years with internal carotid artery or M1 middle cerebral artery occlusion within 24 hours of onset and a National Institutes of Health Stroke Scale score of",
-   "summary_zh": "【研究论文】JAMA 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
    "citation": "JAMA. 2026",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43170720/",
    "date": "2026-12-11",
@@ -7122,7 +8234,7 @@
    "title_en": "Selective Intra-Arterial Cooling With Endovascular Thrombectomy for Acute Ischemic Stroke: The FOCUS Randomized Clinical Trial.",
    "title_zh": "急性缺血性卒中患者行选择性动脉内降温联合血管内取栓术：FOCUS随机临床试验。",
    "summary_en": "IMPORTANCE: Achieving functional independence after successful endovascular thrombectomy for acute ischemic stroke remains challenging for many patients, necessitating the testing of novel adjunctive strategies. OBJECTIVE: To determine the efficacy of adjunctive selective intra-arterial cold saline infusion (cooling therapy) during thrombectomy for anterior-circulation large vessel occlusion stroke. DESIGN, SETTING, AND PARTICIPANTS: A multicenter, randomized, controlled, assessor-blinded trial enrolled 258 patients across 12 comprehensive stroke centers in China (July 3, 2024, through November 7, 2025; 90-day follow-up ended February 8, 2026). Eligible participants were aged 18 to 80 years with occlusion of the intracranial internal carotid artery or M1 segment of the middle cerebral arte",
-   "summary_zh": "【研究论文】JAMA 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
    "citation": "JAMA. 2026",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43170719/",
    "date": "2026-12-11",
@@ -15371,16 +16483,16 @@
     "Clinical Trial, Phase II"
    ],
    "mesh": [
-    "Humans",
-    "Antibodies, Monoclonal, Humanized",
-    "Interleukin-1beta",
-    "Female",
-    "Male",
-    "Lung Neoplasms",
-    "Middle Aged",
     "Aged",
+    "Female",
+    "Humans",
+    "Male",
+    "Middle Aged",
+    "Adenocarcinoma of Lung",
+    "Antibodies, Monoclonal, Humanized",
     "Antibodies, Neutralizing",
-    "Precancerous Conditions"
+    "Interleukin-1beta",
+    "Lung"
    ],
    "departments": [
     "肿瘤",
@@ -15777,16 +16889,16 @@
     "Clinical Trial, Phase I"
    ],
    "mesh": [
-    "Humans",
-    "Killer Cells, Natural",
-    "Cetuximab",
-    "Colorectal Neoplasms",
-    "Female",
-    "Male",
+    "Adult",
     "Aged",
+    "Female",
+    "Humans",
+    "Male",
     "Middle Aged",
-    "Neoplasm, Residual",
-    "Circulating Tumor DNA"
+    "Antineoplastic Agents, Immunological",
+    "Cetuximab",
+    "Circulating Tumor DNA",
+    "Colorectal Neoplasms"
    ],
    "departments": [
     "肿瘤",
@@ -16480,27 +17592,28 @@
    "title_en": "Multicenter characterization of enterocolitis associated with BCMA-directed CAR T cell therapy.",
    "title_zh": "BCMA靶向CAR T细胞治疗相关小肠结肠炎的多中心特征分析",
    "summary_en": "Immune effector cell-associated enterocolitis (IEC-EC) is a delayed toxicity of ciltacabtagene autoleucel. The US Multiple Myeloma Immunotherapy Consortium retrospectively adjudicated 54 suspected cases from 8 institutions: 41 were IEC-EC (31 confirmed by anti-camelid variable heavy-chain immunohistochemistry, 10 probable). Through September 2025, cumulative incidence was 3.0% (39 of 1,308 ciltacabtagene autoleucel recipients; 95% CI 2.1-4.1%); 12-month competing-risk incidence was 3.0% (95% CI 2.1-4.1%). Median symptom onset was 75 days after infusion. Grade ≥3 diarrhea occurred in 85% (34 of 40 with diarrhea); 73% (30 of 41) required parenteral nutrition. Despite normal upper endoscopy in 41% (9 of 22), duodenal biopsies showed villous blunting, apoptotic bodies and a dense cytotoxic T c",
-   "summary_zh": "【研究论文】Nat Med 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【观察性研究】Nat Med 刊载。结论要点见下方原文摘要。",
    "citation": "Nat Med. 2026; 32(12): 4470-4480",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43058222/",
    "date": "2026-12-01",
    "authors": "Mikkilineni L, Hamilton MP, Jensen A, Lim KJ, Galarza-Fortuna GM, Kumar AD",
    "author_count": 41,
    "doi": "10.1038/s41591-026-04783-y",
-   "study_type": "研究论文",
+   "study_type": "观察性研究",
    "pubtypes": [
     "Journal Article",
-    "Multicenter Study"
+    "Multicenter Study",
+    "Observational Study"
    ],
    "mesh": [
-    "Humans",
-    "Enterocolitis",
+    "Aged",
     "Female",
+    "Humans",
     "Male",
-    "Immunotherapy, Adoptive",
     "Middle Aged",
-    "Retrospective Studies",
-    "Aged"
+    "Enterocolitis",
+    "Immunotherapy, Adoptive",
+    "Retrospective Studies"
    ],
    "departments": [
     "综合"
@@ -17438,16 +18551,16 @@
     "Randomized Controlled Trial"
    ],
    "mesh": [
-    "Humans",
+    "Adult",
+    "Aged",
     "Female",
-    "Breast Neoplasms",
-    "Erb-b2 Receptor Tyrosine Kinases",
-    "Trastuzumab",
+    "Humans",
+    "Middle Aged",
     "Antibodies, Monoclonal, Humanized",
-    "Positron-Emission Tomography",
-    "Fluorodeoxyglucose F18",
+    "Antineoplastic Combined Chemotherapy Protocols",
+    "Breast Neoplasms",
     "Circulating Tumor DNA",
-    "Pathologic Complete Response"
+    "Disease-Free Survival"
    ],
    "departments": [
     "肿瘤"
@@ -17809,18 +18922,19 @@
     "Clinical Trial, Phase I"
    ],
    "mesh": [
-    "Humans",
-    "Female",
-    "ErbB Receptors",
+    "Adult",
     "Aged",
+    "Female",
+    "Humans",
     "Male",
-    "Glioma",
     "Middle Aged",
-    "Immunoconjugates",
-    "Neoplasm Recurrence, Local",
-    "Adult"
+    "Brain Neoplasms",
+    "ErbB Receptors",
+    "Glioma",
+    "Immunoconjugates"
    ],
    "departments": [
+    "神经",
     "肿瘤"
    ]
   },
@@ -17977,21 +19091,22 @@
    "doi": "10.1038/s41591-026-04705-y",
    "study_type": "随机对照试验",
    "pubtypes": [
-    "Journal Article",
     "Clinical Trial, Phase II",
+    "Journal Article",
+    "Multicenter Study",
     "Randomized Controlled Trial"
    ],
    "mesh": [
-    "Humans",
-    "Hyaluronoglucosaminidase",
+    "Aged",
     "Female",
-    "Pancreatic Neoplasms",
-    "Adenoviridae",
+    "Humans",
     "Male",
-    "Oncolytic Virotherapy",
-    "Paclitaxel",
-    "Deoxycytidine",
-    "Gemcitabine"
+    "Middle Aged",
+    "Adenoviridae",
+    "Albumins",
+    "Antineoplastic Combined Chemotherapy Protocols",
+    "Carcinoma, Pancreatic Ductal",
+    "Deoxycytidine"
    ],
    "departments": [
     "肿瘤",
@@ -21692,52 +22807,6 @@
    ]
   },
   {
-   "pmid": "43084388",
-   "journal": "JAMA",
-   "journal_abbr": "JAMA",
-   "title_en": "JAMA Editors' Summary Podcast: November 25, 2026.",
-   "title_zh": "《JAMA》编辑摘要播客：2026年11月25日。",
-   "summary_en": "",
-   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
-   "citation": "JAMA. 2026: e2516145",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43084388/",
-   "date": "2026-11-25",
-   "authors": "",
-   "author_count": 0,
-   "doi": "10.1001/jama.2025.16145",
-   "study_type": "",
-   "pubtypes": [
-    "Webcast"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
-   ]
-  },
-  {
-   "pmid": "43084318",
-   "journal": "JAMA",
-   "journal_abbr": "JAMA",
-   "title_en": "Teen Social Media Use and Potential Impact of Platform-Based Safety Restrictions.",
-   "title_zh": "青少年社交媒体使用情况以及基于平台的安全限制的潜在影响。",
-   "summary_en": "",
-   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
-   "citation": "JAMA. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43084318/",
-   "date": "2026-11-25",
-   "authors": "Zhao Y, Hale L, Christakis DA",
-   "author_count": 3,
-   "doi": "10.1001/jama.2026.22864",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
-   ]
-  },
-  {
    "pmid": "43084292",
    "journal": "JAMA",
    "journal_abbr": "JAMA",
@@ -21761,77 +22830,6 @@
    ]
   },
   {
-   "pmid": "43084291",
-   "journal": "JAMA",
-   "journal_abbr": "JAMA",
-   "title_en": "Review of Postural Orthostatic Tachycardia Syndrome-Reply.",
-   "title_zh": "体位性直立性心动过速综合征综述——答复。",
-   "summary_en": "",
-   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
-   "citation": "JAMA. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43084291/",
-   "date": "2026-11-25",
-   "authors": "Chung TH, Raj SR",
-   "author_count": 2,
-   "doi": "10.1001/jama.2026.22231",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
-   ]
-  },
-  {
-   "pmid": "43084281",
-   "journal": "JAMA",
-   "journal_abbr": "JAMA",
-   "title_en": "Review of Postural Orthostatic Tachycardia Syndrome.",
-   "title_zh": "体位性直立性心动过速综合征综述。",
-   "summary_en": "",
-   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
-   "citation": "JAMA. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43084281/",
-   "date": "2026-11-25",
-   "authors": "Chard T, Lin J, Sheng H",
-   "author_count": 3,
-   "doi": "10.1001/jama.2026.22228",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
-   ]
-  },
-  {
-   "pmid": "43084279",
-   "journal": "JAMA",
-   "journal_abbr": "JAMA",
-   "title_en": "Dapagliflozin and Acute Kidney Injury After Cardiac Surgery.",
-   "title_zh": "达格列净与心脏手术后的急性肾损伤。",
-   "summary_en": "",
-   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
-   "citation": "JAMA. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43084279/",
-   "date": "2026-11-25",
-   "authors": "Legrand M",
-   "author_count": 1,
-   "doi": "10.1001/jama.2026.21855",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "循环器",
-    "肾脏/泌尿",
-    "外科"
-   ]
-  },
-  {
    "pmid": "43084275",
    "journal": "JAMA",
    "journal_abbr": "JAMA",
@@ -21852,56 +22850,6 @@
    "mesh": [],
    "departments": [
     "综合"
-   ]
-  },
-  {
-   "pmid": "43084263",
-   "journal": "JAMA",
-   "journal_abbr": "JAMA",
-   "title_en": "Dapagliflozin and Acute Kidney Injury After Cardiac Surgery.",
-   "title_zh": "达格列净与心脏手术后的急性肾损伤。",
-   "summary_en": "",
-   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
-   "citation": "JAMA. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43084263/",
-   "date": "2026-11-25",
-   "authors": "Hofmann P, Bagchi A, Leaf DE",
-   "author_count": 3,
-   "doi": "10.1001/jama.2026.21858",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "循环器",
-    "肾脏/泌尿",
-    "外科"
-   ]
-  },
-  {
-   "pmid": "43084261",
-   "journal": "JAMA",
-   "journal_abbr": "JAMA",
-   "title_en": "Dapagliflozin and Acute Kidney Injury After Cardiac Surgery-Reply.",
-   "title_zh": "达格列净与心脏手术后的急性肾损伤——答复。",
-   "summary_en": "",
-   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
-   "citation": "JAMA. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43084261/",
-   "date": "2026-11-25",
-   "authors": "Oosterom-Eijmael MJP, Hulst AH, Hermanides J",
-   "author_count": 3,
-   "doi": "10.1001/jama.2026.21853",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "循环器",
-    "肾脏/泌尿",
-    "外科"
    ]
   },
   {
@@ -24307,129 +25255,6 @@
    ]
   },
   {
-   "pmid": "43071400",
-   "journal": "JAMA",
-   "journal_abbr": "JAMA",
-   "title_en": "Total Intravenous vs Volatile Inhalational Anesthesia and Recovery From Major Noncardiac Surgery.",
-   "title_zh": "全静脉麻醉与挥发性吸入麻醉以及非心脏大手术后的苏醒。",
-   "summary_en": "",
-   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
-   "citation": "JAMA. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43071400/",
-   "date": "2026-11-23",
-   "authors": "van Zuylen ML, Sperna Weiland NH, Kampman JM",
-   "author_count": 3,
-   "doi": "10.1001/jama.2026.21847",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "循环器",
-    "外科",
-    "麻醉/重症"
-   ]
-  },
-  {
-   "pmid": "43071399",
-   "journal": "JAMA",
-   "journal_abbr": "JAMA",
-   "title_en": "Total Intravenous vs Volatile Inhalational Anesthesia and Recovery From Major Noncardiac Surgery.",
-   "title_zh": "全静脉麻醉与挥发性吸入麻醉以及非心脏大手术后的苏醒。",
-   "summary_en": "",
-   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
-   "citation": "JAMA. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43071399/",
-   "date": "2026-11-23",
-   "authors": "Zhang W, Bo L",
-   "author_count": 2,
-   "doi": "10.1001/jama.2026.21850",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "循环器",
-    "外科",
-    "麻醉/重症"
-   ]
-  },
-  {
-   "pmid": "43071397",
-   "journal": "JAMA",
-   "journal_abbr": "JAMA",
-   "title_en": "Hypertrophic Cardiomyopathy: A Review.",
-   "title_zh": "肥厚型心肌病：综述。",
-   "summary_en": "IMPORTANCE: Hypertrophic cardiomyopathy is defined as left ventricular hypertrophy of greater than 15 mm in any part of the left ventricular wall in the absence of valvular disease, uncontrolled hypertension, or other chronic conditions causing severe left ventricular hypertrophy such as uncontrolled hypertension or cardiac amyloidosis. Most people with hypertrophic cardiomyopathy have a normal lifespan; however, hypertrophic cardiomyopathy is associated with a 0.8% annual incidence of sudden cardiac death. OBSERVATIONS: Hypertrophic cardiomyopathy affects an estimated 0.2% of people worldwide (including more than 600 000 people in the US) and is typically diagnosed with echocardiography. Approximately 35% to 40% of patients report effort-related dyspnea, chest pain or pressure, or lighthe",
-   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
-   "citation": "JAMA. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43071397/",
-   "date": "2026-11-23",
-   "authors": "Ommen SR",
-   "author_count": 1,
-   "doi": "10.1001/jama.2026.21415",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
-   ]
-  },
-  {
-   "pmid": "43071387",
-   "journal": "JAMA",
-   "journal_abbr": "JAMA",
-   "title_en": "Total Intravenous vs Volatile Inhalational Anesthesia and Recovery From Major Noncardiac Surgery.",
-   "title_zh": "全静脉麻醉与挥发性吸入麻醉以及非心脏大手术后的苏醒。",
-   "summary_en": "",
-   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
-   "citation": "JAMA. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43071387/",
-   "date": "2026-11-23",
-   "authors": "Yang G, Chu Q",
-   "author_count": 2,
-   "doi": "10.1001/jama.2026.21844",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "循环器",
-    "外科",
-    "麻醉/重症"
-   ]
-  },
-  {
-   "pmid": "43071384",
-   "journal": "JAMA",
-   "journal_abbr": "JAMA",
-   "title_en": "Total Intravenous vs Volatile Inhalational Anesthesia and Recovery From Major Noncardiac Surgery-Reply.",
-   "title_zh": "全静脉麻醉与挥发性吸入麻醉以及非心脏大手术后的苏醒——答复。",
-   "summary_en": "",
-   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
-   "citation": "JAMA. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43071384/",
-   "date": "2026-11-23",
-   "authors": "Yeung J, Hill L, Jhanji S",
-   "author_count": 3,
-   "doi": "10.1001/jama.2026.21838",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "循环器",
-    "外科",
-    "麻醉/重症"
-   ]
-  },
-  {
    "pmid": "43071365",
    "journal": "JAMA",
    "journal_abbr": "JAMA",
@@ -24443,77 +25268,6 @@
    "authors": "Andoh JE",
    "author_count": 1,
    "doi": "10.1001/jama.2026.23153",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
-   ]
-  },
-  {
-   "pmid": "43071363",
-   "journal": "JAMA",
-   "journal_abbr": "JAMA",
-   "title_en": "Postherpetic Neuralgia.",
-   "title_zh": "带状疱疹后神经痛。",
-   "summary_en": "",
-   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
-   "citation": "JAMA. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43071363/",
-   "date": "2026-11-23",
-   "authors": "Vollert J, Attal N, Baron R",
-   "author_count": 3,
-   "doi": "10.1001/jama.2026.19825",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
-   ]
-  },
-  {
-   "pmid": "43071359",
-   "journal": "JAMA",
-   "journal_abbr": "JAMA",
-   "title_en": "Total Intravenous vs Volatile Inhalational Anesthesia and Recovery From Major Noncardiac Surgery.",
-   "title_zh": "全静脉麻醉与挥发性吸入麻醉以及非心脏大手术后的苏醒。",
-   "summary_en": "",
-   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
-   "citation": "JAMA. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43071359/",
-   "date": "2026-11-23",
-   "authors": "Vikram S, Tse C, Coeckelenbergh S",
-   "author_count": 3,
-   "doi": "10.1001/jama.2026.21841",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "循环器",
-    "外科",
-    "麻醉/重症"
-   ]
-  },
-  {
-   "pmid": "43071358",
-   "journal": "JAMA",
-   "journal_abbr": "JAMA",
-   "title_en": "Some Lessons of War-Time Undernutrition.",
-   "title_zh": "战争时期营养不良的一些教训。",
-   "summary_en": "",
-   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
-   "citation": "JAMA. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43071358/",
-   "date": "2026-11-23",
-   "authors": "",
-   "author_count": 0,
-   "doi": "10.1001/jama.2025.16146",
    "study_type": "研究论文",
    "pubtypes": [
     "Journal Article"
@@ -25457,168 +26211,6 @@
    ]
   },
   {
-   "pmid": "43062844",
-   "journal": "JAMA",
-   "journal_abbr": "JAMA",
-   "title_en": "Delirium During Hospitalization Linked to Long-Term Cognitive Decline.",
-   "title_zh": "住院期间谵妄与长期认知功能下降相关",
-   "summary_en": "",
-   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
-   "citation": "JAMA. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43062844/",
-   "date": "2026-11-20",
-   "authors": "Richmond S",
-   "author_count": 1,
-   "doi": "10.1001/jama.2026.24051",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
-   ]
-  },
-  {
-   "pmid": "43062843",
-   "journal": "JAMA",
-   "journal_abbr": "JAMA",
-   "title_en": "FDA Approves Weekly Insulin for Pediatric Type 2 Diabetes.",
-   "title_zh": "FDA批准每周一次胰岛素用于儿童2型糖尿病",
-   "summary_en": "",
-   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
-   "citation": "JAMA. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43062843/",
-   "date": "2026-11-20",
-   "authors": "Richmond S",
-   "author_count": 1,
-   "doi": "10.1001/jama.2026.24049",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "内分泌/代谢",
-    "儿科"
-   ]
-  },
-  {
-   "pmid": "43062841",
-   "journal": "JAMA",
-   "journal_abbr": "JAMA",
-   "title_en": "NASEM Report Calls for New Funding Model to Strengthen Primary Care Access.",
-   "title_zh": "NASEM报告呼吁建立新资助模式以加强初级保健可及性",
-   "summary_en": "",
-   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
-   "citation": "JAMA. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43062841/",
-   "date": "2026-11-20",
-   "authors": "Richmond S",
-   "author_count": 1,
-   "doi": "10.1001/jama.2026.24054",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
-   ]
-  },
-  {
-   "pmid": "43062838",
-   "journal": "JAMA",
-   "journal_abbr": "JAMA",
-   "title_en": "Symptom Misrepresentation May Contribute to Antibiotic Overuse.",
-   "title_zh": "症状虚假陈述可能导致抗生素过度使用",
-   "summary_en": "",
-   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
-   "citation": "JAMA. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43062838/",
-   "date": "2026-11-20",
-   "authors": "Richmond S",
-   "author_count": 1,
-   "doi": "10.1001/jama.2026.24053",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
-   ]
-  },
-  {
-   "pmid": "43062823",
-   "journal": "JAMA",
-   "journal_abbr": "JAMA",
-   "title_en": "CDC Imposes New Ebola-Related Air Travel Regulations.",
-   "title_zh": "CDC实施新的埃博拉相关航空旅行规定",
-   "summary_en": "",
-   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
-   "citation": "JAMA. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43062823/",
-   "date": "2026-11-20",
-   "authors": "Richmond S",
-   "author_count": 1,
-   "doi": "10.1001/jama.2026.24050",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "感染"
-   ]
-  },
-  {
-   "pmid": "43062810",
-   "journal": "JAMA",
-   "journal_abbr": "JAMA",
-   "title_en": "Global Burden of Anorexia and Bulimia Continues to Rise.",
-   "title_zh": "神经性厌食症和贪食症的全球负担持续上升",
-   "summary_en": "",
-   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
-   "citation": "JAMA. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43062810/",
-   "date": "2026-11-20",
-   "authors": "Richmond S",
-   "author_count": 1,
-   "doi": "10.1001/jama.2026.24052",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
-   ]
-  },
-  {
-   "pmid": "43062808",
-   "journal": "JAMA",
-   "journal_abbr": "JAMA",
-   "title_en": "\"Bikini Medicine\" No More-Major Medical Societies Propose New Framework for Female Heart Health.",
-   "title_zh": "不再只是“比基尼医学”——主要医学学会提出女性心脏健康新框架",
-   "summary_en": "",
-   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
-   "citation": "JAMA. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43062808/",
-   "date": "2026-11-20",
-   "authors": "Anderer S",
-   "author_count": 1,
-   "doi": "10.1001/jama.2026.24772",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "循环器"
-   ]
-  },
-  {
    "pmid": "43058219",
    "journal": "Nature Medicine",
    "journal_abbr": "Nat Med",
@@ -26055,52 +26647,6 @@
     "神经",
     "肿瘤",
     "儿科"
-   ]
-  },
-  {
-   "pmid": "43056099",
-   "journal": "JAMA",
-   "journal_abbr": "JAMA",
-   "title_en": "Make It Beautiful.",
-   "title_zh": "使之美丽",
-   "summary_en": "",
-   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
-   "citation": "JAMA. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43056099/",
-   "date": "2026-11-19",
-   "authors": "Brandeland M",
-   "author_count": 1,
-   "doi": "10.1001/jama.2026.22996",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
-   ]
-  },
-  {
-   "pmid": "43056087",
-   "journal": "JAMA",
-   "journal_abbr": "JAMA",
-   "title_en": "Trends in Menopause Hormone Therapy.",
-   "title_zh": "更年期激素治疗的趋势。",
-   "summary_en": "",
-   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
-   "citation": "JAMA. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43056087/",
-   "date": "2026-11-19",
-   "authors": "Sarnak DO, Shen W, Alexander GC",
-   "author_count": 3,
-   "doi": "10.1001/jama.2026.22619",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
    ]
   },
   {
@@ -31222,29 +31768,6 @@
    ]
   },
   {
-   "pmid": "43018940",
-   "journal": "JAMA",
-   "journal_abbr": "JAMA",
-   "title_en": "What Is Postural Orthostatic Tachycardia Syndrome?",
-   "title_zh": "什么是体位性直立性心动过速综合征？",
-   "summary_en": "",
-   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
-   "citation": "JAMA. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43018940/",
-   "date": "2026-11-12",
-   "authors": "Walter KL",
-   "author_count": 1,
-   "doi": "10.1001/jama.2026.18692",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
-   ]
-  },
-  {
    "pmid": "43013836",
    "journal": "New England Journal of Medicine",
    "journal_abbr": "N Engl J Med",
@@ -32450,29 +32973,6 @@
    ]
   },
   {
-   "pmid": "43013314",
-   "journal": "JAMA",
-   "journal_abbr": "JAMA",
-   "title_en": "HOPO 14-1, an Oral Actinide Chelator: A Phase 1 Nonrandomized Clinical Trial.",
-   "title_zh": "HOPO 14-1，一种口服锕系元素螯合剂：一项非随机1期临床试验。",
-   "summary_en": "IMPORTANCE: Current treatments approved by the US Food and Drug Administration for internal actinide contamination (pentetate calcium trisodium and pentetate zinc trisodium) require intravenous injection or nebulized inhalation under medical supervision and have limited radionuclide coverage. HOPO 14-1, an oral form of 3,4,3-LI(1,2-HOPO), is the first shelf-stable, broad-spectrum actinide chelator in clinical development that does not require intravenous access or trained personnel. In preclinical models, 3,4,3-LI(1,2-HOPO) removed a broad range of actinides, and its oral route supports scalable emergency medical use. OBJECTIVE: To evaluate the safety, tolerability, pharmacokinetic parameters, and excretion of a single dose of HOPO 14-1 in healthy adults. DESIGN, SETTING, AND PARTICIPANTS:",
-   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
-   "citation": "JAMA. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43013314/",
-   "date": "2026-11-11",
-   "authors": "Goonewardena SN, Atleski L, Bunin DI, Furimsky AM, Pui S, Green CE",
-   "author_count": 7,
-   "doi": "10.1001/jama.2026.19809",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
-   ]
-  },
-  {
    "pmid": "43013298",
    "journal": "JAMA",
    "journal_abbr": "JAMA",
@@ -32532,29 +33032,6 @@
    "authors": "Raziani Y",
    "author_count": 1,
    "doi": "10.1001/jama.2026.16515",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
-   ]
-  },
-  {
-   "pmid": "43013278",
-   "journal": "JAMA",
-   "journal_abbr": "JAMA",
-   "title_en": "Medical Countermeasures for Radionuclide Internal Contamination.",
-   "title_zh": "放射性核素体内污染的医学应对措施",
-   "summary_en": "",
-   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
-   "citation": "JAMA. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43013278/",
-   "date": "2026-11-11",
-   "authors": "Chang A, Iddins CJ, Lewis RJ",
-   "author_count": 3,
-   "doi": "10.1001/jama.2026.21948",
    "study_type": "研究论文",
    "pubtypes": [
     "Journal Article"
@@ -34596,75 +35073,6 @@
    ]
   },
   {
-   "pmid": "42998244",
-   "journal": "JAMA",
-   "journal_abbr": "JAMA",
-   "title_en": "Long-Term Survival After Initial Invasive or Conservative Management of Stable Coronary Disease in ISCHEMIA-EXTEND.",
-   "title_zh": "ISCHEMIA-EXTEND中稳定冠状动脉疾病的初始侵袭性或保守性治疗后的长期生存率。",
-   "summary_en": "IMPORTANCE: It is unknown whether routine invasive management of chronic coronary disease improves long-term survival when added to guideline-directed medical therapy. OBJECTIVE: To compare the effects of initial invasive and conservative strategies on long-term mortality in patients with chronic coronary disease. DESIGN, SETTING, AND PARTICIPANTS: In this long-term follow-up study of the International Study of Comparative Health Effectiveness with Medical and Invasive Approaches (ISCHEMIA), an international trial of patients with chronic coronary disease, moderate or severe ischemia, left ventricular ejection fraction of 35% or more, and no left main coronary artery disease, unacceptable angina, or recent acute coronary syndrome, participants were randomized at 320 sites in 37 countries b",
-   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
-   "citation": "JAMA. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42998244/",
-   "date": "2026-11-07",
-   "authors": "Hochman JS, Anthopolos R, Reynolds HR, Bangalore S, Xu Y, O'Brien SM",
-   "author_count": 29,
-   "doi": "10.1001/jama.2026.20375",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "循环器"
-   ]
-  },
-  {
-   "pmid": "42998243",
-   "journal": "JAMA",
-   "journal_abbr": "JAMA",
-   "title_en": "Long-Term Survival After Initial Invasive or Conservative Management of Stable Coronary Disease in ISCHEMIA-EXTEND: Research Summary.",
-   "title_zh": "ISCHEMIA-EXTEND中稳定冠状动脉疾病的初始侵袭性或保守性治疗后的长期生存率：研究总结。",
-   "summary_en": "",
-   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
-   "citation": "JAMA. 2026: e2621188",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42998243/",
-   "date": "2026-11-07",
-   "authors": "",
-   "author_count": 0,
-   "doi": "10.1001/jama.2026.21188",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "循环器"
-   ]
-  },
-  {
-   "pmid": "42998241",
-   "journal": "JAMA",
-   "journal_abbr": "JAMA",
-   "title_en": "The ISCHEMIA Trial a Decade Later-What Have We Learned?",
-   "title_zh": "十年后的缺血试验--我们学到了什么？",
-   "summary_en": "",
-   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
-   "citation": "JAMA. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42998241/",
-   "date": "2026-11-07",
-   "authors": "Cutlip DE, Yeh RW",
-   "author_count": 2,
-   "doi": "10.1001/jama.2026.23003",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
-   ]
-  },
-  {
    "pmid": "42998239",
    "journal": "JAMA",
    "journal_abbr": "JAMA",
@@ -35835,29 +36243,6 @@
    "mesh": [],
    "departments": [
     "内分泌/代谢"
-   ]
-  },
-  {
-   "pmid": "42986609",
-   "journal": "JAMA",
-   "journal_abbr": "JAMA",
-   "title_en": "Navigational Health-The Next Transformation in Health Care.",
-   "title_zh": "导航式健康——医疗保健的下一次变革",
-   "summary_en": "",
-   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
-   "citation": "JAMA. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42986609/",
-   "date": "2026-11-05",
-   "authors": "Snyderman R",
-   "author_count": 1,
-   "doi": "10.1001/jama.2026.20176",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
    ]
   },
   {
@@ -37196,29 +37581,6 @@
    ],
    "departments": [
     "皮肤"
-   ]
-  },
-  {
-   "pmid": "42981051",
-   "journal": "JAMA",
-   "journal_abbr": "JAMA",
-   "title_en": "Erasing Federal Sexual Orientation and Gender Identity Data.",
-   "title_zh": "抹除联邦性取向和性别认同数据。",
-   "summary_en": "",
-   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
-   "citation": "JAMA. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42981051/",
-   "date": "2026-11-04",
-   "authors": "Charlton BM, Hoatson T, Dragon CN, Hughes LD",
-   "author_count": 4,
-   "doi": "10.1001/jama.2026.19675",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
    ]
   },
   {
@@ -38934,29 +39296,6 @@
    "mesh": [],
    "departments": [
     "血液"
-   ]
-  },
-  {
-   "pmid": "42970278",
-   "journal": "JAMA",
-   "journal_abbr": "JAMA",
-   "title_en": "Can Payment Reform Transform Heart Failure Care?",
-   "title_zh": "支付改革能否改变心力衰竭诊疗？",
-   "summary_en": "",
-   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
-   "citation": "JAMA. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42970278/",
-   "date": "2026-11-02",
-   "authors": "Chuzi S, Maddox KJ, Lagu T",
-   "author_count": 3,
-   "doi": "10.1001/jama.2026.19267",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "循环器"
    ]
   },
   {
@@ -41959,29 +42298,6 @@
    ],
    "departments": [
     "遗传/基因"
-   ]
-  },
-  {
-   "pmid": "42955014",
-   "journal": "JAMA",
-   "journal_abbr": "JAMA",
-   "title_en": "Wagering on Unfinished Experiments-Prediction Markets and Clinical Trial Integrity.",
-   "title_zh": "押注未完成的试验——预测市场与临床试验诚信。",
-   "summary_en": "",
-   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
-   "citation": "JAMA. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42955014/",
-   "date": "2026-10-29",
-   "authors": "Lusk JB, Califf RM, Navar AM, O'Brien EC",
-   "author_count": 4,
-   "doi": "10.1001/jama.2026.19361",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
    ]
   },
   {

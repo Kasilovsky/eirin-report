@@ -1,13 +1,452 @@
 {
  "schema_version": 2,
  "month": "2026-12",
- "count": 769,
+ "count": 796,
  "articles": [
+  {
+   "pmid": "43234477",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Consultant paediatrician who previously took laughing gas on shift is suspended after sexually harassing colleagues at Christmas parties.",
+   "citation": "BMJ. 2026; 395: e101806",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43234477/",
+   "date": "2026-12-23",
+   "authors": "Mahase E",
+   "doi": "10.1136/bmj-2026-101806",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43234467",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "NHS trust offers porridge and pot noodles to doctors as \"hot meal\" options over Christmas.",
+   "title_zh": "英国国民保健服务（NHS）信托机构在圣诞节期间向医生提供粥和泡面作为“热餐”选择。",
+   "citation": "BMJ. 2026; 395: e101805",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43234467/",
+   "date": "2026-12-23",
+   "authors": "Iacobucci G",
+   "doi": "10.1136/bmj-2026-101805",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43234466",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Is AI about to repeat global health's mistake: principles first, access never?",
+   "title_zh": "人工智能是否即将重蹈全球卫生的覆辙：原则先行，但永远无法获得？",
+   "citation": "BMJ. 2026; 395: e101693",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43234466/",
+   "date": "2026-12-23",
+   "authors": "Buse K",
+   "doi": "10.1136/bmj-2026-101693",
+   "study_type": "述评",
+   "departments": [
+    "公共卫生"
+   ]
+  },
+  {
+   "pmid": "43234465",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Cannabis use and risk of falls.",
+   "title_zh": "大麻使用与跌倒风险。",
+   "citation": "BMJ. 2026; 395: e101719",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43234465/",
+   "date": "2026-12-23",
+   "authors": "Welch K",
+   "doi": "10.1136/bmj-2026-101719",
+   "study_type": "述评",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43233977",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Exhaustion-proof TCR-T cells for solid tumors through recalibration of TCR signaling.",
+   "title_zh": "通过TCR信号传导的重新校准，实现用于实体瘤的抗衰竭TCR-T细胞。",
+   "citation": "Cell. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43233977/",
+   "date": "2026-12-23",
+   "authors": "Wang K, Li G, Huang W, Wang J, Liu B, Liu C",
+   "doi": "10.1016/j.cell.2026.11.036",
+   "study_type": "研究论文",
+   "departments": [
+    "肿瘤"
+   ]
+  },
+  {
+   "pmid": "43233976",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Synapse-seq reveals cytotoxic CD4+ T cell suppression of human antibody responses.",
+   "title_zh": "Synapse-seq揭示了细胞毒性CD4+ T细胞对人抗体反应的抑制作用。",
+   "citation": "Cell. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43233976/",
+   "date": "2026-12-23",
+   "authors": "Kathuria KR, Liu DD, Mallajosyula V, Sola E, Tooker KR, Bracey N",
+   "doi": "10.1016/j.cell.2026.11.035",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43233975",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "RNA-templated gene synthesis converges on membrane depolarization for antiviral defense.",
+   "title_zh": "RNA模板基因合成在抗病毒防御的膜去极化方面趋同。",
+   "citation": "Cell. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43233975/",
+   "date": "2026-12-23",
+   "authors": "Buyukyoruk M, Wilkinson RA, Scott T, Pandey S, Jones G, Nygaard TK",
+   "doi": "10.1016/j.cell.2026.11.034",
+   "study_type": "研究论文",
+   "departments": [
+    "感染"
+   ]
+  },
+  {
+   "pmid": "43233285",
+   "journal": "Science Translational Medicine",
+   "journal_abbr": "Sci Transl Med",
+   "title_en": "Editorial Expression of Concern for the Research Article \"Urinary fluorogenic reporters for noninvasive detection and staging of kidney fibrosis\".",
+   "citation": "Sci Transl Med. 2026; 18(881): eaeo8939",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43233285/",
+   "date": "2026-12-23",
+   "authors": "Vinson V, Smith O",
+   "doi": "10.1126/scitranslmed.aeo8939",
+   "study_type": "研究论文",
+   "departments": [
+    "肾脏/泌尿",
+    "老年医学"
+   ]
+  },
+  {
+   "pmid": "43233284",
+   "journal": "Science Translational Medicine",
+   "journal_abbr": "Sci Transl Med",
+   "title_en": "Editor's Note for the Research Article \"Vaccination with Leishmania hemoglobin receptor-encoding DNA protects against visceral leishmaniasis\".",
+   "title_zh": "研究论文《接种利什曼原虫血红蛋白受体编码DNA可预防内脏利什曼病》的编者按。",
+   "citation": "Sci Transl Med. 2026; 18(881): eaeo8940",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43233284/",
+   "date": "2026-12-23",
+   "authors": "Vinson V, Smith O",
+   "doi": "10.1126/scitranslmed.aeo8940",
+   "study_type": "研究论文",
+   "departments": [
+    "疫苗"
+   ]
+  },
+  {
+   "pmid": "43233283",
+   "journal": "Science Translational Medicine",
+   "journal_abbr": "Sci Transl Med",
+   "title_en": "Repurposing human mitochondrial translation components enables oral control of gene and cell therapies via a noncanonical amino acid.",
+   "title_zh": "通过非规范氨基酸重新利用人体线粒体翻译成分，可以实现对基因和细胞疗法的口服控制。",
+   "citation": "Sci Transl Med. 2026; 18(881): eaeb6273",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43233283/",
+   "date": "2026-12-23",
+   "authors": "Qin X, Zuo Y, Zhou Y, Wang X, Yan H, Yang F",
+   "doi": "10.1126/scitranslmed.aeb6273",
+   "study_type": "研究论文",
+   "departments": [
+    "内分泌/代谢",
+    "精神",
+    "遗传/基因"
+   ]
+  },
+  {
+   "pmid": "43233282",
+   "journal": "Science Translational Medicine",
+   "journal_abbr": "Sci Transl Med",
+   "title_en": "Neuromuscular revision and training facilitate control and embodiment of a bionic knee prosthesis.",
+   "title_zh": "神经肌肉的调整和训练有助于控制和适应仿生膝关节假肢。",
+   "citation": "Sci Transl Med. 2026; 18(881): eaed4502",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43233282/",
+   "date": "2026-12-23",
+   "authors": "Shu T, McCullough J, Riccio-Ackerman F, Qiao J, Landis C, Tie Y",
+   "doi": "10.1126/scitranslmed.aed4502",
+   "study_type": "研究论文",
+   "departments": [
+    "外科"
+   ]
+  },
+  {
+   "pmid": "43233281",
+   "journal": "Science Translational Medicine",
+   "journal_abbr": "Sci Transl Med",
+   "title_en": "Attachment-blocking antibodies protect against gastric disease caused by Helicobacter pylori.",
+   "citation": "Sci Transl Med. 2026; 18(881): eadx0302",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43233281/",
+   "date": "2026-12-23",
+   "authors": "Bugaytsova JA, Moonens K, Piddubnyi A, Schmidt A, Tkachenko I, Edlund JO",
+   "doi": "10.1126/scitranslmed.adx0302",
+   "study_type": "研究论文",
+   "departments": [
+    "感染"
+   ]
+  },
+  {
+   "pmid": "43233280",
+   "journal": "Science Translational Medicine",
+   "journal_abbr": "Sci Transl Med",
+   "title_en": "Therapeutic vaccination with Helicobacter pylori attachment protein protects against gastric cancer in preclinical models.",
+   "title_zh": "在临床前模型中，使用幽门螺杆菌黏附蛋白的治疗性疫苗接种可预防胃癌。",
+   "citation": "Sci Transl Med. 2026; 18(881): eadx1148",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43233280/",
+   "date": "2026-12-23",
+   "authors": "Bugaytsova JA, Piddubnyi A, Tkachenko I, Rakhimova O, Butsyk A, Edlund JO",
+   "doi": "10.1126/scitranslmed.adx1148",
+   "study_type": "研究论文",
+   "departments": [
+    "肿瘤",
+    "感染",
+    "疫苗"
+   ]
+  },
+  {
+   "pmid": "43233279",
+   "journal": "Science Translational Medicine",
+   "journal_abbr": "Sci Transl Med",
+   "title_en": "CAR T cell therapy moves toward off-the-shelf in vivo engineering.",
+   "title_zh": "CAR T细胞疗法正朝着现成的体内工程化方向发展。",
+   "citation": "Sci Transl Med. 2026; 18(881): eaej0841",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43233279/",
+   "date": "2026-12-23",
+   "authors": "Rossari F, Peer D, Squadrito ML, Naldini L",
+   "doi": "10.1126/scitranslmed.aej0841",
+   "study_type": "综述",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43233278",
+   "journal": "Science Translational Medicine",
+   "journal_abbr": "Sci Transl Med",
+   "title_en": "Chromatin landscapes and cell-free DNA fragmentation in colorectal cancer development.",
+   "title_zh": "结直肠癌发展中的染色质景观和游离DNA片段化。",
+   "citation": "Sci Transl Med. 2026; 18(881): eaee0664",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43233278/",
+   "date": "2026-12-23",
+   "authors": "Vulpescu NA, Foda ZH, Wisse PHA, Cherry C, White JR, Koul S",
+   "doi": "10.1126/scitranslmed.aee0664",
+   "study_type": "研究论文",
+   "departments": [
+    "肿瘤",
+    "消化器"
+   ]
+  },
+  {
+   "pmid": "43233277",
+   "journal": "Science Translational Medicine",
+   "journal_abbr": "Sci Transl Med",
+   "title_en": "KCTD12 redox regulation is a determinant and therapeutic target for pulmonary hypertension.",
+   "title_zh": "KCTD12氧化还原调节是肺动脉高压的决定因素和治疗靶点。",
+   "citation": "Sci Transl Med. 2026; 18(881): eady0137",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43233277/",
+   "date": "2026-12-23",
+   "authors": "de Jesus DS, Charles RL, Falabella M, Francois AA, Cho HJ, Cimichella D",
+   "doi": "10.1126/scitranslmed.ady0137",
+   "study_type": "研究论文",
+   "departments": [
+    "循环器",
+    "呼吸器"
+   ]
+  },
+  {
+   "pmid": "43233276",
+   "journal": "Science Translational Medicine",
+   "journal_abbr": "Sci Transl Med",
+   "title_en": "A subtype of endothelial cells promotes tertiary lymphoid structure formation and pathogenesis in cerebral cavernous malformations.",
+   "title_zh": "内皮细胞的一个亚型促进脑海绵状血管畸形中三级淋巴结构的形成和发病机制。",
+   "citation": "Sci Transl Med. 2026; 18(881): eaea9782",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43233276/",
+   "date": "2026-12-23",
+   "authors": "Zhao S, Li Z, Huo R, Xu H, Ho WS, Sun Y",
+   "doi": "10.1126/scitranslmed.aea9782",
+   "study_type": "研究论文",
+   "departments": [
+    "神经"
+   ]
+  },
+  {
+   "pmid": "43233254",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Ebola Virus Vaccine Eliciting Bundibugyo Virus Cross-Neutralizing Antibodies.",
+   "title_zh": "诱发本迪布焦病毒交叉中和抗体的埃博拉病毒疫苗。",
+   "citation": "N Engl J Med. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43233254/",
+   "date": "2026-12-23",
+   "authors": "Tipih T, McCarthy N, Rosenke K, Marzi A, Feldmann H",
+   "doi": "10.1056/NEJMc2611345",
+   "study_type": "通信",
+   "departments": [
+    "感染",
+    "疫苗"
+   ]
+  },
+  {
+   "pmid": "43231572",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth.",
+   "title_zh": "美国缉毒局（DEA）的规定永久允许通过远程医疗开具受管制物质处方。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43231572/",
+   "date": "2026-12-23",
+   "authors": "Richmond S",
+   "doi": "10.1001/jama.2026.26137",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43231570",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Why the American Cancer Society Now Recommends Routine Prostate Cancer Screening.",
+   "title_zh": "为什么美国癌症协会现在建议进行常规前列腺癌筛查。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43231570/",
+   "date": "2026-12-23",
+   "authors": "Rubin R",
+   "doi": "10.1001/jama.2026.26412",
+   "study_type": "研究论文",
+   "departments": [
+    "肿瘤",
+    "肾脏/泌尿"
+   ]
+  },
+  {
+   "pmid": "43231569",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "New Point-of-Care Test for Active Syphilis.",
+   "title_zh": "用于检测活动性梅毒的新型即时检测。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43231569/",
+   "date": "2026-12-23",
+   "authors": "Richmond S",
+   "doi": "10.1001/jama.2026.26136",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43231567",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "What to Know About ACOG's Updated Menopause Management Guidelines.",
+   "title_zh": "关于美国妇产科医师学会（ACOG）更新的更年期管理指南，您需要了解些什么。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43231567/",
+   "date": "2026-12-23",
+   "authors": "Schweitzer K",
+   "doi": "10.1001/jama.2026.23877",
+   "study_type": "评论",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43231566",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "FDA Approves First New Hormone Therapy in Decades for Early-Stage Breast Cancer.",
+   "title_zh": "FDA批准了数十年来首个用于早期乳腺癌的全新激素疗法。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43231566/",
+   "date": "2026-12-23",
+   "authors": "Richmond S",
+   "doi": "10.1001/jama.2026.26139",
+   "study_type": "研究论文",
+   "departments": [
+    "肿瘤"
+   ]
+  },
+  {
+   "pmid": "43231565",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "CDC Issues Measles Advisory.",
+   "title_zh": "美国疾控中心发布麻疹警示。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43231565/",
+   "date": "2026-12-23",
+   "authors": "Richmond S",
+   "doi": "10.1001/jama.2026.26138",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43231564",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Large Genomic Study Identifies Key Endometriosis Pathways.",
+   "title_zh": "一项大规模基因组研究确定了子宫内膜异位症的关键通路。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43231564/",
+   "date": "2026-12-23",
+   "authors": "Richmond S",
+   "doi": "10.1001/jama.2026.26140",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43231562",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "GLP-1 Receptor Agonists Linked With Better Survival in Head and Neck Cancer.",
+   "title_zh": "GLP-1受体激动剂与头颈癌患者的生存期延长相关。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43231562/",
+   "date": "2026-12-23",
+   "authors": "Richmond S",
+   "doi": "10.1001/jama.2026.26141",
+   "study_type": "研究论文",
+   "departments": [
+    "肿瘤"
+   ]
+  },
+  {
+   "pmid": "43231561",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "FDA Green-Lights Semaglutide and Cagrilintide Combination for Weight Loss-Here's What to Know.",
+   "title_zh": "FDA批准司美格鲁肽和卡格列肽联合用于减肥——以下是您需要了解的信息。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43231561/",
+   "date": "2026-12-23",
+   "authors": "Abbasi J",
+   "doi": "10.1001/jama.2026.29270",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
   {
    "pmid": "43228400",
    "journal": "BMJ",
    "journal_abbr": "BMJ",
    "title_en": "Carr-Hill formula and GP funding: review recommends major overhaul.",
+   "title_zh": "Carr-Hill公式与全科医生经费：综述建议进行重大改革。",
    "citation": "BMJ. 2026; 395: e101804",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43228400/",
    "date": "2026-12-22",
@@ -23,6 +462,7 @@
    "journal": "BMJ",
    "journal_abbr": "BMJ",
    "title_en": "In place of fear: The NHS protects people in the UK from financial ruin, the US cannot say the same of its health system.",
+   "title_zh": "以恐惧为代价：NHS保护英国民众免于财务崩溃，而美国无法对其医疗体系作出同样保证。",
    "citation": "BMJ. 2026; 395: e101803",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43228397/",
    "date": "2026-12-22",
@@ -38,6 +478,7 @@
    "journal": "BMJ",
    "journal_abbr": "BMJ",
    "title_en": "Milburn's plan for youth employment disregards health.",
+   "title_zh": "Milburn的青年就业计划忽视了健康。",
    "citation": "BMJ. 2026; 395: e101746",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43228396/",
    "date": "2026-12-22",
@@ -53,6 +494,7 @@
    "journal": "BMJ",
    "journal_abbr": "BMJ",
    "title_en": "Medicine at the end of the world.",
+   "title_zh": "世界尽头的医学。",
    "citation": "BMJ. 2026; 395: e101791",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43228395/",
    "date": "2026-12-22",
@@ -68,6 +510,7 @@
    "journal": "BMJ",
    "journal_abbr": "BMJ",
    "title_en": "Almost half of patients with cancer not diagnosed within NHS target, analysis finds.",
+   "title_zh": "分析发现，近半数癌症患者未在NHS目标时限内确诊。",
    "citation": "BMJ. 2026; 395: e101802",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43228394/",
    "date": "2026-12-22",
@@ -244,6 +687,7 @@
    "doi": "10.1001/jama.2026.21415",
    "study_type": "综述",
    "departments": [
+    "循环器",
     "遗传/基因"
    ]
   },
@@ -641,6 +1085,7 @@
    "journal": "JAMA",
    "journal_abbr": "JAMA",
    "title_en": "Childhood Cancer Risk After Assisted Reproductive Technology.",
+   "title_zh": "辅助生殖技术后的儿童期癌症风险。",
    "citation": "JAMA. 2026; 336(24): 2262-2266",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42905692/",
    "date": "2026-12-22",
@@ -648,8 +1093,8 @@
    "doi": "10.1001/jama.2026.18862",
    "study_type": "研究论文",
    "departments": [
-    "肿瘤",
-    "儿科"
+    "儿科",
+    "妇产"
    ]
   },
   {
@@ -657,6 +1102,7 @@
    "journal": "JAMA",
    "journal_abbr": "JAMA",
    "title_en": "Incorrect Affiliation.",
+   "title_zh": "单位信息更正。",
    "citation": "JAMA. 2026; 336(24): 2291",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42896542/",
    "date": "2026-12-22",
@@ -671,6 +1117,7 @@
    "journal": "JAMA",
    "journal_abbr": "JAMA",
    "title_en": "Individualized Cardiac Index-Guided Hemodynamic Therapy in High-Risk Patients Undergoing Elective Major Abdominal Surgery: The PELICAN Randomized Clinical Trial.",
+   "title_zh": "个体化心脏指数指导的血流动力学治疗用于择期大型腹部手术高危患者：PELICAN随机临床试验。",
    "citation": "JAMA. 2026; 336(24): 2239-2249",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42896534/",
    "date": "2026-12-22",
@@ -678,6 +1125,8 @@
    "doi": "10.1001/jama.2026.18574",
    "study_type": "随机对照试验",
    "departments": [
+    "循环器",
+    "肾脏/泌尿",
     "外科"
    ]
   },
@@ -686,6 +1135,7 @@
    "journal": "JAMA",
    "journal_abbr": "JAMA",
    "title_en": "Individualized Cardiac Index-Guided Hemodynamic Therapy in High-Risk Patients Undergoing Elective Major Abdominal Surgery: Research Summary.",
+   "title_zh": "个体化心脏指数指导的血流动力学治疗用于择期大型腹部手术高危患者：研究摘要。",
    "citation": "JAMA. 2026; 336(24): e2618706",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42896533/",
    "date": "2026-12-22",
@@ -701,6 +1151,7 @@
    "journal": "JAMA",
    "journal_abbr": "JAMA",
    "title_en": "Narcolepsy.",
+   "title_zh": "发作性睡病。",
    "citation": "JAMA. 2026; 336(24): 2279-2280",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42714901/",
    "date": "2026-12-22",
@@ -906,6 +1357,7 @@
    "journal": "JAMA",
    "journal_abbr": "JAMA",
    "title_en": "Watershed.",
+   "title_zh": "分水岭。",
    "citation": "JAMA. 2026",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43222194/",
    "date": "2026-12-21",
@@ -921,6 +1373,7 @@
    "journal": "Nature Medicine",
    "journal_abbr": "Nat Med",
    "title_en": "Author Correction: Resistance to autosomal dominant Alzheimer's disease in an APOE3 Christchurch homozygote: a case report.",
+   "title_zh": "作者更正：APOE3 Christchurch纯合子对常染色体显性阿尔茨海默病的抵抗性：一例病例报告。",
    "citation": "Nat Med. 2026",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43224044/",
    "date": "2026-12-21",
@@ -2049,6 +2502,7 @@
    "journal": "BMJ",
    "journal_abbr": "BMJ",
    "title_en": "On silence.",
+   "title_zh": "论沉默。",
    "citation": "BMJ. 2026; 395: e101557",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43205934/",
    "date": "2026-12-17",
@@ -2867,6 +3321,7 @@
    "journal": "JAMA",
    "journal_abbr": "JAMA",
    "title_en": "Heavy Metal.",
+   "title_zh": "重金属。",
    "citation": "JAMA. 2026",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43197439/",
    "date": "2026-12-16",
@@ -10545,9 +11000,7 @@
    "doi": "10.1038/s41591-026-04763-2",
    "study_type": "临床试验",
    "departments": [
-    "感染",
-    "儿科",
-    "遗传/基因"
+    "儿科"
    ]
   },
   {
@@ -12170,7 +12623,7 @@
    "date": "2026-12-01",
    "authors": "Budka J, Davis M, Cao S, Ding J, Margaitis J, Zhang W",
    "doi": "10.1038/s41591-026-04707-w",
-   "study_type": "研究论文",
+   "study_type": "Meta 分析",
    "departments": [
     "肿瘤"
    ]

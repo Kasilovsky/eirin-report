@@ -1,13 +1,13 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-23T06:57:49+00:00",
+ "generated_at": "2026-12-24T07:11:35+00:00",
  "window_days": 180,
- "count": 2027,
+ "count": 2054,
  "journals": [
   {
    "abbr": "N Engl J Med",
    "name": "New England Journal of Medicine",
-   "count": 270
+   "count": 271
   },
   {
    "abbr": "Lancet",
@@ -17,12 +17,12 @@
   {
    "abbr": "JAMA",
    "name": "JAMA",
-   "count": 513
+   "count": 522
   },
   {
    "abbr": "BMJ",
    "name": "BMJ",
-   "count": 417
+   "count": 421
   },
   {
    "abbr": "Nat Med",
@@ -32,18 +32,18 @@
   {
    "abbr": "Cell",
    "name": "Cell",
-   "count": 191
+   "count": 194
   },
   {
    "abbr": "Sci Transl Med",
    "name": "Science Translational Medicine",
-   "count": 140
+   "count": 150
   }
  ],
  "failures": [],
  "stats": {
-  "translate_used": 0,
-  "cache_size": 1932,
+  "translate_used": 32,
+  "cache_size": 1970,
   "translate_fails": 5
  },
  "articles": [
@@ -312,6 +312,718 @@
    "mesh": [],
    "departments": [
     "移植"
+   ]
+  },
+  {
+   "pmid": "43234477",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Consultant paediatrician who previously took laughing gas on shift is suspended after sexually harassing colleagues at Christmas parties.",
+   "title_zh": "",
+   "summary_en": "",
+   "summary_zh": "【研究论文】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101806",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43234477/",
+   "date": "2026-12-23",
+   "authors": "Mahase E",
+   "author_count": 1,
+   "doi": "10.1136/bmj-2026-101806",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43234467",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "NHS trust offers porridge and pot noodles to doctors as \"hot meal\" options over Christmas.",
+   "title_zh": "英国国民保健服务（NHS）信托机构在圣诞节期间向医生提供粥和泡面作为“热餐”选择。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101805",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43234467/",
+   "date": "2026-12-23",
+   "authors": "Iacobucci G",
+   "author_count": 1,
+   "doi": "10.1136/bmj-2026-101805",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43234466",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Is AI about to repeat global health's mistake: principles first, access never?",
+   "title_zh": "人工智能是否即将重蹈全球卫生的覆辙：原则先行，但永远无法获得？",
+   "summary_en": "",
+   "summary_zh": "【述评】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101693",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43234466/",
+   "date": "2026-12-23",
+   "authors": "Buse K",
+   "author_count": 1,
+   "doi": "10.1136/bmj-2026-101693",
+   "study_type": "述评",
+   "pubtypes": [
+    "Editorial"
+   ],
+   "mesh": [],
+   "departments": [
+    "公共卫生"
+   ]
+  },
+  {
+   "pmid": "43234465",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Cannabis use and risk of falls.",
+   "title_zh": "大麻使用与跌倒风险。",
+   "summary_en": "",
+   "summary_zh": "【述评】BMJ 刊载。原文未附结构化摘要。",
+   "citation": "BMJ. 2026; 395: e101719",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43234465/",
+   "date": "2026-12-23",
+   "authors": "Welch K",
+   "author_count": 1,
+   "doi": "10.1136/bmj-2026-101719",
+   "study_type": "述评",
+   "pubtypes": [
+    "Editorial"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43233977",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Exhaustion-proof TCR-T cells for solid tumors through recalibration of TCR signaling.",
+   "title_zh": "通过TCR信号传导的重新校准，实现用于实体瘤的抗衰竭TCR-T细胞。",
+   "summary_en": "T cell receptor-engineered T cell (TCR-T) therapy holds great promise for treating solid tumors, highlighted by the FDA-approved Afami-cel, but its clinical efficacy remains hindered by T cell exhaustion driven by chronic antigen stimulation within the tumor microenvironment. Here, we present a strategy to optimize T cell antigen receptor (TCR) signaling by systematically engineering the diverse signaling modules of the CD3ζ chain, including immunoreceptor tyrosine-based activation motifs (ITAMs), basic-rich sequences (BRSs), and ubiquitination sites. Through in vivo high-throughput screening of primary TCR-T cells, we identified a CD3ζ variant with inactivation of the distal ITAM (ITAM M3) that achieves an optimal balance between effector function and exhaustion resistance. Under chronic ",
+   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "citation": "Cell. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43233977/",
+   "date": "2026-12-23",
+   "authors": "Wang K, Li G, Huang W, Wang J, Liu B, Liu C",
+   "author_count": 23,
+   "doi": "10.1016/j.cell.2026.11.036",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "肿瘤"
+   ]
+  },
+  {
+   "pmid": "43233976",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Synapse-seq reveals cytotoxic CD4+ T cell suppression of human antibody responses.",
+   "title_zh": "Synapse-seq揭示了细胞毒性CD4+ T细胞对人抗体反应的抑制作用。",
+   "summary_en": "Deciphering the molecular dialogue between cells is central to understanding how immune responses are orchestrated. Here, we developed Synapse-seq, an image-enabled cell interaction sorting and transcriptomic profiling approach, to characterize CD4+ T-B cell interactions in human spleen organoids. We identified B cells interacting with follicular helper T cells and FOXP3+ regulatory T cells (Tregs). The latter expressed high levels of perforin and granzymes A and B. Both CD3+ and CD4+ T cell-specific knockouts of cytotoxic genes robustly increased antibody responses against both nuclear autoantigens and viral antigens. Consistent with these findings, a cytotoxic-enriched CD4+ Treg population constituted a significantly greater proportion of T cells in patients with systemic lupus erythemat",
+   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "citation": "Cell. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43233976/",
+   "date": "2026-12-23",
+   "authors": "Kathuria KR, Liu DD, Mallajosyula V, Sola E, Tooker KR, Bracey N",
+   "author_count": 12,
+   "doi": "10.1016/j.cell.2026.11.035",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43233975",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "RNA-templated gene synthesis converges on membrane depolarization for antiviral defense.",
+   "title_zh": "RNA模板基因合成在抗病毒防御的膜去极化方面趋同。",
+   "summary_en": "Defense-associated reverse transcriptase 2 (DRT2) uses rolling-circle reverse transcription to synthesize protein-coding genes from a non-coding RNA template, revealing a layer of genome coding capacity. While this mechanism explains how genomes generate protein-coding genes that are absent from chromosomal DNA, how nearly endless ORFs (NEOs) protect cells from phage remained unknown. Here, we develop a clade-aware discovery strategy that identifies nearly 2,000 NEOs spanning 22 bacterial phyla and defines the architectural principles governing RNA-templated gene synthesis. Despite extraordinary sequence diversity, 29 representative NEOs across the phylogeny uniformly arrest growth and rapidly kill E. coli, suggesting that they target a conserved physiological vulnerability. Diverse NEOs r",
+   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "citation": "Cell. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43233975/",
+   "date": "2026-12-23",
+   "authors": "Buyukyoruk M, Wilkinson RA, Scott T, Pandey S, Jones G, Nygaard TK",
+   "author_count": 8,
+   "doi": "10.1016/j.cell.2026.11.034",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "感染"
+   ]
+  },
+  {
+   "pmid": "43233285",
+   "journal": "Science Translational Medicine",
+   "journal_abbr": "Sci Transl Med",
+   "title_en": "Editorial Expression of Concern for the Research Article \"Urinary fluorogenic reporters for noninvasive detection and staging of kidney fibrosis\".",
+   "title_zh": "",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Sci Transl Med 刊载。原文未附结构化摘要。",
+   "citation": "Sci Transl Med. 2026; 18(881): eaeo8939",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43233285/",
+   "date": "2026-12-23",
+   "authors": "Vinson V, Smith O",
+   "author_count": 2,
+   "doi": "10.1126/scitranslmed.aeo8939",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article",
+    "Expression of Concern"
+   ],
+   "mesh": [],
+   "departments": [
+    "肾脏/泌尿",
+    "老年医学"
+   ]
+  },
+  {
+   "pmid": "43233284",
+   "journal": "Science Translational Medicine",
+   "journal_abbr": "Sci Transl Med",
+   "title_en": "Editor's Note for the Research Article \"Vaccination with Leishmania hemoglobin receptor-encoding DNA protects against visceral leishmaniasis\".",
+   "title_zh": "研究论文《接种利什曼原虫血红蛋白受体编码DNA可预防内脏利什曼病》的编者按。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Sci Transl Med 刊载。原文未附结构化摘要。",
+   "citation": "Sci Transl Med. 2026; 18(881): eaeo8940",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43233284/",
+   "date": "2026-12-23",
+   "authors": "Vinson V, Smith O",
+   "author_count": 2,
+   "doi": "10.1126/scitranslmed.aeo8940",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article",
+    "Expression of Concern"
+   ],
+   "mesh": [],
+   "departments": [
+    "疫苗"
+   ]
+  },
+  {
+   "pmid": "43233283",
+   "journal": "Science Translational Medicine",
+   "journal_abbr": "Sci Transl Med",
+   "title_en": "Repurposing human mitochondrial translation components enables oral control of gene and cell therapies via a noncanonical amino acid.",
+   "title_zh": "通过非规范氨基酸重新利用人体线粒体翻译成分，可以实现对基因和细胞疗法的口服控制。",
+   "summary_en": "Orthogonal, externally controllable gene and cell therapy systems based on human-derived components are desired to enable precise and safe regulation. Here, we developed a human-derived genetic code expansion (hGCE) system for oral control of gene and cell therapies using a noncanonical amino acid (ncAA). Exploiting the evolutionary differences between mitochondrial and cytosolic translation, we repurposed human mitochondrial translation components to function in the cytosol without disrupting endogenous protein synthesis. The system combines an engineered mitochondrial aminoacyl-transfer RNA (tRNA) synthetase with a suppressor tRNA to read through an introduced stop codon and enable full-length protein synthesis in response to the ncAA. The hGCE components exhibited minimal immunogenicity",
+   "summary_zh": "【研究论文】Sci Transl Med 刊载。结论要点见下方原文摘要。",
+   "citation": "Sci Transl Med. 2026; 18(881): eaeb6273",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43233283/",
+   "date": "2026-12-23",
+   "authors": "Qin X, Zuo Y, Zhou Y, Wang X, Yan H, Yang F",
+   "author_count": 12,
+   "doi": "10.1126/scitranslmed.aeb6273",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [
+    "Humans",
+    "Animals",
+    "Mitochondria",
+    "Amino Acids",
+    "Protein Biosynthesis",
+    "Administration, Oral",
+    "Genetic Therapy",
+    "Mice",
+    "Amino Acyl-tRNA Synthetases",
+    "Diabetes Mellitus, Experimental"
+   ],
+   "departments": [
+    "内分泌/代谢",
+    "精神",
+    "遗传/基因"
+   ]
+  },
+  {
+   "pmid": "43233282",
+   "journal": "Science Translational Medicine",
+   "journal_abbr": "Sci Transl Med",
+   "title_en": "Neuromuscular revision and training facilitate control and embodiment of a bionic knee prosthesis.",
+   "title_zh": "神经肌肉的调整和训练有助于控制和适应仿生膝关节假肢。",
+   "summary_en": "Conventional transfemoral amputation disrupts native neuromuscular pathways, limiting prosthetic joint control, sensory feedback, and the perception of the prosthesis as part of the body. To ameliorate these pathologies, we restored the agonist-antagonist relationship of residual muscles in two individuals with above-knee amputation through an interventional surgical revision. Participants trained with a bionic knee prosthesis before and after the surgical revision while generating neuromuscular, cortical, functional, and affective data. Both individuals demonstrated improvements after the revision that could not readily be attributed to training effects, including (i) increased proprioceptive afferents and stronger activation in cortical regions associated with sensorimotor integration of",
+   "summary_zh": "【研究论文】Sci Transl Med 刊载。结论要点见下方原文摘要。",
+   "citation": "Sci Transl Med. 2026; 18(881): eaed4502",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43233282/",
+   "date": "2026-12-23",
+   "authors": "Shu T, McCullough J, Riccio-Ackerman F, Qiao J, Landis C, Tie Y",
+   "author_count": 18,
+   "doi": "10.1126/scitranslmed.aed4502",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [
+    "Humans",
+    "Knee Prosthesis",
+    "Bionics",
+    "Male",
+    "Proprioception",
+    "Amputation, Surgical",
+    "Middle Aged"
+   ],
+   "departments": [
+    "外科"
+   ]
+  },
+  {
+   "pmid": "43233281",
+   "journal": "Science Translational Medicine",
+   "journal_abbr": "Sci Transl Med",
+   "title_en": "Attachment-blocking antibodies protect against gastric disease caused by Helicobacter pylori.",
+   "title_zh": "",
+   "summary_en": "Most of the world population carries the gastric pathogen Helicobacter pylori. Fortunately, most individuals experience no symptoms, but chronic inflammatory infection can develop into severe gastric disease, including duodenal ulcers and gastric cancer. Here, we report on a protective humoral immune mechanism in which naturally induced IgG antibodies in serum can reduce the attachment of H. pylori to the gastric mucosa. These antibodies blocked the binding of the BabA attachment protein (BabA) by mimicking the ABO blood group glycans, which are BabA's gastric mucosal ligand. Functional in vitro tests showed that these blocking antibodies interfered with the H. pylori Cag type IV secretion system and provided full protection against cell translocation of the cytotoxin-associated gene A pro",
+   "summary_zh": "【研究论文】Sci Transl Med 刊载。结论要点见下方原文摘要。",
+   "citation": "Sci Transl Med. 2026; 18(881): eadx0302",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43233281/",
+   "date": "2026-12-23",
+   "authors": "Bugaytsova JA, Moonens K, Piddubnyi A, Schmidt A, Tkachenko I, Edlund JO",
+   "author_count": 64,
+   "doi": "10.1126/scitranslmed.adx0302",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [
+    "Helicobacter pylori",
+    "Animals",
+    "Helicobacter Infections",
+    "Humans",
+    "Mice",
+    "Antibodies, Bacterial",
+    "Immunoglobulin G",
+    "Adhesins, Bacterial",
+    "Stomach Diseases",
+    "Gastritis"
+   ],
+   "departments": [
+    "感染"
+   ]
+  },
+  {
+   "pmid": "43233280",
+   "journal": "Science Translational Medicine",
+   "journal_abbr": "Sci Transl Med",
+   "title_en": "Therapeutic vaccination with Helicobacter pylori attachment protein protects against gastric cancer in preclinical models.",
+   "title_zh": "在临床前模型中，使用幽门螺杆菌黏附蛋白的治疗性疫苗接种可预防胃癌。",
+   "summary_en": "Most cases of gastric cancer are caused by chronic Helicobacter pylori infection, but the lack of early oncodiagnostics and the high rate of antibiotic resistance have hampered the development of early preventive interventions. We identified a protective mechanism through which H. pylori attachment and the subsequent induction of gastric mucosal inflammation can be reduced by infection-induced antibodies that block the H. pylori attachment protein BabA from binding to its cognate ligands, namely, the ABO/Leb blood group antigens. Here, we show that infection with H. pylori in both humans and rhesus macaques induces the production of such blocking antibodies. Moreover, we found that vaccination against H. pylori BabA could induce such blocking antibodies in rhesus macaques. We subsequently ",
+   "summary_zh": "【研究论文】Sci Transl Med 刊载。结论要点见下方原文摘要。",
+   "citation": "Sci Transl Med. 2026; 18(881): eadx1148",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43233280/",
+   "date": "2026-12-23",
+   "authors": "Bugaytsova JA, Piddubnyi A, Tkachenko I, Rakhimova O, Butsyk A, Edlund JO",
+   "author_count": 23,
+   "doi": "10.1126/scitranslmed.adx1148",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [
+    "Animals",
+    "Stomach Neoplasms",
+    "Helicobacter pylori",
+    "Humans",
+    "Vaccination",
+    "Helicobacter Infections",
+    "Disease Models, Animal",
+    "Adhesins, Bacterial",
+    "Macaca mulatta",
+    "Mice"
+   ],
+   "departments": [
+    "肿瘤",
+    "感染",
+    "疫苗"
+   ]
+  },
+  {
+   "pmid": "43233279",
+   "journal": "Science Translational Medicine",
+   "journal_abbr": "Sci Transl Med",
+   "title_en": "CAR T cell therapy moves toward off-the-shelf in vivo engineering.",
+   "title_zh": "CAR T细胞疗法正朝着现成的体内工程化方向发展。",
+   "summary_en": "In vivo engineering of chimeric antigen receptor (CAR) T cells by targeted lentiviral vectors or lipid nanoparticles has clinical potential and bypasses the complexity of ex vivo CAR T cell manufacturing. We discuss recent advances in delivery strategies, their expected efficacy and safety trade-offs, and the clinical and regulatory adaptations associated with a living drug in situ.",
+   "summary_zh": "【综述】Sci Transl Med 刊载。结论要点见下方原文摘要。",
+   "citation": "Sci Transl Med. 2026; 18(881): eaej0841",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43233279/",
+   "date": "2026-12-23",
+   "authors": "Rossari F, Peer D, Squadrito ML, Naldini L",
+   "author_count": 4,
+   "doi": "10.1126/scitranslmed.aej0841",
+   "study_type": "综述",
+   "pubtypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "mesh": [
+    "Humans",
+    "Receptors, Chimeric Antigen",
+    "T-Lymphocytes",
+    "Animals",
+    "Immunotherapy, Adoptive",
+    "Receptors, Antigen, T-Cell",
+    "Nanoparticles"
+   ],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43233278",
+   "journal": "Science Translational Medicine",
+   "journal_abbr": "Sci Transl Med",
+   "title_en": "Chromatin landscapes and cell-free DNA fragmentation in colorectal cancer development.",
+   "title_zh": "结直肠癌发展中的染色质景观和游离DNA片段化。",
+   "summary_en": "The extent of chromatin remodeling in colorectal cancer (CRC) development has not been fully understood. We comprehensively examined genomic and chromatin landscapes of 44 patient-derived colorectal organoids from healthy, adenoma, and cancer tissues, using genome-wide sequencing and transposase accessible chromatin analyses. We detected 3271 loci of tissue-specific chromatin accessibility and identified seven transcription factors (TCF7L2, TCF3, RUNX, TEAD, KLF, AP-1, and HNF4α) that explained most of the variation in chromatin changes during CRC development. We found that 93% of the changes occurred by the adenoma state, including 850 that were unique to adenomas. Evaluation of genome-wide cell-free DNA (cfDNA) fragmentation profiles from 584 individuals with or without CRC detected tiss",
+   "summary_zh": "【研究论文】Sci Transl Med 刊载。关键数据：93%。结论要点见下方原文摘要。",
+   "citation": "Sci Transl Med. 2026; 18(881): eaee0664",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43233278/",
+   "date": "2026-12-23",
+   "authors": "Vulpescu NA, Foda ZH, Wisse PHA, Cherry C, White JR, Koul S",
+   "author_count": 16,
+   "doi": "10.1126/scitranslmed.aee0664",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [
+    "Humans",
+    "Colorectal Neoplasms",
+    "Chromatin",
+    "DNA Fragmentation",
+    "Cell-Free Nucleic Acids",
+    "Transcription Factors",
+    "Chromatin Assembly and Disassembly",
+    "Adenoma",
+    "Carcinogenesis"
+   ],
+   "departments": [
+    "肿瘤",
+    "消化器"
+   ]
+  },
+  {
+   "pmid": "43233277",
+   "journal": "Science Translational Medicine",
+   "journal_abbr": "Sci Transl Med",
+   "title_en": "KCTD12 redox regulation is a determinant and therapeutic target for pulmonary hypertension.",
+   "title_zh": "KCTD12氧化还原调节是肺动脉高压的决定因素和治疗靶点。",
+   "summary_en": "Pulmonary hypertension (PH) is characterized by pulmonary arterial remodeling, leading to right heart failure and death. Defining the molecular mechanisms that drive vascular remodeling may enable the development of disease-modifying therapies. Here, we show that potassium channel tetramerization domain containing 12 (KCTD12) contains a basal intersubunit disulfide bond that shifts toward the reduced thiol (-SH) state in cultured cells during hypoxia. In mice, the shift was detectable in chronic hypoxia-induced PH. KCTD12-SH was increased in lung and pulmonary artery samples from patients with idiopathic pulmonary arterial hypertension. KCTD12 C302A knockin mice, in which the C302A mutation mimics the reduced KCTD12-SH state, spontaneously developed pulmonary arterial remodeling, increased",
+   "summary_zh": "【研究论文】Sci Transl Med 刊载。结论要点见下方原文摘要。",
+   "citation": "Sci Transl Med. 2026; 18(881): eady0137",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43233277/",
+   "date": "2026-12-23",
+   "authors": "de Jesus DS, Charles RL, Falabella M, Francois AA, Cho HJ, Cimichella D",
+   "author_count": 16,
+   "doi": "10.1126/scitranslmed.ady0137",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [
+    "Animals",
+    "Hypertension, Pulmonary",
+    "Humans",
+    "Oxidation-Reduction",
+    "Pulmonary Artery",
+    "Hypoxia",
+    "Vascular Remodeling",
+    "Molecular Targeted Therapy",
+    "Mice",
+    "Disulfides"
+   ],
+   "departments": [
+    "循环器",
+    "呼吸器"
+   ]
+  },
+  {
+   "pmid": "43233276",
+   "journal": "Science Translational Medicine",
+   "journal_abbr": "Sci Transl Med",
+   "title_en": "A subtype of endothelial cells promotes tertiary lymphoid structure formation and pathogenesis in cerebral cavernous malformations.",
+   "title_zh": "内皮细胞的一个亚型促进脑海绵状血管畸形中三级淋巴结构的形成和发病机制。",
+   "summary_en": "Cerebral cavernous malformations (CCMs) are common vascular lesions causing seizures, intracerebral hemorrhage, and neurological deficits, yet no US Food and Drug Administration-approved therapies exist for patients ineligible for surgery. Although CCMs arise from aberrant endothelial behavior driven by mutations in CCM genes, how mutant endothelial cells (ECs) remodel the microenvironment to influence disease progression remains less well understood. Using single-cell RNA sequencing and histological analysis of human CCM lesions and CCM mouse models with inducible EC-specific knockout of the cerebral cavernous malformation 2 (Ccm2) gene, we identified a high endothelial venule (HEV)-like subset of ECs and confirmed the formation of tertiary lymphoid structure (TLS)-like structures. In a 1",
+   "summary_zh": "【研究论文】Sci Transl Med 刊载。结论要点见下方原文摘要。",
+   "citation": "Sci Transl Med. 2026; 18(881): eaea9782",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43233276/",
+   "date": "2026-12-23",
+   "authors": "Zhao S, Li Z, Huo R, Xu H, Ho WS, Sun Y",
+   "author_count": 19,
+   "doi": "10.1126/scitranslmed.aea9782",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [
+    "Animals",
+    "Humans",
+    "Endothelial Cells",
+    "Hemangioma, Cavernous, Central Nervous System",
+    "Tertiary Lymphoid Structures",
+    "Mice",
+    "Disease Models, Animal"
+   ],
+   "departments": [
+    "神经"
+   ]
+  },
+  {
+   "pmid": "43233254",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Ebola Virus Vaccine Eliciting Bundibugyo Virus Cross-Neutralizing Antibodies.",
+   "title_zh": "诱发本迪布焦病毒交叉中和抗体的埃博拉病毒疫苗。",
+   "summary_en": "",
+   "summary_zh": "【通信】N Engl J Med 刊载。原文未附结构化摘要。",
+   "citation": "N Engl J Med. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43233254/",
+   "date": "2026-12-23",
+   "authors": "Tipih T, McCarthy N, Rosenke K, Marzi A, Feldmann H",
+   "author_count": 5,
+   "doi": "10.1056/NEJMc2611345",
+   "study_type": "通信",
+   "pubtypes": [
+    "Letter"
+   ],
+   "mesh": [],
+   "departments": [
+    "感染",
+    "疫苗"
+   ]
+  },
+  {
+   "pmid": "43231572",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth.",
+   "title_zh": "美国缉毒局（DEA）的规定永久允许通过远程医疗开具受管制物质处方。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43231572/",
+   "date": "2026-12-23",
+   "authors": "Richmond S",
+   "author_count": 1,
+   "doi": "10.1001/jama.2026.26137",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43231570",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Why the American Cancer Society Now Recommends Routine Prostate Cancer Screening.",
+   "title_zh": "为什么美国癌症协会现在建议进行常规前列腺癌筛查。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43231570/",
+   "date": "2026-12-23",
+   "authors": "Rubin R",
+   "author_count": 1,
+   "doi": "10.1001/jama.2026.26412",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "肿瘤",
+    "肾脏/泌尿"
+   ]
+  },
+  {
+   "pmid": "43231569",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "New Point-of-Care Test for Active Syphilis.",
+   "title_zh": "用于检测活动性梅毒的新型即时检测。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43231569/",
+   "date": "2026-12-23",
+   "authors": "Richmond S",
+   "author_count": 1,
+   "doi": "10.1001/jama.2026.26136",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43231567",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "What to Know About ACOG's Updated Menopause Management Guidelines.",
+   "title_zh": "关于美国妇产科医师学会（ACOG）更新的更年期管理指南，您需要了解些什么。",
+   "summary_en": "",
+   "summary_zh": "【评论】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43231567/",
+   "date": "2026-12-23",
+   "authors": "Schweitzer K",
+   "author_count": 1,
+   "doi": "10.1001/jama.2026.23877",
+   "study_type": "评论",
+   "pubtypes": [
+    "Journal Article",
+    "Comment"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43231566",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "FDA Approves First New Hormone Therapy in Decades for Early-Stage Breast Cancer.",
+   "title_zh": "FDA批准了数十年来首个用于早期乳腺癌的全新激素疗法。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43231566/",
+   "date": "2026-12-23",
+   "authors": "Richmond S",
+   "author_count": 1,
+   "doi": "10.1001/jama.2026.26139",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "肿瘤"
+   ]
+  },
+  {
+   "pmid": "43231565",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "CDC Issues Measles Advisory.",
+   "title_zh": "美国疾控中心发布麻疹警示。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43231565/",
+   "date": "2026-12-23",
+   "authors": "Richmond S",
+   "author_count": 1,
+   "doi": "10.1001/jama.2026.26138",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43231564",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Large Genomic Study Identifies Key Endometriosis Pathways.",
+   "title_zh": "一项大规模基因组研究确定了子宫内膜异位症的关键通路。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43231564/",
+   "date": "2026-12-23",
+   "authors": "Richmond S",
+   "author_count": 1,
+   "doi": "10.1001/jama.2026.26140",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43231562",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "GLP-1 Receptor Agonists Linked With Better Survival in Head and Neck Cancer.",
+   "title_zh": "GLP-1受体激动剂与头颈癌患者的生存期延长相关。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43231562/",
+   "date": "2026-12-23",
+   "authors": "Richmond S",
+   "author_count": 1,
+   "doi": "10.1001/jama.2026.26141",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "肿瘤"
+   ]
+  },
+  {
+   "pmid": "43231561",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "FDA Green-Lights Semaglutide and Cagrilintide Combination for Weight Loss-Here's What to Know.",
+   "title_zh": "FDA批准司美格鲁肽和卡格列肽联合用于减肥——以下是您需要了解的信息。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43231561/",
+   "date": "2026-12-23",
+   "authors": "Abbasi J",
+   "author_count": 1,
+   "doi": "10.1001/jama.2026.29270",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
    ]
   },
   {
@@ -667,11 +1379,18 @@
    ],
    "mesh": [
     "Humans",
+    "Ablation Techniques",
+    "Adrenergic beta-Antagonists",
+    "Calcium Channel Blockers",
+    "Cardiac Myosins",
     "Cardiomyopathy, Hypertrophic",
-    "Sarcomeres",
-    "Genetic Predisposition to Disease"
+    "Death, Sudden, Cardiac",
+    "Disopyramide",
+    "Genetic Predisposition to Disease",
+    "Genetic Risk Score"
    ],
    "departments": [
+    "循环器",
     "遗传/基因"
    ]
   },
@@ -1043,20 +1762,21 @@
    "doi": "10.1001/jama.2026.19809",
    "study_type": "I 期临床试验",
    "pubtypes": [
-    "Journal Article",
     "Clinical Trial, Phase I",
+    "Journal Article",
     "Comment"
    ],
    "mesh": [
-    "Humans",
-    "Female",
     "Adult",
-    "Chelating Agents",
+    "Female",
+    "Humans",
     "Male",
-    "Administration, Oral",
     "Middle Aged",
+    "Young Adult",
     "Actinoid Series Elements",
-    "Young Adult"
+    "Administration, Oral",
+    "Chelating Agents",
+    "Disaster Planning"
    ],
    "departments": [
     "综合"
@@ -1101,22 +1821,22 @@
    "doi": "10.1001/jama.2026.20375",
    "study_type": "随机对照试验",
    "pubtypes": [
+    "Comparative Study",
     "Journal Article",
-    "Randomized Controlled Trial",
     "Multicenter Study",
-    "Comparative Study"
+    "Observational Study"
    ],
    "mesh": [
-    "Humans",
+    "Aged",
     "Female",
+    "Humans",
     "Male",
     "Middle Aged",
-    "Follow-Up Studies",
-    "Aged",
-    "Myocardial Ischemia",
-    "Conservative Treatment",
     "Chronic Disease",
-    "Myocardial Revascularization"
+    "Conservative Treatment",
+    "Coronary Angiography",
+    "Coronary Artery Bypass",
+    "Coronary Disease"
    ],
    "departments": [
     "循环器"
@@ -1279,20 +1999,20 @@
     "Journal Article"
    ],
    "mesh": [
-    "Humans",
-    "Female",
-    "Neoplasms",
-    "Denmark",
-    "Incidence",
-    "Reproductive Techniques, Assisted",
+    "Adolescent",
+    "Adult",
     "Child",
-    "Sperm Injections, Intracytoplasmic",
-    "Fertilization in Vitro",
-    "Child, Preschool"
+    "Child, Preschool",
+    "Female",
+    "Humans",
+    "Infant",
+    "Infant, Newborn",
+    "Male",
+    "Pregnancy"
    ],
    "departments": [
-    "肿瘤",
-    "儿科"
+    "儿科",
+    "妇产"
    ]
   },
   {
@@ -1341,18 +2061,20 @@
     "Equivalence Trial"
    ],
    "mesh": [
-    "Humans",
+    "Aged",
     "Female",
-    "Elective Surgical Procedures",
-    "Abdomen",
-    "Single-Blind Method",
+    "Humans",
     "Male",
-    "Hemodynamics",
     "Middle Aged",
-    "Postoperative Complications",
-    "Aged"
+    "Abdomen",
+    "Acute Kidney Injury",
+    "Cardiac Output",
+    "Elective Surgical Procedures",
+    "Hemodynamics"
    ],
    "departments": [
+    "循环器",
+    "肾脏/泌尿",
     "外科"
    ]
   },
@@ -5962,7 +6684,7 @@
    "title_en": "Left Bundle-Branch Area Pacing vs Right Ventricular Pacing for Atrioventricular Block and Preserved Left Ventricular Function: The LEAP-Block Randomized Clinical Trial.",
    "title_zh": "左束支区域起搏与右心室起搏治疗房室传导阻滞且左心室功能保留：LEAP-Block随机临床试验。",
    "summary_en": "IMPORTANCE: For patients with atrioventricular block requiring high-burden ventricular pacing, the optimal pacing strategy to reduce heart failure (HF) and all-cause mortality remains uncertain. Robust comparative evidence on the clinical outcomes of left bundle-branch area pacing (LBBAP) vs right ventricular pacing (RVP) in this population is needed. OBJECTIVE: To compare 24-month clinical outcomes of LBBAP vs RVP in patients with atrioventricular block and preserved left ventricular ejection fraction (LVEF; ≥50%). DESIGN, SETTING, AND PARTICIPANTS: The LEAP-Block study was a prospective, multicenter, randomized, controlled, superiority trial conducted across 14 Chinese hospitals from January 2021 to August 2025, with last follow-up on June 3, 2025. Of 551 patients with LVEF 50% or greate",
-   "summary_zh": "【随机对照试验】JAMA 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【随机对照试验】JAMA 刊载。原文未附结构化摘要。",
    "citation": "JAMA. 2026; 336(23): 2154-2163",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42949742/",
    "date": "2026-12-15",
@@ -6068,7 +6790,7 @@
    "title_en": "A Common CD36 Variant and the Genetic Landscape of Dilated Cardiomyopathy in Individuals of African Ancestry.",
    "title_zh": "一种常见的CD36变异以及非洲裔个体中扩张型心肌病的遗传图谱。",
    "summary_en": "IMPORTANCE: Dilated cardiomyopathy (DCM) is a major cause of heart failure that disproportionately affects individuals of predominantly African ancestry, among whom familial clustering of disease is more pronounced relative to those of predominantly European ancestry. Truncating variants in TTN, which encodes the sarcomeric protein titin, are the most common established monogenic cause of DCM. A common CD36 nonsense variant enriched among individuals of African ancestry has also been shown to account for a substantial burden of DCM. OBJECTIVE: To compare the contribution of a CD36 nonsense variant to DCM risk with that of truncating variants in TTN and pathogenic or likely pathogenic variants in other established genes for DCM. DESIGN, SETTING, AND PARTICIPANTS: Multicohort genetic associa",
-   "summary_zh": "【观察性研究】JAMA 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【观察性研究】JAMA 刊载。原文未附结构化摘要。",
    "citation": "JAMA. 2026; 336(23): 2164-2174",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42895716/",
    "date": "2026-12-15",
@@ -16423,15 +17145,15 @@
     "Multicenter Study"
    ],
    "mesh": [
-    "Humans",
-    "Tuberculosis",
-    "Biomarkers",
-    "Female",
-    "Prospective Studies",
-    "C-Reactive Protein",
-    "Male",
     "Adult",
-    "Sensitivity and Specificity",
+    "Female",
+    "Humans",
+    "Male",
+    "Middle Aged",
+    "Biomarkers",
+    "C-Reactive Protein",
+    "Incidence",
+    "Mycobacterium tuberculosis",
     "Point-of-Care Systems"
    ],
    "departments": [
@@ -16656,21 +17378,19 @@
     "Clinical Trial"
    ],
    "mesh": [
-    "Humans",
-    "Dependovirus",
-    "Genetic Therapy",
-    "Female",
-    "Hair Cells, Auditory, Inner",
-    "Genetic Vectors",
     "Adolescent",
+    "Adult",
     "Child",
+    "Child, Preschool",
+    "Female",
+    "Humans",
+    "Infant",
     "Male",
-    "Adult"
+    "Young Adult",
+    "Deafness"
    ],
    "departments": [
-    "感染",
-    "儿科",
-    "遗传/基因"
+    "儿科"
    ]
   },
   {
@@ -18781,29 +19501,29 @@
    "title_en": "Determinants of response to CAR T cell therapy in a multicenter, multi-trial cohort analysis of patients with lymphoma.",
    "title_zh": "淋巴瘤患者多中心多试验队列分析中CAR T细胞治疗应答的决定因素",
    "summary_en": "In patients with non-Hodgkin lymphoma (NHL) treated with chimeric antigen receptor (CAR) T cell therapy, factors associated with efficacy overlap with prognostic biomarkers. Currently, there is no consensus on optimal product characteristics. We analyzed the phenotypic attributes of the anti-CD19 CAR T therapy axicabtagene ciloleucel (axi-cel) from 580 patients with NHL across multiple clinical trials with long-term follow-up (median, 41.9 months). A high proportion of naive-like (CCR7+CD45RA+) T cells was the most significant feature associated with prolonged progression-free survival (PFS; hazard ratio = 0.46, 95% confidence interval: 0.31-0.68, P = 9.8 × 10-5, high versus low naive-like T cell groups) without impacting safety. The relationship between naive-like T cells and efficacy was",
-   "summary_zh": "【研究论文】Nat Med 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【Meta 分析】Nat Med 刊载。结论要点见下方原文摘要。",
    "citation": "Nat Med. 2026; 32(12): 4562-4575",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42919964/",
    "date": "2026-12-01",
    "authors": "Budka J, Davis M, Cao S, Ding J, Margaitis J, Zhang W",
    "author_count": 18,
    "doi": "10.1038/s41591-026-04707-w",
-   "study_type": "研究论文",
+   "study_type": "Meta 分析",
    "pubtypes": [
     "Journal Article",
-    "Multicenter Study"
+    "Meta-Analysis"
    ],
    "mesh": [
-    "Humans",
+    "Adult",
+    "Aged",
     "Female",
-    "Immunotherapy, Adoptive",
+    "Humans",
     "Male",
     "Middle Aged",
-    "Lymphoma, Non-Hodgkin",
-    "T-Cell Exhaustion",
-    "Tumor Microenvironment",
-    "Adult",
-    "Aged"
+    "Antigens, CD19",
+    "Cohort Studies",
+    "Immunotherapy, Adoptive",
+    "Lymphoma, Non-Hodgkin"
    ],
    "departments": [
     "肿瘤"
@@ -31617,7 +32337,7 @@
    "title_en": "Mapping primate brain aging across cell types, regions, and sexes.",
    "title_zh": "跨细胞类型、区域和性别绘制灵长类动物大脑衰老图谱。",
    "summary_en": "Aging is the major risk factor for neurodegenerative disease, yet how it affects different cells in the primate brain remains unclear. In this issue of Cell, Yang et al. present a single-nucleus atlas of the aging macaque brain that, together with recent work by Zhang et al., reveals context-dependent aging programs, sex-biased transcriptional aging, and molecular links to Alzheimer's disease.",
-   "summary_zh": "【评论】Cell 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【评论】Cell 刊载。原文未附结构化摘要。",
    "citation": "Cell. 2026; 189(23): 7256-7258",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43020013/",
    "date": "2026-11-12",
@@ -31652,7 +32372,7 @@
    "title_en": "Collaboration across scales: More than the sum of its parts.",
    "title_zh": "跨规模协作：大于其各部分的总和。",
    "summary_en": "Science is collaborative by nature, but some questions require coordination on an exceptional scale. Among them is the challenge of creating a comprehensive reference framework for the human brain. In this issue of Cell, together with papers published in Cell Genomics, Cell Reports, Cell Reports Methods, Cell Systems, and Neuron, we present the first publication package from the NIH BRAIN Initiative Cell Atlas Network (BICAN).",
-   "summary_zh": "【述评】Cell 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【述评】Cell 刊载。原文未附结构化摘要。",
    "citation": "Cell. 2026; 189(23): 7255",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43020012/",
    "date": "2026-11-12",
@@ -32351,7 +33071,7 @@
    "title_en": "Deep sequencing of 3,367 maize genomes uncovers substantial contribution of rare variants to agronomic traits.",
    "title_zh": "3,367份玉米基因组深度测序揭示罕见变异对农艺性状的重要贡献",
    "summary_en": "Rare variants are highly abundant, yet their genome-wide contributions to agronomic traits remain elusive in plants. Here, we performed deep whole-genome sequencing of 3,367 diverse elite maize inbred lines, uncovering 75.3 million variants, of which 79.2% were rare. Overall, we identified 411 independent association signals for 10 agronomic traits, including 359 attributable to globally rare variants, with rare variants showing effect sizes approximately 2.4 times those of common variants. Frequency-stratified genome-based restricted maximum likelihood (GREML) analyses indicated that rare variants captured a substantial proportion of phenotypic variance for traits under strong adaptive selection, consistent with the allele frequencies of trait-associated variants shifting from common in t",
-   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Cell 刊载。原文未附结构化摘要。",
    "citation": "Cell. 2026; 189(23): 7634-7651.e6",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42945956/",
    "date": "2026-11-12",
@@ -50931,7 +51651,7 @@
    "title_en": "Drug repurposing identifies candidate uterus-selective tocolytics for preterm labor.",
    "title_zh": "药物重定位识别出用于早产的候选子宫选择性宫缩抑制剂",
    "summary_en": "At present, there are no US Food and Drug Administration (FDA)-approved tocolytics for the management of preterm labor. To identify drugs for repurposing as tocolytics, a phenotypic high-throughput screen against a library of 1191 FDA-approved drugs was performed for inhibitors of in vitro uterine myometrial contractions. A total of 51 drugs inhibited calcium (Ca2+) mobilization in primary human myometrial cells. To minimize potential off-target effects, hit drugs were counterscreened against primary human aortic vascular smooth muscle cells, identifying 10 uterine-selective drugs. Of these, two drugs, the antiemetic fosaprepitant dimeglumine and the glucocorticoid ciclesonide, displayed favorable in vitro therapeutic indices (TIs > 5), inhibited contractions in human myometrial tissue ex ",
-   "summary_zh": "【研究论文】Sci Transl Med 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Sci Transl Med 刊载。原文未附结构化摘要。",
    "citation": "Sci Transl Med. 2026; 18(868): eaeb2020",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42777085/",
    "date": "2026-09-23",
@@ -50965,7 +51685,7 @@
    "title_en": "SCRMP-mediated SUMOylation of CSNK2B facilitates DNA damage repair to promote cisplatin resistance in small cell lung cancer.",
    "title_zh": "SCRMP介导的CSNK2B SUMO化促进DNA损伤修复从而推动小细胞肺癌顺铂耐药",
    "summary_en": "Small cell lung cancer (SCLC) represents the most lethal subtype of lung carcinoma. Platinum-based agents, such as cisplatin and carboplatin, remain the cornerstone of first-line therapy for patients with SCLC, whether administered as chemotherapy alone or in combination with immunotherapy. However, patients frequently develop platinum resistance within a short time frame, leading to therapeutic failure. The molecular mechanisms underlying platinum resistance in SCLC require further investigation, given that effective intervention strategies remain elusive. Through multiomic analysis integrating transcriptomic data from cisplatin-resistant PDX tissues and the IMpower133 SCLC cohort study and translatomic data from SCLC cells, we identified a platinum resistance-associated noncanonical open",
-   "summary_zh": "【研究论文】Sci Transl Med 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Sci Transl Med 刊载。原文未附结构化摘要。",
    "citation": "Sci Transl Med. 2026; 18(868): eaea5653",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42777084/",
    "date": "2026-09-23",
@@ -51000,7 +51720,7 @@
    "title_en": "Preclinical and clinical evaluation of systemic danegaptide for the treatment of nonproliferative diabetic retinopathy.",
    "title_zh": "全身性danegaptide治疗非增殖性糖尿病视网膜病变的临床前与临床评价",
    "summary_en": "Nonproliferative diabetic retinopathy (NPDR) is a serious and vision-threatening manifestation of diabetic eye disease. Most patients with diabetic eye disease have NPDR. Intravitreal vascular endothelial growth factor (VEGF)-neutralizing agents are able to suppress increased vascular leakage caused by poor glycemic control and are fundamental in controlling progression to vision loss. However, despite the efficacy of such treatments, the invasive nature and short interval between injections have not yielded widespread adoption in patients with NPDR. Here, we describe the effect of an orally available medication, danegaptide, in regulating retinal vascular permeability in preclinical animal models of disease and report safety and early efficacy data from an early-stage phase 1b clinical tr",
-   "summary_zh": "【I 期临床试验】Sci Transl Med 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【I 期临床试验】Sci Transl Med 刊载。原文未附结构化摘要。",
    "citation": "Sci Transl Med. 2026; 18(868): eaed8692",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42777083/",
    "date": "2026-09-23",
@@ -51037,7 +51757,7 @@
    "title_en": "CXCL1-CXCR2 signaling mediates cancer cell growth and response to radiation therapy in leptomeningeal metastasis.",
    "title_zh": "CXCL1-CXCR2信号介导软脑膜转移中的癌细胞生长及放疗反应",
    "summary_en": "Leptomeningeal metastasis (LM) is a fatal neurological complication of cancer. Proton craniospinal irradiation (pCSI) has emerged as a promising life-prolonging intervention for patients with LM, but response to this treatment varies. Here, we aimed to characterize the molecular basis of pCSI resistance and response. Proteomic analysis of cerebrospinal fluid (CSF) collected from patients with LM at baseline (before pCSI), and at multiple time points posttreatment, identified the chemokine C-X-C-motif ligand 1, CXCL1, associated with LM growth. Higher CXCL1 levels in the CSF before pCSI correlated with worse response to this treatment. To define the role of CXCL1 in LM, we established syngeneic mouse models of LM-CSI. We found that both metastatic cancer and host cells generate CXCL1. Genet",
-   "summary_zh": "【研究论文】Sci Transl Med 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Sci Transl Med 刊载。原文未附结构化摘要。",
    "citation": "Sci Transl Med. 2026; 18(868): eaeh7968",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42777082/",
    "date": "2026-09-23",
@@ -51071,7 +51791,7 @@
    "title_en": "The nucleoside analog kamuvudine-9 shows protective and therapeutic efficacy in a mouse model of multiple sclerosis.",
    "title_zh": "核苷类似物kamuvudine-9在多发性硬化小鼠模型中显示保护与治疗效力",
    "summary_en": "Innate immune signaling through inflammasome activation has been implicated in the pathogenesis of multiple sclerosis (MS). We previously demonstrated that nucleoside reverse transcriptase inhibitors (NRTIs), drugs approved to treat HIV and hepatitis B virus infections, and kamuvudines, safer NRTI derivatives, both inhibit inflammasome activation. Here, we report that in the experimental autoimmune encephalitis mouse model of MS, treatment with kamuvudine-9 (K-9), an NRTI derivative with an enhanced safety profile, prevented further neurological deficits and reversed preexisting paralysis and vision loss. K-9 promoted myelin and axonal preservation in the mouse spinal cord and abolished the increase in serum neurofilament light (NfL) chain. K-9 disrupted interactions between nucleotide-bin",
-   "summary_zh": "【研究论文】Sci Transl Med 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Sci Transl Med 刊载。原文未附结构化摘要。",
    "citation": "Sci Transl Med. 2026; 18(868): eaei2870",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42777081/",
    "date": "2026-09-23",
@@ -51106,7 +51826,7 @@
    "title_en": "Antibodies against HLA-E-VL9 enhance NK cell and CD8+ T cell cytotoxicity against tumor cells and HIV-infected CD4+ T cells.",
    "title_zh": "抗HLA-E-VL9抗体增强NK细胞和CD8+ T细胞对肿瘤细胞及HIV感染CD4+ T细胞的细胞毒性",
    "summary_en": "A major natural killer (NK) cell and CD8+ T cell checkpoint is mediated by the inhibitory receptor NKG2A/CD94 and its ligand, human leukocyte antigen E (HLA-E) complexed with nine-amino acid HLA-Ia leader sequence-derived peptides termed VL9 (HLA-E-VL9). Here, we used structure-based design and high-throughput library screening to generate high-affinity antibodies that block NKG2A/CD94 interactions. These antibodies enabled direct NK and CD8+ T cell cytotoxicity and mediated NK cell antibody-dependent cellular cytotoxicity (ADCC). Anti-HLA-E-VL9 antibodies enhanced human NK cell line NK-92 killing of HLA-E-VL9+ human tumors in mice, demonstrating checkpoint inhibition activity in vivo. Moreover, HLA-E-VL9 was found to be expressed on primary human CD4+ T cells infected with HIV in vitro, a",
-   "summary_zh": "【研究论文】Sci Transl Med 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Sci Transl Med 刊载。原文未附结构化摘要。",
    "citation": "Sci Transl Med. 2026; 18(867): eaea3879",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42748220/",
    "date": "2026-09-16",
@@ -51141,7 +51861,7 @@
    "title_en": "The molecular landscape of hypertrophic cardiomyopathy across disease stages and genotypes.",
    "title_zh": "肥厚型心肌病跨疾病阶段和基因型的分子图谱",
    "summary_en": "Hypertrophic cardiomyopathy (HCM) is marked by asymmetric cardiac wall thickening, hypercontractility, diastolic dysfunction, and fibrosis. Pathogenic sarcomere gene variants cause HCM, but comparable abnormalities occur in patients with unexplained disease, albeit with fewer adverse events. To investigate stage- and genotype-specific disease mechanisms, we performed single-nucleus RNA sequencing of cardiac tissues from 47 patients with HCM, spanning obstructive HCM with preserved systolic function and end-stage HCM, and compared them with nonfailing donor and dilated cardiomyopathy hearts. We identified transcriptional programs associated with cardiomyocyte hypertrophy, fibrosis, and vascular remodeling. Pathogenic variant-positive early-stage HCM samples showed reduced cardiomyocyte abun",
-   "summary_zh": "【研究论文】Sci Transl Med 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Sci Transl Med 刊载。原文未附结构化摘要。",
    "citation": "Sci Transl Med. 2026; 18(867): eaea2747",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42748219/",
    "date": "2026-09-16",
@@ -51175,7 +51895,7 @@
    "title_en": "Engineered probiotics for tumor-targeted combination chemoimmunotherapy.",
    "title_zh": "工程化益生菌用于肿瘤靶向联合化学免疫治疗",
    "summary_en": "Achieving tumor-specific delivery and sustained activation of both cytotoxic and immune-modulating agents remains a critical challenge in chemoimmunotherapy. Here, a bacterial platform was engineered to combine enzyme/prodrug chemotherapy with immunotherapy, in which tumor-homing Escherichia coli Nissle 1917 expressed cytosine deaminase to convert the prodrug 5-fluorocytosine into the cytotoxic drug 5-fluorouracil and concurrently produced an IL-15 superagonist and a PD-L1 blocking nanobody in tumors. This platform demonstrated potent antitumor effects in murine MC38 and B16-F10 solid tumor models. Mechanistic analyses showed that bacterial enzyme/prodrug therapy alone elicited both immune activation and compensatory immunosuppressive responses, whereas inclusion of IL-15 superagonist and ",
-   "summary_zh": "【研究论文】Sci Transl Med 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Sci Transl Med 刊载。原文未附结构化摘要。",
    "citation": "Sci Transl Med. 2026; 18(867): eady2289",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42748218/",
    "date": "2026-09-16",
@@ -51209,7 +51929,7 @@
    "title_en": "Unanticipated global emergence and evolution of Pneumocystis jirovecii mutations and resistance driven by a human-targeted drug.",
    "title_zh": "由人靶向药物驱动的耶氏肺孢子菌突变与耐药的意外全球出现和进化",
    "summary_en": "Nearly all known cases of antimicrobial resistance have been linked to agents that directly target microbes. This paradigm overlooks other drivers of microbial evolution and resistance. Here, we report compelling evidence of resistance-associated mutations in Pneumocystis jirovecii, a high-priority fungal pathogen designated by WHO as having unknown resistance. These mutations emerged under selective pressure from mycophenolic acid (MPA), a widely used immunosuppressant not used for Pneumocystis pneumonia (PCP) treatment. A potent inhibitor of inosine monophosphate dehydrogenase (IMPDH), MPA has been linked to altered P. jirovecii susceptibility in solid organ transplant (SOT) recipients. Genetic analysis of 163 P. jirovecii samples from PCP outbreaks in SOT recipients and nontransplant co",
-   "summary_zh": "【研究论文】Sci Transl Med 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Sci Transl Med 刊载。原文未附结构化摘要。",
    "citation": "Sci Transl Med. 2026; 18(867): eadz4471",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42748217/",
    "date": "2026-09-16",
@@ -51241,7 +51961,7 @@
    "title_en": "Serotonin measurement by lab-on-a-contact lens in porcine and human tears.",
    "title_zh": "通过接触镜实验室芯片测量猪和人泪液中的5-羟色胺",
    "summary_en": "Stress-related endocrine responses are critical for understanding human performance and mental health. Conventional assessments rely heavily on subjective self-report questionnaires or invasive sampling such as venipuncture. Tears offer a noninvasive source of neurochemical biomarkers, including serotonin, a key regulator of stress and mood. However, real-time and continuous monitoring of tear serotonin has not yet been fully realized. Here, we present a reversible lab-on-a-contact lens platform that integrates a printable, stretchable ferrocene-based electrochemical sensor for in situ detection of serotonin in tear fluid. The device is fabricated on a soft hydrogel lens and uses an electrochemically refreshable redox surface to restore baseline between measurements. Calibration in artific",
-   "summary_zh": "【研究论文】Sci Transl Med 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Sci Transl Med 刊载。原文未附结构化摘要。",
    "citation": "Sci Transl Med. 2026; 18(867): eadv9538",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42748216/",
    "date": "2026-09-16",

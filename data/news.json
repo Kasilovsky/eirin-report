@@ -1,8 +1,8 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-24T07:11:35+00:00",
+ "generated_at": "2026-12-25T07:30:33+00:00",
  "window_days": 180,
- "count": 2054,
+ "count": 2066,
  "journals": [
   {
    "abbr": "N Engl J Med",
@@ -32,7 +32,7 @@
   {
    "abbr": "Cell",
    "name": "Cell",
-   "count": 194
+   "count": 206
   },
   {
    "abbr": "Sci Transl Med",
@@ -42,8 +42,8 @@
  ],
  "failures": [],
  "stats": {
-  "translate_used": 32,
-  "cache_size": 1970,
+  "translate_used": 22,
+  "cache_size": 1983,
   "translate_fails": 5
  },
  "articles": [
@@ -312,6 +312,1008 @@
    "mesh": [],
    "departments": [
     "移植"
+   ]
+  },
+  {
+   "pmid": "43240565",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Molecular dissection of protein complexes isolated from sections of human brain.",
+   "title_zh": "从人脑切片中分离的蛋白质复合物的分子剖析。",
+   "summary_en": "Molecular studies of brain receptors and transporters have typically relied on recombinant systems, which limits insight into their organization in native tissue. Here, we develop nanobody-based immunoprecipitation coupled with native mass spectrometry to interrogate endogenous protein assemblies from post-mortem mouse and human brain tissue lysates. We exemplify our approach by characterizing the synaptic proteins VGLUT1 and mGluR2. From a single mouse brain, we discover mGluR2/3 heterodimers alongside mGluR2 homodimers. Considering regions of human brain, heterodimeric mGluR2/3 is highly abundant in the orbitofrontal cortex (OFC) and sgACC (∼58% and 44%, respectively) and forms regionally enriched interactions with additional synaptic proteins. In a modest cohort of biobanked human tissu",
+   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "citation": "Cell. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43240565/",
+   "date": "2026-12-24",
+   "authors": "El-Baba TJ, Lutomski CA, Bennett JL, Lawrence SAS, Burnap SA, Butroid FI",
+   "author_count": 17,
+   "doi": "10.1016/j.cell.2026.11.037",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "神经"
+   ]
+  },
+  {
+   "pmid": "43240550",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Habitat for immunity: How the gut environment shapes long-lived IgA responses to microbiota versus enteropathogens.",
+   "title_zh": "免疫的栖息地：肠道环境如何塑造针对微生物群和肠道病原体的长效IgA反应。",
+   "summary_en": "Our ability to develop vaccines that elicit durable, sterilizing IgA immunity at mucosal surfaces is hindered by an incomplete understanding of mechanisms that shape the composition and persistence of IgA plasma cells (PCs) at these sites. Importantly, the well-studied steps leading to the generation of IgG PCs at systemic sites do not necessarily mirror the generation of IgA PCs within mucosal inductive sites that are continually occupied by commensal microbiota-driven germinal centers. Moreover, the signals that guide and sustain long-lived IgG PCs in the bone marrow (BM), which likewise is not impacted by a resident microbiota, diverge from mucosal tracts. With a focus on gut inductive and effector sites, we examine variables that impact IgA plasma cell longevity and propose a model of ",
+   "summary_zh": "【综述】Cell 刊载。结论要点见下方原文摘要。",
+   "citation": "Cell. 2026; 189(26): 8318-8325",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43240550/",
+   "date": "2026-12-24",
+   "authors": "Gommerman JL, Reboldi A, Pabst O",
+   "author_count": 3,
+   "doi": "10.1016/j.cell.2026.11.029",
+   "study_type": "综述",
+   "pubtypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "mesh": [
+    "Animals",
+    "Immunoglobulin A",
+    "Plasma Cells",
+    "Humans",
+    "Gastrointestinal Microbiome",
+    "Intestinal Mucosa",
+    "Immunity, Mucosal",
+    "Peyer's Patches",
+    "Microbiota"
+   ],
+   "departments": [
+    "消化器"
+   ]
+  },
+  {
+   "pmid": "43240549",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "A scent of safety in numbers.",
+   "title_zh": "人多势众的安全感。",
+   "summary_en": "In this issue of Cell, Yuan et al. show that communal oviposition in locust depends on egg-associated bacteria producing a volatile that deters predators. Uncovering the molecular mechanisms underlying its production and detection across bacteria, locusts, and ants, they reveal how microbial signals can couple reproductive coordination with offspring defense.",
+   "summary_zh": "【评论】Cell 刊载。结论要点见下方原文摘要。",
+   "citation": "Cell. 2026; 189(26): 8316-8317",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43240549/",
+   "date": "2026-12-24",
+   "authors": "Prieto-Godino LL",
+   "author_count": 1,
+   "doi": "10.1016/j.cell.2026.11.020",
+   "study_type": "评论",
+   "pubtypes": [
+    "Journal Article",
+    "Comment"
+   ],
+   "mesh": [
+    "Animals",
+    "Grasshoppers",
+    "Oviposition",
+    "Female"
+   ],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43240548",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "The gut microbiome: A window to the cancer-bearing host.",
+   "title_zh": "肠道微生物组：观察患癌宿主的窗口。",
+   "summary_en": "In this issue of Cell, Yang et al. establish a large, real-world, pan-cancer microbiome cohort, distinguishing shared and cancer-specific microbial alterations and extending clinical relevance beyond immune checkpoint inhibitors. Their findings motivate prospective studies evaluating microbiome profiling to diagnose cancer-associated dysbiosis, refine prognostication, predict treatment-related toxicity, and guide therapeutic decisions.",
+   "summary_zh": "【评论】Cell 刊载。结论要点见下方原文摘要。",
+   "citation": "Cell. 2026; 189(26): 8313-8315",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43240548/",
+   "date": "2026-12-24",
+   "authors": "Elkrief A, Routy B",
+   "author_count": 2,
+   "doi": "10.1016/j.cell.2026.11.040",
+   "study_type": "评论",
+   "pubtypes": [
+    "Journal Article",
+    "Comment"
+   ],
+   "mesh": [
+    "Humans",
+    "Neoplasms",
+    "Gastrointestinal Microbiome",
+    "Dysbiosis",
+    "Animals"
+   ],
+   "departments": [
+    "肿瘤",
+    "消化器"
+   ]
+  },
+  {
+   "pmid": "43240547",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Inducing cancer ferroptosis with chemical probes in vivo.",
+   "title_zh": "体内使用化学探针诱导癌症铁死亡。",
+   "summary_en": "In this issue of Cell, Naowarojna et al. and Pan et al. report chemical probes for inducing ferroptosis in mouse cancer models. These probes will define cancer contexts for which ferroptosis may be an effective therapeutic approach and suggest that this mode of cell death can be safely and selectively triggered in tumors.",
+   "summary_zh": "【评论】Cell 刊载。结论要点见下方原文摘要。",
+   "citation": "Cell. 2026; 189(26): 8310-8312",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43240547/",
+   "date": "2026-12-24",
+   "authors": "Polychronidou V, Stockwell BR",
+   "author_count": 2,
+   "doi": "10.1016/j.cell.2026.11.014",
+   "study_type": "评论",
+   "pubtypes": [
+    "Journal Article",
+    "Comment"
+   ],
+   "mesh": [
+    "Ferroptosis",
+    "Animals",
+    "Humans",
+    "Neoplasms",
+    "Mice"
+   ],
+   "departments": [
+    "肿瘤"
+   ]
+  },
+  {
+   "pmid": "43240546",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "A vitamin checkpoint for antitumor CD8+ T cells.",
+   "title_zh": "抗肿瘤CD8+ T细胞的维生素检查点。",
+   "summary_en": "In this issue of Cell, Chen and colleagues1 identify vitamin B2 (VB2) competition as a mechanism of metabolic immune evasion. Differential expression of VB2 transporters between tumor cells and CD8⁺ T cells limits T cell nutrient uptake, weakens antioxidant defenses, and increases susceptibility to ferroptosis, revealing new opportunities to support antitumor immunity.",
+   "summary_zh": "【评论】Cell 刊载。结论要点见下方原文摘要。",
+   "citation": "Cell. 2026; 189(26): 8307-8309",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43240546/",
+   "date": "2026-12-24",
+   "authors": "Elia I",
+   "author_count": 1,
+   "doi": "10.1016/j.cell.2026.11.041",
+   "study_type": "评论",
+   "pubtypes": [
+    "Journal Article",
+    "Comment"
+   ],
+   "mesh": [
+    "CD8-Positive T-Lymphocytes",
+    "Humans",
+    "Animals",
+    "Neoplasms",
+    "Ferroptosis"
+   ],
+   "departments": [
+    "肿瘤"
+   ]
+  },
+  {
+   "pmid": "43240545",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Architectures of genetic therapy: Innovation in epilepsy.",
+   "title_zh": "基因治疗的架构：癫痫领域的创新。",
+   "summary_en": "In a recent NEJM Correspondence, Dai et al. present a first-in-human trial using intrahippocampal delivery of an AAV-encoded inhibitory chemogenetic receptor, reducing seizure frequency by 92.6% in three adults with temporal lobe epilepsy. This Preview places the study within the broader context of emerging genetic approaches to epilepsy.",
+   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "citation": "Cell. 2026; 189(26): 8305-8306",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43240545/",
+   "date": "2026-12-24",
+   "authors": "Kim-McManus O",
+   "author_count": 1,
+   "doi": "10.1016/j.cell.2026.11.042",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [
+    "Humans",
+    "Genetic Therapy",
+    "Epilepsy",
+    "Animals",
+    "Dependovirus",
+    "Chemogenetics",
+    "Epilepsy, Temporal Lobe",
+    "Hippocampus"
+   ],
+   "departments": [
+    "感染",
+    "遗传/基因"
+   ]
+  },
+  {
+   "pmid": "43112839",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "An engineered probiotic synthesizes stercobilinogen for MASH therapy.",
+   "title_zh": "一种工程化益生菌合成粪胆素原用于MASH治疗。",
+   "summary_en": "Stercobilinogen production represents a core function of the gut microbiota, yet its biosynthetic pathways remain unclear. Here, we identified a prevalent gut bacterium, proposed as Fastidiosymbionella stercobilinogena, that produces stercobilinogen and characterized I-urobilinogen reductase (I-uroR), an enzyme mediating its production. Cohort analyses linked lower F. stercobilinogena and I-uroR gene abundances to greater metabolic dysfunction-associated steatotic liver disease severity, with animal experiments confirming stercobilinogen's ability to ameliorate metabolic dysfunction-associated steatohepatitis (MASH). However, given its instability in vitro, we developed a gut-colonizing probiotic for sustained in situ stercobilinogen production. To achieve this goal, we combined activity-g",
+   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "citation": "Cell. 2026; 189(26): 8467-8487.e9",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43112839/",
+   "date": "2026-12-24",
+   "authors": "Zhuo Y, Zhang Z, Liu C, Yan S, Ma T, Ding Y",
+   "author_count": 17,
+   "doi": "10.1016/j.cell.2026.11.007",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [
+    "Animals",
+    "Probiotics",
+    "Mice",
+    "Humans"
+   ],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43112837",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Gut microbial enzyme activity reveals MASH-protective metabolites.",
+   "title_zh": "肠道微生物酶活性揭示了具有MASH保护作用的代谢物。",
+   "summary_en": "Gut microbial enzymes transform endogenous metabolites, influencing host health, yet correlative sequencing-based microbiota profiling cannot measure their activities, limiting mechanistic understanding and therapeutic discovery. We developed a functional framework integrating compatible reactions to assess enzyme activities across 262 endobiotic transformations, validating robustness through reproducibility and perturbation experiments. Activity profiling of microbiota from patients with metabolic dysfunction-associated steatohepatitis (MASH) identified potential benefits of the newly identified microbial amino-acid-conjugated bile acid aspartate-conjugated lithocholic acid (AspLCA) and the heme catabolite stercobilinogen against MASH. Integrated lipidomics and ceramide-metabolizing enzym",
+   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "citation": "Cell. 2026; 189(26): 8488-8507.e11",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43112837/",
+   "date": "2026-12-24",
+   "authors": "Zhang Z, Zhuo Y, Yan S, Wang K, Gao Y, Ding Y",
+   "author_count": 20,
+   "doi": "10.1016/j.cell.2026.11.008",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [
+    "Humans",
+    "Animals",
+    "Ceramides",
+    "Bile Acids and Salts"
+   ],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43072370",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Neural correlates of facial recognition in a social wasp.",
+   "title_zh": "一种社会性黄蜂的面部识别神经关联。",
+   "summary_en": "In humans and other primates, faces are special visual objects that are encoded by circuits selective to faces. If specialized circuits are the most efficient way to encode and discriminate among similar-looking objects of high relevance, then we expect that analogous circuits should evolve in other taxa with specialized visual individual recognition abilities. Thus, we surveyed the neural responses to visual objects across the brain of a wasp that has independently evolved specialized facial recognition, Polistes fuscatus. We found a localized population of neurons analogous to face cells, which we term \"wasp cells,\" that selectively fire to front-facing wasp images. Some of these wasp cells encode information about facial patterns, which possibly underlie the unique visual recognition ab",
+   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "citation": "Cell. 2026; 189(26): 8716-8730.e7",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43072370/",
+   "date": "2026-12-24",
+   "authors": "Jernigan CM, Mammen LCC, Freiwald WA, Sheehan MJ",
+   "author_count": 4,
+   "doi": "10.1016/j.cell.2026.10.052",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [
+    "Animals",
+    "Wasps",
+    "Neurons",
+    "Brain",
+    "Facial Recognition",
+    "Female",
+    "Pattern Recognition, Visual",
+    "Face"
+   ],
+   "departments": [
+    "神经"
+   ]
+  },
+  {
+   "pmid": "43057228",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "CD19 CAR T cell therapy alters disease-associated immune signatures in multiple sclerosis.",
+   "title_zh": "CD19 CAR T细胞疗法改变了多发性硬化症中与疾病相关的免疫特征。",
+   "summary_en": "Multiple sclerosis (MS) is a chronic inflammatory central nervous system (CNS) disease. Although current immunotherapies control relapses, they have limited impact on progression, which might reflect incomplete access to or modulation of compartmentalized CNS inflammation. Chimeric antigen receptor (CAR) T cells can infiltrate tissues, but their ability to access and eliminate immune cells residing in the CNS remains elusive. We report the treatment of five individuals with progressive or relapsing-remitting MS with autologous CD19 CAR T cells to assess safety-relevant aspects, CNS bioavailability, and compartment-specific effects. The intervention induces remodeling of the cerebrospinal fluid (CSF) B cell pool, with a sustained reduction in CSF humoral biomarkers. Notably, CSF-infiltratin",
+   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "citation": "Cell. 2026; 189(26): 8624-8640.e5",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43057228/",
+   "date": "2026-12-24",
+   "authors": "Fischbach F, Pfeffer LK, Engler JB, Neziraj T, Richter J, Sattarnezhad N",
+   "author_count": 31,
+   "doi": "10.1016/j.cell.2026.10.044",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [
+    "Humans",
+    "Antigens, CD19",
+    "Multiple Sclerosis",
+    "B-Lymphocytes",
+    "T-Lymphocytes",
+    "Immunotherapy, Adoptive",
+    "Female",
+    "Receptors, Chimeric Antigen",
+    "Adult",
+    "Male"
+   ],
+   "departments": [
+    "免疫/风湿"
+   ]
+  },
+  {
+   "pmid": "43057227",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "RNA folding drives species-dependent host mRNA partitioning in Ebola virus condensates.",
+   "title_zh": "RNA折叠驱动埃博拉病毒凝聚物中宿主mRNA的物种依赖性分隔。",
+   "summary_en": "RNA viruses form membraneless condensates in host cells to drive replication, but whether these compartments regulate host RNAs remains unclear. Using multiplexed error-robust fluorescence in situ hybridization (MERFISH)-based subcellular transcriptomics, we quantified cellular mRNA recruitment into Ebola virus condensates under basal and interferon (IFN)-stimulated states. We find that, in the basal state, cellular RNAs with minimally folded coding regions are selectively recruited. Under IFN stimulation, however, IFN-stimulated genes (ISGs) with structured 3' UTRs concentrate in viral condensates. We find that both RNA structural features are conserved in the viral genome and support its retention in condensates. In parallel, for cellular mRNAs, we find that partitioning into condensates",
+   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "citation": "Cell. 2026; 189(26): 8641-8659.e10",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43057227/",
+   "date": "2026-12-24",
+   "authors": "Fang J, Lam DC, Mah CK, Watanabe R, Tanner HM, Comi T",
+   "author_count": 12,
+   "doi": "10.1016/j.cell.2026.10.047",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [
+    "Ebolavirus",
+    "Animals",
+    "RNA Folding",
+    "RNA, Messenger",
+    "Chiroptera",
+    "Humans",
+    "RNA, Viral",
+    "3' Untranslated Regions",
+    "Hemorrhagic Fever, Ebola",
+    "Interferons"
+   ],
+   "departments": [
+    "感染"
+   ]
+  },
+  {
+   "pmid": "43044582",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Evolutionary repurposing of a pore-forming toxin drives epithelial remodeling during terrestrial adaptation.",
+   "title_zh": "孔道形成毒素的进化性再利用推动了陆地适应过程中的上皮重塑。",
+   "summary_en": "The ability of vertebrates to conquer land is attributed to innovations in respiration and locomotion. However, land adaptation profoundly reshaped mucosal surfaces such as the skin, the main interface between hosts and the environment. To adapt to land, African lungfish annually remodel their skin, forming a cocoon. Here, we report the discovery of a small pore-forming toxin in African lungfish, Protop-CrTX-A, with no other vertebrate counterpart that is sufficient to drive epithelial morphogenesis transcriptional programs. In free-swimming lungfish, goblet cells secrete Protop-CrTX-A into the mucus. During estivation, this niche is replaced by a mucin-low/basal epithelial niche, adjacent to a granulocyte immune niche that becomes the predominant source of Protop-CrTX-A in the estivated s",
+   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "citation": "Cell. 2026; 189(26): 8679-8698.e15",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43044582/",
+   "date": "2026-12-24",
+   "authors": "Siciliani D, Benedicenti O, Posavi M, Omotade T, Amortegui SX, Garcia BJ",
+   "author_count": 15,
+   "doi": "10.1016/j.cell.2026.10.038",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [
+    "Animals",
+    "Fishes",
+    "Skin",
+    "Adaptation, Physiological",
+    "Biological Evolution",
+    "Epithelium",
+    "Goblet Cells",
+    "Fish Proteins",
+    "Immunity, Innate"
+   ],
+   "departments": [
+    "皮肤"
+   ]
+  },
+  {
+   "pmid": "42971201",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Fatty acid desaturation controls cellular fate decisions between senescence and ferroptosis.",
+   "title_zh": "脂肪酸去饱和控制衰老与铁死亡之间的细胞命运决定",
+   "summary_en": "When subject to damage or stress, cells develop responses in order to maintain tissue homeostasis. Two such responses are ferroptosis and cellular senescence, but how cells decide between these outcomes remains unclear. Here, we show that senescent cells increase import and membrane levels of multiple polyunsaturated fatty acids (PUFAs), but a specific intermediate PUFA, dihomo-gamma-linolenic acid (DGLA, 20:3ω-6), is reduced. Exogenous repletion of DGLA instead results in cell death by ferroptosis. Senescent cells manifest additional features associated with ferroptosis, including labile iron and expression of lipoxygenases as well as low-level membrane peroxidation. Oral DGLA supplementation lowers markers of senescence in aged mice and improves age-related functional outcomes. Finally, ",
+   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "citation": "Cell. 2026; 189(26): 8417-8432.e9",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42971201/",
+   "date": "2026-12-24",
+   "authors": "Kuehnemann C, Jezak ST, Mogck BA, Kura N, Tariq R, Che Y",
+   "author_count": 33,
+   "doi": "10.1016/j.cell.2026.09.036",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [
+    "Ferroptosis",
+    "Animals",
+    "Cellular Senescence",
+    "Humans",
+    "Mice",
+    "Fatty Acids, Unsaturated",
+    "8,11,14-Eicosatrienoic Acid",
+    "Lipid Peroxidation",
+    "Iron",
+    "Mice, Inbred C57BL"
+   ],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "42914976",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Cell-state-specific metabolic networks govern ferroptosis versus apoptosis in small cell lung cancer.",
+   "title_zh": "细胞状态特异性代谢网络决定小细胞肺癌中铁死亡与凋亡的走向",
+   "summary_en": "Cellular heterogeneity and plasticity are hallmarks of cancer that contribute to tumor growth and therapy resistance. Here, we investigated metabolic heterogeneity in small cell lung cancer (SCLC), an aggressive cancer type with considerable plasticity between neuroendocrine (NE) and non-NE cellular states. Through integrated transcriptomic and metabolomic analyses, we identified a universal dependency on exogenous cysteine/cystine (Cys) across all NE/non-NE SCLC cell states. Notably, NE and non-NE cells with low ASCL1 transcription factor levels underwent ferroptosis upon Cys depletion, whereas ASCL1high cells underwent apoptosis while remaining resistant to ferroptosis. This ferroptosis resistance was driven by the direct transcriptional activation of GCH1 by ASCL1, resulting in increase",
+   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "citation": "Cell. 2026; 189(26): 8377-8397.e12",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42914976/",
+   "date": "2026-12-24",
+   "authors": "Kim JW, Bebber CM, Dai Y, Bopp S, Edenhofer A, Li AM",
+   "author_count": 33,
+   "doi": "10.1016/j.cell.2026.09.045",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [
+    "Ferroptosis",
+    "Humans",
+    "Apoptosis",
+    "Lung Neoplasms",
+    "Small Cell Lung Carcinoma",
+    "Animals",
+    "Basic Helix-Loop-Helix Proteins",
+    "Cell Line, Tumor",
+    "Mice",
+    "Metabolic Networks and Pathways"
+   ],
+   "departments": [
+    "肿瘤",
+    "呼吸器",
+    "内分泌/代谢"
+   ]
+  },
+  {
+   "pmid": "42913629",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Metazoan lagging-strand DNA synthesis is distributive.",
+   "title_zh": "后生动物滞后链DNA合成是分配性的。",
+   "summary_en": "DNA's anti-parallel structure presents a topological challenge to the replisome, as leading and lagging strands must be synthesized in opposite directions. How lagging-strand synthesis is coordinated with leading-strand synthesis remains unresolved in eukaryotes. To address this question, we directly visualized the dynamics of lagging-strand polymerases Pol α and Pol δ at active replication forks using single-molecule imaging in Xenopus nuclear extracts. Surprisingly, we find that neither Pol α nor Pol δ is stably tethered to the replisome. Instead, lagging-strand synthesis occurs distributively and entails the rapid recruitment of new molecules of Pol α and Pol δ for each Okazaki fragment. Consequently, leading- and lagging-strand synthesis are not intrinsically coupled. We propose that m",
+   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "citation": "Cell. 2026; 189(26): 8326-8337.e10",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42913629/",
+   "date": "2026-12-24",
+   "authors": "Lynch LD, Park J, Chistol G",
+   "author_count": 3,
+   "doi": "10.1016/j.cell.2026.09.060",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [
+    "Animals",
+    "DNA Replication",
+    "DNA Polymerase III",
+    "DNA Polymerase I",
+    "DNA",
+    "Xenopus laevis",
+    "Replisomes"
+   ],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "42906542",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "In vivo Gene Writing with engineered retrotransposons.",
+   "title_zh": "利用工程化逆转录转座子进行体内基因书写",
+   "summary_en": "Efficient integration of gene-length cargos in vivo remains challenging. Non-long terminal repeat (non-LTR) retrotransposons, which naturally mobilize large DNA segments through an RNA intermediate, could potentially address these limitations. Here, we developed a computational pipeline to systematically identify a diverse set of non-LTR retrotransposons. Extensive engineering generated elements capable of the efficient and stable insertion of reporter genes in human cells using RNA templates introduced in trans, which we term Gene Writers. Gene Writers successfully generated CD19 and CD20 chimeric antigen receptor T (CAR-T) cells ex vivo with robust antitumor activity. Lipid nanoparticle-mediated RNA delivery enabled in vivo CAR-T cell generation and stable B cell depletion in a humanized",
+   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "citation": "Cell. 2026; 189(26): 8731-8749.e14",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42906542/",
+   "date": "2026-12-24",
+   "authors": "Li D, De Iaco A, Ngan KC, Smyshlyaev G, Kumbhojkar N, Steinberg BE",
+   "author_count": 42,
+   "doi": "10.1016/j.cell.2026.09.054",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [
+    "Humans",
+    "Animals",
+    "Retroelements",
+    "Mice",
+    "Nanoparticles",
+    "Genetic Engineering",
+    "Receptors, Chimeric Antigen",
+    "B-Lymphocytes",
+    "Antigens, CD19",
+    "Genetic Therapy"
+   ],
+   "departments": [
+    "遗传/基因"
+   ]
+  },
+  {
+   "pmid": "42906540",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "A bioavailable GPX4 inhibitor for ferroptosis induction in vivo and tumor suppression.",
+   "title_zh": "一种生物可利用的GPX4抑制剂用于体内诱导铁死亡并抑制肿瘤",
+   "summary_en": "Ferroptosis is implicated in multiple human diseases, but the lack of bioavailable inducers has limited its physiological study and therapeutic translation. Here, we report KY0418, a selective covalent inhibitor of glutathione peroxidase 4 (GPX4) featuring an isourea warhead, with high plasma stability and broad tissue distribution after oral dosing in mice. KY0418 specifically targets GPX4SeCys46 to induce ferroptosis hallmarks in human and mouse cancer cell lines, with greater selectivity than existing inhibitors. In a standardizable acute-liver-injury mouse model, KY0418 triggers ferroptotic ultrastructural changes matching those of established inducers, and systemic administration remodels tissue metabolism and generates hydroxyl radicals detectable by a chemiluminescent probe. Subcuta",
+   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "citation": "Cell. 2026; 189(26): 8338-8352.e21",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42906540/",
+   "date": "2026-12-24",
+   "authors": "Naowarojna N, Gu X, Pan Z, Yu J, Huang K, Zeng Y",
+   "author_count": 36,
+   "doi": "10.1016/j.cell.2026.09.053",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [
+    "Animals",
+    "Ferroptosis",
+    "Humans",
+    "Phospholipid Hydroperoxide Glutathione Peroxidase",
+    "Mice",
+    "Cell Line, Tumor",
+    "Enzyme Inhibitors",
+    "Female",
+    "Neoplasms",
+    "Antineoplastic Agents"
+   ],
+   "departments": [
+    "肿瘤"
+   ]
+  },
+  {
+   "pmid": "42896553",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "The pyrin inflammasome senses OCTN2-mediated uptake of extracellular ʟ-carnitine from muscle injury or ingestion.",
+   "title_zh": "pyrin炎症小体感知肌肉损伤或摄入后OCTN2介导的细胞外ʟ-肉碱摄取",
+   "summary_en": "Red-meat-containing diets are epidemiologically associated with diseases of chronic inflammation, while diets that restrict red meat improve health. Yet, it is uncertain how red meat incites inflammation. Here, we discover that ʟ-carnitine, an amino acid highly concentrated in skeletal muscle myocytes, drives inflammasome activation in lipopolysaccharide (LPS)-challenged mice and LPS-primed murine and human macrophages. We find that extracellular ʟ-carnitine represses mevalonate synthesis, thereby triggering activation of the pyrin inflammasome, downstream of cellular import by the high-affinity ʟ-carnitine transporter OCTN2. We find that the inflammatory response to skeletal muscle injury also requires pyrin and OCTN2. Thus, in summary, we identify macrophages as sentinels of exogenous an",
+   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "citation": "Cell. 2026; 189(26): 8591-8608.e8",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42896553/",
+   "date": "2026-12-24",
+   "authors": "Elliott EI, Yoshida TM, Nakandakari SCBR, Pope S, Zhang C, Nottoli T",
+   "author_count": 13,
+   "doi": "10.1016/j.cell.2026.09.015",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [
+    "Animals",
+    "Carnitine",
+    "Inflammasomes",
+    "Solute Carrier Family 22 Member 5",
+    "Humans",
+    "Mice",
+    "Macrophages",
+    "Muscle, Skeletal",
+    "Lipopolysaccharides",
+    "Mice, Inbred C57BL"
+   ],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "42896552",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "A microbiome-bile acid axis mediates protection from chronic liver disease in females.",
+   "title_zh": "微生物组-胆汁酸轴介导女性慢性肝病的保护作用",
+   "summary_en": "Sex-based differences in chronic liver disease (CLD) incidence and progression are well documented, yet the mechanistic basis of this sexual disparity remains elusive. Here, leveraging a large-scale metabolomics database comprising 9,254 individuals, we identify the endogenous bile acid, isoursodeoxycholic acid (isoUDCA), as a candidate mediator of female-associated hepatoprotection. We trace the origin of isoUDCA to a bacterial consortium, which is selectively enriched by estrogen through shaping a specialized intestinal microenvironment. Mechanistically, isoUDCA promotes the nuclear accumulation of SREBP2. This upregulates the intracellular transporter STARD4 and its functionally coupled downstream enzyme CYP7B1, thereby facilitating intracellular cholesterol handling and metabolic conve",
+   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "citation": "Cell. 2026; 189(26): 8508-8524.e10",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42896552/",
+   "date": "2026-12-24",
+   "authors": "Li M, Kuang J, Chen T, Ding K, Chen Y, Jiao F",
+   "author_count": 36,
+   "doi": "10.1016/j.cell.2026.09.048",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [
+    "Bile Acids and Salts",
+    "Female",
+    "Liver Diseases",
+    "Humans",
+    "Animals",
+    "Chronic Disease",
+    "Liver",
+    "Cytochrome P450 Family 7",
+    "Gastrointestinal Microbiome",
+    "Mice"
+   ],
+   "departments": [
+    "消化器"
+   ]
+  },
+  {
+   "pmid": "42880285",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Mitochondria-targeted tetraoxanes initiate lipid peroxidation to drive ferroptosis and tumor suppression.",
+   "title_zh": "线粒体靶向四氧杂烷启动脂质过氧化驱动铁死亡和肿瘤抑制",
+   "summary_en": "Ferroptosis is implicated as a vulnerability in multiple cancers, yet approaches for effectively inducing ferroptosis in vivo are limited. Bypassing conventional strategies targeting the antiferroptotic glutathione peroxidase 4 (GPX4) and ferroptosis suppressor protein 1 (FSP1) proteins, we designed metabolic initiators of lipid peroxidation (MILPOs) and developed the compounds WMK-1/2, which contain tetraoxane radical-generating and mitochondria-targeting groups, as de novo ferroptosis inducers. WMK-1 localizes primarily to mitochondria, induces local lipid peroxidation, and impairs oxidative phosphorylation. WMK-1 induces a \"mito-ferroptosis\" sub-pathway that skips GPX4 inhibition as a prerequisite, can be rescued by lipophilic radical-trapping antioxidants, yet is minimally sensitive to",
+   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "citation": "Cell. 2026; 189(26): 8353-8376.e28",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42880285/",
+   "date": "2026-12-24",
+   "authors": "Pan Z, Wong MK, Lu Y, Mao J, Wang F, Gu X",
+   "author_count": 25,
+   "doi": "10.1016/j.cell.2026.09.040",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [
+    "Ferroptosis",
+    "Lipid Peroxidation",
+    "Mitochondria",
+    "Animals",
+    "Humans",
+    "Phospholipid Hydroperoxide Glutathione Peroxidase",
+    "Mice",
+    "Neoplasms",
+    "Coenzyme A Ligases",
+    "Antioxidants"
+   ],
+   "departments": [
+    "肿瘤"
+   ]
+  },
+  {
+   "pmid": "42880284",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Multi-omics atlas of chronic exercise.",
+   "title_zh": "慢性运动的多组学图谱",
+   "summary_en": "Exercise reduces all-cause mortality, yet its molecular effects across organs, sexes, and circadian phases remain incompletely understood. We subjected mice to 8 weeks of voluntary wheel running and collected 22 tissues and plasma during active and inactive phases for bulk RNA sequencing, metabolomics, proteomics, and single-nucleus RNA and methylation sequencing. Exercise induced canonical fiber-type switching and widespread, tissue-specific remodeling, with the largest transcriptomic changes in skeletal muscle. Except for the hypothalamus, kidney, and lung, most tissues changed more during the active phase. Females showed broader transcriptional responses, with distinct downregulation. Pairing single-nucleus methylomes with transcriptomes resolved the cell types driving exercise-induced ",
+   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "citation": "Cell. 2026; 189(26): 8564-8590.e12",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42880284/",
+   "date": "2026-12-24",
+   "authors": "Maier G, Hariharan M, Ramasamy RK, Glina A, van Rosmalen L, Pathak SJ",
+   "author_count": 32,
+   "doi": "10.1016/j.cell.2026.09.044",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [
+    "Animals",
+    "Female",
+    "Multiomics",
+    "Muscle, Skeletal",
+    "Mice",
+    "Male",
+    "DNA Methylation",
+    "Physical Conditioning, Animal",
+    "Transcriptome",
+    "Proteomics"
+   ],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "42880281",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Cellular self-organization orchestrates ferroptosis propagation.",
+   "title_zh": "细胞自组织协调铁死亡传播",
+   "summary_en": "Self-organization generates cellular patterns that guide morphogenesis, but how it regulates collective cell fate remains underexplored. We show that cellular self-organization constrains the propagation of ferroptosis, an iron-dependent form of oxidative cell death that can otherwise spread as unbounded trigger waves. The spatial patterning of cell density and alignment encodes transcriptional programs, priming cells toward ferroptosis-sensitive or -resistant fates. Low-density, misaligned regions with elevated YAP/TEAD1 activity are sensitive, whereas high-density, aligned regions with increased NRF2 expression form propagation-resistant boundaries. Cell elongation establishes a polarized distribution of oxidizable lipids, creating peroxidation hotspots at the cell poles that promote pro",
+   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "citation": "Cell. 2026; 189(26): 8433-8449.e12",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42880281/",
+   "date": "2026-12-24",
+   "authors": "Cheng JH, Co HKC, Lin HK, Wu CC, Chen SH",
+   "author_count": 5,
+   "doi": "10.1016/j.cell.2026.09.039",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [
+    "Ferroptosis",
+    "Animals",
+    "Humans",
+    "Transcription Factors",
+    "Iron",
+    "Mice",
+    "NF-E2-Related Factor 2",
+    "YAP-Signaling Proteins"
+   ],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "42838049",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "A non-canonical function of glutathione to suppress ferroptosis via FSP1.",
+   "title_zh": "谷胱甘肽通过FSP1抑制铁死亡的非经典功能。",
+   "summary_en": "It is well established that glutathione (GSH) is mainly utilized by glutathione peroxidase 4 (GPX4) to diminish peroxidized phospholipids and defend against ferroptosis. However, we found that GSH robustly protects a variety of GPX4 knockout (KO) cells from ferroptosis, thus indicating that there is an alternative pathway for GSH to suppress ferroptosis. By carrying out genome-wide CRISPR-Cas9 screening, we identified that ferroptosis suppressor protein 1 (FSP1) is the key factor mediating the GPX4-independent protective effect of GSH. Mechanistically, FSP1 uses GSH to generate reduced ubiquinone, which scavenges oxidized lipids and suppresses ferroptosis. Inhibition of FSP1 abolishes this GSH-dependent ferroptosis protection both in vitro and in vivo. Distinct from NAD(P)H-mediated ubiqui",
+   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "citation": "Cell. 2026; 189(26): 8450-8466.e9",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42838049/",
+   "date": "2026-12-24",
+   "authors": "Han J, Zhang YD, Liu S, Yang L, Sun SL, Zhang B",
+   "author_count": 20,
+   "doi": "10.1016/j.cell.2026.09.024",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [
+    "Ferroptosis",
+    "Glutathione",
+    "Animals",
+    "Humans",
+    "Phospholipid Hydroperoxide Glutathione Peroxidase",
+    "Mice",
+    "Ubiquinone"
+   ],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "42838047",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "SPARCS enables scalable recovery of complex image-based phenotypes for genetic screening.",
+   "title_zh": "SPARCS实现用于遗传筛选的复杂图像表型的可扩展恢复。",
+   "summary_en": "Forward genetic screening links genotype to phenotype by introducing random genetic perturbations and identifying phenotype-altering mutations. Although genome-scale screens are routine for simple phenotypes in cultured cells, extending them to complex image-based phenotypes remains challenging. Here, we present spatially resolved CRISPR screening (SPARCS), a microscopy-based platform for forward genetic screening on single-cell images. SPARCS physically isolates mutants in situ by automated laser microdissection, enabling image-based screening at unprecedented scale with multimodal hit phenotyping. We demonstrate SPARCS in genome-wide CRISPR knockout screens of autophagosome formation and activation of the immune sensor STING across 70 million cells. Via machine learning-based image analy",
+   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "citation": "Cell. 2026; 189(26): 8750-8766.e10",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42838047/",
+   "date": "2026-12-24",
+   "authors": "Schmacke NA, Mädler SC, Wallmann G, Metousis A, Varlamova V, Steigerwald S",
+   "author_count": 13,
+   "doi": "10.1016/j.cell.2026.09.021",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [
+    "Phenotype",
+    "Humans",
+    "Membrane Proteins",
+    "Genetic Testing",
+    "Autophagy",
+    "Autophagosomes",
+    "CRISPR-Cas Systems",
+    "Proteomics",
+    "Animals",
+    "Golgi Apparatus"
+   ],
+   "departments": [
+    "遗传/基因"
+   ]
+  },
+  {
+   "pmid": "42838046",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Cancer competition for vitamin B2 creates metabolic checkpoint for T cell ferroptosis.",
+   "title_zh": "肿瘤竞争维生素B2为T细胞铁死亡创造代谢检查点。",
+   "summary_en": "Metabolic competition between tumors and T cells drives immune evasion, but the transporters and mechanisms remain largely elusive. Here, we establish the CareSLCs platform and identify that SLC52A3-mediated vitamin B2 (VB2) uptake is indispensable for T cell antitumor immunity. Mechanistically, VB2 deficiency impairs mitochondrial respiration and glutathione regeneration, leading to mitophagy, labile iron accumulation, and lipid peroxidation that trigger T cell ferroptosis. Unexpectedly, tumors preferentially employ SLC52A2, not SLC52A3, to scavenge VB2 and outcompete T cells. Tumor SLC52A2 ablation enhances T cell function in immunocompetent hosts without appreciably affecting intrinsic tumor growth. Clinically, high tumoral SLC52A2 correlates with T cell dysfunction and poor survival, w",
+   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "citation": "Cell. 2026; 189(26): 8398-8416.e12",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42838046/",
+   "date": "2026-12-24",
+   "authors": "Chen H, Li C, Ke Y, Wu Z, Ou Z, Huang N",
+   "author_count": 12,
+   "doi": "10.1016/j.cell.2026.09.020",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [
+    "Animals",
+    "Ferroptosis",
+    "Humans",
+    "T-Lymphocytes",
+    "Mice",
+    "Riboflavin",
+    "Neoplasms",
+    "Mice, Inbred C57BL",
+    "Mitochondria",
+    "Iron"
+   ],
+   "departments": [
+    "肿瘤"
+   ]
+  },
+  {
+   "pmid": "42815464",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Salicylic acid engages central metabolic regulators SnRK1 and TOR to govern immunity by differential phosphorylation of NPR1.",
+   "title_zh": "水杨酸通过NPR1的差异磷酸化作用于中枢代谢调节因子SnRK1和TOR，从而调控免疫力。",
+   "summary_en": "Immunity requires a delicate balance between combating infection and preserving metabolic functions. However, the mechanisms by which immune responses are coordinated with cellular metabolism remain largely unknown. Here, we show that NONEXPRESSER OF PR GENES 1 (NPR1), the central plant immune regulator of salicylic acid (SA)-mediated defense responses, is controlled by a cascade of post-translational modifications (PTMs) involving two master nutrient-sensing kinases. In the absence of pathogen challenge, TARGET OF RAPAMYCIN (TOR) inhibits NPR1 through phosphorylation at Ser-55/59. During defense responses, elevated SA reduces sugar phosphate levels and enhances SNF1-RELATED PROTEIN KINASE 1 (SnRK1) activity, which in turn inhibits TOR signaling and phosphorylates NPR1 at Ser-557, a modifi",
+   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "citation": "Cell. 2026; 189(26): 8660-8678.e8",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42815464/",
+   "date": "2026-12-24",
+   "authors": "Chen Y, Withers J, Sun Y, Chen T, Karapetyan S, Draken J",
+   "author_count": 12,
+   "doi": "10.1016/j.cell.2026.09.011",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [
+    "Protein Serine-Threonine Kinases",
+    "Phosphorylation",
+    "Salicylic Acid",
+    "Arabidopsis Proteins",
+    "Arabidopsis",
+    "Plant Immunity",
+    "Signal Transduction",
+    "Protein Processing, Post-Translational",
+    "TOR Serine-Threonine Kinases",
+    "Phosphatidylinositol 3-Kinases"
+   ],
+   "departments": [
+    "内分泌/代谢"
+   ]
+  },
+  {
+   "pmid": "42810339",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Gut microbiota primes stroke severity via the AHR in intestinal dendritic cells.",
+   "title_zh": "肠道菌群通过肠道树突状细胞中的AHR引发中风的严重程度。",
+   "summary_en": "The gut microbiota modulates systemic immunity and neurological diseases, yet the underlying mechanisms remain unclear. Here, we identify the enrichment of indole-producing Escherichia coli being associated with worse outcomes in mice and patients with ischemic stroke. Microbial indole triggers an aryl hydrocarbon receptor (AHR)-dependent response in dendritic cells (DCs). DC-specific AHR deletion improves stroke outcomes and preserves intestinal conventional type 1 DCs. AHR deletion also promotes immunoregulatory and migratory transcriptional signatures and enhances CCR7-dependent migration in vitro. Pharmacological AHR inhibition favors gut-derived DC accumulation in the meninges, accompanied by increased regulatory T cells (Tregs) and reduced neuroinflammation, while Treg depletion abol",
+   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "citation": "Cell. 2026; 189(26): 8525-8544.e18",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42810339/",
+   "date": "2026-12-24",
+   "authors": "Delgado Jiménez R, Ruggles A, Adedokun MA, Sorbie A, Fink D, Laudani S",
+   "author_count": 40,
+   "doi": "10.1016/j.cell.2026.09.013",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [
+    "Animals",
+    "Dendritic Cells",
+    "Receptors, Aryl Hydrocarbon",
+    "Mice",
+    "Gastrointestinal Microbiome",
+    "T-Lymphocytes, Regulatory",
+    "Humans",
+    "Escherichia coli",
+    "Stroke",
+    "Indoles"
+   ],
+   "departments": [
+    "神经",
+    "消化器"
+   ]
+  },
+  {
+   "pmid": "42810338",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Microbiome signatures linked to cancer and treatment adverse events in a real-world cohort.",
+   "title_zh": "在真实世界队列中与癌症和治疗不良事件相关的微生物组特征。",
+   "summary_en": "The gut microbiome has emerged as a key contributor to cancer biology. Prior studies have focused on individual cancers and often overlook comorbidities, obscuring whether reported associations are specific to a cancer type. Here, we present findings from a real-world mixed-cancer cohort (Mayo Clinic Cancer Microbiome), comprising 1,364 cancer patients and 287 healthy controls. By applying a framework to account for non-specific microbiome associations with cancer, comorbidities, and demographic and clinical variables, we identified 341 cancer-associated species across five cancer classes that represent the most plausible contributors to cancer pathogenesis. Within cancer classes, we found lower levels of fecal bile acids and C. scindens in early-onset breast cancer and elevated lactate an",
+   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "citation": "Cell. 2026; 189(26): 8545-8563.e5",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42810338/",
+   "date": "2026-12-24",
+   "authors": "Yang L, Singh V, Gawey BJ, Sinnwell JP, Johnson S, Billings EC",
+   "author_count": 18,
+   "doi": "10.1016/j.cell.2026.09.009",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [
+    "Humans",
+    "Female",
+    "Neoplasms",
+    "Cohort Studies",
+    "Gastrointestinal Microbiome",
+    "Bile Acids and Salts",
+    "Feces",
+    "Fluorouracil"
+   ],
+   "departments": [
+    "肿瘤",
+    "消化器"
+   ]
+  },
+  {
+   "pmid": "42805176",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Cargo crosslinking nucleates AP-1 lattice formation.",
+   "title_zh": "货物交联引发AP-1晶格形成。",
+   "summary_en": "Vesicle trafficking is critical for proper distribution of proteins and lipids within eukaryotic cells. This process relies on the selective incorporation of cargo into transport carriers by coat systems, including adaptor-clathrin complexes. While the molecular basis of cargo recognition is well established, the extent to which cargo contributes directly to coat assembly remains incompletely understood. Here, we present cryo-electron microscopy (cryo-EM) structures of the human AP-1 complex bound to a cargo containing tandem sorting motifs at resolutions of 3.5 and 4.0 Å. The structures reveal that a single cargo molecule bearing tandem motifs can bridge two neighboring AP-1 complexes through a previously unrecognized μ1-σ1 inter-complex interface, thereby promoting adaptor oligomerizatio",
+   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "citation": "Cell. 2026; 189(26): 8609-8623.e9",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42805176/",
+   "date": "2026-12-24",
+   "authors": "Deng H, Jia G, Yang Q, Zhao L, Li P, Ling M",
+   "author_count": 12,
+   "doi": "10.1016/j.cell.2026.09.022",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [
+    "Animals",
+    "Humans",
+    "Cryoelectron Microscopy",
+    "Zebrafish",
+    "Models, Molecular",
+    "Adaptor Protein Complex 1",
+    "Transcription Factor AP-1",
+    "Clathrin"
+   ],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "42777705",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Microbial signaling coordinates group oviposition and predator defense in migratory locusts.",
+   "title_zh": "微生物信号协调了迁徙蝗虫的群体产卵和天敌防御。",
+   "summary_en": "Reproductive synchronization is suggested to enhance fitness in many insects, yet the mechanisms enabling such coordination remain unknown. In Locusta migratoria, we identify a microbiota-derived volatile, 2,4,6-trimethylpyridine (2,4,6-TMP) that coordinates communal oviposition in gregarious females while simultaneously deterring egg predators. Eggs laid by gregarious females emit 2,4,6-TMP, which attracts conspecifics by activating the olfactory receptors LmOR34 and LmOR36; disruption of either receptor abolishes attraction and alters oviposition behavior. 2,4,6-TMP is synthesized by the egg-associated bacterium Enterobacter roggenkampii through a lysine degradation pathway. Deletion of lysine decarboxylase abolishes 2,4,6-TMP production and associated behavioral responses. Beyond facili",
+   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "citation": "Cell. 2026; 189(26): 8699-8715.e10",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42777705/",
+   "date": "2026-12-24",
+   "authors": "Yuan J, Nie L, Shang L, Jia Z, Shan S, Zhang X",
+   "author_count": 14,
+   "doi": "10.1016/j.cell.2026.08.050",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [
+    "Animals",
+    "Female",
+    "Oviposition",
+    "Locusta migratoria",
+    "Pyridines",
+    "Signal Transduction",
+    "Enterobacteriaceae",
+    "Receptors, Odorant",
+    "Predatory Behavior"
+   ],
+   "departments": [
+    "综合"
    ]
   },
   {
@@ -6358,7 +7360,7 @@
    "journal": "JAMA",
    "journal_abbr": "JAMA",
    "title_en": "Alcohol Consumption During Pregnancy-Reply.",
-   "title_zh": "美国孕期饮酒——回复",
+   "title_zh": "怀孕期间饮酒——回复。",
    "summary_en": "",
    "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
    "citation": "JAMA. 2026; 336(23): 2195-2196",
@@ -20626,29 +21628,6 @@
    ]
   },
   {
-   "pmid": "43112839",
-   "journal": "Cell",
-   "journal_abbr": "Cell",
-   "title_en": "An engineered probiotic synthesizes stercobilinogen for MASH therapy.",
-   "title_zh": "一种工程化益生菌合成粪胆素原用于MASH治疗。",
-   "summary_en": "Stercobilinogen production represents a core function of the gut microbiota, yet its biosynthetic pathways remain unclear. Here, we identified a prevalent gut bacterium, proposed as Fastidiosymbionella stercobilinogena, that produces stercobilinogen and characterized I-urobilinogen reductase (I-uroR), an enzyme mediating its production. Cohort analyses linked lower F. stercobilinogena and I-uroR gene abundances to greater metabolic dysfunction-associated steatotic liver disease severity, with animal experiments confirming stercobilinogen's ability to ameliorate metabolic dysfunction-associated steatohepatitis (MASH). However, given its instability in vitro, we developed a gut-colonizing probiotic for sustained in situ stercobilinogen production. To achieve this goal, we combined activity-g",
-   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
-   "citation": "Cell. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43112839/",
-   "date": "2026-11-30",
-   "authors": "Zhuo Y, Zhang Z, Liu C, Yan S, Ma T, Ding Y",
-   "author_count": 17,
-   "doi": "10.1016/j.cell.2026.11.007",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
-   ]
-  },
-  {
    "pmid": "43112838",
    "journal": "Cell",
    "journal_abbr": "Cell",
@@ -20669,29 +21648,6 @@
    "mesh": [],
    "departments": [
     "免疫/风湿"
-   ]
-  },
-  {
-   "pmid": "43112837",
-   "journal": "Cell",
-   "journal_abbr": "Cell",
-   "title_en": "Gut microbial enzyme activity reveals MASH-protective metabolites.",
-   "title_zh": "肠道微生物酶活性揭示了具有MASH保护作用的代谢物。",
-   "summary_en": "Gut microbial enzymes transform endogenous metabolites, influencing host health, yet correlative sequencing-based microbiota profiling cannot measure their activities, limiting mechanistic understanding and therapeutic discovery. We developed a functional framework integrating compatible reactions to assess enzyme activities across 262 endobiotic transformations, validating robustness through reproducibility and perturbation experiments. Activity profiling of microbiota from patients with metabolic dysfunction-associated steatohepatitis (MASH) identified potential benefits of the newly identified microbial amino-acid-conjugated bile acid aspartate-conjugated lithocholic acid (AspLCA) and the heme catabolite stercobilinogen against MASH. Integrated lipidomics and ceramide-metabolizing enzym",
-   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
-   "citation": "Cell. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43112837/",
-   "date": "2026-11-30",
-   "authors": "Zhang Z, Zhuo Y, Yan S, Wang K, Gao Y, Ding Y",
-   "author_count": 20,
-   "doi": "10.1016/j.cell.2026.11.008",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
    ]
   },
   {
@@ -25929,29 +26885,6 @@
    ]
   },
   {
-   "pmid": "43072370",
-   "journal": "Cell",
-   "journal_abbr": "Cell",
-   "title_en": "Neural correlates of facial recognition in a social wasp.",
-   "title_zh": "一种社会性黄蜂的面部识别神经关联。",
-   "summary_en": "In humans and other primates, faces are special visual objects that are encoded by circuits selective to faces. If specialized circuits are the most efficient way to encode and discriminate among similar-looking objects of high relevance, then we expect that analogous circuits should evolve in other taxa with specialized visual individual recognition abilities. Thus, we surveyed the neural responses to visual objects across the brain of a wasp that has independently evolved specialized facial recognition, Polistes fuscatus. We found a localized population of neurons analogous to face cells, which we term \"wasp cells,\" that selectively fire to front-facing wasp images. Some of these wasp cells encode information about facial patterns, which possibly underlie the unique visual recognition ab",
-   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
-   "citation": "Cell. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43072370/",
-   "date": "2026-11-23",
-   "authors": "Jernigan CM, Mammen LCC, Freiwald WA, Sheehan MJ",
-   "author_count": 4,
-   "doi": "10.1016/j.cell.2026.10.052",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
-   ]
-  },
-  {
    "pmid": "43071537",
    "journal": "JAMA",
    "journal_abbr": "JAMA",
@@ -27161,59 +28094,13 @@
    ]
   },
   {
-   "pmid": "43057228",
-   "journal": "Cell",
-   "journal_abbr": "Cell",
-   "title_en": "CD19 CAR T cell therapy alters disease-associated immune signatures in multiple sclerosis.",
-   "title_zh": "CD19 CAR T细胞疗法改变了多发性硬化症中与疾病相关的免疫特征。",
-   "summary_en": "Multiple sclerosis (MS) is a chronic inflammatory central nervous system (CNS) disease. Although current immunotherapies control relapses, they have limited impact on progression, which might reflect incomplete access to or modulation of compartmentalized CNS inflammation. Chimeric antigen receptor (CAR) T cells can infiltrate tissues, but their ability to access and eliminate immune cells residing in the CNS remains elusive. We report the treatment of five individuals with progressive or relapsing-remitting MS with autologous CD19 CAR T cells to assess safety-relevant aspects, CNS bioavailability, and compartment-specific effects. The intervention induces remodeling of the cerebrospinal fluid (CSF) B cell pool, with a sustained reduction in CSF humoral biomarkers. Notably, CSF-infiltratin",
-   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
-   "citation": "Cell. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43057228/",
-   "date": "2026-11-19",
-   "authors": "Fischbach F, Pfeffer LK, Engler JB, Neziraj T, Richter J, Sattarnezhad N",
-   "author_count": 31,
-   "doi": "10.1016/j.cell.2026.10.044",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "免疫/风湿"
-   ]
-  },
-  {
-   "pmid": "43057227",
-   "journal": "Cell",
-   "journal_abbr": "Cell",
-   "title_en": "RNA folding drives species-dependent host mRNA partitioning in Ebola virus condensates.",
-   "title_zh": "RNA折叠驱动埃博拉病毒凝聚物中宿主mRNA的物种依赖性分隔。",
-   "summary_en": "RNA viruses form membraneless condensates in host cells to drive replication, but whether these compartments regulate host RNAs remains unclear. Using multiplexed error-robust fluorescence in situ hybridization (MERFISH)-based subcellular transcriptomics, we quantified cellular mRNA recruitment into Ebola virus condensates under basal and interferon (IFN)-stimulated states. We find that, in the basal state, cellular RNAs with minimally folded coding regions are selectively recruited. Under IFN stimulation, however, IFN-stimulated genes (ISGs) with structured 3' UTRs concentrate in viral condensates. We find that both RNA structural features are conserved in the viral genome and support its retention in condensates. In parallel, for cellular mRNAs, we find that partitioning into condensates",
-   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
-   "citation": "Cell. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43057227/",
-   "date": "2026-11-19",
-   "authors": "Fang J, Lam DC, Mah CK, Watanabe R, Tanner HM, Comi T",
-   "author_count": 12,
-   "doi": "10.1016/j.cell.2026.10.047",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "感染"
-   ]
-  },
-  {
    "pmid": "43057226",
    "journal": "Cell",
    "journal_abbr": "Cell",
    "title_en": "A natural mutation of timeless enhances mosquito thermal adaptation and malaria parasite transmission.",
    "title_zh": "timeless的自然突变增强了蚊子的热适应性和疟原虫的传播。",
    "summary_en": "Anopheles stephensi, a malaria-transmitting mosquito, has invaded Africa and rapidly adapts to the high temperatures in urban settings. However, the molecular basis of its thermal adaptation remains unclear. Here, we identified a variant of a 5-kb deletion in the circadian clock gene timeless (tim-5kb) that rose to high frequency after 3 years of rearing at high laboratory temperatures. The tim+/-5kb heterozygous males maintain stable expression of the period gene at high temperatures, conferring a competitive mating advantage through the increased expression of the adipokinetic hormone gene AKH1 to promote energy mobilization and flight activity, together with the upregulation of fatty acyl-CoA reductase genes FAR3 and FAR5 to enhance the production of heptacosane pheromone. Moreover, het",
-   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Cell 刊载。原文未附结构化摘要。",
    "citation": "Cell. 2026",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43057226/",
    "date": "2026-11-19",
@@ -27236,7 +28123,7 @@
    "title_en": "Genomic surveillance reveals age-structured SARS-CoV-2 transmission across settings.",
    "title_zh": "基因组监测揭示了不同环境下的SARS-CoV-2年龄结构性传播。",
    "summary_en": "Understanding respiratory virus transmission requires integrating pathogen genomic data with detailed epidemiological context. We analyzed >85,000 SARS-CoV-2 genomes linked to epidemiological data collected in Massachusetts from November 2021 to January 2023. Collected in 666 settings, including schools, colleges, and skilled nursing facilities, this dataset enabled direct comparison of within-setting transmission to community-wide risk. Elevated transmission was concentrated in specific age-defined subpopulations-older adolescents in schools, undergraduates in colleges, and residents in nursing facilities-with little additional risk among other groups, notably including staff. Young adults, particularly in colleges, played a disproportionate role in spread, and new viral lineages consiste",
-   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Cell 刊载。原文未附结构化摘要。",
    "citation": "Cell. 2026",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43057225/",
    "date": "2026-11-19",
@@ -29008,36 +29895,13 @@
    "title_en": "Paleogenomics illuminates mobility and changing lifeways in Chalcolithic Anatolia.",
    "title_zh": "古基因组学揭示了铜石器时代安纳托利亚的人口流动和生活方式的变迁。",
    "summary_en": "Once labeled the \"Dark Ages\" of Anatolian prehistory, the Chalcolithic period (c. 6000-3000 BCE) was characterized by drastically reduced settlement densities compared with the preceding Neolithic and the succeeding Bronze Ages, a change interpreted as population decline. Using 44 new genomes combined with published data, we find no evidence for a population reduction. The genetic evidence instead suggests that populations in Chalcolithic Anatolia were increasingly mobile and/or growing in size while receiving gene flow from eastern regions (e.g., East Anatolia and the South Caucasus) through a 3,000-year-long admixture process. We propose that genetic and archaeological evidence may be reconciled by hypothesizing the presence of communities with dispersed and mobile lifeways that are most",
-   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Cell 刊载。原文未附结构化摘要。",
    "citation": "Cell. 2026",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43044583/",
    "date": "2026-11-17",
    "authors": "Aydoğan A, Vural KB, Kazancı DD, Sevkar A, Yüncü E, Sağlıcan E",
    "author_count": 64,
    "doi": "10.1016/j.cell.2026.10.041",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
-   ]
-  },
-  {
-   "pmid": "43044582",
-   "journal": "Cell",
-   "journal_abbr": "Cell",
-   "title_en": "Evolutionary repurposing of a pore-forming toxin drives epithelial remodeling during terrestrial adaptation.",
-   "title_zh": "孔道形成毒素的进化性再利用推动了陆地适应过程中的上皮重塑。",
-   "summary_en": "The ability of vertebrates to conquer land is attributed to innovations in respiration and locomotion. However, land adaptation profoundly reshaped mucosal surfaces such as the skin, the main interface between hosts and the environment. To adapt to land, African lungfish annually remodel their skin, forming a cocoon. Here, we report the discovery of a small pore-forming toxin in African lungfish, Protop-CrTX-A, with no other vertebrate counterpart that is sufficient to drive epithelial morphogenesis transcriptional programs. In free-swimming lungfish, goblet cells secrete Protop-CrTX-A into the mucus. During estivation, this niche is replaced by a mucin-low/basal epithelial niche, adjacent to a granulocyte immune niche that becomes the predominant source of Protop-CrTX-A in the estivated s",
-   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
-   "citation": "Cell. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43044582/",
-   "date": "2026-11-17",
-   "authors": "Siciliani D, Benedicenti O, Posavi M, Omotade T, Amortegui SX, Garcia BJ",
-   "author_count": 15,
-   "doi": "10.1016/j.cell.2026.10.038",
    "study_type": "研究论文",
    "pubtypes": [
     "Journal Article"
@@ -31612,7 +32476,7 @@
    "title_en": "Sub-second dopamine reinforcement shapes juvenile social play.",
    "title_zh": "亚秒级多巴胺强化塑造青少年社交游戏。",
    "summary_en": "Juvenile social play is critical for neurodevelopment, yet the neural mechanisms organizing moment-to-moment interactions remain elusive. Using social behavior sequencing (Social-seq)-an occlusion-robust 3D pose estimation and unsupervised clustering pipeline-we found that nucleus accumbens (NAc) dopamine was tightly coupled to sub-second social syllables during naturalistic interactions. In wild-type juveniles, males exhibited a sharper dopaminergic contrast between proactive play and forced submission than females did, consistent with sex-divergent play strategies. In Shank3-deficient autism models, this process was fundamentally corrupted: proactive play-evoked dopamine responses were abolished in males and significantly sign-inverted in females, with male-specific enhancements during n",
-   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Cell 刊载。原文未附结构化摘要。",
    "citation": "Cell. 2026",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43020052/",
    "date": "2026-11-12",
@@ -31635,7 +32499,7 @@
    "title_en": "Harmonized brain ontology and 3D atlases for human, macaque, and marmoset basal ganglia.",
    "title_zh": "针对人脑、猕猴脑和狨猴脑基底神经节的统一脑本体论和3D图谱。",
    "summary_en": "A major goal of the BRAIN Initiative Cell Atlas Network (BICAN) is to create a suite of foundational reference cell atlases and associated standards for human and nonhuman primate brains. Central to this goal is the creation of cross-species-harmonized cellular taxonomies and structural parcellations with formal ontologies that can be mapped onto 3D reference frameworks, bridging neuroimaging and cellular and histological resolutions. We describe an iterative approach, focused initially on the basal ganglia, to co-create structural and cellular ontologies for human, macaque, and marmoset brains and to map and refine structural parcellations into neuroimaging-based common coordinate frameworks. We create a Harmonized Ontology of Mammalian Brain Anatomy (HOMBA) to meet these needs. These ref",
-   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Cell 刊载。原文未附结构化摘要。",
    "citation": "Cell. 2026; 189(23): 7616-7633.e7",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43020034/",
    "date": "2026-11-12",
@@ -31670,7 +32534,7 @@
    "title_en": "An integrative single-cell epigenomic atlas annotates the regulatory genome of the adult mouse brain.",
    "title_zh": "一个综合性单细胞表观基因组图谱对成年小鼠大脑的调控基因组进行了注释。",
    "summary_en": "Histone modifications underpin the cell-type-specific gene regulatory programs that drive the remarkable cellular diversity of the mammalian brain. Here, we jointly profiled four histone modifications and the transcriptome in 2.5 million nuclei from the adult mouse brain. By integrating these data with chromatin accessibility, DNA methylation, and three-dimensional genome organization, we constructed a unified epigenomic atlas spanning over 100 brain cell subclasses and assigned active, primed, and repressive chromatin states across 81% of the genome. Active chromatin states marked by combinatorial histone modifications better nominate candidate enhancers with functional support than chromatin accessibility alone, while H3K27me3- and H3K9me3-marked chromatin states delineate distinct modes",
-   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Cell 刊载。原文未附结构化摘要。",
    "citation": "Cell. 2026; 189(23): 7593-7615.e13",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43020033/",
    "date": "2026-11-12",
@@ -31705,7 +32569,7 @@
    "title_en": "Single-cell, multi-region profiling of the macaque brain across the lifespan.",
    "title_zh": "猕猴大脑在整个生命周期内的单细胞、多区域谱分析。",
    "summary_en": "Brain aging is a complex process with profound health and societal consequences. However, the molecular and cellular pathways that govern its progression, and inter- and intra-individual variation, remain poorly defined. We present a transcriptomic atlas of 5.3 million cells from 582 samples spanning 11 brain regions of 55 rhesus macaques (aged 0.5-21 years). We identify age-depleted and vulnerable neuronal populations and subtle, age-associated compositional differences in glia-detectable only at single-cell resolution. We chart convergent and divergent age-associated molecular signatures across regions and cell types, which include sex-specific signatures that could underlie biases in neurological disorders. These signatures overlap those of Alzheimer's disease (AD), which suggests that ",
-   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Cell 刊载。原文未附结构化摘要。",
    "citation": "Cell. 2026; 189(23): 7571-7592.e7",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43020032/",
    "date": "2026-11-12",
@@ -31740,7 +32604,7 @@
    "title_en": "A single-cell and spatial 3D multi-omic atlas of developing human basal ganglia.",
    "title_zh": "发育中人基底神经节的单细胞和空间3D多组学图谱。",
    "summary_en": "Human basal ganglia (BG) neurons and inhibitory interneurons originate in the ganglionic eminences (GEs), transient structures in the ventral prenatal brain. This study delineates the specification and maturation of GEs and GE-derived neurons using single-nucleus methyl-3C sequencing (snm3C-seq), spatial transcriptomics, and single-molecule chromatin + RNA imaging, and we found heterogeneous temporal progression across GE subregions. Spiny projection neurons (SPNs), the principal cells of the BG, acquire distinct subtypes through synchronized 3D-epigenomic remodeling, in contrast to the asynchronous maturation of other neuron types. Oligodendrocyte differentiation involves a transient short-range chromatin state during infancy, showing that the short-range and long-range chromatin conforma",
-   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Cell 刊载。原文未附结构化摘要。",
    "citation": "Cell. 2026; 189(23): 7550-7570.e11",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43020031/",
    "date": "2026-11-12",
@@ -31774,7 +32638,7 @@
    "title_en": "Disruption of cell-type-specific molecular programs of striatal spiny projection neurons in autism.",
    "title_zh": "自闭症中纹状体棘突投射神经元细胞类型特异性分子程序的紊乱。",
    "summary_en": "Rare genetic variants contribute substantially to autism spectrum disorder (ASD), yet the regulatory logic of vulnerable subcortical cells is poorly understood. In a 16p11.2 deletion mouse model, lineage tracing across five brain regions revealed prominent striatal changes. In the human putamen from ASD and neurotypical donors, single-nucleus multi-omics showed transcriptional alterations concentrated in D1 striosome spiny projection neurons (SPNs), affecting synaptic and energy metabolism genes, with altered synapse-supporting programs in astrocytes. Gene regulatory network analysis integrating chromatin accessibility and expression identified EGR1 and EGR3 as key regulators of these programs, with reduced activity in D1 striosome SPNs. Deleting EGR1 or EGR3 in human striatal organoids pr",
-   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Cell 刊载。原文未附结构化摘要。",
    "citation": "Cell. 2026; 189(23): 7528-7549.e14",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43020030/",
    "date": "2026-11-12",
@@ -31808,7 +32672,7 @@
    "title_en": "Circuit-aligned specialization of human basal ganglia astrocytes.",
    "title_zh": "人基底神经节星形胶质细胞的环路特异性分化。",
    "summary_en": "Astrocytes shape synapses and circuits, yet their diversity within the human basal ganglia remains poorly defined. Integrating single-nucleus transcriptomic and epigenomic profiling with spatial transcriptomics, we identify three anatomically organized astrocyte subgroups-striatal gray matter (GM), extra-striatal GM, and white matter (WM)-distinguished by neurotransmitter transporter expression and synapse-associated programs that reflect afferent input. These molecular distinctions generalize brain-wide, separating telencephalic from non-telencephalic astrocytes, with LHX2 marking telencephalic astrocyte identity across species. Within the striatum (STR), dorsal and ventral populations align with distinct microcircuits; a ventral population maps to the nucleus accumbens mediodorsal shell ",
-   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Cell 刊载。原文未附结构化摘要。",
    "citation": "Cell. 2026; 189(23): 7512-7527.e6",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43020029/",
    "date": "2026-11-12",
@@ -31841,7 +32705,7 @@
    "title_en": "Morphoelectric diversity and specialization of primate striatal neuron types.",
    "title_zh": "灵长类动物纹状体神经元类型的形态电多样性和特化。",
    "summary_en": "The basal ganglia are evolutionarily ancient subcortical nuclei that form interconnected loops with the neocortex and limbic system to regulate movement, learning, habit formation, emotion, and motivation. Their dysfunction contributes to major neurological and psychiatric disorders, yet most cellular-level insights derive from rodent studies, leaving knowledge gaps in humans and translationally relevant primate species. To address this, we generated multimodal Patch-seq data linking transcriptomic identity with morphological and electrophysiological properties in the macaque striatum-the input nucleus of the basal ganglia. We found underappreciated diversity among spiny projection neurons (SPNs), including non-canonical types, and variation aligned with functional gradients. Interneurons ",
-   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Cell 刊载。原文未附结构化摘要。",
    "citation": "Cell. 2026; 189(23): 7492-7511.e8",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43020028/",
    "date": "2026-11-12",
@@ -31873,7 +32737,7 @@
    "title_en": "Spatial and regulatory organization of cell identity across the primate subcortex.",
    "title_zh": "灵长类动物皮质下细胞身份的空间和调控组织。",
    "summary_en": "Mammalian brain cell identity is shaped by intrinsic factors and external context. We present a spatially resolved transcriptomic and gene regulatory atlas of cell types across all subcortical regions in a primate, the common marmoset. Dense sampling and cross-species integration revealed spatially precise neuronal assemblies, including ones in complex midbrain and diencephalic structures. Chromatin accessibility and transcriptional identity are spatially tuned within and across subcortical structures; spatial gradients within hippocampal subfields are orchestrated by graded transcription factors acting through graded enhancers. The primate-expanded thalamic γ-aminobutyric acid (GABAergic) population shares transcriptional and regulatory syntax with conserved midbrain populations, reflecti",
-   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Cell 刊载。原文未附结构化摘要。",
    "citation": "Cell. 2026; 189(23): 7471-7491.e10",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43020027/",
    "date": "2026-11-12",
@@ -31907,7 +32771,7 @@
    "title_en": "Single-cell multimodal atlas reveals regulatory programs in the human brain.",
    "title_zh": "单细胞多模态图谱揭示了人脑的调控程序。",
    "summary_en": "Direct measurement of chromatin states together with transcription is essential for understanding how cell-type-specific regulatory programs are established and maintained in the adult human brain. Here, we present a large-scale single-cell multimodal atlas by jointly profiling the transcriptome with active (H3K27ac) or repressive (H3K27me3) histone modifications across 18 adult brain regions. We targeted over 750,000 nuclei spanning 160 cell types and integrated these data with chromatin accessibility, DNA methylation, 3D genome architecture, and spatial transcriptomes. This framework resolved chromatin states for over 500,000 candidate regulatory elements, identified enhancer-gene links and regulatory programs, revealed Polycomb-associated ultra-long-range contacts, and uncovered brainwi",
-   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Cell 刊载。原文未附结构化摘要。",
    "citation": "Cell. 2026; 189(23): 7447-7470.e18",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43020026/",
    "date": "2026-11-12",
@@ -31942,7 +32806,7 @@
    "title_en": "Multiscale spatial atlas of human basal ganglia cell types and communities.",
    "title_zh": "人基底神经节细胞类型和群体的多尺度空间图谱。",
    "summary_en": "The human basal ganglia comprise functionally varied nuclei, but their cell-type composition and spatial organization have not been comprehensively resolved. We generated a multi-region, subcellular-resolution spatial transcriptomic atlas by integrating multiplexed error-robust fluorescence in situ hybridization (MERFISH)+ and spatiotemporal enhanced-resolution omics sequencing (Stereo-seq) across four neurotypical donors. The datasets profiled ∼7.9 million cells across the caudate, putamen, nucleus accumbens, and globus pallidus, resolving 60 transcriptionally distinct cell types. We identify region-selective molecular and spatial diversification of spiny projection neurons and non-neuronal populations. Subcellular RNA localization captures somatic size and projection-inferred signatures,",
-   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Cell 刊载。原文未附结构化摘要。",
    "citation": "Cell. 2026; 189(23): 7428-7446.e11",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43020025/",
    "date": "2026-11-12",
@@ -31976,7 +32840,7 @@
    "title_en": "Single-cell analysis of chromatin state and transcriptome in the human basal ganglia.",
    "title_zh": "人基底神经节染色质状态和转录组的单细胞分析。",
    "summary_en": "The basal ganglia are central to motor control, learning, emotion, and reward processing, and their dysfunction contributes to many neurological and psychiatric disorders. Here, we generated a single-cell multi-omic atlas of histone modifications and transcriptomes across eight basal ganglia regions from neurotypical human donors. This atlas resolved cell-type- and region-specific landscapes of active and repressive candidate cis-regulatory elements and delineated gene regulatory networks underlying cell identity. We found that the combinatorial expression of homeobox transcription factors provides distinctive molecular descriptors of neuronal cell identities in the basal ganglia. Integration with matched MERFISH spatial transcriptomics further uncovered regional heterogeneity in epigenomi",
-   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Cell 刊载。原文未附结构化摘要。",
    "citation": "Cell. 2026; 189(23): 7406-7427.e13",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43020024/",
    "date": "2026-11-12",
@@ -32010,7 +32874,7 @@
    "title_en": "Multimodal single-cell epigenomic and 3D genome atlas of the human basal ganglia.",
    "title_zh": "人基底神经节的多模态单细胞表观基因组和3D基因组图谱。",
    "summary_en": "The basal ganglia (BG) underlie motor control, reward processing, and many neurological and psychiatric disorders, yet cell-type-resolved epigenomic and 3D genome maps of the human BG remain limited. Here, we present a multimodal single-cell atlas of DNA methylation (261,331 nuclei) and 3D chromatin conformation (229,286 nuclei) from eight subregions, harmonized under the BG consensus taxonomy and integrated with matched data across multiple regulatory layers. We identify millions of differentially methylated regions across cell types, enriched for distinct transcription factor motifs, and link them to disease-associated heritability. We characterize the POU6F2+ STR D2 SMYD2-HTR7 spiny projection neuron (SPN) subtype, with concordant signatures across multiple modalities, and reveal region",
-   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Cell 刊载。原文未附结构化摘要。",
    "citation": "Cell. 2026; 189(23): 7386-7405.e15",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43020023/",
    "date": "2026-11-12",
@@ -32044,7 +32908,7 @@
    "title_en": "Common variation of cell abundances and gene expression in the human striatum.",
    "title_zh": "人纹状体中细胞丰度和基因表达的常见变异。",
    "summary_en": "The cellular and molecular bases of inter-individual variation in the human brain are not yet understood, particularly beyond the neocortex. Here, we describe cellular and gene-expression variation in the striatum and prefrontal cortex from single-nucleus RNA sequencing (snRNA-seq) analysis of 3.9 million nuclei from 178 adult brain donors. People with more astrocytes, microglia, or oligodendrocyte precursor cells (OPCs) in any one brain region tended to have this property in all gray-matter regions sampled. OPC proportions declined by 40% across ages 30-80 in the cortex and striatum. Age-associated gene-expression changes differed substantially across cell types. Donor age was predicted from RNA-expression patterns with a median absolute error of 6.6 years across cell types. Common geneti",
-   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Cell 刊载。原文未附结构化摘要。",
    "citation": "Cell. 2026; 189(23): 7369-7385.e18",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43020022/",
    "date": "2026-11-12",
@@ -32078,7 +32942,7 @@
    "title_en": "Mesoscale molecular architecture of the striatum across cell types and adult aging.",
    "title_zh": "跨细胞类型和成年衰老的纹状体中尺度分子结构。",
    "summary_en": "The human striatum governs diverse motor, cognitive, and affective behaviors yet lacks the obvious cytoarchitectural boundaries defining functional territories elsewhere in the brain. Using Slide-tags single-nucleus spatial transcriptomics, we profiled 1.1 million cells across 19 postmortem donors to uncover the striatum's spatial organization. These data revealed a consistent subdivision of the striatum into six zones, each defined by molecularly distinct populations of spiny projection neurons (SPNs) and featuring spatially coordinated neuron-astrocyte interaction networks. To determine their structural relevance, we generated a companion mouse spatial atlas that identified four homologous zones that aligned with territories defined by brain-wide afferent projections. Finally, imputing z",
-   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Cell 刊载。原文未附结构化摘要。",
    "citation": "Cell. 2026; 189(23): 7350-7368.e13",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43020021/",
    "date": "2026-11-12",
@@ -32112,7 +32976,7 @@
    "title_en": "Spatial transcriptomics reveals molecular organization of human and nonhuman primate basal ganglia.",
    "title_zh": "空间转录组学揭示了人类和非人灵长类动物基底神经节的分子结构。",
    "summary_en": "The basal ganglia (BG) are interconnected subcortical nuclei with a complex topographical organization that orchestrate goal-directed behaviors and are implicated in neurodegenerative movement disorders. We generated a cellular-resolution spatial transcriptomics atlas of the BG in human, rhesus macaque, and common marmoset, sampling over one million cells in each species. By integrating spatial data with a cross-species consensus single-nucleus RNA sequencing (snRNA-seq) cell-type taxonomy, this atlas reveals principles of molecular organization within and across structures. Extensive spatial sampling across the rostral-caudal axis illuminates complex, yet highly stereotyped, multi-axis gene expression gradients superimposed onto discrete compartments of the striatum. Additionally, we iden",
-   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Cell 刊载。原文未附结构化摘要。",
    "citation": "Cell. 2026; 189(23): 7330-7349.e9",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43020020/",
    "date": "2026-11-12",
@@ -32143,7 +33007,7 @@
    "title_en": "Cross-species multiomic atlas of the primate basal ganglia.",
    "title_zh": "灵长类动物基底神经节的跨物种多组学图谱。",
    "summary_en": "The basal ganglia (BG) are conserved brain regions essential for motor control, learning, emotion, and cognition and are implicated in neurological and psychiatric disease, yet a unified cross-species taxonomy of BG cell types is lacking. We present a multiomic consensus atlas of 1.8 million nuclei from humans, macaques, and marmosets spanning eight BG structures, integrating gene expression, open chromatin, and spatial profiling. Alignment across species and to mouse and human whole-brain atlases identifies 61 homologous cell types conserved over 76 million years. Dorsal-ventral spatial identity is more conserved than D1/D2 receptor or striosome/matrix identity, and striatum (STR) D2 SMYD2-HTR7 spiny projection neurons have distinct molecular, electrophysiological, and morphological featu",
-   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Cell 刊载。原文未附结构化摘要。",
    "citation": "Cell. 2026; 189(23): 7309-7329.e13",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43020019/",
    "date": "2026-11-12",
@@ -32177,7 +33041,7 @@
    "title_en": "Toward an integrated framework for a human and mammalian brain cell atlas.",
    "title_zh": "迈向人类和哺乳动物脑细胞图谱的综合框架。",
    "summary_en": "The NIH BRAIN Initiative Cell Atlas Network (BICAN) is developing a standardized, integrated reference framework for classifying and studying brain cell types across human, macaque, marmoset, and mouse. We present a cross-species, multimodal atlas of the basal ganglia, a group of subcortical nuclei central to motor control, adaptive behavior, and neurological disease. Built from large-scale single-cell transcriptomic classification and integrated with epigenomic, spatial genomic, multiomic, and developmental datasets, the atlas provides a curated, data-driven taxonomy with standardized nomenclature, extensive phenotypic characterization, and community-informed annotation. Cell types are mapped into species-specific anatomical reference frameworks and linked across species through structura",
-   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Cell 刊载。原文未附结构化摘要。",
    "citation": "Cell. 2026; 189(23): 7289-7308.e6",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43020018/",
    "date": "2026-11-12",
@@ -32211,7 +33075,7 @@
    "title_en": "Conserved striatal mechanisms underlying ASD.",
    "title_zh": "自闭症谱系障碍（ASD）背后的保守纹状体机制。",
    "summary_en": "Autism spectrum disorder (ASD) involves changes in social and stereotypic behaviors regulated by striatal circuitry. Using an innovative cross-species approach, in this issue of Cell, Yuan et al. identify alterations in specific striatal neurons and astrocytes, opening new avenues for investigating cellular and molecular mechanisms underlying striatal dysfunction in ASD.",
-   "summary_zh": "【评论】Cell 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【评论】Cell 刊载。原文未附结构化摘要。",
    "citation": "Cell. 2026; 189(23): 7287-7288",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43020017/",
    "date": "2026-11-12",
@@ -32242,7 +33106,7 @@
    "title_en": "Stepping (hi)stones: Charting a single-cell multiomic path toward understanding the human brain.",
    "title_zh": "垫脚石：绘制一条通往人类大脑理解的单细胞多组学路径。",
    "summary_en": "In this issue of Cell, two single-cell multiomic atlases jointly profile transcription and histone modifications across different regions of the adult human brain, revealing cell-type-specific regulatory landscapes, developmental epigenetic memory, and improved interpretation of neurological variants. These studies establish a framework for understanding human brain cell identity, evolution, and pathology.",
-   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Cell 刊载。原文未附结构化摘要。",
    "citation": "Cell. 2026; 189(23): 7284-7286",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43020016/",
    "date": "2026-11-12",
@@ -32275,7 +33139,7 @@
    "title_en": "From the human genome to the human brain cell atlas.",
    "title_zh": "从人类基因组到人类脑细胞图谱。",
    "summary_en": "The BRAIN Initiative Cell Atlas Network (BICAN) is establishing an evolving reference for neuroscience by integrating cell identities, anatomy, and multimodal evidence across species. In analogy with the Human Genome Project, the BICAN basal ganglia atlas is a model for a federated reference to advance understanding of brain organization, function, variation, and disease.",
-   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Cell 刊载。原文未附结构化摘要。",
    "citation": "Cell. 2026; 189(23): 7279-7283",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43020015/",
    "date": "2026-11-12",
@@ -32306,7 +33170,7 @@
    "title_en": "Deploying liquid intelligence in cancer: Finding answers in our blood.",
    "title_zh": "在癌症中部署液体智能：在我们的血液中寻找答案。",
    "summary_en": "Liquid biopsies are one of the few noninvasive procedures for probing disease at the molecular level. They represent a scalable solution to cancer detection and monitoring by capturing tumor-derived signals from circulating biomolecules such as proteins, DNA, RNA, and metabolites. However, these signals are often sparse, heterogeneous, and shaped by genetics, demographics, and comorbidities. Recent advances in artificial intelligence, especially with multimodal foundation models, have proven capable of extracting signals from noisy, high-dimensional data. Pretraining on large cohorts and integrating complementary modalities may improve sensitivity for tumor signals in blood, though significant clinical and infrastructural barriers remain. This review synthesizes advances in liquid biopsy t",
-   "summary_zh": "【综述】Cell 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【综述】Cell 刊载。原文未附结构化摘要。",
    "citation": "Cell. 2026; 189(23): 7259-7278",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43020014/",
    "date": "2026-11-12",
@@ -39881,29 +40745,6 @@
    ]
   },
   {
-   "pmid": "42971201",
-   "journal": "Cell",
-   "journal_abbr": "Cell",
-   "title_en": "Fatty acid desaturation controls cellular fate decisions between senescence and ferroptosis.",
-   "title_zh": "脂肪酸去饱和控制衰老与铁死亡之间的细胞命运决定",
-   "summary_en": "When subject to damage or stress, cells develop responses in order to maintain tissue homeostasis. Two such responses are ferroptosis and cellular senescence, but how cells decide between these outcomes remains unclear. Here, we show that senescent cells increase import and membrane levels of multiple polyunsaturated fatty acids (PUFAs), but a specific intermediate PUFA, dihomo-gamma-linolenic acid (DGLA, 20:3ω-6), is reduced. Exogenous repletion of DGLA instead results in cell death by ferroptosis. Senescent cells manifest additional features associated with ferroptosis, including labile iron and expression of lipoxygenases as well as low-level membrane peroxidation. Oral DGLA supplementation lowers markers of senescence in aged mice and improves age-related functional outcomes. Finally, ",
-   "summary_zh": "【研究论文】Cell 刊载。原文未附结构化摘要。",
-   "citation": "Cell. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42971201/",
-   "date": "2026-11-02",
-   "authors": "Kuehnemann C, Jezak ST, Mogck BA, Kura N, Tariq R, Che Y",
-   "author_count": 33,
-   "doi": "10.1016/j.cell.2026.09.036",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
-   ]
-  },
-  {
    "pmid": "42970708",
    "journal": "New England Journal of Medicine",
    "journal_abbr": "N Engl J Med",
@@ -46817,31 +47658,6 @@
    ]
   },
   {
-   "pmid": "42914976",
-   "journal": "Cell",
-   "journal_abbr": "Cell",
-   "title_en": "Cell-state-specific metabolic networks govern ferroptosis versus apoptosis in small cell lung cancer.",
-   "title_zh": "细胞状态特异性代谢网络决定小细胞肺癌中铁死亡与凋亡的走向",
-   "summary_en": "Cellular heterogeneity and plasticity are hallmarks of cancer that contribute to tumor growth and therapy resistance. Here, we investigated metabolic heterogeneity in small cell lung cancer (SCLC), an aggressive cancer type with considerable plasticity between neuroendocrine (NE) and non-NE cellular states. Through integrated transcriptomic and metabolomic analyses, we identified a universal dependency on exogenous cysteine/cystine (Cys) across all NE/non-NE SCLC cell states. Notably, NE and non-NE cells with low ASCL1 transcription factor levels underwent ferroptosis upon Cys depletion, whereas ASCL1high cells underwent apoptosis while remaining resistant to ferroptosis. This ferroptosis resistance was driven by the direct transcriptional activation of GCH1 by ASCL1, resulting in increase",
-   "summary_zh": "【研究论文】Cell 刊载。原文未附结构化摘要。",
-   "citation": "Cell. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42914976/",
-   "date": "2026-10-23",
-   "authors": "Kim JW, Bebber CM, Dai Y, Bopp S, Edenhofer A, Li AM",
-   "author_count": 33,
-   "doi": "10.1016/j.cell.2026.09.045",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "肿瘤",
-    "呼吸器",
-    "内分泌/代谢"
-   ]
-  },
-  {
    "pmid": "42918862",
    "journal": "Nature Medicine",
    "journal_abbr": "Nat Med",
@@ -46885,29 +47701,6 @@
    "mesh": [],
    "departments": [
     "免疫/风湿"
-   ]
-  },
-  {
-   "pmid": "42913629",
-   "journal": "Cell",
-   "journal_abbr": "Cell",
-   "title_en": "Metazoan lagging-strand DNA synthesis is distributive.",
-   "title_zh": "后生动物滞后链DNA合成是分配性的。",
-   "summary_en": "DNA's anti-parallel structure presents a topological challenge to the replisome, as leading and lagging strands must be synthesized in opposite directions. How lagging-strand synthesis is coordinated with leading-strand synthesis remains unresolved in eukaryotes. To address this question, we directly visualized the dynamics of lagging-strand polymerases Pol α and Pol δ at active replication forks using single-molecule imaging in Xenopus nuclear extracts. Surprisingly, we find that neither Pol α nor Pol δ is stably tethered to the replisome. Instead, lagging-strand synthesis occurs distributively and entails the rapid recruitment of new molecules of Pol α and Pol δ for each Okazaki fragment. Consequently, leading- and lagging-strand synthesis are not intrinsically coupled. We propose that m",
-   "summary_zh": "【研究论文】Cell 刊载。原文未附结构化摘要。",
-   "citation": "Cell. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42913629/",
-   "date": "2026-10-22",
-   "authors": "Lynch LD, Park J, Chistol G",
-   "author_count": 3,
-   "doi": "10.1016/j.cell.2026.09.060",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
    ]
   },
   {
@@ -47722,52 +48515,6 @@
    ]
   },
   {
-   "pmid": "42906542",
-   "journal": "Cell",
-   "journal_abbr": "Cell",
-   "title_en": "In vivo Gene Writing with engineered retrotransposons.",
-   "title_zh": "利用工程化逆转录转座子进行体内基因书写",
-   "summary_en": "Efficient integration of gene-length cargos in vivo remains challenging. Non-long terminal repeat (non-LTR) retrotransposons, which naturally mobilize large DNA segments through an RNA intermediate, could potentially address these limitations. Here, we developed a computational pipeline to systematically identify a diverse set of non-LTR retrotransposons. Extensive engineering generated elements capable of the efficient and stable insertion of reporter genes in human cells using RNA templates introduced in trans, which we term Gene Writers. Gene Writers successfully generated CD19 and CD20 chimeric antigen receptor T (CAR-T) cells ex vivo with robust antitumor activity. Lipid nanoparticle-mediated RNA delivery enabled in vivo CAR-T cell generation and stable B cell depletion in a humanized",
-   "summary_zh": "【研究论文】Cell 刊载。原文未附结构化摘要。",
-   "citation": "Cell. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42906542/",
-   "date": "2026-10-21",
-   "authors": "Li D, De Iaco A, Ngan KC, Smyshlyaev G, Kumbhojkar N, Steinberg BE",
-   "author_count": 42,
-   "doi": "10.1016/j.cell.2026.09.054",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
-   ]
-  },
-  {
-   "pmid": "42906540",
-   "journal": "Cell",
-   "journal_abbr": "Cell",
-   "title_en": "A bioavailable GPX4 inhibitor for ferroptosis induction in vivo and tumor suppression.",
-   "title_zh": "一种生物可利用的GPX4抑制剂用于体内诱导铁死亡并抑制肿瘤",
-   "summary_en": "Ferroptosis is implicated in multiple human diseases, but the lack of bioavailable inducers has limited its physiological study and therapeutic translation. Here, we report KY0418, a selective covalent inhibitor of glutathione peroxidase 4 (GPX4) featuring an isourea warhead, with high plasma stability and broad tissue distribution after oral dosing in mice. KY0418 specifically targets GPX4SeCys46 to induce ferroptosis hallmarks in human and mouse cancer cell lines, with greater selectivity than existing inhibitors. In a standardizable acute-liver-injury mouse model, KY0418 triggers ferroptotic ultrastructural changes matching those of established inducers, and systemic administration remodels tissue metabolism and generates hydroxyl radicals detectable by a chemiluminescent probe. Subcuta",
-   "summary_zh": "【研究论文】Cell 刊载。原文未附结构化摘要。",
-   "citation": "Cell. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42906540/",
-   "date": "2026-10-21",
-   "authors": "Naowarojna N, Gu X, Pan Z, Yu J, Huang K, Zeng Y",
-   "author_count": 36,
-   "doi": "10.1016/j.cell.2026.09.053",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "肿瘤"
-   ]
-  },
-  {
    "pmid": "42906538",
    "journal": "Cell",
    "journal_abbr": "Cell",
@@ -48054,52 +48801,6 @@
    ],
    "departments": [
     "遗传/基因"
-   ]
-  },
-  {
-   "pmid": "42896553",
-   "journal": "Cell",
-   "journal_abbr": "Cell",
-   "title_en": "The pyrin inflammasome senses OCTN2-mediated uptake of extracellular ʟ-carnitine from muscle injury or ingestion.",
-   "title_zh": "pyrin炎症小体感知肌肉损伤或摄入后OCTN2介导的细胞外ʟ-肉碱摄取",
-   "summary_en": "Red-meat-containing diets are epidemiologically associated with diseases of chronic inflammation, while diets that restrict red meat improve health. Yet, it is uncertain how red meat incites inflammation. Here, we discover that ʟ-carnitine, an amino acid highly concentrated in skeletal muscle myocytes, drives inflammasome activation in lipopolysaccharide (LPS)-challenged mice and LPS-primed murine and human macrophages. We find that extracellular ʟ-carnitine represses mevalonate synthesis, thereby triggering activation of the pyrin inflammasome, downstream of cellular import by the high-affinity ʟ-carnitine transporter OCTN2. We find that the inflammatory response to skeletal muscle injury also requires pyrin and OCTN2. Thus, in summary, we identify macrophages as sentinels of exogenous an",
-   "summary_zh": "【研究论文】Cell 刊载。原文未附结构化摘要。",
-   "citation": "Cell. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42896553/",
-   "date": "2026-10-19",
-   "authors": "Elliott EI, Yoshida TM, Nakandakari SCBR, Pope S, Zhang C, Nottoli T",
-   "author_count": 13,
-   "doi": "10.1016/j.cell.2026.09.015",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
-   ]
-  },
-  {
-   "pmid": "42896552",
-   "journal": "Cell",
-   "journal_abbr": "Cell",
-   "title_en": "A microbiome-bile acid axis mediates protection from chronic liver disease in females.",
-   "title_zh": "微生物组-胆汁酸轴介导女性慢性肝病的保护作用",
-   "summary_en": "Sex-based differences in chronic liver disease (CLD) incidence and progression are well documented, yet the mechanistic basis of this sexual disparity remains elusive. Here, leveraging a large-scale metabolomics database comprising 9,254 individuals, we identify the endogenous bile acid, isoursodeoxycholic acid (isoUDCA), as a candidate mediator of female-associated hepatoprotection. We trace the origin of isoUDCA to a bacterial consortium, which is selectively enriched by estrogen through shaping a specialized intestinal microenvironment. Mechanistically, isoUDCA promotes the nuclear accumulation of SREBP2. This upregulates the intracellular transporter STARD4 and its functionally coupled downstream enzyme CYP7B1, thereby facilitating intracellular cholesterol handling and metabolic conve",
-   "summary_zh": "【研究论文】Cell 刊载。原文未附结构化摘要。",
-   "citation": "Cell. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42896552/",
-   "date": "2026-10-19",
-   "authors": "Li M, Kuang J, Chen T, Ding K, Chen Y, Jiao F",
-   "author_count": 36,
-   "doi": "10.1016/j.cell.2026.09.048",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "消化器"
    ]
   },
   {
@@ -48567,52 +49268,6 @@
    ]
   },
   {
-   "pmid": "42880285",
-   "journal": "Cell",
-   "journal_abbr": "Cell",
-   "title_en": "Mitochondria-targeted tetraoxanes initiate lipid peroxidation to drive ferroptosis and tumor suppression.",
-   "title_zh": "线粒体靶向四氧杂烷启动脂质过氧化驱动铁死亡和肿瘤抑制",
-   "summary_en": "Ferroptosis is implicated as a vulnerability in multiple cancers, yet approaches for effectively inducing ferroptosis in vivo are limited. Bypassing conventional strategies targeting the antiferroptotic glutathione peroxidase 4 (GPX4) and ferroptosis suppressor protein 1 (FSP1) proteins, we designed metabolic initiators of lipid peroxidation (MILPOs) and developed the compounds WMK-1/2, which contain tetraoxane radical-generating and mitochondria-targeting groups, as de novo ferroptosis inducers. WMK-1 localizes primarily to mitochondria, induces local lipid peroxidation, and impairs oxidative phosphorylation. WMK-1 induces a \"mito-ferroptosis\" sub-pathway that skips GPX4 inhibition as a prerequisite, can be rescued by lipophilic radical-trapping antioxidants, yet is minimally sensitive to",
-   "summary_zh": "【研究论文】Cell 刊载。原文未附结构化摘要。",
-   "citation": "Cell. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42880285/",
-   "date": "2026-10-15",
-   "authors": "Pan Z, Wong MK, Lu Y, Mao J, Wang F, Gu X",
-   "author_count": 25,
-   "doi": "10.1016/j.cell.2026.09.040",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "肿瘤"
-   ]
-  },
-  {
-   "pmid": "42880284",
-   "journal": "Cell",
-   "journal_abbr": "Cell",
-   "title_en": "Multi-omics atlas of chronic exercise.",
-   "title_zh": "慢性运动的多组学图谱",
-   "summary_en": "Exercise reduces all-cause mortality, yet its molecular effects across organs, sexes, and circadian phases remain incompletely understood. We subjected mice to 8 weeks of voluntary wheel running and collected 22 tissues and plasma during active and inactive phases for bulk RNA sequencing, metabolomics, proteomics, and single-nucleus RNA and methylation sequencing. Exercise induced canonical fiber-type switching and widespread, tissue-specific remodeling, with the largest transcriptomic changes in skeletal muscle. Except for the hypothalamus, kidney, and lung, most tissues changed more during the active phase. Females showed broader transcriptional responses, with distinct downregulation. Pairing single-nucleus methylomes with transcriptomes resolved the cell types driving exercise-induced ",
-   "summary_zh": "【研究论文】Cell 刊载。原文未附结构化摘要。",
-   "citation": "Cell. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42880284/",
-   "date": "2026-10-15",
-   "authors": "Maier G, Hariharan M, Ramasamy RK, Glina A, van Rosmalen L, Pathak SJ",
-   "author_count": 32,
-   "doi": "10.1016/j.cell.2026.09.044",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
-   ]
-  },
-  {
    "pmid": "42880283",
    "journal": "Cell",
    "journal_abbr": "Cell",
@@ -48649,29 +49304,6 @@
    "authors": "Moen JM, Richards AL, Krogsaeter EK, Polacco BJ, Gordon M, Stevenson E",
    "author_count": 17,
    "doi": "10.1016/j.cell.2026.09.043",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
-   ]
-  },
-  {
-   "pmid": "42880281",
-   "journal": "Cell",
-   "journal_abbr": "Cell",
-   "title_en": "Cellular self-organization orchestrates ferroptosis propagation.",
-   "title_zh": "细胞自组织协调铁死亡传播",
-   "summary_en": "Self-organization generates cellular patterns that guide morphogenesis, but how it regulates collective cell fate remains underexplored. We show that cellular self-organization constrains the propagation of ferroptosis, an iron-dependent form of oxidative cell death that can otherwise spread as unbounded trigger waves. The spatial patterning of cell density and alignment encodes transcriptional programs, priming cells toward ferroptosis-sensitive or -resistant fates. Low-density, misaligned regions with elevated YAP/TEAD1 activity are sensitive, whereas high-density, aligned regions with increased NRF2 expression form propagation-resistant boundaries. Cell elongation establishes a polarized distribution of oxidizable lipids, creating peroxidation hotspots at the cell poles that promote pro",
-   "summary_zh": "【研究论文】Cell 刊载。原文未附结构化摘要。",
-   "citation": "Cell. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42880281/",
-   "date": "2026-10-15",
-   "authors": "Cheng JH, Co HKC, Lin HK, Wu CC, Chen SH",
-   "author_count": 5,
-   "doi": "10.1016/j.cell.2026.09.039",
    "study_type": "研究论文",
    "pubtypes": [
     "Journal Article"
@@ -50044,29 +50676,6 @@
    ]
   },
   {
-   "pmid": "42838049",
-   "journal": "Cell",
-   "journal_abbr": "Cell",
-   "title_en": "A non-canonical function of glutathione to suppress ferroptosis via FSP1.",
-   "title_zh": "谷胱甘肽通过FSP1抑制铁死亡的非经典功能。",
-   "summary_en": "It is well established that glutathione (GSH) is mainly utilized by glutathione peroxidase 4 (GPX4) to diminish peroxidized phospholipids and defend against ferroptosis. However, we found that GSH robustly protects a variety of GPX4 knockout (KO) cells from ferroptosis, thus indicating that there is an alternative pathway for GSH to suppress ferroptosis. By carrying out genome-wide CRISPR-Cas9 screening, we identified that ferroptosis suppressor protein 1 (FSP1) is the key factor mediating the GPX4-independent protective effect of GSH. Mechanistically, FSP1 uses GSH to generate reduced ubiquinone, which scavenges oxidized lipids and suppresses ferroptosis. Inhibition of FSP1 abolishes this GSH-dependent ferroptosis protection both in vitro and in vivo. Distinct from NAD(P)H-mediated ubiqui",
-   "summary_zh": "【研究论文】Cell 刊载。原文未附结构化摘要。",
-   "citation": "Cell. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42838049/",
-   "date": "2026-10-06",
-   "authors": "Han J, Zhang YD, Liu S, Yang L, Sun SL, Zhang B",
-   "author_count": 20,
-   "doi": "10.1016/j.cell.2026.09.024",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "综合"
-   ]
-  },
-  {
    "pmid": "42838048",
    "journal": "Cell",
    "journal_abbr": "Cell",
@@ -50087,53 +50696,6 @@
    "mesh": [],
    "departments": [
     "综合"
-   ]
-  },
-  {
-   "pmid": "42838047",
-   "journal": "Cell",
-   "journal_abbr": "Cell",
-   "title_en": "SPARCS enables scalable recovery of complex image-based phenotypes for genetic screening.",
-   "title_zh": "SPARCS实现用于遗传筛选的复杂图像表型的可扩展恢复。",
-   "summary_en": "Forward genetic screening links genotype to phenotype by introducing random genetic perturbations and identifying phenotype-altering mutations. Although genome-scale screens are routine for simple phenotypes in cultured cells, extending them to complex image-based phenotypes remains challenging. Here, we present spatially resolved CRISPR screening (SPARCS), a microscopy-based platform for forward genetic screening on single-cell images. SPARCS physically isolates mutants in situ by automated laser microdissection, enabling image-based screening at unprecedented scale with multimodal hit phenotyping. We demonstrate SPARCS in genome-wide CRISPR knockout screens of autophagosome formation and activation of the immune sensor STING across 70 million cells. Via machine learning-based image analy",
-   "summary_zh": "【研究论文】Cell 刊载。原文未附结构化摘要。",
-   "citation": "Cell. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42838047/",
-   "date": "2026-10-06",
-   "authors": "Schmacke NA, Mädler SC, Wallmann G, Metousis A, Varlamova V, Steigerwald S",
-   "author_count": 13,
-   "doi": "10.1016/j.cell.2026.09.021",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "遗传/基因"
-   ]
-  },
-  {
-   "pmid": "42838046",
-   "journal": "Cell",
-   "journal_abbr": "Cell",
-   "title_en": "Cancer competition for vitamin B2 creates metabolic checkpoint for T cell ferroptosis.",
-   "title_zh": "肿瘤竞争维生素B2为T细胞铁死亡创造代谢检查点。",
-   "summary_en": "Metabolic competition between tumors and T cells drives immune evasion, but the transporters and mechanisms remain largely elusive. Here, we establish the CareSLCs platform and identify that SLC52A3-mediated vitamin B2 (VB2) uptake is indispensable for T cell antitumor immunity. Mechanistically, VB2 deficiency impairs mitochondrial respiration and glutathione regeneration, leading to mitophagy, labile iron accumulation, and lipid peroxidation that trigger T cell ferroptosis. Unexpectedly, tumors preferentially employ SLC52A2, not SLC52A3, to scavenge VB2 and outcompete T cells. Tumor SLC52A2 ablation enhances T cell function in immunocompetent hosts without appreciably affecting intrinsic tumor growth. Clinically, high tumoral SLC52A2 correlates with T cell dysfunction and poor survival, w",
-   "summary_zh": "【研究论文】Cell 刊载。原文未附结构化摘要。",
-   "citation": "Cell. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42838046/",
-   "date": "2026-10-06",
-   "authors": "Chen H, Li C, Ke Y, Wu Z, Ou Z, Huang N",
-   "author_count": 12,
-   "doi": "10.1016/j.cell.2026.09.020",
-   "study_type": "研究论文",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "mesh": [],
-   "departments": [
-    "肿瘤",
-    "内分泌/代谢"
    ]
   },
   {

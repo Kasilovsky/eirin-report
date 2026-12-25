@@ -1,8 +1,510 @@
 {
  "schema_version": 2,
  "month": "2026-12",
- "count": 796,
+ "count": 827,
  "articles": [
+  {
+   "pmid": "43240565",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Molecular dissection of protein complexes isolated from sections of human brain.",
+   "title_zh": "从人脑切片中分离的蛋白质复合物的分子剖析。",
+   "citation": "Cell. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43240565/",
+   "date": "2026-12-24",
+   "authors": "El-Baba TJ, Lutomski CA, Bennett JL, Lawrence SAS, Burnap SA, Butroid FI",
+   "doi": "10.1016/j.cell.2026.11.037",
+   "study_type": "研究论文",
+   "departments": [
+    "神经"
+   ]
+  },
+  {
+   "pmid": "43240550",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Habitat for immunity: How the gut environment shapes long-lived IgA responses to microbiota versus enteropathogens.",
+   "title_zh": "免疫的栖息地：肠道环境如何塑造针对微生物群和肠道病原体的长效IgA反应。",
+   "citation": "Cell. 2026; 189(26): 8318-8325",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43240550/",
+   "date": "2026-12-24",
+   "authors": "Gommerman JL, Reboldi A, Pabst O",
+   "doi": "10.1016/j.cell.2026.11.029",
+   "study_type": "综述",
+   "departments": [
+    "消化器"
+   ]
+  },
+  {
+   "pmid": "43240549",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "A scent of safety in numbers.",
+   "title_zh": "人多势众的安全感。",
+   "citation": "Cell. 2026; 189(26): 8316-8317",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43240549/",
+   "date": "2026-12-24",
+   "authors": "Prieto-Godino LL",
+   "doi": "10.1016/j.cell.2026.11.020",
+   "study_type": "评论",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43240548",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "The gut microbiome: A window to the cancer-bearing host.",
+   "title_zh": "肠道微生物组：观察患癌宿主的窗口。",
+   "citation": "Cell. 2026; 189(26): 8313-8315",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43240548/",
+   "date": "2026-12-24",
+   "authors": "Elkrief A, Routy B",
+   "doi": "10.1016/j.cell.2026.11.040",
+   "study_type": "评论",
+   "departments": [
+    "肿瘤",
+    "消化器"
+   ]
+  },
+  {
+   "pmid": "43240547",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Inducing cancer ferroptosis with chemical probes in vivo.",
+   "title_zh": "体内使用化学探针诱导癌症铁死亡。",
+   "citation": "Cell. 2026; 189(26): 8310-8312",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43240547/",
+   "date": "2026-12-24",
+   "authors": "Polychronidou V, Stockwell BR",
+   "doi": "10.1016/j.cell.2026.11.014",
+   "study_type": "评论",
+   "departments": [
+    "肿瘤"
+   ]
+  },
+  {
+   "pmid": "43240546",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "A vitamin checkpoint for antitumor CD8+ T cells.",
+   "title_zh": "抗肿瘤CD8+ T细胞的维生素检查点。",
+   "citation": "Cell. 2026; 189(26): 8307-8309",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43240546/",
+   "date": "2026-12-24",
+   "authors": "Elia I",
+   "doi": "10.1016/j.cell.2026.11.041",
+   "study_type": "评论",
+   "departments": [
+    "肿瘤"
+   ]
+  },
+  {
+   "pmid": "43240545",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Architectures of genetic therapy: Innovation in epilepsy.",
+   "title_zh": "基因治疗的架构：癫痫领域的创新。",
+   "citation": "Cell. 2026; 189(26): 8305-8306",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43240545/",
+   "date": "2026-12-24",
+   "authors": "Kim-McManus O",
+   "doi": "10.1016/j.cell.2026.11.042",
+   "study_type": "研究论文",
+   "departments": [
+    "感染",
+    "遗传/基因"
+   ]
+  },
+  {
+   "pmid": "43112839",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "An engineered probiotic synthesizes stercobilinogen for MASH therapy.",
+   "title_zh": "一种工程化益生菌合成粪胆素原用于MASH治疗。",
+   "citation": "Cell. 2026; 189(26): 8467-8487.e9",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43112839/",
+   "date": "2026-12-24",
+   "authors": "Zhuo Y, Zhang Z, Liu C, Yan S, Ma T, Ding Y",
+   "doi": "10.1016/j.cell.2026.11.007",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43112837",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Gut microbial enzyme activity reveals MASH-protective metabolites.",
+   "title_zh": "肠道微生物酶活性揭示了具有MASH保护作用的代谢物。",
+   "citation": "Cell. 2026; 189(26): 8488-8507.e11",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43112837/",
+   "date": "2026-12-24",
+   "authors": "Zhang Z, Zhuo Y, Yan S, Wang K, Gao Y, Ding Y",
+   "doi": "10.1016/j.cell.2026.11.008",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43072370",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Neural correlates of facial recognition in a social wasp.",
+   "title_zh": "一种社会性黄蜂的面部识别神经关联。",
+   "citation": "Cell. 2026; 189(26): 8716-8730.e7",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43072370/",
+   "date": "2026-12-24",
+   "authors": "Jernigan CM, Mammen LCC, Freiwald WA, Sheehan MJ",
+   "doi": "10.1016/j.cell.2026.10.052",
+   "study_type": "研究论文",
+   "departments": [
+    "神经"
+   ]
+  },
+  {
+   "pmid": "43057228",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "CD19 CAR T cell therapy alters disease-associated immune signatures in multiple sclerosis.",
+   "title_zh": "CD19 CAR T细胞疗法改变了多发性硬化症中与疾病相关的免疫特征。",
+   "citation": "Cell. 2026; 189(26): 8624-8640.e5",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43057228/",
+   "date": "2026-12-24",
+   "authors": "Fischbach F, Pfeffer LK, Engler JB, Neziraj T, Richter J, Sattarnezhad N",
+   "doi": "10.1016/j.cell.2026.10.044",
+   "study_type": "研究论文",
+   "departments": [
+    "免疫/风湿"
+   ]
+  },
+  {
+   "pmid": "43057227",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "RNA folding drives species-dependent host mRNA partitioning in Ebola virus condensates.",
+   "title_zh": "RNA折叠驱动埃博拉病毒凝聚物中宿主mRNA的物种依赖性分隔。",
+   "citation": "Cell. 2026; 189(26): 8641-8659.e10",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43057227/",
+   "date": "2026-12-24",
+   "authors": "Fang J, Lam DC, Mah CK, Watanabe R, Tanner HM, Comi T",
+   "doi": "10.1016/j.cell.2026.10.047",
+   "study_type": "研究论文",
+   "departments": [
+    "感染"
+   ]
+  },
+  {
+   "pmid": "43044582",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Evolutionary repurposing of a pore-forming toxin drives epithelial remodeling during terrestrial adaptation.",
+   "title_zh": "孔道形成毒素的进化性再利用推动了陆地适应过程中的上皮重塑。",
+   "citation": "Cell. 2026; 189(26): 8679-8698.e15",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43044582/",
+   "date": "2026-12-24",
+   "authors": "Siciliani D, Benedicenti O, Posavi M, Omotade T, Amortegui SX, Garcia BJ",
+   "doi": "10.1016/j.cell.2026.10.038",
+   "study_type": "研究论文",
+   "departments": [
+    "皮肤"
+   ]
+  },
+  {
+   "pmid": "42971201",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Fatty acid desaturation controls cellular fate decisions between senescence and ferroptosis.",
+   "title_zh": "脂肪酸去饱和控制衰老与铁死亡之间的细胞命运决定",
+   "citation": "Cell. 2026; 189(26): 8417-8432.e9",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42971201/",
+   "date": "2026-12-24",
+   "authors": "Kuehnemann C, Jezak ST, Mogck BA, Kura N, Tariq R, Che Y",
+   "doi": "10.1016/j.cell.2026.09.036",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "42914976",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Cell-state-specific metabolic networks govern ferroptosis versus apoptosis in small cell lung cancer.",
+   "title_zh": "细胞状态特异性代谢网络决定小细胞肺癌中铁死亡与凋亡的走向",
+   "citation": "Cell. 2026; 189(26): 8377-8397.e12",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42914976/",
+   "date": "2026-12-24",
+   "authors": "Kim JW, Bebber CM, Dai Y, Bopp S, Edenhofer A, Li AM",
+   "doi": "10.1016/j.cell.2026.09.045",
+   "study_type": "研究论文",
+   "departments": [
+    "肿瘤",
+    "呼吸器",
+    "内分泌/代谢"
+   ]
+  },
+  {
+   "pmid": "42913629",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Metazoan lagging-strand DNA synthesis is distributive.",
+   "title_zh": "后生动物滞后链DNA合成是分配性的。",
+   "citation": "Cell. 2026; 189(26): 8326-8337.e10",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42913629/",
+   "date": "2026-12-24",
+   "authors": "Lynch LD, Park J, Chistol G",
+   "doi": "10.1016/j.cell.2026.09.060",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "42906542",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "In vivo Gene Writing with engineered retrotransposons.",
+   "title_zh": "利用工程化逆转录转座子进行体内基因书写",
+   "citation": "Cell. 2026; 189(26): 8731-8749.e14",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42906542/",
+   "date": "2026-12-24",
+   "authors": "Li D, De Iaco A, Ngan KC, Smyshlyaev G, Kumbhojkar N, Steinberg BE",
+   "doi": "10.1016/j.cell.2026.09.054",
+   "study_type": "研究论文",
+   "departments": [
+    "遗传/基因"
+   ]
+  },
+  {
+   "pmid": "42906540",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "A bioavailable GPX4 inhibitor for ferroptosis induction in vivo and tumor suppression.",
+   "title_zh": "一种生物可利用的GPX4抑制剂用于体内诱导铁死亡并抑制肿瘤",
+   "citation": "Cell. 2026; 189(26): 8338-8352.e21",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42906540/",
+   "date": "2026-12-24",
+   "authors": "Naowarojna N, Gu X, Pan Z, Yu J, Huang K, Zeng Y",
+   "doi": "10.1016/j.cell.2026.09.053",
+   "study_type": "研究论文",
+   "departments": [
+    "肿瘤"
+   ]
+  },
+  {
+   "pmid": "42896553",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "The pyrin inflammasome senses OCTN2-mediated uptake of extracellular ʟ-carnitine from muscle injury or ingestion.",
+   "title_zh": "pyrin炎症小体感知肌肉损伤或摄入后OCTN2介导的细胞外ʟ-肉碱摄取",
+   "citation": "Cell. 2026; 189(26): 8591-8608.e8",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42896553/",
+   "date": "2026-12-24",
+   "authors": "Elliott EI, Yoshida TM, Nakandakari SCBR, Pope S, Zhang C, Nottoli T",
+   "doi": "10.1016/j.cell.2026.09.015",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "42896552",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "A microbiome-bile acid axis mediates protection from chronic liver disease in females.",
+   "title_zh": "微生物组-胆汁酸轴介导女性慢性肝病的保护作用",
+   "citation": "Cell. 2026; 189(26): 8508-8524.e10",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42896552/",
+   "date": "2026-12-24",
+   "authors": "Li M, Kuang J, Chen T, Ding K, Chen Y, Jiao F",
+   "doi": "10.1016/j.cell.2026.09.048",
+   "study_type": "研究论文",
+   "departments": [
+    "消化器"
+   ]
+  },
+  {
+   "pmid": "42880285",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Mitochondria-targeted tetraoxanes initiate lipid peroxidation to drive ferroptosis and tumor suppression.",
+   "title_zh": "线粒体靶向四氧杂烷启动脂质过氧化驱动铁死亡和肿瘤抑制",
+   "citation": "Cell. 2026; 189(26): 8353-8376.e28",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42880285/",
+   "date": "2026-12-24",
+   "authors": "Pan Z, Wong MK, Lu Y, Mao J, Wang F, Gu X",
+   "doi": "10.1016/j.cell.2026.09.040",
+   "study_type": "研究论文",
+   "departments": [
+    "肿瘤"
+   ]
+  },
+  {
+   "pmid": "42880284",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Multi-omics atlas of chronic exercise.",
+   "title_zh": "慢性运动的多组学图谱",
+   "citation": "Cell. 2026; 189(26): 8564-8590.e12",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42880284/",
+   "date": "2026-12-24",
+   "authors": "Maier G, Hariharan M, Ramasamy RK, Glina A, van Rosmalen L, Pathak SJ",
+   "doi": "10.1016/j.cell.2026.09.044",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "42880281",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Cellular self-organization orchestrates ferroptosis propagation.",
+   "title_zh": "细胞自组织协调铁死亡传播",
+   "citation": "Cell. 2026; 189(26): 8433-8449.e12",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42880281/",
+   "date": "2026-12-24",
+   "authors": "Cheng JH, Co HKC, Lin HK, Wu CC, Chen SH",
+   "doi": "10.1016/j.cell.2026.09.039",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "42838049",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "A non-canonical function of glutathione to suppress ferroptosis via FSP1.",
+   "title_zh": "谷胱甘肽通过FSP1抑制铁死亡的非经典功能。",
+   "citation": "Cell. 2026; 189(26): 8450-8466.e9",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42838049/",
+   "date": "2026-12-24",
+   "authors": "Han J, Zhang YD, Liu S, Yang L, Sun SL, Zhang B",
+   "doi": "10.1016/j.cell.2026.09.024",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "42838047",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "SPARCS enables scalable recovery of complex image-based phenotypes for genetic screening.",
+   "title_zh": "SPARCS实现用于遗传筛选的复杂图像表型的可扩展恢复。",
+   "citation": "Cell. 2026; 189(26): 8750-8766.e10",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42838047/",
+   "date": "2026-12-24",
+   "authors": "Schmacke NA, Mädler SC, Wallmann G, Metousis A, Varlamova V, Steigerwald S",
+   "doi": "10.1016/j.cell.2026.09.021",
+   "study_type": "研究论文",
+   "departments": [
+    "遗传/基因"
+   ]
+  },
+  {
+   "pmid": "42838046",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Cancer competition for vitamin B2 creates metabolic checkpoint for T cell ferroptosis.",
+   "title_zh": "肿瘤竞争维生素B2为T细胞铁死亡创造代谢检查点。",
+   "citation": "Cell. 2026; 189(26): 8398-8416.e12",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42838046/",
+   "date": "2026-12-24",
+   "authors": "Chen H, Li C, Ke Y, Wu Z, Ou Z, Huang N",
+   "doi": "10.1016/j.cell.2026.09.020",
+   "study_type": "研究论文",
+   "departments": [
+    "肿瘤"
+   ]
+  },
+  {
+   "pmid": "42815464",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Salicylic acid engages central metabolic regulators SnRK1 and TOR to govern immunity by differential phosphorylation of NPR1.",
+   "title_zh": "水杨酸通过NPR1的差异磷酸化作用于中枢代谢调节因子SnRK1和TOR，从而调控免疫力。",
+   "citation": "Cell. 2026; 189(26): 8660-8678.e8",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42815464/",
+   "date": "2026-12-24",
+   "authors": "Chen Y, Withers J, Sun Y, Chen T, Karapetyan S, Draken J",
+   "doi": "10.1016/j.cell.2026.09.011",
+   "study_type": "研究论文",
+   "departments": [
+    "内分泌/代谢"
+   ]
+  },
+  {
+   "pmid": "42810339",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Gut microbiota primes stroke severity via the AHR in intestinal dendritic cells.",
+   "title_zh": "肠道菌群通过肠道树突状细胞中的AHR引发中风的严重程度。",
+   "citation": "Cell. 2026; 189(26): 8525-8544.e18",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42810339/",
+   "date": "2026-12-24",
+   "authors": "Delgado Jiménez R, Ruggles A, Adedokun MA, Sorbie A, Fink D, Laudani S",
+   "doi": "10.1016/j.cell.2026.09.013",
+   "study_type": "研究论文",
+   "departments": [
+    "神经",
+    "消化器"
+   ]
+  },
+  {
+   "pmid": "42810338",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Microbiome signatures linked to cancer and treatment adverse events in a real-world cohort.",
+   "title_zh": "在真实世界队列中与癌症和治疗不良事件相关的微生物组特征。",
+   "citation": "Cell. 2026; 189(26): 8545-8563.e5",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42810338/",
+   "date": "2026-12-24",
+   "authors": "Yang L, Singh V, Gawey BJ, Sinnwell JP, Johnson S, Billings EC",
+   "doi": "10.1016/j.cell.2026.09.009",
+   "study_type": "研究论文",
+   "departments": [
+    "肿瘤",
+    "消化器"
+   ]
+  },
+  {
+   "pmid": "42805176",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Cargo crosslinking nucleates AP-1 lattice formation.",
+   "title_zh": "货物交联引发AP-1晶格形成。",
+   "citation": "Cell. 2026; 189(26): 8609-8623.e9",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42805176/",
+   "date": "2026-12-24",
+   "authors": "Deng H, Jia G, Yang Q, Zhao L, Li P, Ling M",
+   "doi": "10.1016/j.cell.2026.09.022",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "42777705",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Microbial signaling coordinates group oviposition and predator defense in migratory locusts.",
+   "title_zh": "微生物信号协调了迁徙蝗虫的群体产卵和天敌防御。",
+   "citation": "Cell. 2026; 189(26): 8699-8715.e10",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42777705/",
+   "date": "2026-12-24",
+   "authors": "Yuan J, Nie L, Shang L, Jia Z, Shan S, Zhang X",
+   "doi": "10.1016/j.cell.2026.08.050",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
   {
    "pmid": "43234477",
    "journal": "BMJ",
@@ -3927,7 +4429,7 @@
    "journal": "JAMA",
    "journal_abbr": "JAMA",
    "title_en": "Alcohol Consumption During Pregnancy-Reply.",
-   "title_zh": "美国孕期饮酒——回复",
+   "title_zh": "怀孕期间饮酒——回复。",
    "citation": "JAMA. 2026; 336(23): 2195-2196",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43037993/",
    "date": "2026-12-15",

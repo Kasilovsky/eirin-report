@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-25T07:30:33+00:00",
+ "generated_at": "2026-12-26T07:03:46+00:00",
  "window_days": 180,
  "count": 2066,
  "journals": [
@@ -42,7 +42,7 @@
  ],
  "failures": [],
  "stats": {
-  "translate_used": 22,
+  "translate_used": 0,
   "cache_size": 1983,
   "translate_fails": 5
  },

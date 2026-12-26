@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "date": "2026-12-25",
- "generated_at": "2026-12-25T07:31:07+00:00",
+ "date": "2026-12-26",
+ "generated_at": "2026-12-26T07:04:20+00:00",
  "provider": "none",
  "degraded": true,
  "window_days": 3,
@@ -56,27 +56,6 @@
     "移植"
    ],
    "title_zh": "粪菌移植治疗肠易激综合征（REFIT2）：一项随机、双盲、安慰剂对照的III期试验。",
-   "one_liner": "",
-   "key_finding": "",
-   "why_it_matters": "",
-   "clinical_note": "",
-   "evidence": "",
-   "tags": [],
-   "confidence": "low"
-  },
-  {
-   "pmid": "42896534",
-   "journal": "JAMA",
-   "date": "2026-12-22",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42896534/",
-   "title_en": "Individualized Cardiac Index-Guided Hemodynamic Therapy in High-Risk Patients Undergoing Elective Major Abdominal Surgery: The PELICAN Randomized Clinical Trial.",
-   "study_type": "随机对照试验",
-   "departments": [
-    "循环器",
-    "肾脏/泌尿",
-    "外科"
-   ],
-   "title_zh": "个体化心脏指数指导的血流动力学治疗用于择期大型腹部手术高危患者：PELICAN随机临床试验。",
    "one_liner": "",
    "key_finding": "",
    "why_it_matters": "",
@@ -192,6 +171,25 @@
     "移植"
    ],
    "title_zh": "健康供体粪便微生物群移植治疗肠易激综合征：对阴性结果的解读。",
+   "one_liner": "",
+   "key_finding": "",
+   "why_it_matters": "",
+   "clinical_note": "",
+   "evidence": "",
+   "tags": [],
+   "confidence": "low"
+  },
+  {
+   "pmid": "43240565",
+   "journal": "Cell",
+   "date": "2026-12-24",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43240565/",
+   "title_en": "Molecular dissection of protein complexes isolated from sections of human brain.",
+   "study_type": "研究论文",
+   "departments": [
+    "神经"
+   ],
+   "title_zh": "从人脑切片中分离的蛋白质复合物的分子剖析。",
    "one_liner": "",
    "key_finding": "",
    "why_it_matters": "",

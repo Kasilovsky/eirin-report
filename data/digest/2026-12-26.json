@@ -1,0 +1,202 @@
+{
+ "schema_version": 1,
+ "date": "2026-12-26",
+ "generated_at": "2026-12-26T07:04:20+00:00",
+ "provider": "none",
+ "degraded": true,
+ "window_days": 3,
+ "count": 10,
+ "items": [
+  {
+   "pmid": "43112881",
+   "journal": "Lancet",
+   "date": "2027-12-19",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43112881/",
+   "title_en": "Efficacy and safety of amlitelimab, a non-depleting anti-OX40 ligand antibody, as monotherapy in moderate-to-severe atopic dermatitis: results from the COAST-1 and COAST-2 randomised phase 3 trials.",
+   "study_type": "随机对照试验",
+   "departments": [
+    "儿科"
+   ],
+   "title_zh": "非消耗性抗OX40配体抗体amlitelimab作为单药治疗中重度特应性皮炎的疗效和安全性：COAST-1和COAST-2随机3期试验的结果。",
+   "one_liner": "",
+   "key_finding": "",
+   "why_it_matters": "",
+   "clinical_note": "",
+   "evidence": "",
+   "tags": [],
+   "confidence": "low"
+  },
+  {
+   "pmid": "43014326",
+   "journal": "Lancet",
+   "date": "2027-12-19",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43014326/",
+   "title_en": "Trevogrumab (anti-GDF8) with or without garetosmab (anti-activin A) for prevention of muscle loss during semaglutide-induced weight reduction in people with obesity (COURAGE): a two-part, phase 2, double-blind, placebo-controlled, randomised trial.",
+   "study_type": "随机对照试验",
+   "departments": [
+    "内分泌/代谢"
+   ],
+   "title_zh": "特沃格鲁单抗（抗GDF8）联合或不联合加雷托司单抗（抗激活素A）用于预防肥胖人群在司美格鲁肽诱导的体重减轻过程中发生的肌肉流失（COURAGE）：一项两部分、2期、双盲、安慰剂对照、随机试验。",
+   "one_liner": "",
+   "key_finding": "",
+   "why_it_matters": "",
+   "clinical_note": "",
+   "evidence": "",
+   "tags": [],
+   "confidence": "low"
+  },
+  {
+   "pmid": "42785338",
+   "journal": "Lancet",
+   "date": "2027-12-19",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42785338/",
+   "title_en": "Faecal microbiota transplantation in irritable bowel syndrome (REFIT2): a randomised, double-blind, placebo-controlled, phase 3 trial.",
+   "study_type": "随机对照试验",
+   "departments": [
+    "移植"
+   ],
+   "title_zh": "粪菌移植治疗肠易激综合征（REFIT2）：一项随机、双盲、安慰剂对照的III期试验。",
+   "one_liner": "",
+   "key_finding": "",
+   "why_it_matters": "",
+   "clinical_note": "",
+   "evidence": "",
+   "tags": [],
+   "confidence": "low"
+  },
+  {
+   "pmid": "43160238",
+   "journal": "Lancet",
+   "date": "2027-12-19",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43160238/",
+   "title_en": "Ending violence against women: focusing on early intervention and prevention with boys and men.",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ],
+   "title_zh": "消除暴力侵害妇女行为：重点关注对男孩和男子的早期干预和预防。",
+   "one_liner": "",
+   "key_finding": "",
+   "why_it_matters": "",
+   "clinical_note": "",
+   "evidence": "",
+   "tags": [],
+   "confidence": "low"
+  },
+  {
+   "pmid": "43112879",
+   "journal": "Lancet",
+   "date": "2027-12-19",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43112879/",
+   "title_en": "OX40-OX40 ligand axis in atopic dermatitis: a compelling pathway still seeking its place.",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ],
+   "title_zh": "特应性皮炎中的 OX40-OX40 配体轴：一条仍在寻找其位置的有说服力的通路。",
+   "one_liner": "",
+   "key_finding": "",
+   "why_it_matters": "",
+   "clinical_note": "",
+   "evidence": "",
+   "tags": [],
+   "confidence": "low"
+  },
+  {
+   "pmid": "43044617",
+   "journal": "Lancet",
+   "date": "2027-12-19",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43044617/",
+   "title_en": "Natural ligand-based CAR T-cell therapy targeting BCMA and TACI for relapsed or refractory multiple myeloma (TriPRIL): a non-randomised, phase 1, first-in-human trial.",
+   "study_type": "I 期临床试验",
+   "departments": [
+    "肿瘤"
+   ],
+   "title_zh": "靶向 BCMA 和 TACI 的基于天然配体的 CAR T 细胞疗法用于治疗复发性或难治性多发性骨髓瘤（TriPRIL）：一项非随机、1 期、首次人体试验。",
+   "one_liner": "",
+   "key_finding": "",
+   "why_it_matters": "",
+   "clinical_note": "",
+   "evidence": "",
+   "tags": [],
+   "confidence": "low"
+  },
+  {
+   "pmid": "43044616",
+   "journal": "Lancet",
+   "date": "2027-12-19",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43044616/",
+   "title_en": "APRIL-based CAR T-cell targeting of BCMA and TACI in multiple myeloma.",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ],
+   "title_zh": "靶向多发性骨髓瘤中BCMA和TACI的APRIL介导的CAR T细胞。",
+   "one_liner": "",
+   "key_finding": "",
+   "why_it_matters": "",
+   "clinical_note": "",
+   "evidence": "",
+   "tags": [],
+   "confidence": "low"
+  },
+  {
+   "pmid": "42982077",
+   "journal": "Lancet",
+   "date": "2027-12-19",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42982077/",
+   "title_en": "Retinoblastoma.",
+   "study_type": "综述",
+   "departments": [
+    "肿瘤",
+    "眼科"
+   ],
+   "title_zh": "视网膜母细胞瘤。",
+   "one_liner": "",
+   "key_finding": "",
+   "why_it_matters": "",
+   "clinical_note": "",
+   "evidence": "",
+   "tags": [],
+   "confidence": "low"
+  },
+  {
+   "pmid": "42785337",
+   "journal": "Lancet",
+   "date": "2027-12-19",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42785337/",
+   "title_en": "Healthy donor faecal microbiota transplantation in irritable bowel syndrome: interpreting negative findings.",
+   "study_type": "研究论文",
+   "departments": [
+    "移植"
+   ],
+   "title_zh": "健康供体粪便微生物群移植治疗肠易激综合征：对阴性结果的解读。",
+   "one_liner": "",
+   "key_finding": "",
+   "why_it_matters": "",
+   "clinical_note": "",
+   "evidence": "",
+   "tags": [],
+   "confidence": "low"
+  },
+  {
+   "pmid": "43240565",
+   "journal": "Cell",
+   "date": "2026-12-24",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43240565/",
+   "title_en": "Molecular dissection of protein complexes isolated from sections of human brain.",
+   "study_type": "研究论文",
+   "departments": [
+    "神经"
+   ],
+   "title_zh": "从人脑切片中分离的蛋白质复合物的分子剖析。",
+   "one_liner": "",
+   "key_finding": "",
+   "why_it_matters": "",
+   "clinical_note": "",
+   "evidence": "",
+   "tags": [],
+   "confidence": "low"
+  }
+ ]
+}

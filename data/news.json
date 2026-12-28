@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-27T06:56:22+00:00",
+ "generated_at": "2026-12-28T07:52:04+00:00",
  "window_days": 180,
  "count": 2066,
  "journals": [
@@ -42,7 +42,7 @@
  ],
  "failures": [],
  "stats": {
-  "translate_used": 0,
+  "translate_used": 5,
   "cache_size": 1983,
   "translate_fails": 5
  },
@@ -1321,7 +1321,7 @@
    "journal": "BMJ",
    "journal_abbr": "BMJ",
    "title_en": "Consultant paediatrician who previously took laughing gas on shift is suspended after sexually harassing colleagues at Christmas parties.",
-   "title_zh": "",
+   "title_zh": "一名曾在值班时吸食笑气的儿科顾问医师因在圣诞聚会上性骚扰同事被停职。",
    "summary_en": "",
    "summary_zh": "【研究论文】BMJ 刊载。原文未附结构化摘要。",
    "citation": "BMJ. 2026; 395: e101806",
@@ -1482,7 +1482,7 @@
    "journal": "Science Translational Medicine",
    "journal_abbr": "Sci Transl Med",
    "title_en": "Editorial Expression of Concern for the Research Article \"Urinary fluorogenic reporters for noninvasive detection and staging of kidney fibrosis\".",
-   "title_zh": "",
+   "title_zh": "对研究论文《用于无创检测和分期肾脏纤维化的尿液荧光报告分子》的编辑关注声明。",
    "summary_en": "",
    "summary_zh": "【研究论文】Sci Transl Med 刊载。原文未附结构化摘要。",
    "citation": "Sci Transl Med. 2026; 18(881): eaeo8939",
@@ -1598,7 +1598,7 @@
    "journal": "Science Translational Medicine",
    "journal_abbr": "Sci Transl Med",
    "title_en": "Attachment-blocking antibodies protect against gastric disease caused by Helicobacter pylori.",
-   "title_zh": "",
+   "title_zh": "黏附阻断抗体可预防幽门螺杆菌引起的胃部疾病。",
    "summary_en": "Most of the world population carries the gastric pathogen Helicobacter pylori. Fortunately, most individuals experience no symptoms, but chronic inflammatory infection can develop into severe gastric disease, including duodenal ulcers and gastric cancer. Here, we report on a protective humoral immune mechanism in which naturally induced IgG antibodies in serum can reduce the attachment of H. pylori to the gastric mucosa. These antibodies blocked the binding of the BabA attachment protein (BabA) by mimicking the ABO blood group glycans, which are BabA's gastric mucosal ligand. Functional in vitro tests showed that these blocking antibodies interfered with the H. pylori Cag type IV secretion system and provided full protection against cell translocation of the cytotoxin-associated gene A pro",
    "summary_zh": "【研究论文】Sci Transl Med 刊载。结论要点见下方原文摘要。",
    "citation": "Sci Transl Med. 2026; 18(881): eadx0302",

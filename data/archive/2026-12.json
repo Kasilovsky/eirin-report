@@ -1,8 +1,166 @@
 {
  "schema_version": 2,
  "month": "2026-12",
- "count": 827,
+ "count": 837,
  "articles": [
+  {
+   "pmid": "43245243",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Posterior Wall Isolation Added to Pulmonary Vein Isolation in Patients With Persistent AF.",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43245243/",
+   "date": "2026-12-28",
+   "authors": "Da Costa A, Boukhris M, Benali K",
+   "doi": "10.1001/jama.2026.26777",
+   "study_type": "研究论文",
+   "departments": [
+    "呼吸器"
+   ]
+  },
+  {
+   "pmid": "43245241",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Posterior Wall Isolation Added to Pulmonary Vein Isolation in Patients With Persistent AF.",
+   "title_zh": "在持续性房颤患者中，在肺静脉隔离的基础上增加后壁隔离。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43245241/",
+   "date": "2026-12-28",
+   "authors": "Bergonti M, Conte G",
+   "doi": "10.1001/jama.2026.26774",
+   "study_type": "研究论文",
+   "departments": [
+    "呼吸器"
+   ]
+  },
+  {
+   "pmid": "43245237",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Posterior Wall Isolation Added to Pulmonary Vein Isolation in Patients With Persistent AF-Reply.",
+   "title_zh": "在持续性房颤患者中，在肺静脉隔离的基础上增加后壁隔离——回复。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43245237/",
+   "date": "2026-12-28",
+   "authors": "Roten L, Jüni P, Badertscher P",
+   "doi": "10.1001/jama.2026.26783",
+   "study_type": "研究论文",
+   "departments": [
+    "呼吸器"
+   ]
+  },
+  {
+   "pmid": "43245232",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Hepatitis C Virus Services at US Outpatient Substance Use Disorder Treatment Facilities.",
+   "title_zh": "美国门诊药物使用障碍治疗机构的丙型肝炎病毒服务。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43245232/",
+   "date": "2026-12-28",
+   "authors": "Jacka BP, Altice FL, Grebely J, Falade-Nwulia O, Ward JW, Feinberg J",
+   "doi": "10.1001/jama.2026.26599",
+   "study_type": "研究论文",
+   "departments": [
+    "感染",
+    "消化器"
+   ]
+  },
+  {
+   "pmid": "43245231",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Posterior Wall Isolation Added to Pulmonary Vein Isolation in Patients With Persistent AF.",
+   "title_zh": "在持续性房颤患者中，在肺静脉隔离的基础上增加后壁隔离。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43245231/",
+   "date": "2026-12-28",
+   "authors": "Goldberger JJ, Mitrani RD",
+   "doi": "10.1001/jama.2026.26780",
+   "study_type": "研究论文",
+   "departments": [
+    "呼吸器"
+   ]
+  },
+  {
+   "pmid": "43245224",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Acute Pulmonary Embolism Evaluation and Treatment.",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43245224/",
+   "date": "2026-12-28",
+   "authors": "Shahriar AA, Alexander JT, Paul J",
+   "doi": "10.1001/jama.2026.23660",
+   "study_type": "研究论文",
+   "departments": [
+    "呼吸器"
+   ]
+  },
+  {
+   "pmid": "43244819",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Gallbladder Hydrops.",
+   "citation": "N Engl J Med. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43244819/",
+   "date": "2026-12-26",
+   "authors": "Lu QC, Tu JF",
+   "doi": "10.1056/NEJMicm2610243",
+   "study_type": "病例报告",
+   "departments": [
+    "肾脏/泌尿"
+   ]
+  },
+  {
+   "pmid": "43244818",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "What Isn't Yours.",
+   "title_zh": "不属于您的东西。",
+   "citation": "N Engl J Med. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43244818/",
+   "date": "2026-12-26",
+   "authors": "DeForest A",
+   "doi": "10.1056/NEJMp2606877",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43244812",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "International Physicians and the U.S. Medical Workforce - A Vulnerable Pipeline.",
+   "title_zh": "国际医师和美国医疗队伍——一条脆弱的输送管道。",
+   "citation": "N Engl J Med. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43244812/",
+   "date": "2026-12-26",
+   "authors": "McElvaney OJ, McMahon GT",
+   "doi": "10.1056/NEJMp2612756",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43244807",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Surrogacy and Abortion in the United States - What's in the Contract?",
+   "title_zh": "美国的代孕和堕胎——合同中都写了些什么？",
+   "citation": "N Engl J Med. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43244807/",
+   "date": "2026-12-26",
+   "authors": "Watson K",
+   "doi": "10.1056/NEJMp2613404",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
   {
    "pmid": "43240565",
    "journal": "Cell",
@@ -146,7 +304,7 @@
    "doi": "10.1016/j.cell.2026.11.008",
    "study_type": "研究论文",
    "departments": [
-    "综合"
+    "消化器"
    ]
   },
   {
@@ -510,6 +668,7 @@
    "journal": "BMJ",
    "journal_abbr": "BMJ",
    "title_en": "Consultant paediatrician who previously took laughing gas on shift is suspended after sexually harassing colleagues at Christmas parties.",
+   "title_zh": "一名曾在值班时吸食笑气的儿科顾问医师因在圣诞聚会上性骚扰同事被停职。",
    "citation": "BMJ. 2026; 395: e101806",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43234477/",
    "date": "2026-12-23",
@@ -621,6 +780,7 @@
    "journal": "Science Translational Medicine",
    "journal_abbr": "Sci Transl Med",
    "title_en": "Editorial Expression of Concern for the Research Article \"Urinary fluorogenic reporters for noninvasive detection and staging of kidney fibrosis\".",
+   "title_zh": "对研究论文《用于无创检测和分期肾脏纤维化的尿液荧光报告分子》的编辑关注声明。",
    "citation": "Sci Transl Med. 2026; 18(881): eaeo8939",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43233285/",
    "date": "2026-12-23",
@@ -687,6 +847,7 @@
    "journal": "Science Translational Medicine",
    "journal_abbr": "Sci Transl Med",
    "title_en": "Attachment-blocking antibodies protect against gastric disease caused by Helicobacter pylori.",
+   "title_zh": "黏附阻断抗体可预防幽门螺杆菌引起的胃部疾病。",
    "citation": "Sci Transl Med. 2026; 18(881): eadx0302",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43233281/",
    "date": "2026-12-23",
@@ -858,7 +1019,6 @@
    "date": "2026-12-23",
    "authors": "Schweitzer K",
    "doi": "10.1001/jama.2026.23877",
-   "study_type": "评论",
    "departments": [
     "综合"
    ]
@@ -1033,7 +1193,6 @@
    "link": "https://pubmed.ncbi.nlm.nih.gov/43084388/",
    "date": "2026-12-22",
    "doi": "10.1001/jama.2025.16145",
-   "study_type": "研究论文",
    "departments": [
     "综合"
    ]
@@ -1466,7 +1625,7 @@
    "date": "2026-12-22",
    "authors": "Chang A, Iddins CJ, Lewis RJ",
    "doi": "10.1001/jama.2026.21948",
-   "study_type": "研究论文",
+   "study_type": "述评",
    "departments": [
     "综合"
    ]
@@ -1513,7 +1672,7 @@
    "date": "2026-12-22",
    "authors": "Cutlip DE, Yeh RW",
    "doi": "10.1001/jama.2026.23003",
-   "study_type": "研究论文",
+   "study_type": "述评",
    "departments": [
     "综合"
    ]
@@ -4275,7 +4434,6 @@
    "link": "https://pubmed.ncbi.nlm.nih.gov/43062988/",
    "date": "2026-12-15",
    "doi": "10.1001/jama.2025.16137",
-   "study_type": "研究论文",
    "departments": [
     "综合"
    ]

@@ -1,13 +1,13 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-28T07:52:04+00:00",
+ "generated_at": "2026-12-29T07:57:53+00:00",
  "window_days": 180,
- "count": 2066,
+ "count": 2076,
  "journals": [
   {
    "abbr": "N Engl J Med",
    "name": "New England Journal of Medicine",
-   "count": 271
+   "count": 275
   },
   {
    "abbr": "Lancet",
@@ -17,7 +17,7 @@
   {
    "abbr": "JAMA",
    "name": "JAMA",
-   "count": 522
+   "count": 528
   },
   {
    "abbr": "BMJ",
@@ -42,8 +42,8 @@
  ],
  "failures": [],
  "stats": {
-  "translate_used": 5,
-  "cache_size": 1983,
+  "translate_used": 14,
+  "cache_size": 1992,
   "translate_fails": 5
  },
  "articles": [
@@ -315,6 +315,238 @@
    ]
   },
   {
+   "pmid": "43245243",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Posterior Wall Isolation Added to Pulmonary Vein Isolation in Patients With Persistent AF.",
+   "title_zh": "持续性房颤患者肺静脉隔离基础上加做后壁隔离",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43245243/",
+   "date": "2026-12-28",
+   "authors": "Da Costa A, Boukhris M, Benali K",
+   "author_count": 3,
+   "doi": "10.1001/jama.2026.26777",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "呼吸器"
+   ]
+  },
+  {
+   "pmid": "43245241",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Posterior Wall Isolation Added to Pulmonary Vein Isolation in Patients With Persistent AF.",
+   "title_zh": "在持续性房颤患者中，在肺静脉隔离的基础上增加后壁隔离。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43245241/",
+   "date": "2026-12-28",
+   "authors": "Bergonti M, Conte G",
+   "author_count": 2,
+   "doi": "10.1001/jama.2026.26774",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "呼吸器"
+   ]
+  },
+  {
+   "pmid": "43245237",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Posterior Wall Isolation Added to Pulmonary Vein Isolation in Patients With Persistent AF-Reply.",
+   "title_zh": "在持续性房颤患者中，在肺静脉隔离的基础上增加后壁隔离——回复。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43245237/",
+   "date": "2026-12-28",
+   "authors": "Roten L, Jüni P, Badertscher P",
+   "author_count": 3,
+   "doi": "10.1001/jama.2026.26783",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "呼吸器"
+   ]
+  },
+  {
+   "pmid": "43245232",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Hepatitis C Virus Services at US Outpatient Substance Use Disorder Treatment Facilities.",
+   "title_zh": "美国门诊药物使用障碍治疗机构的丙型肝炎病毒服务。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43245232/",
+   "date": "2026-12-28",
+   "authors": "Jacka BP, Altice FL, Grebely J, Falade-Nwulia O, Ward JW, Feinberg J",
+   "author_count": 10,
+   "doi": "10.1001/jama.2026.26599",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "感染",
+    "消化器"
+   ]
+  },
+  {
+   "pmid": "43245231",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Posterior Wall Isolation Added to Pulmonary Vein Isolation in Patients With Persistent AF.",
+   "title_zh": "在持续性房颤患者中，在肺静脉隔离的基础上增加后壁隔离。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43245231/",
+   "date": "2026-12-28",
+   "authors": "Goldberger JJ, Mitrani RD",
+   "author_count": 2,
+   "doi": "10.1001/jama.2026.26780",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "呼吸器"
+   ]
+  },
+  {
+   "pmid": "43245224",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Acute Pulmonary Embolism Evaluation and Treatment.",
+   "title_zh": "急性肺栓塞的评估与治疗",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43245224/",
+   "date": "2026-12-28",
+   "authors": "Shahriar AA, Alexander JT, Paul J",
+   "author_count": 3,
+   "doi": "10.1001/jama.2026.23660",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "呼吸器"
+   ]
+  },
+  {
+   "pmid": "43244819",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Gallbladder Hydrops.",
+   "title_zh": "胆囊积水",
+   "summary_en": "",
+   "summary_zh": "【病例报告】N Engl J Med 刊载。原文未附结构化摘要。",
+   "citation": "N Engl J Med. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43244819/",
+   "date": "2026-12-26",
+   "authors": "Lu QC, Tu JF",
+   "author_count": 2,
+   "doi": "10.1056/NEJMicm2610243",
+   "study_type": "病例报告",
+   "pubtypes": [
+    "Case Reports",
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "肾脏/泌尿"
+   ]
+  },
+  {
+   "pmid": "43244818",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "What Isn't Yours.",
+   "title_zh": "不属于您的东西。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】N Engl J Med 刊载。原文未附结构化摘要。",
+   "citation": "N Engl J Med. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43244818/",
+   "date": "2026-12-26",
+   "authors": "DeForest A",
+   "author_count": 1,
+   "doi": "10.1056/NEJMp2606877",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43244812",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "International Physicians and the U.S. Medical Workforce - A Vulnerable Pipeline.",
+   "title_zh": "国际医师和美国医疗队伍——一条脆弱的输送管道。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】N Engl J Med 刊载。原文未附结构化摘要。",
+   "citation": "N Engl J Med. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43244812/",
+   "date": "2026-12-26",
+   "authors": "McElvaney OJ, McMahon GT",
+   "author_count": 2,
+   "doi": "10.1056/NEJMp2612756",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43244807",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Surrogacy and Abortion in the United States - What's in the Contract?",
+   "title_zh": "美国的代孕和堕胎——合同中都写了些什么？",
+   "summary_en": "",
+   "summary_zh": "【研究论文】N Engl J Med 刊载。原文未附结构化摘要。",
+   "citation": "N Engl J Med. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43244807/",
+   "date": "2026-12-26",
+   "authors": "Watson K",
+   "author_count": 1,
+   "doi": "10.1056/NEJMp2613404",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
    "pmid": "43240565",
    "journal": "Cell",
    "journal_abbr": "Cell",
@@ -571,13 +803,16 @@
     "Journal Article"
    ],
    "mesh": [
-    "Humans",
     "Animals",
+    "Humans",
+    "Bile Acids and Salts",
     "Ceramides",
-    "Bile Acids and Salts"
+    "Non-alcoholic Fatty Liver Disease",
+    "Gastrointestinal Microbiome",
+    "Enzymes"
    ],
    "departments": [
-    "综合"
+    "消化器"
    ]
   },
   {
@@ -1896,17 +2131,16 @@
    "title_en": "What to Know About ACOG's Updated Menopause Management Guidelines.",
    "title_zh": "关于美国妇产科医师学会（ACOG）更新的更年期管理指南，您需要了解些什么。",
    "summary_en": "",
-   "summary_zh": "【评论】JAMA 刊载。原文未附结构化摘要。",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
    "citation": "JAMA. 2026",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43231567/",
    "date": "2026-12-23",
    "authors": "Schweitzer K",
    "author_count": 1,
    "doi": "10.1001/jama.2026.23877",
-   "study_type": "评论",
+   "study_type": "",
    "pubtypes": [
-    "Journal Article",
-    "Comment"
+    "News"
    ],
    "mesh": [],
    "departments": [
@@ -2157,9 +2391,9 @@
    "authors": "",
    "author_count": 0,
    "doi": "10.1001/jama.2025.16145",
-   "study_type": "研究论文",
+   "study_type": "",
    "pubtypes": [
-    "Journal Article"
+    "Webcast"
    ],
    "mesh": [],
    "departments": [
@@ -2765,8 +2999,7 @@
    "study_type": "I 期临床试验",
    "pubtypes": [
     "Clinical Trial, Phase I",
-    "Journal Article",
-    "Comment"
+    "Journal Article"
    ],
    "mesh": [
     "Adult",
@@ -2791,16 +3024,17 @@
    "title_en": "Medical Countermeasures for Radionuclide Internal Contamination.",
    "title_zh": "放射性核素体内污染的医学应对措施",
    "summary_en": "",
-   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "summary_zh": "【述评】JAMA 刊载。原文未附结构化摘要。",
    "citation": "JAMA. 2026; 336(24): 2225-2227",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43013278/",
    "date": "2026-12-22",
    "authors": "Chang A, Iddins CJ, Lewis RJ",
    "author_count": 3,
    "doi": "10.1001/jama.2026.21948",
-   "study_type": "研究论文",
+   "study_type": "述评",
    "pubtypes": [
-    "Journal Article"
+    "Editorial",
+    "Comment"
    ],
    "mesh": [],
    "departments": [
@@ -2874,16 +3108,17 @@
    "title_en": "The ISCHEMIA Trial a Decade Later-What Have We Learned?",
    "title_zh": "十年后的缺血试验--我们学到了什么？",
    "summary_en": "",
-   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "summary_zh": "【述评】JAMA 刊载。原文未附结构化摘要。",
    "citation": "JAMA. 2026; 336(24): 2223-2224",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42998241/",
    "date": "2026-12-22",
    "authors": "Cutlip DE, Yeh RW",
    "author_count": 2,
    "doi": "10.1001/jama.2026.23003",
-   "study_type": "研究论文",
+   "study_type": "述评",
    "pubtypes": [
-    "Journal Article"
+    "Editorial",
+    "Comment"
    ],
    "mesh": [],
    "departments": [
@@ -4272,7 +4507,7 @@
    "doi": "10.1001/jama.2026.27447",
    "study_type": "",
    "pubtypes": [
-    "Conference Proceedings"
+    "Webcast"
    ],
    "mesh": [],
    "departments": [
@@ -7124,9 +7359,9 @@
    "authors": "",
    "author_count": 0,
    "doi": "10.1001/jama.2025.16137",
-   "study_type": "研究论文",
+   "study_type": "",
    "pubtypes": [
-    "Journal Article"
+    "Webcast"
    ],
    "mesh": [],
    "departments": [

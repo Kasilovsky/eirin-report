@@ -1,0 +1,241 @@
+{
+ "schema_version": 1,
+ "date": "2026-12-29",
+ "generated_at": "2026-12-29T07:58:11+00:00",
+ "provider": "deepseek-chat",
+ "degraded": false,
+ "window_days": 3,
+ "count": 10,
+ "items": [
+  {
+   "pmid": "43112881",
+   "journal": "Lancet",
+   "date": "2027-12-19",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43112881/",
+   "title_en": "Efficacy and safety of amlitelimab, a non-depleting anti-OX40 ligand antibody, as monotherapy in moderate-to-severe atopic dermatitis: results from the COAST-1 and COAST-2 randomised phase 3 trials.",
+   "study_type": "随机对照试验",
+   "departments": [
+    "儿科"
+   ],
+   "title_zh": "Amlitelimab（非耗竭性抗OX40L抗体）单药治疗中重度特应性皮炎：COAST-1与COAST-2随机3期试验结果",
+   "one_liner": "两项3期试验中，amlitelimab单药治疗24周可改善中重度特应性皮炎。",
+   "key_finding": "COAST-1中，每4周和每12周给药组分别有21%和23%的患者达到vIGA-AD 0或1，安慰剂组为9%；COAST-2中分别为25%、26%和15%。",
+   "why_it_matters": "为不愿或不能使用其他系统治疗的中重度特应性皮炎患者提供了一种新的单药选择，且每12周给药方案也有获益。",
+   "clinical_note": "纳入12岁及以上、EASI≥16、vIGA-AD 3或4的患者；摘要未给出安全性数据。",
+   "evidence": "两项24周随机双盲安慰剂对照3期试验，共1190例，15-16国",
+   "tags": [
+    "皮肤科",
+    "特应性皮炎",
+    "生物制剂"
+   ],
+   "confidence": "high"
+  },
+  {
+   "pmid": "43014326",
+   "journal": "Lancet",
+   "date": "2027-12-19",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43014326/",
+   "title_en": "Trevogrumab (anti-GDF8) with or without garetosmab (anti-activin A) for prevention of muscle loss during semaglutide-induced weight reduction in people with obesity (COURAGE): a two-part, phase 2, double-blind, placebo-controlled, randomised trial.",
+   "study_type": "随机对照试验",
+   "departments": [
+    "内分泌/代谢"
+   ],
+   "title_zh": "Trevogrumab（抗GDF8）联合或不联合garetosmab（抗activin A）预防semaglutide减重期间的肌肉流失（COURAGE）：两部分2期双盲安慰剂对照随机试验",
+   "one_liner": "在semaglutide减重期间，加用trevogrumab可减少瘦体重流失。",
+   "key_finding": "A部分第26周，semaglutide+安慰剂组瘦体重下降6.6%；加trevogrumab 200mg、400mg及400mg+garetosmab的估计治疗差异分别为+3.1%、+2.7%、+4.5%。",
+   "why_it_matters": "GLP-1受体激动剂减重伴随明显肌肉流失，联合抗GDF8抗体可能保留瘦体重，但需进一步验证临床意义。",
+   "clinical_note": "美国60个中心，18-80岁、BMI≥30的肥胖人群；摘要未给出安全性完整数据。",
+   "evidence": "两部分2期双盲安慰剂对照随机试验，975例，美国60中心",
+   "tags": [
+    "内分泌科",
+    "肥胖",
+    "肌肉减少"
+   ],
+   "confidence": "high"
+  },
+  {
+   "pmid": "42785338",
+   "journal": "Lancet",
+   "date": "2027-12-19",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42785338/",
+   "title_en": "Faecal microbiota transplantation in irritable bowel syndrome (REFIT2): a randomised, double-blind, placebo-controlled, phase 3 trial.",
+   "study_type": "随机对照试验",
+   "departments": [
+    "移植"
+   ],
+   "title_zh": "粪菌移植治疗肠易激综合征（REFIT2）：随机双盲安慰剂对照3期试验",
+   "one_liner": "粪菌移植对肠易激综合征未见临床获益。",
+   "key_finding": "90天时IBS-SSS评分改善≥75分的比例：供体粪菌组40%（119例），安慰剂组38%（57例），绝对差异1.9个百分点（95% CI -8.1至12.0；p=0.76）。",
+   "why_it_matters": "提示单纯调节肠道菌群可能不足以改善IBS症状，为临床不推荐常规使用粪菌移植治疗IBS提供证据。",
+   "clinical_note": "挪威5家医院，18-65岁中重度IBS（Rome IV，IBS-SSS≥175）；单次直肠灌肠给药。",
+   "evidence": "随机双盲安慰剂对照3期试验，450例，挪威5家医院",
+   "tags": [
+    "消化内科",
+    "肠易激综合征",
+    "粪菌移植"
+   ],
+   "confidence": "high"
+  },
+  {
+   "pmid": "43160238",
+   "journal": "Lancet",
+   "date": "2027-12-19",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43160238/",
+   "title_en": "Ending violence against women: focusing on early intervention and prevention with boys and men.",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ],
+   "title_zh": "终结针对女性的暴力：聚焦于男孩和男性的早期干预与预防",
+   "one_liner": "摘要未给出结果。",
+   "key_finding": "摘要未给出结果",
+   "why_it_matters": "摘要未提供研究设计与数据，无法评估其临床或公共卫生意义。",
+   "clinical_note": "",
+   "evidence": "摘要未提供研究设计及样本量",
+   "tags": [
+    "公共卫生",
+    "暴力预防"
+   ],
+   "confidence": "low"
+  },
+  {
+   "pmid": "43112879",
+   "journal": "Lancet",
+   "date": "2027-12-19",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43112879/",
+   "title_en": "OX40-OX40 ligand axis in atopic dermatitis: a compelling pathway still seeking its place.",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ],
+   "title_zh": "特应性皮炎中的 OX40-OX40 ligand 轴：一条引人关注但仍待定位的通路",
+   "one_liner": "摘要未给出结果，无法概括结论",
+   "key_finding": "摘要未给出结果",
+   "why_it_matters": "摘要未提供数据，无法评估该通路对特应性皮炎诊疗的意义",
+   "clinical_note": "",
+   "evidence": "摘要缺失，无法判断研究设计",
+   "tags": [
+    "皮肤科",
+    "特应性皮炎",
+    "免疫治疗"
+   ],
+   "confidence": "low"
+  },
+  {
+   "pmid": "43044617",
+   "journal": "Lancet",
+   "date": "2027-12-19",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43044617/",
+   "title_en": "Natural ligand-based CAR T-cell therapy targeting BCMA and TACI for relapsed or refractory multiple myeloma (TriPRIL): a non-randomised, phase 1, first-in-human trial.",
+   "study_type": "I 期临床试验",
+   "departments": [
+    "肿瘤"
+   ],
+   "title_zh": "基于天然配体的 BCMA/TACI 双靶点 CAR T 细胞治疗复发或难治性多发性骨髓瘤（TriPRIL）：非随机 I 期首次人体试验",
+   "one_liner": "TriPRIL 双靶点 CAR T 安全性可接受，推荐 II 期剂量为 3·0 × 108 细胞",
+   "key_finding": "15 例输注，两剂量均无剂量限制性毒性；CRS 13 例（87%，95% CI 60-98）均为 1-2 级；无治疗相关死亡；推荐 II 期剂量 3·0 × 108 细胞",
+   "why_it_matters": "为既往接受过 BCMA 靶向 CAR T 后复发的骨髓瘤患者提供新选择，需更大样本验证疗效",
+   "clinical_note": "单中心、样本量小、非随机；9/15 曾接受 BCMA CAR T，随访尚短",
+   "evidence": "I 期开放标签剂量递增/扩展，15 例输注，美国单中心",
+   "tags": [
+    "血液科",
+    "多发性骨髓瘤",
+    "CAR T 细胞治疗"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "pmid": "43044616",
+   "journal": "Lancet",
+   "date": "2027-12-19",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43044616/",
+   "title_en": "APRIL-based CAR T-cell targeting of BCMA and TACI in multiple myeloma.",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ],
+   "title_zh": "靶向 BCMA 和 TACI 的 APRIL 基 CAR T 细胞治疗多发性骨髓瘤",
+   "one_liner": "摘要未给出结果，无法概括结论",
+   "key_finding": "摘要未给出结果",
+   "why_it_matters": "摘要未提供数据，无法评估其临床意义",
+   "clinical_note": "",
+   "evidence": "摘要缺失，无法判断研究设计",
+   "tags": [
+    "血液科",
+    "多发性骨髓瘤",
+    "CAR T 细胞治疗"
+   ],
+   "confidence": "low"
+  },
+  {
+   "pmid": "42982077",
+   "journal": "Lancet",
+   "date": "2027-12-19",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42982077/",
+   "title_en": "Retinoblastoma.",
+   "study_type": "综述",
+   "departments": [
+    "肿瘤",
+    "眼科"
+   ],
+   "title_zh": "视网膜母细胞瘤",
+   "one_liner": "视网膜母细胞瘤多可治愈，但全球诊疗差距显著",
+   "key_finding": "主要由 RB1 双等位基因失活驱动；不足 2% 无 RB1 致病变异，其中约半数有 MYCN 扩增；低社会人口指数地区负担与死亡率最高",
+   "why_it_matters": "治疗转向保眼策略（动脉内、玻璃体内、前房内化疗），需推动早诊与公平可及的优质医疗",
+   "clinical_note": "综述性 Seminar，强调多学科协作与全球健康公平",
+   "evidence": "综述（Seminar），无原始样本量",
+   "tags": [
+    "眼科",
+    "儿童肿瘤",
+    "全球健康"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "pmid": "42785337",
+   "journal": "Lancet",
+   "date": "2027-12-19",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42785337/",
+   "title_en": "Healthy donor faecal microbiota transplantation in irritable bowel syndrome: interpreting negative findings.",
+   "study_type": "研究论文",
+   "departments": [
+    "移植"
+   ],
+   "title_zh": "健康供体粪菌移植治疗肠易激综合征：如何解读阴性结果",
+   "one_liner": "摘要未给出结果，无法判断粪菌移植对肠易激综合征的疗效。",
+   "key_finding": "摘要未给出结果",
+   "why_it_matters": "阴性结果提示粪菌移植在肠易激综合征中可能无效，但需结合原文数据解读。",
+   "clinical_note": "",
+   "evidence": "摘要未提供研究设计与样本量",
+   "tags": [
+    "消化内科",
+    "肠易激综合征",
+    "粪菌移植"
+   ],
+   "confidence": "low"
+  },
+  {
+   "pmid": "43245243",
+   "journal": "JAMA",
+   "date": "2026-12-28",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43245243/",
+   "title_en": "Posterior Wall Isolation Added to Pulmonary Vein Isolation in Patients With Persistent AF.",
+   "study_type": "研究论文",
+   "departments": [
+    "呼吸器"
+   ],
+   "title_zh": "持续性房颤患者肺静脉隔离基础上加做后壁隔离",
+   "one_liner": "摘要未给出结果，无法判断加做后壁隔离是否获益。",
+   "key_finding": "摘要未给出结果",
+   "why_it_matters": "后壁隔离能否改善持续性房颤消融结局，需看原文主要终点数据。",
+   "clinical_note": "",
+   "evidence": "摘要未提供研究设计与样本量",
+   "tags": [
+    "心内科",
+    "心房颤动",
+    "导管消融"
+   ],
+   "confidence": "low"
+  }
+ ]
+}

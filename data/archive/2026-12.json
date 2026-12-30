@@ -1,13 +1,124 @@
 {
  "schema_version": 2,
  "month": "2026-12",
- "count": 837,
+ "count": 845,
  "articles": [
+  {
+   "pmid": "43253175",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Incorrect Information on Secondary Outcomes.",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43253175/",
+   "date": "2026-12-29",
+   "doi": "10.1001/jama.2026.19241",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43253165",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "A 22-Year-Old With Chronic Cough and Pulmonary Cavitation.",
+   "title_zh": "一名22岁患有慢性咳嗽和肺空洞的患者。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43253165/",
+   "date": "2026-12-29",
+   "authors": "Guo TW, Matelski A, Motzer AR",
+   "doi": "10.1001/jama.2026.25362",
+   "study_type": "研究论文",
+   "departments": [
+    "呼吸器"
+   ]
+  },
+  {
+   "pmid": "43253164",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Incidence of Venous Thromboembolism After Admission to Postacute Skilled Nursing Facility.",
+   "title_zh": "入住急性期后专业护理机构后的静脉血栓栓塞发生率。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43253164/",
+   "date": "2026-12-29",
+   "authors": "Shi S, Kim EG, Chung E, Park CM, Berry SD, Kim DH",
+   "doi": "10.1001/jama.2026.26934",
+   "study_type": "研究论文",
+   "departments": [
+    "血液"
+   ]
+  },
+  {
+   "pmid": "43253162",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Permissive Blood Pressure Targets and Norms in Pediatric Critical Care.",
+   "title_zh": "儿科重症监护中的宽容性血压目标和标准。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43253162/",
+   "date": "2026-12-29",
+   "authors": "Joffe AR, deCaen AR",
+   "doi": "10.1001/jama.2026.26786",
+   "study_type": "研究论文",
+   "departments": [
+    "儿科",
+    "麻醉/重症"
+   ]
+  },
+  {
+   "pmid": "43253159",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Permissive Blood Pressure Targets and Norms in Pediatric Critical Care-Reply.",
+   "title_zh": "儿科重症监护中的宽容性血压目标和标准——答复。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43253159/",
+   "date": "2026-12-29",
+   "authors": "Inwald DP, Ray S, Mouncey PR",
+   "doi": "10.1001/jama.2026.26789",
+   "study_type": "研究论文",
+   "departments": [
+    "儿科",
+    "麻醉/重症"
+   ]
+  },
+  {
+   "pmid": "43253155",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Dying of Neglect.",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43253155/",
+   "date": "2026-12-29",
+   "authors": "Mangurian C",
+   "doi": "10.1001/jama.2026.26949",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43253153",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Incorrect Author Middle Initial.",
+   "title_zh": "作者中间名的首字母缩写不正确。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43253153/",
+   "date": "2026-12-29",
+   "doi": "10.1001/jama.2026.19239",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
   {
    "pmid": "43245243",
    "journal": "JAMA",
    "journal_abbr": "JAMA",
    "title_en": "Posterior Wall Isolation Added to Pulmonary Vein Isolation in Patients With Persistent AF.",
+   "title_zh": "持续性房颤患者肺静脉隔离基础上加做后壁隔离",
    "citation": "JAMA. 2026",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43245243/",
    "date": "2026-12-28",
@@ -23,7 +134,7 @@
    "journal": "JAMA",
    "journal_abbr": "JAMA",
    "title_en": "Posterior Wall Isolation Added to Pulmonary Vein Isolation in Patients With Persistent AF.",
-   "title_zh": "在持续性房颤患者中，在肺静脉隔离的基础上增加后壁隔离。",
+   "title_zh": "持续性房颤患者肺静脉隔离基础上加做后壁隔离",
    "citation": "JAMA. 2026",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43245241/",
    "date": "2026-12-28",
@@ -72,7 +183,7 @@
    "journal": "JAMA",
    "journal_abbr": "JAMA",
    "title_en": "Posterior Wall Isolation Added to Pulmonary Vein Isolation in Patients With Persistent AF.",
-   "title_zh": "在持续性房颤患者中，在肺静脉隔离的基础上增加后壁隔离。",
+   "title_zh": "持续性房颤患者肺静脉隔离基础上加做后壁隔离",
    "citation": "JAMA. 2026",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43245231/",
    "date": "2026-12-28",
@@ -88,6 +199,7 @@
    "journal": "JAMA",
    "journal_abbr": "JAMA",
    "title_en": "Acute Pulmonary Embolism Evaluation and Treatment.",
+   "title_zh": "急性肺栓塞的评估与治疗",
    "citation": "JAMA. 2026",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43245224/",
    "date": "2026-12-28",
@@ -99,10 +211,27 @@
    ]
   },
   {
+   "pmid": "43250684",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "A multi-tissue map reveals shared and context-dependent associations with human protein abundance.",
+   "title_zh": "一张多组织图谱揭示了与人类蛋白质丰度的共同关联和依赖于具体情况的关联。",
+   "citation": "Cell. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43250684/",
+   "date": "2026-12-28",
+   "authors": "Fang H, Jiang L, da Veiga Leprevost F, Jian R, Glinos D, Lappalainen T",
+   "doi": "10.1016/j.cell.2026.12.001",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
    "pmid": "43244819",
    "journal": "New England Journal of Medicine",
    "journal_abbr": "N Engl J Med",
    "title_en": "Gallbladder Hydrops.",
+   "title_zh": "胆囊积水",
    "citation": "N Engl J Med. 2026",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43244819/",
    "date": "2026-12-26",

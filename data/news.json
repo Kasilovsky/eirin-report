@@ -1,8 +1,8 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-29T07:57:53+00:00",
+ "generated_at": "2026-12-30T07:43:56+00:00",
  "window_days": 180,
- "count": 2076,
+ "count": 2084,
  "journals": [
   {
    "abbr": "N Engl J Med",
@@ -17,7 +17,7 @@
   {
    "abbr": "JAMA",
    "name": "JAMA",
-   "count": 528
+   "count": 535
   },
   {
    "abbr": "BMJ",
@@ -32,7 +32,7 @@
   {
    "abbr": "Cell",
    "name": "Cell",
-   "count": 206
+   "count": 207
   },
   {
    "abbr": "Sci Transl Med",
@@ -42,8 +42,8 @@
  ],
  "failures": [],
  "stats": {
-  "translate_used": 14,
-  "cache_size": 1992,
+  "translate_used": 13,
+  "cache_size": 2000,
   "translate_fails": 5
  },
  "articles": [
@@ -315,6 +315,194 @@
    ]
   },
   {
+   "pmid": "43253175",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Incorrect Information on Secondary Outcomes.",
+   "title_zh": "",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43253175/",
+   "date": "2026-12-29",
+   "authors": "",
+   "author_count": 0,
+   "doi": "10.1001/jama.2026.19241",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article",
+    "Published Erratum"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43253165",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "A 22-Year-Old With Chronic Cough and Pulmonary Cavitation.",
+   "title_zh": "一名22岁患有慢性咳嗽和肺空洞的患者。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43253165/",
+   "date": "2026-12-29",
+   "authors": "Guo TW, Matelski A, Motzer AR",
+   "author_count": 3,
+   "doi": "10.1001/jama.2026.25362",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "呼吸器"
+   ]
+  },
+  {
+   "pmid": "43253164",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Incidence of Venous Thromboembolism After Admission to Postacute Skilled Nursing Facility.",
+   "title_zh": "入住急性期后专业护理机构后的静脉血栓栓塞发生率。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43253164/",
+   "date": "2026-12-29",
+   "authors": "Shi S, Kim EG, Chung E, Park CM, Berry SD, Kim DH",
+   "author_count": 6,
+   "doi": "10.1001/jama.2026.26934",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "血液"
+   ]
+  },
+  {
+   "pmid": "43253162",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Permissive Blood Pressure Targets and Norms in Pediatric Critical Care.",
+   "title_zh": "儿科重症监护中的宽容性血压目标和标准。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43253162/",
+   "date": "2026-12-29",
+   "authors": "Joffe AR, deCaen AR",
+   "author_count": 2,
+   "doi": "10.1001/jama.2026.26786",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "儿科",
+    "麻醉/重症"
+   ]
+  },
+  {
+   "pmid": "43253159",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Permissive Blood Pressure Targets and Norms in Pediatric Critical Care-Reply.",
+   "title_zh": "儿科重症监护中的宽容性血压目标和标准——答复。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43253159/",
+   "date": "2026-12-29",
+   "authors": "Inwald DP, Ray S, Mouncey PR",
+   "author_count": 3,
+   "doi": "10.1001/jama.2026.26789",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "儿科",
+    "麻醉/重症"
+   ]
+  },
+  {
+   "pmid": "43253155",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Dying of Neglect.",
+   "title_zh": "",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43253155/",
+   "date": "2026-12-29",
+   "authors": "Mangurian C",
+   "author_count": 1,
+   "doi": "10.1001/jama.2026.26949",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43253153",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Incorrect Author Middle Initial.",
+   "title_zh": "作者中间名的首字母缩写不正确。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43253153/",
+   "date": "2026-12-29",
+   "authors": "",
+   "author_count": 0,
+   "doi": "10.1001/jama.2026.19239",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article",
+    "Published Erratum"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43250684",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "A multi-tissue map reveals shared and context-dependent associations with human protein abundance.",
+   "title_zh": "一张多组织图谱揭示了与人类蛋白质丰度的共同关联和依赖于具体情况的关联。",
+   "summary_en": "Protein abundance is a key determinant of cellular phenotype, yet how genetic variation, sex, and age relate to protein variation across normal human organs remains incompletely mapped. Here, we quantify >10,000 proteins in 720 specimens across five Genotype-Tissue Expression (GTEx) tissues, characterizing inter-individual variation beyond tissue-averaged proteomes. Sex-associated differences, particularly among autosomal proteins, were highly tissue dependent, whereas age associations showed greater cross-tissue sharing. We identify nearly 2,000 cis-protein quantitative trait loci (cis-pQTLs) with broad cross-tissue sharing. Integration with matched transcriptomes reveals weak correspondence between inter-individual RNA and protein variation within tissues, indicating that RNA abundance a",
+   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "citation": "Cell. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43250684/",
+   "date": "2026-12-28",
+   "authors": "Fang H, Jiang L, da Veiga Leprevost F, Jian R, Glinos D, Lappalainen T",
+   "author_count": 11,
+   "doi": "10.1016/j.cell.2026.12.001",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
    "pmid": "43245243",
    "journal": "JAMA",
    "journal_abbr": "JAMA",
@@ -342,7 +530,7 @@
    "journal": "JAMA",
    "journal_abbr": "JAMA",
    "title_en": "Posterior Wall Isolation Added to Pulmonary Vein Isolation in Patients With Persistent AF.",
-   "title_zh": "在持续性房颤患者中，在肺静脉隔离的基础上增加后壁隔离。",
+   "title_zh": "持续性房颤患者肺静脉隔离基础上加做后壁隔离",
    "summary_en": "",
    "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
    "citation": "JAMA. 2026",
@@ -412,7 +600,7 @@
    "journal": "JAMA",
    "journal_abbr": "JAMA",
    "title_en": "Posterior Wall Isolation Added to Pulmonary Vein Isolation in Patients With Persistent AF.",
-   "title_zh": "在持续性房颤患者中，在肺静脉隔离的基础上增加后壁隔离。",
+   "title_zh": "持续性房颤患者肺静脉隔离基础上加做后壁隔离",
    "summary_en": "",
    "summary_zh": "【研究论文】JAMA 刊载。原文未附结构化摘要。",
    "citation": "JAMA. 2026",
@@ -7561,7 +7749,7 @@
    "title_en": "Toward a Healthier Future Through Obesity Prevention and Care: The JAMA Summit Report on Obesity.",
    "title_zh": "通过预防和治疗肥胖迈向更健康的未来：《JAMA》肥胖症峰会报告。",
    "summary_en": "IMPORTANCE: Obesity is one of the most difficult challenges of the modern era, affecting more than 1 billion people worldwide. Nearly half of US adults and 1 in 5 US children meet the medical definition of having obesity, with major consequences for cardiometabolic, kidney, hepatic, pulmonary, musculoskeletal, reproductive, oncologic, and mental health. Obesity also carries social and economic harms through stigma, discrimination, and bias. OBSERVATIONS: Drivers of the obesity epidemic include changes in food production and consumption accompanied by social, economic, and technological shifts that reduce food preparation, disrupt sleep, and decrease physical activity. The burden of these changes is not equally distributed, with higher obesity prevalence among socioeconomically disadvantage",
-   "summary_zh": "【评论】JAMA 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【评论】JAMA 刊载。原文未附结构化摘要。",
    "citation": "JAMA. 2026; 336(23): 2175-2185",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43042892/",
    "date": "2026-12-15",
@@ -27103,7 +27291,7 @@
    "title_en": "Autoantibody origins in lupus and upon recurrence post CAR-T therapy.",
    "title_zh": "狼疮中以及CAR-T治疗后复发时的自身抗体来源。",
    "summary_en": "Anti-CD19 chimeric antigen receptor (CAR)-T therapy induces profound remissions in lupus by depleting B cells, challenging the view that disease is sustained by long-lived plasma cells. Using molecular antibody tagging in mouse models of monogenic childhood-onset lupus, we show that autoantibody-producing plasma cells are short-lived and require continuous replenishment from T-bet-dependent precursors derived from long-lived B cell cohorts. The spleen is a major plasma cell reservoir, with perivascular enrichment observed in patients with lupus. Both anti-CD19 and anti-B-cell maturation antigen (BCMA) CAR-T therapies eliminate anti-DNA antibodies. Recurrent autoantibodies after anti-CD19 CAR-T therapy derive exclusively from newly generated B cells, whereas those following anti-BCMA CAR-T ",
-   "summary_zh": "【研究论文】Cell 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Cell 刊载。原文未附结构化摘要。",
    "citation": "Cell. 2026",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43072371/",
    "date": "2026-11-23",

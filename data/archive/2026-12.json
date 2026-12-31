@@ -1,8 +1,692 @@
 {
  "schema_version": 2,
  "month": "2026-12",
- "count": 845,
+ "count": 885,
  "articles": [
+  {
+   "pmid": "43244819",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Gallbladder Hydrops.",
+   "title_zh": "胆囊积水",
+   "citation": "N Engl J Med. 2026; 395(25): e40",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43244819/",
+   "date": "2026-12-31",
+   "authors": "Lu QC, Tu JF",
+   "doi": "10.1056/NEJMicm2610243",
+   "study_type": "病例报告",
+   "departments": [
+    "肾脏/泌尿"
+   ]
+  },
+  {
+   "pmid": "43244818",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "What Isn't Yours.",
+   "title_zh": "不属于您的东西。",
+   "citation": "N Engl J Med. 2026; 395(25): 2497-2499",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43244818/",
+   "date": "2026-12-31",
+   "authors": "DeForest A",
+   "doi": "10.1056/NEJMp2606877",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43244812",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "International Physicians and the U.S. Medical Workforce - A Vulnerable Pipeline.",
+   "title_zh": "国际医师和美国医疗队伍——一条脆弱的输送管道。",
+   "citation": "N Engl J Med. 2026; 395(25): 2493-2495",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43244812/",
+   "date": "2026-12-31",
+   "authors": "McElvaney OJ, McMahon GT",
+   "doi": "10.1056/NEJMp2612756",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43244807",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Surrogacy and Abortion in the United States - What's in the Contract?",
+   "title_zh": "美国的代孕和堕胎——合同中都写了些什么？",
+   "citation": "N Engl J Med. 2026; 395(25): 2495-2497",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43244807/",
+   "date": "2026-12-31",
+   "authors": "Watson K",
+   "doi": "10.1056/NEJMp2613404",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43258120",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Esophageal Cancer. Reply.",
+   "citation": "N Engl J Med. 2026; 395(25): 2595-2596",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43258120/",
+   "date": "2026-12-31",
+   "authors": "Smyth E, Lagergren J",
+   "doi": "10.1056/NEJMc2613553",
+   "study_type": "评论",
+   "departments": [
+    "肿瘤"
+   ]
+  },
+  {
+   "pmid": "43258119",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Esophageal Cancer.",
+   "citation": "N Engl J Med. 2026; 395(25): 2594-2595",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43258119/",
+   "date": "2026-12-31",
+   "authors": "Dominguez-Porras V, Ramos-Santillan V",
+   "doi": "10.1056/NEJMc2613553",
+   "study_type": "评论",
+   "departments": [
+    "肿瘤"
+   ]
+  },
+  {
+   "pmid": "43258118",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Outbreak of Severe Methemoglobinemia during Maritime Migration. Reply.",
+   "title_zh": "海上迁徙期间爆发重度高铁血红蛋白血症。答复。",
+   "citation": "N Engl J Med. 2026; 395(25): 2594",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43258118/",
+   "date": "2026-12-31",
+   "authors": "Bernasconi L, Lonati D, Locatelli CA",
+   "doi": "10.1056/NEJMc2613411",
+   "study_type": "评论",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43258117",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Outbreak of Severe Methemoglobinemia during Maritime Migration.",
+   "title_zh": "海上迁徙期间爆发重度高铁血红蛋白血症。",
+   "citation": "N Engl J Med. 2026; 395(25): 2593-2594",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43258117/",
+   "date": "2026-12-31",
+   "authors": "Pannu AK",
+   "doi": "10.1056/NEJMc2613411",
+   "study_type": "评论",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43258116",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Outbreak of Severe Methemoglobinemia during Maritime Migration.",
+   "title_zh": "海上迁徙期间爆发重度高铁血红蛋白血症。",
+   "citation": "N Engl J Med. 2026; 395(25): 2593",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43258116/",
+   "date": "2026-12-31",
+   "authors": "Pulin G, Serrachieri A, Oliveti A",
+   "doi": "10.1056/NEJMc2613411",
+   "study_type": "评论",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43258115",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Giredestrant plus Everolimus in Advanced Breast Cancer. Reply.",
+   "title_zh": "Giredestrant联合依维莫司治疗晚期乳腺癌。答复。",
+   "citation": "N Engl J Med. 2026; 395(25): 2592",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43258115/",
+   "date": "2026-12-31",
+   "authors": "Mayer EL, Tolaney SM, Rugo HS",
+   "doi": "10.1056/NEJMc2614033",
+   "study_type": "评论",
+   "departments": [
+    "肿瘤"
+   ]
+  },
+  {
+   "pmid": "43258114",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Giredestrant plus Everolimus in Advanced Breast Cancer.",
+   "title_zh": "Giredestrant联合依维莫司用于晚期乳腺癌。",
+   "citation": "N Engl J Med. 2026; 395(25): 2591-2592",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43258114/",
+   "date": "2026-12-31",
+   "authors": "Ozaki Y",
+   "doi": "10.1056/NEJMc2614033",
+   "study_type": "评论",
+   "departments": [
+    "肿瘤"
+   ]
+  },
+  {
+   "pmid": "43258113",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Anticoagulation for Atrial Fibrillation with Intermediate Stroke Risk. Reply.",
+   "citation": "N Engl J Med. 2026; 395(25): 2590-2591",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43258113/",
+   "date": "2026-12-31",
+   "authors": "Kim D, Yu HT, Joung B",
+   "doi": "10.1056/NEJMc2613881",
+   "study_type": "评论",
+   "departments": [
+    "循环器",
+    "神经",
+    "血液"
+   ]
+  },
+  {
+   "pmid": "43258112",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Anticoagulation for Atrial Fibrillation with Intermediate Stroke Risk.",
+   "citation": "N Engl J Med. 2026; 395(25): 2590",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43258112/",
+   "date": "2026-12-31",
+   "authors": "Zhang B",
+   "doi": "10.1056/NEJMc2613881",
+   "study_type": "评论",
+   "departments": [
+    "循环器",
+    "神经",
+    "血液"
+   ]
+  },
+  {
+   "pmid": "43258111",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Anticoagulation for Atrial Fibrillation with Intermediate Stroke Risk.",
+   "citation": "N Engl J Med. 2026; 395(25): 2589-2590",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43258111/",
+   "date": "2026-12-31",
+   "authors": "Muser D, Natale A, Santangeli P",
+   "doi": "10.1056/NEJMc2613881",
+   "study_type": "评论",
+   "departments": [
+    "循环器",
+    "神经",
+    "血液"
+   ]
+  },
+  {
+   "pmid": "43258110",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Anticoagulation for Atrial Fibrillation with Intermediate Stroke Risk.",
+   "citation": "N Engl J Med. 2026; 395(25): 2589",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43258110/",
+   "date": "2026-12-31",
+   "authors": "Singer DE",
+   "doi": "10.1056/NEJMc2613881",
+   "study_type": "评论",
+   "departments": [
+    "循环器",
+    "神经",
+    "血液"
+   ]
+  },
+  {
+   "pmid": "43258109",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Anticoagulation for Atrial Fibrillation with Intermediate Stroke Risk.",
+   "citation": "N Engl J Med. 2026; 395(25): 2589",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43258109/",
+   "date": "2026-12-31",
+   "authors": "Garg J, Lakkireddy D",
+   "doi": "10.1056/NEJMc2613881",
+   "study_type": "评论",
+   "departments": [
+    "循环器",
+    "神经",
+    "血液"
+   ]
+  },
+  {
+   "pmid": "43258108",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Anticoagulation for Atrial Fibrillation with Intermediate Stroke Risk.",
+   "citation": "N Engl J Med. 2026; 395(25): 2588",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43258108/",
+   "date": "2026-12-31",
+   "authors": "Bergonti M, Conte G",
+   "doi": "10.1056/NEJMc2613881",
+   "study_type": "评论",
+   "departments": [
+    "循环器",
+    "神经",
+    "血液"
+   ]
+  },
+  {
+   "pmid": "43258107",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Harnessing the Potential of CPR to Save Lives - The RACE to Respond.",
+   "citation": "N Engl J Med. 2026; 395(25): 2583-2584",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43258107/",
+   "date": "2026-12-31",
+   "authors": "Perman SM, Abella BS",
+   "doi": "10.1056/NEJMe2614337",
+   "study_type": "述评",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43258106",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Case 37-2026: A 66-Year-Old Woman with Fever, Headache, and Altered Mental Status.",
+   "citation": "N Engl J Med. 2026; 395(25): 2571-2579",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43258106/",
+   "date": "2026-12-31",
+   "authors": "Commissaris CV, Kelly HR, Hobbs GS, Meehan CP, Stonhill MA",
+   "doi": "10.1056/NEJMcpc2603189",
+   "study_type": "病例报告",
+   "departments": [
+    "精神"
+   ]
+  },
+  {
+   "pmid": "43258105",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Amlodipine-Induced Gingival Overgrowth.",
+   "citation": "N Engl J Med. 2026; 395(25): e41",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43258105/",
+   "date": "2026-12-31",
+   "authors": "Nural A, Orhan AL",
+   "doi": "10.1056/NEJMicm2611994",
+   "study_type": "病例报告",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43258104",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Copper Deficiency Mimicking Myelodysplastic Neoplasm.",
+   "citation": "N Engl J Med. 2026; 395(25): 2570",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43258104/",
+   "date": "2026-12-31",
+   "authors": "Wirk B, Anderson MR",
+   "doi": "10.1056/NEJMicm2609831",
+   "study_type": "病例报告",
+   "departments": [
+    "肿瘤"
+   ]
+  },
+  {
+   "pmid": "43258103",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Pericarditis.",
+   "citation": "N Engl J Med. 2026; 395(25): 2554-2569",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43258103/",
+   "date": "2026-12-31",
+   "authors": "Wang TKM, Imazio M, Klein AL",
+   "doi": "10.1056/NEJMra2604654",
+   "study_type": "综述",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43258102",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Zidesamtinib in Previously Treated ROS1 Fusion-Positive Non-Small-Cell Lung Cancer.",
+   "citation": "N Engl J Med. 2026; 395(25): 2525-2537",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43258102/",
+   "date": "2026-12-31",
+   "authors": "Drilon A, Cho BC, Lin JJ, Solomon BJ, Lin CC, de Langen AJ",
+   "doi": "10.1056/NEJMoa2511031",
+   "study_type": "II 期临床试验",
+   "departments": [
+    "肿瘤",
+    "呼吸器"
+   ]
+  },
+  {
+   "pmid": "43001758",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Community and EMS Interventions to Improve Survival in Cardiac Arrest.",
+   "title_zh": "提高心脏骤停生存率的社区和EMS干预措施。",
+   "citation": "N Engl J Med. 2026; 395(25): 2514-2524",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43001758/",
+   "date": "2026-12-31",
+   "authors": "Malta Hansen C, Krychtiuk KA, Starks MA, Al-Khalidi HR, Mark DB, Monk L",
+   "doi": "10.1056/NEJMoa2612757",
+   "study_type": "随机对照试验",
+   "departments": [
+    "循环器",
+    "呼吸器"
+   ]
+  },
+  {
+   "pmid": "43001732",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Hyperaldosteronism Remission after Extended Aldosterone Synthase Inhibition.",
+   "title_zh": "延长醛固酮合酶抑制后醛固酮增多症缓解",
+   "citation": "N Engl J Med. 2026; 395(25): 2585-2588",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43001732/",
+   "date": "2026-12-31",
+   "authors": "Brown MJ, Turcu AF, Sam R, Kirschner LS, Hamidi O, Eren A",
+   "doi": "10.1056/NEJMc2611265",
+   "study_type": "通信",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "42970708",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "TAVR in Patients with Moderate Aortic Stenosis with At-Risk Features.",
+   "title_zh": "具有高危特征的中度主动脉瓣狭窄患者的TAVR",
+   "citation": "N Engl J Med. 2026; 395(25): 2501-2513",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42970708/",
+   "date": "2026-12-31",
+   "authors": "Généreux P, Makkar RR, Pibarot P, Bax JJ, Lindman BR, Muhammad K",
+   "doi": "10.1056/NEJMoa2607326",
+   "study_type": "随机对照试验",
+   "departments": [
+    "循环器"
+   ]
+  },
+  {
+   "pmid": "42970704",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Management of Moderate Aortic Stenosis in Older Adults - The P in PICOT.",
+   "title_zh": "老年人中度主动脉瓣狭窄的管理——PICOT中的P",
+   "citation": "N Engl J Med. 2026; 395(25): 2581-2582",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42970704/",
+   "date": "2026-12-31",
+   "authors": "Otto CM",
+   "doi": "10.1056/NEJMe2613400",
+   "study_type": "述评",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "42904878",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Retatrutide Once Weekly for Treatment of Obstructive Sleep Apnea.",
+   "citation": "N Engl J Med. 2026; 395(25): 2538-2553",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42904878/",
+   "date": "2026-12-31",
+   "authors": "Grunstein RR, Somers VK, Azarbarzin A, Malhotra A, Sands SA, Lucey BP",
+   "doi": "10.1056/NEJMoa2611477",
+   "study_type": "随机对照试验",
+   "departments": [
+    "内分泌/代谢"
+   ]
+  },
+  {
+   "pmid": "43258555",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "A multi-tissue genomic resource for amyotrophic lateral sclerosis.",
+   "citation": "Cell. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43258555/",
+   "date": "2026-12-30",
+   "authors": "Humphrey J, Oku A, Byrska-Bishop M, Basile AO, Evani US, Corvelo A",
+   "doi": "10.1016/j.cell.2026.11.039",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43258123",
+   "journal": "New England Journal of Medicine",
+   "journal_abbr": "N Engl J Med",
+   "title_en": "Medicare and Multicancer Screening Tests - Coverage before Proof?",
+   "citation": "N Engl J Med. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43258123/",
+   "date": "2026-12-30",
+   "authors": "Tibau A, Kesselheim AS, Hwang TJ",
+   "doi": "10.1056/NEJMp2613930",
+   "study_type": "研究论文",
+   "departments": [
+    "肿瘤"
+   ]
+  },
+  {
+   "pmid": "43257707",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Incomplete Conflict of Interest Disclosures.",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43257707/",
+   "date": "2026-12-30",
+   "doi": "10.1001/jama.2026.29458",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43257706",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Autonomous AI vs AI-Supported Physicians.",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43257706/",
+   "date": "2026-12-30",
+   "authors": "Reece S",
+   "doi": "10.1001/jama.2026.24966",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43257704",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Autonomous AI vs AI-Supported Physicians-Reply.",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43257704/",
+   "date": "2026-12-30",
+   "authors": "Emanuel EJ, Baker-Butler A",
+   "doi": "10.1001/jama.2026.24984",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43257702",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Autonomous AI vs AI-Supported Physicians.",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43257702/",
+   "date": "2026-12-30",
+   "authors": "Russell SW, Baker KR, Garibaldi BT",
+   "doi": "10.1001/jama.2026.24978",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43257700",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Autonomous AI vs AI-Supported Physicians.",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43257700/",
+   "date": "2026-12-30",
+   "authors": "Bera K, Ramaiya NH, Tirumani SH",
+   "doi": "10.1001/jama.2026.24969",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43257699",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Autonomous AI vs AI-Supported Physicians.",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43257699/",
+   "date": "2026-12-30",
+   "authors": "Underwood W",
+   "doi": "10.1001/jama.2026.24972",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43257698",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Autonomous AI vs AI-Supported Physicians.",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43257698/",
+   "date": "2026-12-30",
+   "authors": "Kuhn TW",
+   "doi": "10.1001/jama.2026.27164",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43257697",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Autonomous AI vs AI-Supported Physicians.",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43257697/",
+   "date": "2026-12-30",
+   "authors": "Hoyt R, Mathur P, Chang A",
+   "doi": "10.1001/jama.2026.24981",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43257696",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Autonomous AI vs AI-Supported Physicians.",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43257696/",
+   "date": "2026-12-30",
+   "authors": "Morreim H",
+   "doi": "10.1001/jama.2026.24975",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43257695",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Corrections to Data and Incomplete Conflict of Interest Disclosure.",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43257695/",
+   "date": "2026-12-30",
+   "doi": "10.1001/jama.2026.29030",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43257694",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Autonomous AI vs AI-Supported Physicians.",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43257694/",
+   "date": "2026-12-30",
+   "authors": "Stefanacci RG, Wasserman M",
+   "doi": "10.1001/jama.2026.24963",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43257645",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Who Decides? Courts, Parents, and Severe Congenital Anomalies.",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43257645/",
+   "date": "2026-12-30",
+   "authors": "Olive A, Watson K, Lappen JR, Kodish E",
+   "doi": "10.1001/jama.2026.27280",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43257603",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "Popular Medical Information.",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43257603/",
+   "date": "2026-12-30",
+   "doi": "10.1001/jama.2026.20895",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43257590",
+   "journal": "JAMA",
+   "journal_abbr": "JAMA",
+   "title_en": "What Is Postherpetic Neuralgia?",
+   "citation": "JAMA. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43257590/",
+   "date": "2026-12-30",
+   "authors": "Walter KL",
+   "doi": "10.1001/jama.2026.25911",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
   {
    "pmid": "43253175",
    "journal": "JAMA",
@@ -221,70 +905,6 @@
    "date": "2026-12-28",
    "authors": "Fang H, Jiang L, da Veiga Leprevost F, Jian R, Glinos D, Lappalainen T",
    "doi": "10.1016/j.cell.2026.12.001",
-   "study_type": "研究论文",
-   "departments": [
-    "综合"
-   ]
-  },
-  {
-   "pmid": "43244819",
-   "journal": "New England Journal of Medicine",
-   "journal_abbr": "N Engl J Med",
-   "title_en": "Gallbladder Hydrops.",
-   "title_zh": "胆囊积水",
-   "citation": "N Engl J Med. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43244819/",
-   "date": "2026-12-26",
-   "authors": "Lu QC, Tu JF",
-   "doi": "10.1056/NEJMicm2610243",
-   "study_type": "病例报告",
-   "departments": [
-    "肾脏/泌尿"
-   ]
-  },
-  {
-   "pmid": "43244818",
-   "journal": "New England Journal of Medicine",
-   "journal_abbr": "N Engl J Med",
-   "title_en": "What Isn't Yours.",
-   "title_zh": "不属于您的东西。",
-   "citation": "N Engl J Med. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43244818/",
-   "date": "2026-12-26",
-   "authors": "DeForest A",
-   "doi": "10.1056/NEJMp2606877",
-   "study_type": "研究论文",
-   "departments": [
-    "综合"
-   ]
-  },
-  {
-   "pmid": "43244812",
-   "journal": "New England Journal of Medicine",
-   "journal_abbr": "N Engl J Med",
-   "title_en": "International Physicians and the U.S. Medical Workforce - A Vulnerable Pipeline.",
-   "title_zh": "国际医师和美国医疗队伍——一条脆弱的输送管道。",
-   "citation": "N Engl J Med. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43244812/",
-   "date": "2026-12-26",
-   "authors": "McElvaney OJ, McMahon GT",
-   "doi": "10.1056/NEJMp2612756",
-   "study_type": "研究论文",
-   "departments": [
-    "综合"
-   ]
-  },
-  {
-   "pmid": "43244807",
-   "journal": "New England Journal of Medicine",
-   "journal_abbr": "N Engl J Med",
-   "title_en": "Surrogacy and Abortion in the United States - What's in the Contract?",
-   "title_zh": "美国的代孕和堕胎——合同中都写了些什么？",
-   "citation": "N Engl J Med. 2026",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43244807/",
-   "date": "2026-12-26",
-   "authors": "Watson K",
-   "doi": "10.1056/NEJMp2613404",
    "study_type": "研究论文",
    "departments": [
     "综合"

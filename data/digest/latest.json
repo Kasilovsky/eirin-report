@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "date": "2026-12-30",
- "generated_at": "2026-12-30T07:44:30+00:00",
+ "date": "2026-12-31",
+ "generated_at": "2026-12-31T07:47:25+00:00",
  "provider": "none",
  "degraded": true,
  "window_days": 3,
@@ -56,6 +56,64 @@
     "移植"
    ],
    "title_zh": "粪菌移植治疗肠易激综合征（REFIT2）：一项随机、双盲、安慰剂对照的III期试验。",
+   "one_liner": "",
+   "key_finding": "",
+   "why_it_matters": "",
+   "clinical_note": "",
+   "evidence": "",
+   "tags": [],
+   "confidence": "low"
+  },
+  {
+   "pmid": "43001758",
+   "journal": "N Engl J Med",
+   "date": "2026-12-31",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43001758/",
+   "title_en": "Community and EMS Interventions to Improve Survival in Cardiac Arrest.",
+   "study_type": "随机对照试验",
+   "departments": [
+    "循环器",
+    "呼吸器"
+   ],
+   "title_zh": "提高心脏骤停生存率的社区和EMS干预措施。",
+   "one_liner": "",
+   "key_finding": "",
+   "why_it_matters": "",
+   "clinical_note": "",
+   "evidence": "",
+   "tags": [],
+   "confidence": "low"
+  },
+  {
+   "pmid": "42970708",
+   "journal": "N Engl J Med",
+   "date": "2026-12-31",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42970708/",
+   "title_en": "TAVR in Patients with Moderate Aortic Stenosis with At-Risk Features.",
+   "study_type": "随机对照试验",
+   "departments": [
+    "循环器"
+   ],
+   "title_zh": "具有高危特征的中度主动脉瓣狭窄患者的TAVR",
+   "one_liner": "",
+   "key_finding": "",
+   "why_it_matters": "",
+   "clinical_note": "",
+   "evidence": "",
+   "tags": [],
+   "confidence": "low"
+  },
+  {
+   "pmid": "42904878",
+   "journal": "N Engl J Med",
+   "date": "2026-12-31",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42904878/",
+   "title_en": "Retatrutide Once Weekly for Treatment of Obstructive Sleep Apnea.",
+   "study_type": "随机对照试验",
+   "departments": [
+    "内分泌/代谢"
+   ],
+   "title_zh": "",
    "one_liner": "",
    "key_finding": "",
    "why_it_matters": "",
@@ -132,64 +190,6 @@
     "综合"
    ],
    "title_zh": "靶向多发性骨髓瘤中BCMA和TACI的APRIL介导的CAR T细胞。",
-   "one_liner": "",
-   "key_finding": "",
-   "why_it_matters": "",
-   "clinical_note": "",
-   "evidence": "",
-   "tags": [],
-   "confidence": "low"
-  },
-  {
-   "pmid": "42982077",
-   "journal": "Lancet",
-   "date": "2027-12-19",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42982077/",
-   "title_en": "Retinoblastoma.",
-   "study_type": "综述",
-   "departments": [
-    "肿瘤",
-    "眼科"
-   ],
-   "title_zh": "视网膜母细胞瘤。",
-   "one_liner": "",
-   "key_finding": "",
-   "why_it_matters": "",
-   "clinical_note": "",
-   "evidence": "",
-   "tags": [],
-   "confidence": "low"
-  },
-  {
-   "pmid": "42785337",
-   "journal": "Lancet",
-   "date": "2027-12-19",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42785337/",
-   "title_en": "Healthy donor faecal microbiota transplantation in irritable bowel syndrome: interpreting negative findings.",
-   "study_type": "研究论文",
-   "departments": [
-    "移植"
-   ],
-   "title_zh": "健康供体粪便微生物群移植治疗肠易激综合征：对阴性结果的解读。",
-   "one_liner": "",
-   "key_finding": "",
-   "why_it_matters": "",
-   "clinical_note": "",
-   "evidence": "",
-   "tags": [],
-   "confidence": "low"
-  },
-  {
-   "pmid": "43253165",
-   "journal": "JAMA",
-   "date": "2026-12-29",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43253165/",
-   "title_en": "A 22-Year-Old With Chronic Cough and Pulmonary Cavitation.",
-   "study_type": "研究论文",
-   "departments": [
-    "呼吸器"
-   ],
-   "title_zh": "一名22岁患有慢性咳嗽和肺空洞的患者。",
    "one_liner": "",
    "key_finding": "",
    "why_it_matters": "",

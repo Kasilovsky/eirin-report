@@ -1,0 +1,151 @@
+{
+ "schema_version": 2,
+ "month": "2027-01",
+ "count": 9,
+ "articles": [
+  {
+   "pmid": "43160237",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Reforming the global health architecture for true country ownership.",
+   "title_zh": "改革全球卫生架构，实现真正的国家自主权。",
+   "citation": "Lancet. 2027; 409(10574): 7-10",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43160237/",
+   "date": "2027-01-02",
+   "authors": "Merson M, Ratevosian J",
+   "doi": "10.1016/S0140-6736(26)02409-8",
+   "study_type": "研究论文",
+   "departments": [
+    "公共卫生"
+   ]
+  },
+  {
+   "pmid": "43148586",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Pathway to harm: health effects of third-country removals.",
+   "title_zh": "通往伤害的途径：遣返至第三国对健康的影响。",
+   "citation": "Lancet. 2027; 409(10574): 10-12",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43148586/",
+   "date": "2027-01-02",
+   "authors": "Lyons C, Heisler M, Shah PK, Cuneo CN",
+   "doi": "10.1016/S0140-6736(26)02404-9",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43112882",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Treatment targets in moderately-to-severely active ulcerative colitis (VERDICT): a phase 4, randomised controlled trial.",
+   "title_zh": "中度至重度活动性溃疡性结肠炎的治疗目标（VERDICT）：一项 4 期随机对照试验。",
+   "citation": "Lancet. 2027; 409(10574): 54-67",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43112882/",
+   "date": "2027-01-02",
+   "authors": "Jairath V, Colombel JF, D'Haens GR, Zou G, Sebastian S, Silverberg MS",
+   "doi": "10.1016/S0140-6736(26)02036-2",
+   "study_type": "随机对照试验",
+   "departments": [
+    "肾脏/泌尿"
+   ]
+  },
+  {
+   "pmid": "43112880",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Treatment targets in ulcerative colitis: how far to go?",
+   "title_zh": "溃疡性结肠炎的治疗目标：要达到什么程度？",
+   "citation": "Lancet. 2027; 409(10574): 5-7",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43112880/",
+   "date": "2027-01-02",
+   "authors": "Long MD, Herfarth H",
+   "doi": "10.1016/S0140-6736(26)02293-2",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43098156",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Treatment selection in mHSPC: lessons from the STOPCAP meta-analysis.",
+   "title_zh": "mHSPC 的治疗选择：来自 STOPCAP Meta 分析的经验教训。",
+   "citation": "Lancet. 2027; 409(10574): 4-5",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43098156/",
+   "date": "2027-01-02",
+   "authors": "McKenzie J, Sandhu S",
+   "doi": "10.1016/S0140-6736(26)01702-2",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43098155",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Identifying which patients with metastatic hormone-sensitive prostate cancer benefit most from androgen receptor pathway inhibitors (STOPCAP): a systematic review and meta-analysis of individual participant data.",
+   "title_zh": "确定哪些患有转移性激素敏感性前列腺癌的患者从雄激素受体通路抑制剂中获益最大（STOPCAP）：对个体参与者数据的系统综述和荟萃分析。",
+   "citation": "Lancet. 2027; 409(10574): 41-53",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43098155/",
+   "date": "2027-01-02",
+   "authors": "Fisher DJ, Rydzewska LH, Godolphin PJ, Vale CL, Burdett S, Agarwal N",
+   "doi": "10.1016/S0140-6736(26)01483-2",
+   "study_type": "Meta 分析",
+   "departments": [
+    "肿瘤"
+   ]
+  },
+  {
+   "pmid": "43025429",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Cangrelor for myocardial infarction-related cardiogenic shock.",
+   "title_zh": "坎格雷洛用于治疗心肌梗死相关的心源性休克。",
+   "citation": "Lancet. 2027; 409(10574): 2-3",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43025429/",
+   "date": "2027-01-02",
+   "authors": "Baldetti L, Scandroglio AM",
+   "doi": "10.1016/S0140-6736(26)01152-9",
+   "study_type": "研究论文",
+   "departments": [
+    "循环器"
+   ]
+  },
+  {
+   "pmid": "42998670",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Cangrelor versus crushed ticagrelor in acute myocardial infarction complicated by cardiogenic shock (DAPT-SHOCK-AMI): a randomised, double-blind trial.",
+   "title_zh": "急性心肌梗死并发心源性休克（ DAPT-SHOCK-AMI ）的Cangrelor与破碎的替格瑞洛：一项随机、双盲试验",
+   "citation": "Lancet. 2027; 409(10574): 29-40",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42998670/",
+   "date": "2027-01-02",
+   "authors": "Motovska Z, Hlinomaz O, Mrozek J, Akin I, Kala P, Montalescot G",
+   "doi": "10.1016/S0140-6736(26)00976-1",
+   "study_type": "随机对照试验",
+   "departments": [
+    "循环器"
+   ]
+  },
+  {
+   "pmid": "42858755",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "50 years of Ebola research and response.",
+   "title_zh": "50年的埃博拉研究与应对。",
+   "citation": "Lancet. 2027; 409(10574): 80-82",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42858755/",
+   "date": "2027-01-02",
+   "authors": "Piot P, Muyembe-Tamfum JJ",
+   "doi": "10.1016/S0140-6736(26)01813-1",
+   "study_type": "综述",
+   "departments": [
+    "感染"
+   ]
+  }
+ ]
+}

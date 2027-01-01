@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "date": "2026-12-31",
- "generated_at": "2026-12-31T07:47:25+00:00",
+ "date": "2027-01-01",
+ "generated_at": "2027-01-01T07:58:31+00:00",
  "provider": "none",
  "degraded": true,
  "window_days": 3,
@@ -56,6 +56,63 @@
     "移植"
    ],
    "title_zh": "粪菌移植治疗肠易激综合征（REFIT2）：一项随机、双盲、安慰剂对照的III期试验。",
+   "one_liner": "",
+   "key_finding": "",
+   "why_it_matters": "",
+   "clinical_note": "",
+   "evidence": "",
+   "tags": [],
+   "confidence": "low"
+  },
+  {
+   "pmid": "43112882",
+   "journal": "Lancet",
+   "date": "2027-01-02",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43112882/",
+   "title_en": "Treatment targets in moderately-to-severely active ulcerative colitis (VERDICT): a phase 4, randomised controlled trial.",
+   "study_type": "随机对照试验",
+   "departments": [
+    "肾脏/泌尿"
+   ],
+   "title_zh": "中度至重度活动性溃疡性结肠炎的治疗目标（VERDICT）：一项 4 期随机对照试验。",
+   "one_liner": "",
+   "key_finding": "",
+   "why_it_matters": "",
+   "clinical_note": "",
+   "evidence": "",
+   "tags": [],
+   "confidence": "low"
+  },
+  {
+   "pmid": "43098155",
+   "journal": "Lancet",
+   "date": "2027-01-02",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43098155/",
+   "title_en": "Identifying which patients with metastatic hormone-sensitive prostate cancer benefit most from androgen receptor pathway inhibitors (STOPCAP): a systematic review and meta-analysis of individual participant data.",
+   "study_type": "Meta 分析",
+   "departments": [
+    "肿瘤"
+   ],
+   "title_zh": "确定哪些患有转移性激素敏感性前列腺癌的患者从雄激素受体通路抑制剂中获益最大（STOPCAP）：对个体参与者数据的系统综述和荟萃分析。",
+   "one_liner": "",
+   "key_finding": "",
+   "why_it_matters": "",
+   "clinical_note": "",
+   "evidence": "",
+   "tags": [],
+   "confidence": "low"
+  },
+  {
+   "pmid": "42998670",
+   "journal": "Lancet",
+   "date": "2027-01-02",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42998670/",
+   "title_en": "Cangrelor versus crushed ticagrelor in acute myocardial infarction complicated by cardiogenic shock (DAPT-SHOCK-AMI): a randomised, double-blind trial.",
+   "study_type": "随机对照试验",
+   "departments": [
+    "循环器"
+   ],
+   "title_zh": "急性心肌梗死并发心源性休克（ DAPT-SHOCK-AMI ）的Cangrelor与破碎的替格瑞洛：一项随机、双盲试验",
    "one_liner": "",
    "key_finding": "",
    "why_it_matters": "",
@@ -133,63 +190,6 @@
     "综合"
    ],
    "title_zh": "消除暴力侵害妇女行为：重点关注对男孩和男子的早期干预和预防。",
-   "one_liner": "",
-   "key_finding": "",
-   "why_it_matters": "",
-   "clinical_note": "",
-   "evidence": "",
-   "tags": [],
-   "confidence": "low"
-  },
-  {
-   "pmid": "43112879",
-   "journal": "Lancet",
-   "date": "2027-12-19",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43112879/",
-   "title_en": "OX40-OX40 ligand axis in atopic dermatitis: a compelling pathway still seeking its place.",
-   "study_type": "研究论文",
-   "departments": [
-    "综合"
-   ],
-   "title_zh": "特应性皮炎中的 OX40-OX40 配体轴：一条仍在寻找其位置的有说服力的通路。",
-   "one_liner": "",
-   "key_finding": "",
-   "why_it_matters": "",
-   "clinical_note": "",
-   "evidence": "",
-   "tags": [],
-   "confidence": "low"
-  },
-  {
-   "pmid": "43044617",
-   "journal": "Lancet",
-   "date": "2027-12-19",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43044617/",
-   "title_en": "Natural ligand-based CAR T-cell therapy targeting BCMA and TACI for relapsed or refractory multiple myeloma (TriPRIL): a non-randomised, phase 1, first-in-human trial.",
-   "study_type": "I 期临床试验",
-   "departments": [
-    "肿瘤"
-   ],
-   "title_zh": "靶向 BCMA 和 TACI 的基于天然配体的 CAR T 细胞疗法用于治疗复发性或难治性多发性骨髓瘤（TriPRIL）：一项非随机、1 期、首次人体试验。",
-   "one_liner": "",
-   "key_finding": "",
-   "why_it_matters": "",
-   "clinical_note": "",
-   "evidence": "",
-   "tags": [],
-   "confidence": "low"
-  },
-  {
-   "pmid": "43044616",
-   "journal": "Lancet",
-   "date": "2027-12-19",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43044616/",
-   "title_en": "APRIL-based CAR T-cell targeting of BCMA and TACI in multiple myeloma.",
-   "study_type": "研究论文",
-   "departments": [
-    "综合"
-   ],
-   "title_zh": "靶向多发性骨髓瘤中BCMA和TACI的APRIL介导的CAR T细胞。",
    "one_liner": "",
    "key_finding": "",
    "why_it_matters": "",

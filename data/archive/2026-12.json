@@ -1,7 +1,7 @@
 {
  "schema_version": 2,
  "month": "2026-12",
- "count": 885,
+ "count": 893,
  "articles": [
   {
    "pmid": "43244819",
@@ -451,6 +451,69 @@
    ]
   },
   {
+   "pmid": "43263499",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "AI: NIH director vows to refer allegations of research fraud.",
+   "title_zh": "人工智能：美国国立卫生研究院院长誓言将研究欺诈的指控移交处理。",
+   "citation": "BMJ. 2026; 395: e101825",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43263499/",
+   "date": "2026-12-31",
+   "authors": "Owens B",
+   "doi": "10.1136/bmj-2026-101825",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43263498",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Christmas flu admissions up 76% on last year, NHS data show.",
+   "title_zh": "英国国民保健服务局（NHS）数据显示，圣诞节期间的流感住院人数比去年增加了76%。",
+   "citation": "BMJ. 2026; 395: e101828",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43263498/",
+   "date": "2026-12-31",
+   "authors": "Furneaux R",
+   "doi": "10.1136/bmj-2026-101828",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43263486",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Maradona: court convicts six health professionals over former footballer's death.",
+   "title_zh": "马拉多纳：法院判处六名医护人员因前足球运动员的去世而定罪。",
+   "citation": "BMJ. 2026; 395: e101827",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43263486/",
+   "date": "2026-12-31",
+   "authors": "Cozzolino A",
+   "doi": "10.1136/bmj-2026-101827",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43263140",
+   "journal": "Cell",
+   "journal_abbr": "Cell",
+   "title_en": "Activation of the human sweet taste receptor by a sweet protein.",
+   "citation": "Cell. 2026",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43263140/",
+   "date": "2026-12-31",
+   "authors": "Lu Z, Juen Z, Chang AN, Kubina JN, Fitzpatrick AWP, Zuker CS",
+   "doi": "10.1016/j.cell.2026.12.019",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
    "pmid": "43258555",
    "journal": "Cell",
    "journal_abbr": "Cell",
@@ -682,6 +745,66 @@
    "date": "2026-12-30",
    "authors": "Walter KL",
    "doi": "10.1001/jama.2026.25911",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43263514",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Alcohol related liver disease: Hospital care surges among over 60s, analysis finds.",
+   "citation": "BMJ. 2026; 395: e101815",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43263514/",
+   "date": "2026-12-30",
+   "authors": "Ely J",
+   "doi": "10.1136/bmj-2026-101815",
+   "study_type": "研究论文",
+   "departments": [
+    "消化器"
+   ]
+  },
+  {
+   "pmid": "43263487",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Timor-Leste is leading the way on multidisease elimination.",
+   "citation": "BMJ. 2026; 395: e101816",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43263487/",
+   "date": "2026-12-30",
+   "authors": "Ramos-Horta J, Ghebreyesus TA",
+   "doi": "10.1136/bmj-2026-101816",
+   "study_type": "述评",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43263485",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "RCP president apologises after comments on resident doctors spark outrage.",
+   "citation": "BMJ. 2026; 395: e101818",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43263485/",
+   "date": "2026-12-30",
+   "authors": "Furneaux R",
+   "doi": "10.1136/bmj-2026-101818",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43263483",
+   "journal": "BMJ",
+   "journal_abbr": "BMJ",
+   "title_en": "Some 999 calls take almost 18 hours to resolve, analysis finds.",
+   "citation": "BMJ. 2026; 395: e101819",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43263483/",
+   "date": "2026-12-30",
+   "authors": "Furneaux R",
+   "doi": "10.1136/bmj-2026-101819",
    "study_type": "研究论文",
    "departments": [
     "综合"

@@ -1,8 +1,8 @@
 {
  "schema_version": 2,
- "generated_at": "2027-01-01T07:57:40+00:00",
+ "generated_at": "2027-01-02T07:37:17+00:00",
  "window_days": 180,
- "count": 2129,
+ "count": 2146,
  "journals": [
   {
    "abbr": "N Engl J Med",
@@ -12,7 +12,7 @@
   {
    "abbr": "Lancet",
    "name": "The Lancet",
-   "count": 304
+   "count": 321
   },
   {
    "abbr": "JAMA",
@@ -42,8 +42,8 @@
  ],
  "failures": [],
  "stats": {
-  "translate_used": 9,
-  "cache_size": 2008,
+  "translate_used": 19,
+  "cache_size": 2020,
   "translate_fails": 5
  },
  "articles": [
@@ -312,6 +312,412 @@
    "mesh": [],
    "departments": [
     "移植"
+   ]
+  },
+  {
+   "pmid": "43263183",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Management of lipid disorders.",
+   "title_zh": "血脂异常的管理。",
+   "summary_en": "Extensive clinical evidence supports lowering LDL cholesterol and other atherogenic apolipoprotein B-containing lipoproteins to reduce the risk of heart attack (myocardial infarction) and stroke. Guidelines worldwide recommend lipid-lowering therapy as a key component of cardiovascular prevention. However, implementation of evidence-based lipid management remains suboptimal, and guideline recommendations can be complex and difficult to navigate. Heart attack and stroke continue to impose a substantial burden on individuals and health systems despite the availability of effective lipid-lowering therapies. With this Review, we hope to provide an accessible overview of the diagnosis and management of lipid disorders for the prevention of heart attack and stroke. We also address treatment gaps",
+   "summary_zh": "【综述】Lancet 刊载。结论要点见下方原文摘要。",
+   "citation": "Lancet. 2027; 409(10574): 68-79",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43263183/",
+   "date": "2027-01-02",
+   "authors": "Nordestgaard BG, Raal FJ, Laufs U, Matthias T, Holven KB, Daccord M",
+   "author_count": 15,
+   "doi": "10.1016/S0140-6736(26)01670-3",
+   "study_type": "综述",
+   "pubtypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "mesh": [
+    "Humans",
+    "Hypolipidemic Agents",
+    "Myocardial Infarction",
+    "Stroke",
+    "Practice Guidelines as Topic",
+    "Dyslipidemias",
+    "Cholesterol, LDL"
+   ],
+   "departments": [
+    "循环器",
+    "神经",
+    "内分泌/代谢"
+   ]
+  },
+  {
+   "pmid": "43263182",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Defining the precedent for bladder-kidney transplantation - Authors' reply.",
+   "title_zh": "确定膀胱-肾移植的先例——作者的回复。",
+   "summary_en": "",
+   "summary_zh": "【通信】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2027; 409(10574): 28",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43263182/",
+   "date": "2027-01-02",
+   "authors": "Nassiri N, Gill IS",
+   "author_count": 2,
+   "doi": "10.1016/S0140-6736(26)02290-7",
+   "study_type": "通信",
+   "pubtypes": [
+    "Letter"
+   ],
+   "mesh": [],
+   "departments": [
+    "肾脏/泌尿",
+    "移植"
+   ]
+  },
+  {
+   "pmid": "43263181",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Department of Error.",
+   "title_zh": "勘误。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2027; 409(10574): 28",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43263181/",
+   "date": "2027-01-02",
+   "authors": "",
+   "author_count": 0,
+   "doi": "10.1016/S0140-6736(26)02605-X",
+   "study_type": "",
+   "pubtypes": [
+    "Published Erratum"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43263180",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Department of Error.",
+   "title_zh": "勘误。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2027; 409(10574): 28",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43263180/",
+   "date": "2027-01-02",
+   "authors": "",
+   "author_count": 0,
+   "doi": "10.1016/S0140-6736(26)02604-8",
+   "study_type": "",
+   "pubtypes": [
+    "Published Erratum"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43263179",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Department of Error.",
+   "title_zh": "勘误。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2027; 409(10574): 28",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43263179/",
+   "date": "2027-01-02",
+   "authors": "",
+   "author_count": 0,
+   "doi": "10.1016/S0140-6736(26)02606-1",
+   "study_type": "",
+   "pubtypes": [
+    "Published Erratum"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43263178",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Defining the precedent for bladder-kidney transplantation.",
+   "title_zh": "",
+   "summary_en": "",
+   "summary_zh": "【通信】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2027; 409(10574): 27-28",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43263178/",
+   "date": "2027-01-02",
+   "authors": "González J, Ciancio G",
+   "author_count": 2,
+   "doi": "10.1016/S0140-6736(26)01911-2",
+   "study_type": "通信",
+   "pubtypes": [
+    "Letter"
+   ],
+   "mesh": [],
+   "departments": [
+    "肾脏/泌尿",
+    "移植"
+   ]
+  },
+  {
+   "pmid": "43263177",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Interpreting clinical worsening in ADVANCE OUTCOMES - Authors' reply.",
+   "title_zh": "对ADVANCE OUTCOMES中临床恶化的解读——作者回复。",
+   "summary_en": "",
+   "summary_zh": "【通信】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2027; 409(10574): 26-27",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43263177/",
+   "date": "2027-01-02",
+   "authors": "McLaughlin VV, Humbert M, Solum D, Deng C, ADVANCE OUTCOMES Investigators",
+   "author_count": 5,
+   "doi": "10.1016/S0140-6736(26)02503-1",
+   "study_type": "通信",
+   "pubtypes": [
+    "Letter"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43263176",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Interpreting clinical worsening in ADVANCE OUTCOMES.",
+   "title_zh": "解读ADVANCE OUTCOMES中的临床恶化。",
+   "summary_en": "",
+   "summary_zh": "【通信】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2027; 409(10574): 25-26",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43263176/",
+   "date": "2027-01-02",
+   "authors": "Wu G, Cheng L, Ho CK, Yin S, Deng W",
+   "author_count": 5,
+   "doi": "10.1016/S0140-6736(26)02000-3",
+   "study_type": "通信",
+   "pubtypes": [
+    "Letter"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43263175",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Clinical assessment of autism spectrum disorder.",
+   "title_zh": "自闭症谱系障碍的临床评估。",
+   "summary_en": "",
+   "summary_zh": "【通信】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2027; 409(10574): 25",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43263175/",
+   "date": "2027-01-02",
+   "authors": "Reyes-Beaman S, Roy A",
+   "author_count": 2,
+   "doi": "10.1016/S0140-6736(26)02453-0",
+   "study_type": "通信",
+   "pubtypes": [
+    "Letter"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43263174",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "The hepatitis B paradox: rising deaths despite an effective vaccine.",
+   "title_zh": "乙型肝炎的悖论：尽管有有效的疫苗，死亡人数仍在增加。",
+   "summary_en": "",
+   "summary_zh": "【通信】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2027; 409(10574): 24-25",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43263174/",
+   "date": "2027-01-02",
+   "authors": "Abrescia N, D'Abbraccio M, Maddaloni A, Capponi A, Molinaro G",
+   "author_count": 5,
+   "doi": "10.1016/S0140-6736(26)02370-6",
+   "study_type": "通信",
+   "pubtypes": [
+    "Letter"
+   ],
+   "mesh": [],
+   "departments": [
+    "感染",
+    "消化器",
+    "疫苗"
+   ]
+  },
+  {
+   "pmid": "43263173",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Lula's next term: will Brazil make LGBTQ+ lives safer?",
+   "title_zh": "卢拉的下一个任期：巴西会让 LGBTQ+ 群体的生活更加安全吗？",
+   "summary_en": "",
+   "summary_zh": "【通信】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2027; 409(10574): 23",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43263173/",
+   "date": "2027-01-02",
+   "authors": "Delfino HBP, Elias da Silva P, do Bonsucesso Teixeira F",
+   "author_count": 3,
+   "doi": "10.1016/S0140-6736(26)02501-8",
+   "study_type": "通信",
+   "pubtypes": [
+    "Letter"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43263172",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "AI and the clinical research workforce.",
+   "title_zh": "人工智能与临床研究队伍。",
+   "summary_en": "",
+   "summary_zh": "【通信】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2027; 409(10574): 23-24",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43263172/",
+   "date": "2027-01-02",
+   "authors": "Peoples N",
+   "author_count": 1,
+   "doi": "10.1016/S0140-6736(26)02502-X",
+   "study_type": "通信",
+   "pubtypes": [
+    "Letter"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43263171",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Death.",
+   "title_zh": "",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2027; 409(10574): 22",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43263171/",
+   "date": "2027-01-02",
+   "authors": "Jadad AR, Smith R",
+   "author_count": 2,
+   "doi": "10.1016/S0140-6736(26)02603-6",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43263170",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Narrative medicine and its intersubjective aims.",
+   "title_zh": "叙事医学及其主体间目标。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2027; 409(10574): 20-21",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43263170/",
+   "date": "2027-01-02",
+   "authors": "Knio L, Cunney MA, Charon R",
+   "author_count": 3,
+   "doi": "10.1016/S0140-6736(26)02602-4",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43263169",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Dynamic learning for public health.",
+   "title_zh": "面向公共卫生的动态学习。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2027; 409(10574): 18-19",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43263169/",
+   "date": "2027-01-02",
+   "authors": "Leung GM",
+   "author_count": 1,
+   "doi": "10.1016/S0140-6736(26)02601-2",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "公共卫生"
+   ]
+  },
+  {
+   "pmid": "43263168",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Anil Lalwani: an accidental visionary.",
+   "title_zh": "Anil Lalwani：一位无心插柳的梦想家。",
+   "summary_en": "",
+   "summary_zh": "【研究论文】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2027; 409(10574): 17",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43263168/",
+   "date": "2027-01-02",
+   "authors": "Boyce N",
+   "author_count": 1,
+   "doi": "10.1016/S0140-6736(26)02600-0",
+   "study_type": "研究论文",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43263167",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Cybersecurity: a dimension of patient safety.",
+   "title_zh": "网络安全：患者安全的一个维度。",
+   "summary_en": "",
+   "summary_zh": "【述评】Lancet 刊载。原文未附结构化摘要。",
+   "citation": "Lancet. 2027; 409(10574): 1",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43263167/",
+   "date": "2027-01-02",
+   "authors": "The Lancet",
+   "author_count": 1,
+   "doi": "10.1016/S0140-6736(26)02639-5",
+   "study_type": "述评",
+   "pubtypes": [
+    "Editorial"
+   ],
+   "mesh": [],
+   "departments": [
+    "综合"
    ]
   },
   {
@@ -11151,7 +11557,7 @@
    "title_en": "Seasonal mass vaccination with R21/Matrix-M against malaria in The Gambia and Burkina Faso: an open-label, cluster-randomised, controlled trial.",
    "title_zh": "在冈比亚和布基纳法索开展的R21/Matrix-M季节性大规模疟疾疫苗接种：一项开放标签、群组随机、对照试验。",
    "summary_en": "BACKGROUND: The R21/Matrix-M (R21) malaria vaccine candidate, recommended by WHO for use in young children, could be extended to the whole population. Seasonal mass vaccination (SMV) before peak malaria transmission could be a promising tool to accelerate progress towards malaria elimination. We aimed to evaluate the safety and effectiveness of SMV with R21 in two malaria-endemic settings in west Africa. METHODS: This open-label, cluster-randomised, controlled trial was conducted in The Gambia, a setting with low-to-moderate seasonal transmission, and Burkina Faso, a setting with intense seasonal transmission. 54 medium-sized villages (30 in The Gambia and 24 in Burkina Faso) were randomly assigned (1:1) by use of computer-restricted randomisation to receive either SMV with R21 (interventi",
-   "summary_zh": "【随机对照试验】Lancet 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【随机对照试验】Lancet 刊载。原文未附结构化摘要。",
    "citation": "Lancet. 2026; 408(10572): 2553-2563",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43057277/",
    "date": "2026-12-12",
@@ -11188,7 +11594,7 @@
    "title_en": "Cardiovascular outcomes with survodutide in adults with obesity at increased cardiovascular risk (SYNCHRONIZE-CVOT): a double-blind, randomised, placebo-controlled, phase 3 trial.",
    "title_zh": "成年肥胖者心血管风险增加时使用survodutide的心血管结局（ SYNCHRONIZE-CVOT ） ：一项双盲、随机、安慰剂对照的3期临床试验。",
    "summary_en": "BACKGROUND: Survodutide, a glucagon receptor and GLP-1 receptor dual agonist, improved markers of cardiometabolic health in people with obesity, but cardiovascular safety for this new class remains to be established. METHODS: SYNCHRONIZE-CVOT was a global, phase 3, randomised, double-blind, parallel-group, placebo-controlled, multicentre, event-driven, cardiovascular safety trial conducted at 524 clinical sites in 34 countries. We included participants aged 18 years or older with a BMI of 27 kg/m2 or greater and established cardiovascular disease or at least two obesity complications or risk factors for cardiovascular disease; participants with chronic kidney disease were eligible if they also had a BMI of 30 kg/m2 or greater. Participants were randomly assigned by interactive response tec",
-   "summary_zh": "【随机对照试验】Lancet 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【随机对照试验】Lancet 刊载。原文未附结构化摘要。",
    "citation": "Lancet. 2026; 408(10572): 2525-2539",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43003106/",
    "date": "2026-12-12",
@@ -11249,7 +11655,7 @@
    "title_en": "Preparing for responsive management versus renal dialysis in older people living with kidney failure and frailty or multimorbidity in the UK (Prepare for Kidney Care): a two-arm, superiority, parallel-group, open-label, pragmatic, phase 3, individually randomised controlled trial.",
    "title_zh": "英国老年肾衰竭合并衰弱或多种疾病患者接受反应性管理对比肾脏透析的准备（Prepare for Kidney Care）：一项双臂、优效性、平行组、开放标签、实用性、3期、个体随机对照试验。",
    "summary_en": "BACKGROUND: The comparative effectiveness of conservative kidney management and dialysis in older people (aged ≥80 years regardless of frailty and comorbidity or aged 65-79 years if frailty or multimorbidity are present) living with kidney failure is unknown. We aimed to assess the relative effectiveness of preparing for responsive management-a protocolised version of conservative kidney management-and preparing for renal dialysis. METHODS: Prepare for Kidney Care was a two-arm, superiority, parallel-group, open-label, pragmatic, phase 3, individually randomised controlled trial conducted in 31 kidney centres in England, Wales, Scotland, and Northern Ireland. Eligible patients had an estimated glomerular filtration rate below 15 mL/min per 1·73 m2, confirmed by at least one confirmatory re",
-   "summary_zh": "【随机对照试验】Lancet 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【随机对照试验】Lancet 刊载。原文未附结构化摘要。",
    "citation": "Lancet. 2026; 408(10572): 2540-2552",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42982076/",
    "date": "2026-12-12",
@@ -11286,7 +11692,7 @@
    "title_en": "Precision prevention and early detection: framework for a new clinical cancer control pathway.",
    "title_zh": "精准预防与早期发现：新临床癌症控制路径的框架",
    "summary_en": "Stage at diagnosis remains the strongest determinant of cancer survival, yet only 13% of cancers are detected through guideline-based screening, and 20-50% first present in an emergency department. Precision prevention and early detection (PPED) tailors cancer control by asking who is at elevated risk of developing cancer, what preventive intervention is appropriate, when should intervention be applied and at what intensity, and how and where preventive services should be delivered. De-escalation of preventive interventions in low-risk individuals is as important as preventive care escalation in high-risk individuals. The hereditary cancer syndromes demonstrate that this logic works when cancer risk is sufficiently enriched. Although the science must continue to mature, the health-system i",
-   "summary_zh": "【综述】Lancet 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【综述】Lancet 刊载。原文未附结构化摘要。",
    "citation": "Lancet. 2026; 408(10572): 2577-2580",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42759527/",
    "date": "2026-12-12",
@@ -11545,7 +11951,7 @@
    "title_en": "Etentamig versus standard available therapies in patients with relapsed or refractory multiple myeloma (CERVINO): interim analysis results from an open-label, randomised, phase 3 trial.",
    "title_zh": "Etentamig与标准可用疗法在复发性或难治性多发性骨髓瘤患者中的对比（CERVINO）：一项开放标签、随机、III期试验的期中分析结果。",
    "summary_en": "BACKGROUND: This study addresses the growing need for effective, tolerable, and accessible treatment options for patients with multiple myeloma, as front-line anti-CD38-based quadruplets make triple-class exposure or refractoriness common as early as first relapse. We aimed to evaluate etentamig versus standard available therapies in patients with relapsed or refractory multiple myeloma. METHODS: CERVINO was a multicentre, open-label, randomised, phase 3 trial that enrolled patients from 124 hospitals in 23 countries. Eligible patients aged 18 years or older with triple-class (proteasome inhibitor, immunomodulatory drug, and anti-CD38 monoclonal antibody) exposed relapsed or refractory multiple myeloma and two or more previous lines of therapy were randomly assigned (1:1) to etentamig 60 m",
-   "summary_zh": "【研究论文】Lancet 刊载。结论要点见下方原文摘要。",
+   "summary_zh": "【研究论文】Lancet 刊载。原文未附结构化摘要。",
    "citation": "Lancet. 2026",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43172233/",
    "date": "2026-12-11",

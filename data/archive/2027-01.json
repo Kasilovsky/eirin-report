@@ -1,7 +1,7 @@
 {
  "schema_version": 2,
  "month": "2027-01",
- "count": 9,
+ "count": 26,
  "articles": [
   {
    "pmid": "43160237",
@@ -145,6 +145,276 @@
    "study_type": "综述",
    "departments": [
     "感染"
+   ]
+  },
+  {
+   "pmid": "43263183",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Management of lipid disorders.",
+   "title_zh": "血脂异常的管理。",
+   "citation": "Lancet. 2027; 409(10574): 68-79",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43263183/",
+   "date": "2027-01-02",
+   "authors": "Nordestgaard BG, Raal FJ, Laufs U, Matthias T, Holven KB, Daccord M",
+   "doi": "10.1016/S0140-6736(26)01670-3",
+   "study_type": "综述",
+   "departments": [
+    "循环器",
+    "神经",
+    "内分泌/代谢"
+   ]
+  },
+  {
+   "pmid": "43263182",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Defining the precedent for bladder-kidney transplantation - Authors' reply.",
+   "title_zh": "确定膀胱-肾移植的先例——作者的回复。",
+   "citation": "Lancet. 2027; 409(10574): 28",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43263182/",
+   "date": "2027-01-02",
+   "authors": "Nassiri N, Gill IS",
+   "doi": "10.1016/S0140-6736(26)02290-7",
+   "study_type": "通信",
+   "departments": [
+    "肾脏/泌尿",
+    "移植"
+   ]
+  },
+  {
+   "pmid": "43263181",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Department of Error.",
+   "title_zh": "勘误。",
+   "citation": "Lancet. 2027; 409(10574): 28",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43263181/",
+   "date": "2027-01-02",
+   "doi": "10.1016/S0140-6736(26)02605-X",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43263180",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Department of Error.",
+   "title_zh": "勘误。",
+   "citation": "Lancet. 2027; 409(10574): 28",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43263180/",
+   "date": "2027-01-02",
+   "doi": "10.1016/S0140-6736(26)02604-8",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43263179",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Department of Error.",
+   "title_zh": "勘误。",
+   "citation": "Lancet. 2027; 409(10574): 28",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43263179/",
+   "date": "2027-01-02",
+   "doi": "10.1016/S0140-6736(26)02606-1",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43263178",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Defining the precedent for bladder-kidney transplantation.",
+   "citation": "Lancet. 2027; 409(10574): 27-28",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43263178/",
+   "date": "2027-01-02",
+   "authors": "González J, Ciancio G",
+   "doi": "10.1016/S0140-6736(26)01911-2",
+   "study_type": "通信",
+   "departments": [
+    "肾脏/泌尿",
+    "移植"
+   ]
+  },
+  {
+   "pmid": "43263177",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Interpreting clinical worsening in ADVANCE OUTCOMES - Authors' reply.",
+   "title_zh": "对ADVANCE OUTCOMES中临床恶化的解读——作者回复。",
+   "citation": "Lancet. 2027; 409(10574): 26-27",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43263177/",
+   "date": "2027-01-02",
+   "authors": "McLaughlin VV, Humbert M, Solum D, Deng C, ADVANCE OUTCOMES Investigators",
+   "doi": "10.1016/S0140-6736(26)02503-1",
+   "study_type": "通信",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43263176",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Interpreting clinical worsening in ADVANCE OUTCOMES.",
+   "title_zh": "解读ADVANCE OUTCOMES中的临床恶化。",
+   "citation": "Lancet. 2027; 409(10574): 25-26",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43263176/",
+   "date": "2027-01-02",
+   "authors": "Wu G, Cheng L, Ho CK, Yin S, Deng W",
+   "doi": "10.1016/S0140-6736(26)02000-3",
+   "study_type": "通信",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43263175",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Clinical assessment of autism spectrum disorder.",
+   "title_zh": "自闭症谱系障碍的临床评估。",
+   "citation": "Lancet. 2027; 409(10574): 25",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43263175/",
+   "date": "2027-01-02",
+   "authors": "Reyes-Beaman S, Roy A",
+   "doi": "10.1016/S0140-6736(26)02453-0",
+   "study_type": "通信",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43263174",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "The hepatitis B paradox: rising deaths despite an effective vaccine.",
+   "title_zh": "乙型肝炎的悖论：尽管有有效的疫苗，死亡人数仍在增加。",
+   "citation": "Lancet. 2027; 409(10574): 24-25",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43263174/",
+   "date": "2027-01-02",
+   "authors": "Abrescia N, D'Abbraccio M, Maddaloni A, Capponi A, Molinaro G",
+   "doi": "10.1016/S0140-6736(26)02370-6",
+   "study_type": "通信",
+   "departments": [
+    "感染",
+    "消化器",
+    "疫苗"
+   ]
+  },
+  {
+   "pmid": "43263173",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Lula's next term: will Brazil make LGBTQ+ lives safer?",
+   "title_zh": "卢拉的下一个任期：巴西会让 LGBTQ+ 群体的生活更加安全吗？",
+   "citation": "Lancet. 2027; 409(10574): 23",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43263173/",
+   "date": "2027-01-02",
+   "authors": "Delfino HBP, Elias da Silva P, do Bonsucesso Teixeira F",
+   "doi": "10.1016/S0140-6736(26)02501-8",
+   "study_type": "通信",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43263172",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "AI and the clinical research workforce.",
+   "title_zh": "人工智能与临床研究队伍。",
+   "citation": "Lancet. 2027; 409(10574): 23-24",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43263172/",
+   "date": "2027-01-02",
+   "authors": "Peoples N",
+   "doi": "10.1016/S0140-6736(26)02502-X",
+   "study_type": "通信",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43263171",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Death.",
+   "citation": "Lancet. 2027; 409(10574): 22",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43263171/",
+   "date": "2027-01-02",
+   "authors": "Jadad AR, Smith R",
+   "doi": "10.1016/S0140-6736(26)02603-6",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43263170",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Narrative medicine and its intersubjective aims.",
+   "title_zh": "叙事医学及其主体间目标。",
+   "citation": "Lancet. 2027; 409(10574): 20-21",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43263170/",
+   "date": "2027-01-02",
+   "authors": "Knio L, Cunney MA, Charon R",
+   "doi": "10.1016/S0140-6736(26)02602-4",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43263169",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Dynamic learning for public health.",
+   "title_zh": "面向公共卫生的动态学习。",
+   "citation": "Lancet. 2027; 409(10574): 18-19",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43263169/",
+   "date": "2027-01-02",
+   "authors": "Leung GM",
+   "doi": "10.1016/S0140-6736(26)02601-2",
+   "study_type": "研究论文",
+   "departments": [
+    "公共卫生"
+   ]
+  },
+  {
+   "pmid": "43263168",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Anil Lalwani: an accidental visionary.",
+   "title_zh": "Anil Lalwani：一位无心插柳的梦想家。",
+   "citation": "Lancet. 2027; 409(10574): 17",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43263168/",
+   "date": "2027-01-02",
+   "authors": "Boyce N",
+   "doi": "10.1016/S0140-6736(26)02600-0",
+   "study_type": "研究论文",
+   "departments": [
+    "综合"
+   ]
+  },
+  {
+   "pmid": "43263167",
+   "journal": "The Lancet",
+   "journal_abbr": "Lancet",
+   "title_en": "Cybersecurity: a dimension of patient safety.",
+   "title_zh": "网络安全：患者安全的一个维度。",
+   "citation": "Lancet. 2027; 409(10574): 1",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43263167/",
+   "date": "2027-01-02",
+   "authors": "The Lancet",
+   "doi": "10.1016/S0140-6736(26)02639-5",
+   "study_type": "述评",
+   "departments": [
+    "综合"
    ]
   }
  ]
